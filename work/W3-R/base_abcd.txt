@@ -1,0 +1,22 @@
+construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,3 s
+melange 0 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 1 s
+melange 1 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 2 s
+melange 2 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 3 s
+melange 3 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 4 s
+melange 4 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 5 s
+melange 5 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 5 s
+melange 6 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 6 s
+melange 7 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 7 s
+melange 8 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 8 s
+melange 9 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 8 s
+melange 10 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 9 s
+melange 11 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 10 s
+melange 12 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 10 s
+melange 13 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 11 s
+melange 14 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 12 s
+melange 15 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 13 s
+melange 16 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 13 s
+melange 17 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 14 s
+melange 18 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 15 s
+melange 19 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 15 s
+BASELINE 20 melanges : compat nouvelles moyenne=0,00 (max 0) ; compat E6 moyenne=0,00 ; meilleure note nouvelles tous melanges=-99,000

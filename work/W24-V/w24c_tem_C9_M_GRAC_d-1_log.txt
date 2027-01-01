@@ -1,0 +1,2 @@
+verif_w24c.js M_GRAC delta -1 -- 19/12/2026 06:11:43 ; configurations 404, flux 221082
+C9 : cellules 714537024, coherentes 51024529 [0:50705413 1:307580 2:10731 3:794 4:11] (27 s)

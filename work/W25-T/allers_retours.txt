@@ -1,0 +1,29 @@
+# allers-retours (règle 4), 1000 par famille, clairs uniformes ; 2026-12-19 10:21:52
+0	R1 bifide 5x5 p7 + Vig p1-3	ok 1000/1000	sortie en lettres : True
+1	R2 bifide 5x5 p21 + Vig p1-3	ok 1000/1000	sortie en lettres : True
+2	R3 bifide 5x5 p5 + Vig p1-3	ok 1000/1000	sortie en lettres : True
+3	R4 trifide p7	ok 1000/1000	sortie en lettres : True
+4	R5 trifide p21	ok 1000/1000	sortie en lettres : True
+5	R6 Hill 2x2	ok 1000/1000	sortie en lettres : True
+6	R7 Hill 3x3	ok 1000/1000	sortie en lettres : True
+7	R8 autocle chiffre Vig L1-12	ok 1000/1000	sortie en lettres : True
+8	R9 autocle chiffre Beau L1-12	ok 1000/1000	sortie en lettres : True
+9	R10 autocle clair Vig L1-12	ok 1000/1000	sortie en lettres : True
+10	R11 autocle clair Beau L1-12	ok 1000/1000	sortie en lettres : True
+11	R12 autocle chiffre L9/38/50	ok 1000/1000	sortie en lettres : True
+12	R13 autocle clair L9/38/50	ok 1000/1000	sortie en lettres : True
+13	R14 retroaction E80 F1	ok 1000/1000	sortie en lettres : True
+14	R15 Gromark alphabet mele	ok 1000/1000	sortie en lettres : True
+15	R16 chiffres iid 0-9	ok 1000/1000	sortie en lettres : True
+16	R17 progressive p3-16	ok 1000/1000	sortie en lettres : True
+17	R18 periodique p2-26 + lettre omise	ok 1000/1000	sortie en lettres : True
+18	R19 p7 Beau std + lettre omise	ok 1000/1000	sortie en lettres : True
+19	R20 masque + autocle chiffre + Gromark	ok 1000/1000	sortie en lettres : True
+20	R21 masque + cle anglaise + Gromark	ok 1000/1000	sortie en lettres : True
+21	R22 colonnes, cle p1-16, colonnes	ok 1000/1000	sortie en lettres : True
+22	REF F7 W3-P6 (p7 Vig puis colonnes w7)	ok 1000/1000	sortie en lettres : True
+23	REF G1 p7 std Beau (E41)	ok 1000/1000	sortie en lettres : True
+24	DIAG R14 b!=0	ok 1000/1000	sortie en lettres : True
+25	DIAG R14 b=0	ok 1000/1000	sortie en lettres : True
+26	DIAG R14 x=chiffre	ok 1000/1000	sortie en lettres : True
+27	DIAG R14 x=clair L non testable	ok 1000/1000	sortie en lettres : True

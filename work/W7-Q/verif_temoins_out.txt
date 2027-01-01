@@ -1,0 +1,13 @@
+H2-1 (faux, b=13 L=5 R1 KRY) bon jeu 8 : jeux ou retrouve = [8] ; base retrouvee: false ; autres touches du chiffre: 0 -> RETROUVE
+H2-2 (omise, b=17 L=4 R2 STDi) bon jeu 26 : jeux ou retrouve = [26] ; base retrouvee: false ; autres touches du chiffre: 0 -> RETROUVE
+H2-3 (ajoutee, b=26 L=3 R1 STD) bon jeu 25 : jeux ou retrouve = [25] ; base retrouvee: false ; autres touches du chiffre: 1 -> RETROUVE
+H2-4 (faux, b=7 L=7 R2 KRYi) bon jeu 19 : jeux ou retrouve = [19] ; base retrouvee: false ; autres touches du chiffre: 0 -> RETROUVE
+H2-5 (faux, b=10 L=6 R1 STD) bon jeu 4 : jeux ou retrouve = [4] ; base retrouvee: false ; autres touches du chiffre: 0 -> RETROUVE
+H2-6 (omise, b=3 L=13 R2 KRY) bon jeu 26 : jeux ou retrouve = [26] ; base retrouvee: false ; autres touches du chiffre: 10 -> RETROUVE
+H2-7 (faux, b=21 L=4 R1 STDi) bon jeu 24 : jeux ou retrouve = [24] ; base retrouvee: false ; autres touches du chiffre: 1 -> RETROUVE
+H3-1 (faux, type W, ASSOCIATION/DOOTIES inv) bon jeu 8 : W=200100 D=0 ; touches du chiffre 8917 -> RETROUVE
+H3-2 (faux, type D, SCAR/BASTILLE) bon jeu 19 : W=0 D=82000 ; touches du chiffre 3144 -> RETROUVE
+H3-3 (omise, type W, NONINTERVENTION/FLOATING inv) bon jeu base (position-independant) : W=1ffffff D=0 ; touches du chiffre 45218 -> RETROUVE
+H3-4 (ajoutee, type D, WHITENED/PRIZE inv) bon jeu base (position-independant) : W=0 D=1ffffff ; touches du chiffre 107780 -> RETROUVE
+H3-5 (faux, type W, UNFROCKED/WINDPIPES inv) bon jeu 1 : W=2 D=0 ; touches du chiffre 10686 -> RETROUVE
+TEMOINS RETROUVES : 12/12

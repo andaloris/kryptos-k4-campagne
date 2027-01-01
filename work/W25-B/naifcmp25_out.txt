@@ -1,0 +1,24 @@
+AAA delta 1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AAA dp1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AAR delta 1 : 1 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AAR dp1 : naif 1 systemes, solveur (filtre) 1 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AAG delta 1 : 1 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AAG dp1 : naif 1 systemes, solveur (filtre) 1 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+ARR delta 1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+ARR dp1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+ARG delta 1 : 1 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+ARG dp1 : naif 1 systemes, solveur (filtre) 1 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AGG delta 1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AGG dp1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AAA delta -1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AAA dm1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AAR delta -1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AAR dm1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AAG delta -1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AAG dm1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+ARR delta -1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+ARR dm1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+ARG delta -1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+ARG dm1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE
+AGG delta -1 : 0 systemes coherents a v >= 4 (un par classe de g, dedoublonnage APRES evaluation de chaque g)
+AGG dm1 : naif 0 systemes, solveur (filtre) 0 ; seulement naif 0, seulement solveur 0 -> IDENTIQUE

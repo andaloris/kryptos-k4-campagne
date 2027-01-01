@@ -1,0 +1,1 @@
+mode=reg textes=2 cellules=4 jobs=8 nonfaits=0 appels_solveur=5 noeuds=122 appels_non_resolus=0 temps_s=0,0 fils=1 budget=60000000

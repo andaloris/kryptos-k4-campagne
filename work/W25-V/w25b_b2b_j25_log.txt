@@ -1,0 +1,23 @@
+verif_w24b2b.js -- 19/12/2026 11:21:58 ; verifications minimales sur p 1-20 : 7
+K4 : systemes 16250000, coherents 0
+M01 : systemes 16250000, coherents 0
+M02 : systemes 16250000, coherents 0
+M03 : systemes 16250000, coherents 0
+M04 : systemes 16250000, coherents 0
+M05 : systemes 16250000, coherents 0
+M06 : systemes 16250000, coherents 0
+M07 : systemes 16250000, coherents 0
+M08 : systemes 16250000, coherents 0
+M09 : systemes 16250000, coherents 0
+M10 : systemes 16250000, coherents 0
+M11 : systemes 16250000, coherents 0
+M12 : systemes 16250000, coherents 0
+M13 : systemes 16250000, coherents 0
+M14 : systemes 16250000, coherents 0
+M15 : systemes 16250000, coherents 0
+M16 : systemes 16250000, coherents 0
+M17 : systemes 16250000, coherents 0
+M18 : systemes 16250000, coherents 0
+M19 : systemes 16250000, coherents 0
+M20 : systemes 16250000, coherents 0
+duree 2 s

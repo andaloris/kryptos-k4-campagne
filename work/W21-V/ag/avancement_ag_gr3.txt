@@ -1,0 +1,2 @@
+03:45:15 debut gr flux 6000-10000 216 variantes 70 structures
+03:45:27 texte D7G3 fini t=13 s

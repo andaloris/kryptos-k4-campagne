@@ -1,0 +1,20 @@
+chiffres complets : [0, 1, 2, 3, 4, 5, 6, 7, 8]
+ct 0 (K4) : hits bruts 85 ; coincidences distinctes 6 ; dont lfp max >= 4 : 0 ; lfp max global 2.83
+ct 1 (melange) : hits bruts 2 ; coincidences distinctes 1 ; dont lfp max >= 4 : 0 ; lfp max global 2.83
+ct 2 (melange) : hits bruts 0 ; coincidences distinctes 0 ; dont lfp max >= 4 : 0 ; lfp max global 0.00
+ct 3 (melange) : hits bruts 13 ; coincidences distinctes 4 ; dont lfp max >= 4 : 0 ; lfp max global 2.83
+ct 4 (melange) : hits bruts 20 ; coincidences distinctes 4 ; dont lfp max >= 4 : 0 ; lfp max global 2.83
+ct 5 (melange) : hits bruts 0 ; coincidences distinctes 0 ; dont lfp max >= 4 : 0 ; lfp max global 0.00
+ct 6 (melange) : hits bruts 0 ; coincidences distinctes 0 ; dont lfp max >= 4 : 0 ; lfp max global 0.00
+ct 7 (melange) : hits bruts 8 ; coincidences distinctes 1 ; dont lfp max >= 4 : 0 ; lfp max global 2.83
+ct 8 (melange) : hits bruts 1 ; coincidences distinctes 1 ; dont lfp max >= 4 : 0 ; lfp max global 2.83
+
+K4 : coincidences distinctes (modele, alpha, p, p2, L, s) : jeux ou elle apparait ; log10(1/FP) min-max ; FP chance max
+  ('M5', 'KRY', None, None, 52, 1) : jeux [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 22, 24] ; lfp 2.83-2.83 ; FP par hasard 1.5e-03 (ce seul parametre, un jeu)
+  ('M2', 'STD', 9, 20, None, 1) : jeux [13, 24] ; lfp 2.83-2.83 ; FP par hasard 1.5e-03 (ce seul parametre, un jeu)
+  ('M2', 'STD', 9, 40, None, 1) : jeux [13, 24] ; lfp 2.83-2.83 ; FP par hasard 1.5e-03 (ce seul parametre, un jeu)
+  ('M5', 'KRY', None, None, 51, 1) : jeux [25] ; lfp 2.83-2.83 ; FP par hasard 1.5e-03 (ce seul parametre, un jeu)
+  ('M5', 'KRY', None, None, 53, 1) : jeux [26] ; lfp 2.83-2.83 ; FP par hasard 1.5e-03 (ce seul parametre, un jeu)
+  ('M6', 'STD', None, None, 9, 1) : jeux [26] ; lfp 2.32-2.32 ; FP par hasard 4.8e-03 (ce seul parametre, un jeu)
+
+Distinctes : K4 = 6 ; melanges [1, 0, 4, 4, 0, 0, 1, 1] ; rang K4 1/9

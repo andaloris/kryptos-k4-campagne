@@ -1,0 +1,4 @@
+c2.exe run reg_c2b textes_nul.txt perm=../W15-R/w5c.txt filter=^colonnes_w=[2-7]_ pmin=1 pmax=10  2026-12-18T21:35:47
+fichier ../W15-R/w5c.txt : lignes retenues 23648, groupes nouveaux sur les 24 positions 16080
+groupes distincts : 16080
+cellules K4 coherentes : 1049 ; duree 3.0 s

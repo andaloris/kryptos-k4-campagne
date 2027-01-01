@@ -1,0 +1,8 @@
+E36-T2.txt	A4 AP>AC	AP:KA Beau L1=3 AC:KA Beau L2=40	base	base	verifs=8	11.3
+E36-T2.txt	A4 AP>AC	AP:KA Var L1=3 AC:KA Vig L2=40	base	base	verifs=8	11.3
+E36-T2.txt	A4 AC>AP	AC:KA Beau L2=40 AP:KA Beau L1=3	retrait	retrait:13,14,15	verifs=6	8.5
+E36-T2.txt	A4 AC>AP	AC:KA Vig L2=40 AP:KA Var L1=3	retrait	retrait:13,14,15	verifs=6	8.5
+E36-T2.txt	A4 AP>AC	AP:std Vig L1=33 AC:KA Beau L2=36	retrait	retrait:12,16	verifs=3	4.2
+E36-T2.txt	A4 AP>AC	AP:KA Beau L1=48 AC:KA Var L2=45	retrait	retrait:4	verifs=3	4.2
+E36-T2.txt	A4 AP>AC	AP:KA Beau L1=48 AC:KA Beau L2=68	retrait	retrait:2,21	verifs=4	5.7
+E36-T2.txt	A4 AP>AC	AP:KA Var L1=48 AC:KA Vig L2=68	retrait	retrait:2,21	verifs=4	5.7

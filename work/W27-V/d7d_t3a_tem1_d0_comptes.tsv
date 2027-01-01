@@ -1,0 +1,16 @@
+texte	variante	v	systemes_coherents
+U1	KSS cle@2 A=V B=B ek-	7	1
+U1	KSS cle@2 A=V B=V ek+	7	1
+U1	KSS cle@2 A=W B=B ek-	7	1
+U1	KSS cle@2 A=W B=V ek+	7	1
+U1	SKK cle@2 A=V B=W ek-	7	1
+U2	KKS cle@2 A=B B=B ek+	7	1
+U2	KKS cle@2 A=V B=B ek+	7	1
+U2	KKS cle@2 A=W B=B ek-	7	1
+U2	KSS cle@2 A=B B=B ek+	7	1
+U2	KSS cle@2 A=B B=V ek-	7	1
+U2	SKK cle@2 A=B B=B ek+	7	1
+U2	SKK cle@2 A=B B=V ek-	7	1
+U2	SKS cle@2 A=V B=V ek-	7	1
+U3	SKK cle@2 A=V B=B ek+	7	1
+U3	SKK cle@2 A=V B=V ek-	7	1

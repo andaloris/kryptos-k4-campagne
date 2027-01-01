@@ -1,0 +1,10 @@
+lot L0_P_ACRK_r9 (P) AC,RK jeu sans couple 9
+flux : 96 x 17430 ; cellules 13386240 ; testables 9568203 ; mortes 9556017 ; duree 4.0 s
+K4 coherent 3725095 (dont testables 12186, v>=6 testables 0) ; melanges coherents min-moy-max 3695628-3729834.4-3755901 ; rang K4 15/21
+rang equitable leave-one-out : K4 12186, melanges 5872-12004.1-20450 ; rang 10/21
+histogramme v (K4 coherent TESTABLE) : 1:7899 2:4287
+histogramme v (K4 coherent, toutes) : 0:3712583 1:8225 2:4287
+histogramme v (melanges coherents testables LOO, somme) : 1:191945 2:48129 3:8
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 12186 ; meilleur score K4 aucun
+coherentes par texte : 3725095 3716135 3734606 3724462 3726380 3722596 3725618 3695628 3748215 3729175 3725772 3710291 3731833 3735261 3713284 3750404 3755901 3729174 3731830 3748734 3741389

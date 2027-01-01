@@ -1,0 +1,3 @@
+mel12	A4 AC>AP	AC:std Var L2=46 AP:KA Var L1=7	retrait	retrait:23	verifs=3	4.2
+mel12	A4 AP>AC	AP:KA Beau L1=7 AC:std Vig L2=51	retrait	retrait:13,20	verifs=3	4.2
+mel12	A4 AP>AC	AP:std Beau L1=25 AC:std Var L2=32	base	base	verifs=3	4.2

@@ -1,0 +1,13 @@
+10:24:53 debut AAG dp1
+10:25:12 fin AAG : TOTAL lot AAG dp1 : retrouves a v attendu 0 ; temoins a v attendu >= 6 : 4
+10:25:12 debut ARG dp1
+10:25:19 fin ARG : TOTAL lot ARG dp1 : retrouves a v attendu 0 ; temoins a v attendu >= 6 : 4
+10:25:19 debut AGG dp1
+10:25:47 fin AGG : TOTAL lot AGG dp1 : retrouves a v attendu 0 ; temoins a v attendu >= 6 : 4
+10:25:47 debut RRR dp1
+10:26:01 fin RRR : TOTAL lot RRR dp1 : retrouves a v attendu 3 ; temoins a v attendu >= 6 : 3
+10:26:01 debut RRG dp1
+10:26:17 fin RRG : TOTAL lot RRG dp1 : retrouves a v attendu 0 ; temoins a v attendu >= 6 : 3
+10:26:17 debut p1 dp1
+10:26:41 fin p1 : TOTAL partie 1 dp1 : retrouves 22 sur 22 temoins testables (v attendu >= 4)
+FINI

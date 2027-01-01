@@ -1,0 +1,48 @@
+JEU DE BASE (K4 contre 20 melanges ; couples ppcm > 24 ; par nombre de verifications)
+verifs	couples	K4	melanges min/moy/max	attendu hasard (par texte)	rang K4 (1 = le plus de systemes)
+1	25	120110	120507/133939.70/166087	1.34e+5	21 sur 21
+2	6	1678	921/1348.80/2248	1.24e+3	5 sur 21
+3	19	88	50/121.70/359	1.51e+2	14 sur 21
+4	7	0	0/1.35/8	2.14e+0	16-21 sur 21
+5	20	0	0/0.05/1	2.35e-1	2-21 sur 21
+6	7	0	0/0.00/0	3.16e-3	1-21 sur 21
+7	13	0	0/0.00/0	2.26e-4	1-21 sur 21
+8	7	0	0/0.00/0	4.67e-6	1-21 sur 21
+9	7	0	0/0.00/0	1.80e-7	1-21 sur 21
+10	5	0	0/0.00/0	4.94e-9	1-21 sur 21
+11	9	0	0/0.00/0	3.42e-10	1-21 sur 21
+12	4	0	0/0.00/0	5.84e-12	1-21 sur 21
+13	1	0	0/0.00/0	5.62e-14	1-21 sur 21
+14	2	0	0/0.00/0	4.32e-15	1-21 sur 21
+
+27 JEUX CUMULES (cases jeu x couple ; par nombre de verifications)
+verifs	couples	K4	melanges min/moy/max	attendu hasard (par texte)	rang K4 (1 = le plus de systemes)
+1	475	2337852	2258041/2553402.30/3283644	2.55e+6	19 sur 21
+2	372	78845	65511/75896.55/91170	7.67e+4	5 sur 21
+3	343	1743	1240/2298.90/6027	2.72e+3	13 sur 21
+4	444	85	57/112.40/266	1.35e+2	13 sur 21
+5	293	2	0/1.40/10	3.44e+0	4-8 sur 21
+6	315	0	0/0.00/0	1.42e-1	1-21 sur 21
+7	242	0	0/0.00/0	4.20e-3	1-21 sur 21
+8	199	0	0/0.00/0	1.33e-4	1-21 sur 21
+9	148	0	0/0.00/0	3.80e-6	1-21 sur 21
+10	230	0	0/0.00/0	2.27e-7	1-21 sur 21
+11	131	0	0/0.00/0	4.98e-9	1-21 sur 21
+12	36	0	0/0.00/0	5.26e-11	1-21 sur 21
+13	51	0	0/0.00/0	2.87e-12	1-21 sur 21
+14	6	0	0/0.00/0	1.30e-14	1-21 sur 21
+
+Jeu de base : couples testables (>= 6 verifications) 55 ; MORTS (K4 sans fenetre coherente) 55 ; avec au moins un systeme coherent pour K4 : 0
+Couples non testables (0 a 5 verifications) : 195 dont 77 avec 1 a 5 verifications (les autres : 0 verification, coherents d'office, non lances).
+27 jeux : cases (jeu, couple) a >= 6 verifications 1358 ; K4 sans systeme coherent dans 1358 ; avec systemes dans 0
+Systemes coherents a >= 8 verifications (27 jeux, 801 cases) : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+LECTURES DIRECTES (systemes coherents a >= 6 verifications ; fenetres de 4 lettres fixees contenant au moins une lettre hors des 24 connues)
+Jeu de base : systemes lus K4 0, melanges 0 ; avec >= 30 fenetres : K4 0, melanges 0
+   meilleur K4 (>=1 lettre hors connues) : aucun systeme lisible ; meilleur melange : aucun
+   variante stricte (aucune lettre connue) : meilleur K4 aucun ; meilleur melange aucun
+27 jeux : systemes lus K4 0, melanges 0 ; avec >= 30 fenetres : K4 0, melanges 0
+   meilleur K4 (>=1 lettre hors connues) : aucun systeme lisible ; meilleur melange : aucun
+   variante stricte (aucune lettre connue) : meilleur K4 aucun ; meilleur melange aucun
+
+Aucune alerte.

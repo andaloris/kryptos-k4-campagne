@@ -1,0 +1,4 @@
+verif_w24b2.js -- 19/12/2026 11:21:58
+lot R : systemes par texte 23100, testables 11400, dont le pas ne change aucune contrainte 0 ; K4 [1:36 2:4] niveau maximal K4 2, melanges 2 ; coherents a 6 ou plus : K4 0, melanges 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+lot Q : systemes par texte 533700, testables 262200, dont le pas ne change aucune contrainte 2000 ; K4 [1:741 2:72] niveau maximal K4 2, melanges 4 ; coherents a 6 ou plus : K4 0, melanges 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+duree 0 s

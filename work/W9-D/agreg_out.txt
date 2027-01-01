@@ -1,0 +1,61 @@
+﻿## d1_base : 8/8 tranches terminees
+exactes distinctes (24/24, >=4 verif.) : K4=11  melanges 20: moy 14.3 min 6 max 24  rang K4 17/21
+a une erreur distinctes (23/24, >=4 verif.) : K4=1909  melanges 20: moy 2037.5 min 1560 max 2786  rang K4 13/21
+non testables exactes : K4=10277022 ; bugs : 0
+meilleur clair note (nq>=8) : K4=-6.18 (nq 62, kind1) ; melanges: max -6.11
+ALERTES 24/24 : 0 (dont K4 : 0) ; a une erreur : 0 (K4 : 0) ; curiosites (avg>-5.5) : 0 (K4 : 0)
+  K4 top : HIT	K4	set0	kind1	rem3	a:KRY-+|b:std+|ordba	word=PORZELLANMANUFAKTUR	f=10	p1=19	p2=24	chk=4	b=FQDGFYDZWL?????DJGPJJYUA	fixed=77	nq=62	avg=-6,18	clair=TORYAWPKLX.....HDUOQMEASONORTHEAST.....DFGCHEWETWAROGMCDTZ.....BERLINCLOCKSIRPSITS.....PVDOMMPIKH	match=0:	key=564190483972538050
+  K4 top : HIT	K4	set0	kind1	rem4	a:std++|b:KRY+|ordba	word=DECRIAL	f=4	p1=7	p2=24	chk=4	b=YHKRFOEAZJ?????TLDIHBGDA	fixed=77	nq=62	avg=-6,35	clair=EQZTBGYSHA.....GAZCETEASTTORTHEAST.....RWIEMVRFLDMTRYCUEBL.....BERLINCLOCKSDSTHEUV.....WNVRTPFIJR	match=0:	key=-3427477140992054938
+  K4 top : HIT	K4	set0	kind1	rem4	a:std++|b:KRY+|ordba	word=DIARIAL	f=4	p1=7	p2=24	chk=4	b=YHIRFOEAQY?????TLDIYEGDA	fixed=77	nq=62	avg=-6,39	clair=EQDTSKYSNU.....GAZISREASTRORTHEAST.....VZIETNRLMDMIRYODEGO.....BERLINCLOCKJFSTHEKS.....WBERJKFIZZ	match=0:	key=3719097371250560706
+
+## d1_delta : 4/4 tranches terminees
+exactes distinctes (24/24, >=4 verif.) : K4=840  melanges 5: moy 798.6 min 671 max 853  rang K4 3/6
+a une erreur distinctes (23/24, >=4 verif.) : K4=0  melanges 5: moy 0.0 min 0 max 0  rang K4 1/6
+non testables exactes : K4=249415297 ; bugs : 0
+meilleur clair note (nq>=8) : K4=-6.38 (nq 66, kind0) ; melanges: max -6.06
+ALERTES 24/24 : 0 (dont K4 : 0) ; a une erreur : 0 (K4 : 0) ; curiosites (avg>-5.5) : 0 (K4 : 0)
+  K4 top : HIT	K4	set25	kind0	rem-1	a:std+-|b:KRY+|ordba	word=FRAUENHAFT	f=6	p1=10	p2=24	chk=4	b=PUIIMNBNMG????XJQRIKERGQ	fixed=81	nq=66	avg=-6,38	clair=NGHEANJVBB....SNUXWOZEASTNORTHEAST....WVKNCLOAFDTXMREMLYWB....IBERLINCLOCKBYSBEKQYV....WMBMNEMUZU	match=0:	key=-6051711285548688657
+  K4 top : HIT	K4	set25	kind0	rem-1	a:std-+|b:KRY+|ordab	word=KICKERTISCH	f=3	p1=11	p2=24	chk=4	b=QAZUEFKESO????SIYUUPIDLC	fixed=81	nq=66	avg=-6,42	clair=GNABFFFRKG....UKMRBWHEASTNORTHEAST....LRALENPVQKTIONCUILCT....JBERLINCLOCKYDAUEHEQP....ADXZHSETTV	match=0:	key=8823545131072171369
+  K4 top : HIT	K4	set26	kind0	rem-1	a:KRY-+|b:KRY-|ordab	word=ETHOSUXIMIDE	f=2	p1=12	p2=25	chk=4	b=SUWUQQBDG?????CSQQZVQFUZS	fixed=78	nq=63	avg=-6,45	clair=GMCRZKBDD.....YSNARRGEASTNORTHEAST.....MBITVZLXBFSTJRENOLBU....BERLINCLOCKFJYWQHALK.....QAYEWINCE	match=0:	key=5202988368833513478
+
+## d2a_base : 2/2 tranches terminees
+exactes distinctes (24/24, >=4 verif.) : K4=22  melanges 20: moy 31.9 min 4 max 276  rang K4 6/21
+a une erreur distinctes (23/24, >=4 verif.) : K4=157  melanges 20: moy 224.2 min 75 max 1655  rang K4 7/21
+non testables exactes : K4=0 ; bugs : 0
+meilleur clair note (nq>=8) : K4=-5.03 (nq 30, kind1) ; melanges: max -4.75
+ALERTES 24/24 : 0 (dont K4 : 0) ; a une erreur : 1 (K4 : 0) ; curiosites (avg>-5.5) : 707 (K4 : 30)
+  K4 top : HIT	K4	fama	set0	kind1	rem4	comb2	sgn-1	LP=47	par=16	npar=1	chk=4	alpha=KELLERLUKE:KELRUABCDFGHIJMNOPQSTVWXYZ	fixed=36	nq=30	avg=-5,03	clair=................RNOWYEASTTORTHEAST.............................BERLINCLOCKGPAHMED................
+  K4 top : HIT	K4	fama	set0	kind1	rem18	comb0	sgn1	LP=36	par=0	npar=1	chk=5	alpha=SUBMEMBRANOUS:SUBMERANOCDFGHIJKLPQTVWXYZ	fixed=40	nq=29	avg=-5,11	clair=HT...................EASTNORTHEASTOMCS...................BKIHETBERLITCLOCK...................IQPP
+  K4 top : HIT	K4	fama	set0	kind1	rem19	comb2	sgn-1	LP=47	par=15	npar=1	chk=4	alpha=PRELOCATE:PRELOCATBDFGHIJKMNQSUVWXYZ	fixed=36	nq=30	avg=-5,13	clair=................OKIWYEASTNORTHEAST.............................BERLINDLOCKDCTIMEW................
+  ALERTE ligne : HIT	mel3	fama	set0	kind1	rem4	comb1	sgn1	LP=47	par=23	npar=1	chk=4	alpha=NONPREPOSITIONALLY:NOPRESITALYBCDFGHJKMQUVWXZ	fixed=36	nq=30	avg=-4,75	clair=................NMOLNEASTEORTHEAST.............................BERLINCLOCKINCUBAZ................
+
+## d2b_base : 6/6 tranches terminees
+exactes distinctes (24/24, >=4 verif.) : K4=16  melanges 20: moy 8.3 min 0 max 24  rang K4 6/21
+a une erreur distinctes (23/24, >=4 verif.) : K4=25  melanges 20: moy 92.3 min 5 max 717  rang K4 11/21
+non testables exactes : K4=0 ; bugs : 0
+meilleur clair note (nq>=8) : K4=-7.38 (nq 25, kind0) ; melanges: max -6.38
+ALERTES 24/24 : 0 (dont K4 : 0) ; a une erreur : 0 (K4 : 0) ; curiosites (avg>-5.5) : 0 (K4 : 0)
+  K4 top : HIT	K4	famb	set0	kind0	rem-1	comb0	sgn1	LP=69	par=5	npar=1	chk=4	alpha=DEMEXP:DEMXPABCFGHIJKLNOQRSTUVWYZ	fixed=28	nq=25	avg=-7,38	clair=.....................................................................CLOCKMEAZHXEEGARSDHZSRMPJIGG
+  K4 top : HIT	K4	famb	set0	kind1	rem19	comb1	sgn1	LP=68	par=13	npar=1	chk=4	alpha=POLSTERHOCKER:POLSTERHCKABDFGIJMNQUVWXYZ	fixed=29	nq=26	avg=-7,47	clair=....................................................................NYLOCKDEAJNZETOEFGWRYLLJWHZYF
+  K4 top : HIT	K4	famb	set0	kind1	rem19	comb1	sgn1	LP=68	par=13	npar=1	chk=4	alpha=HOLPERSTRECKE:HOLPERSTCKABDFGIJMNQUVWXYZ	fixed=29	nq=26	avg=-7,50	clair=....................................................................NYLOCKDRAJNZREORFGWSYLLJWTZYF
+
+## d2c_base : 2/2 tranches terminees
+exactes distinctes (24/24, >=4 verif.) : K4=4  melanges 20: moy 21.5 min 0 max 132  rang K4 16/21
+a une erreur distinctes (23/24, >=4 verif.) : K4=786  melanges 20: moy 882.5 min 385 max 2851  rang K4 9/21
+non testables exactes : K4=0 ; bugs : 0
+meilleur clair note (nq>=8) : K4=-6.30 (nq 62, kind1) ; melanges: max -6.07
+ALERTES 24/24 : 0 (dont K4 : 0) ; a une erreur : 0 (K4 : 0) ; curiosites (avg>-5.5) : 0 (K4 : 0)
+  K4 top : HIT	K4	famc	set0	kind1	rem22	comb0	sgn1	LP=24	par=12	npar=2	chk=4	alpha=MCGROARTY:MCGROATYBDEFHIJKLNPQSUVWXZ	fixed=77	nq=62	avg=-6,30	clair=MPHMEFPTJE.....AJSMITEASTNORTHEAST.....WRLMIYGGOUNAITZNICA.....BERLINCLOOKEKJHDLBG.....MRSILDOTHR
+  K4 top : HIT	K4	famc	set0	kind1	rem19	comb2	sgn1	LP=24	par=11	npar=2	chk=4	alpha=BRANCHIOCARDIAC:BRANCHIODEFGJKLMPQSTUVWXYZ	fixed=77	nq=62	avg=-6,32	clair=KAYFYAHSFJ.....USIWISEASTNORTHEAST.....YDNETVJZHEHINOSIRPE.....BERLINTLOCKLMIPZCUO.....QFDLJZPKQQ
+  K4 top : HIT	K4	famc	set0	kind1	rem23	comb2	sgn1	LP=24	par=5	npar=2	chk=4	alpha=SOLOCANTATE:SOLCANTEBDFGHIJKMPQRUVWXYZ	fixed=77	nq=62	avg=-6,32	clair=UYHWNCXJHR.....MAHYOBEASTNORTHEAST.....SSKPUPMERLITOSNFDAL.....BERLINCLOCOURNDDQJT.....NJTBZETEPW
+
+## d2c_delta : 2/2 tranches terminees
+exactes distinctes (24/24, >=4 verif.) : K4=300  melanges 5: moy 255.8 min 164 max 419  rang K4 3/6
+a une erreur distinctes (23/24, >=4 verif.) : K4=0  melanges 5: moy 0.0 min 0 max 0  rang K4 1/6
+non testables exactes : K4=0 ; bugs : 0
+meilleur clair note (nq>=8) : K4=-6.40 (nq 66, kind0) ; melanges: max -6.39
+ALERTES 24/24 : 0 (dont K4 : 0) ; a une erreur : 0 (K4 : 0) ; curiosites (avg>-5.5) : 0 (K4 : 0)
+  K4 top : HIT	K4	famc	set25	kind0	rem-1	comb0	sgn-1	LP=24	par=2	npar=2	chk=4	alpha=CENTUM:CENTUMABDFGHIJKLOPQRSVWXYZ	fixed=81	nq=66	avg=-6,40	clair=AHQLOVINNG....LASXUSMEASTNORTHEAST....LTVORFNYYOUOBZGCFKUR....NBERLINCLOCKNNAIQQVME....BODAJAROVC
+  K4 top : HIT	K4	famc	set25	kind0	rem-1	comb3	sgn-1	LP=24	par=11	npar=2	chk=4	alpha=KALORAMA:KALORMBCDEFGHIJNPQSTUVWXYZ	fixed=81	nq=66	avg=-6,47	clair=ANUSSIHMOO....REYAZEPEASTNORTHEAST....OZIEYDNZOIDOXEIFGDIV....KBERLINCLOCKEQVTTODSA....HBYQSISOIZ
+  K4 top : HIT	K4	famc	set25	kind0	rem-1	comb3	sgn-1	LP=24	par=11	npar=2	chk=4	alpha=KALORIE:KALORIEBCDFGHJMNPQSTUVWXYZ	fixed=81	nq=66	avg=-6,52	clair=AMUSSIHMOO....REGAYDYEASTNORTHEAST....OZJEYDZZOIDOXFIFGCQV....JBERLINCLOCKEQUTTODTZ....HBYQSLBNIZ
+

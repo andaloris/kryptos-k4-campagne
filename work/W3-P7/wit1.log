@@ -1,0 +1,4 @@
+﻿Graphe : 7 composantes, 22 aretes d'arbre, 2 aretes hors arbre, 24 paires d'injectivite, vecteur P 6, vecteur C 9
+Alphabets : 58128 ; vecteurs P distincts 43132, C distincts 54462
+b=17 amorces=871969355 survivants_libres=742332 taux=8,51E-004 survivants_motcle_cumul=1 t=241s
+TOTAL amorces=871969355 libres=742332 motcle=1

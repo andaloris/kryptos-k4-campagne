@@ -1,0 +1,7 @@
+Test du panel pour l'alerte A1 de W19-A -- 18/12/2026 23:23:50 ; 221 textes (K4, 20 du panel, 200 neufs)
+
+S  (coherent, aucun texte du panel, 8 egalites ou plus) : K4 976 ; 200 melanges neufs : min 589, quart 752, mediane 819, trois quarts 878, 95 % 1028, max 1098 ; moyenne 824.6, ecart-type 102.9 ; neufs >= K4 : 19/200
+S2 (coherent, au plus un texte du panel)               : K4 3019 ; 200 melanges neufs : min 2185, quart 2549, mediane 2704, trois quarts 2878, 95 % 3206, max 3459 ; moyenne 2712.2, ecart-type 248.4 ; neufs >= K4 : 26/200
+Cellules coherentes en tout                           : K4 155993 ; 200 melanges neufs : min 148661, quart 154294, mediane 156164, trois quarts 157957, 95 % 160478, max 165559 ; moyenne 156146.7, ecart-type 2735.2 ; neufs >= K4 : 103/200
+
+Statuts non resolus (comptes coherents), tous textes : 16007 ; duree 512 s

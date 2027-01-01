@@ -1,0 +1,11 @@
+D2T01 R1 vrai reglage RETROUVE (transitions 22, marge 19) ; lignes coherentes du temoin 11087 dont testables 2
+D2T02 R1 vrai reglage RETROUVE (transitions 22, marge 19) ; lignes coherentes du temoin 11131 dont testables 1
+D2T03 R1 vrai reglage RETROUVE (transitions 14, marge 11) ; lignes coherentes du temoin 11146 dont testables 2
+D2T04 R1 vrai reglage RETROUVE (transitions 10, marge 7) ; lignes coherentes du temoin 11055 dont testables 1
+D2T05 R1 vrai reglage RETROUVE (transitions 22, marge 20) ; lignes coherentes du temoin 11164 dont testables 43
+D2T06 R2 vrai reglage RETROUVE (transitions 20, marge 17) ; lignes coherentes du temoin 11163 dont testables 8
+D2T07 R2 vrai reglage RETROUVE (transitions 20, marge 17) ; lignes coherentes du temoin 11144 dont testables 4
+D2T08 R3 vrai reglage RETROUVE (transitions 20, marge 18) ; lignes coherentes du temoin 11190 dont testables 44
+D2T09 R3 vrai reglage RETROUVE (transitions 1, marge -1) ; lignes coherentes du temoin 11263 dont testables 0
+D2T10 R3 vrai reglage RETROUVE (transitions 11, marge 9) ; lignes coherentes du temoin 11187 dont testables 1
+retrouves 10 sur 10 ; 19/12/2026 02:36:28

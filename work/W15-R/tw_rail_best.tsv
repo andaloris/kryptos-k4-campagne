@@ -1,0 +1,10 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+WL1	0	-3.855	std-S p1=20 p2=7 h=5 rail_r=5_off=3_sens=0_direct#32	-3.822	std-S p1=20 p2=7 h=5 rail_r=5_off=3_sens=0_direct#32
+WL2	0	-4.148	kry-D p1=18 p2=3 h=5 rail_r=12_off=0_sens=1_inverse#219	-4.137	kry-D p1=18 p2=3 h=5 rail_r=12_off=0_sens=1_inverse#219
+WL3	0	-3.995	std-D p1=6 p2=12 h=9 rail_r=30_off=17_sens=0_direct#1686	-3.960	std-D p1=6 p2=6 h=13 rail_r=30_off=17_sens=0_direct#1686
+WL4	0	-6.434	kry-D p1=9 p2=21 h=0 rail_r=39_off=23_sens=1_inverse#2901	-6.566	std-S p1=11 p2=17 h=0 rail_r=36_off=32_sens=0_inverse#2503
+WL1	0	-3.855	std-S p1=20 p2=7 h=5 rail_r=5_off=3_sens=0_direct#32	-3.822	std-S p1=20 p2=7 h=5 rail_r=5_off=3_sens=0_direct#32
+WL2	0	-4.148	kry-D p1=18 p2=3 h=5 rail_r=12_off=0_sens=1_inverse#219	-4.137	kry-D p1=18 p2=3 h=5 rail_r=12_off=0_sens=1_inverse#219
+WL3	0	-3.995	std-D p1=6 p2=12 h=9 rail_r=30_off=17_sens=0_direct#1686	-3.960	std-D p1=6 p2=6 h=13 rail_r=30_off=17_sens=0_direct#1686
+WL4	0	-6.434	kry-D p1=9 p2=21 h=0 rail_r=39_off=23_sens=1_inverse#2901	-6.566	std-S p1=11 p2=17 h=0 rail_r=36_off=32_sens=0_inverse#2503
+WL5	0	-6.357	kry-S p1=21 p2=12 h=0 rail_r=37_off=27_sens=0_inverse#2623	-6.258	kry-S p1=21 p2=12 h=0 rail_r=37_off=27_sens=0_inverse#2623

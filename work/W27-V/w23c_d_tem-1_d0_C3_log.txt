@@ -1,0 +1,4 @@
+verif_w23c_d.js delta 0 lots C3 -- 19/12/2026 13:27:22
+C3 : systemes par texte 325000, testables (6 verifications ou plus) 137500 (0 s)
+    K4 par nombre de verifications : 1:1938 2:24 ; niveau maximal K4 2, melanges 2 ; coherents a 6 ou plus : K4 0, melanges 0 0 0
+duree 0 s

@@ -1,0 +1,5 @@
+# K4 coherents v>=4 (v=4 limite a 200000 lignes, depassement 0)
+RRR_1_dp1	a0c-p	c=10	v=23	n=24	RK10+|RK2440-|RK3298+
+RRR_3_dp1	a0c+p	c=25	v=23	n=24	RK270+|RK1804+|RK17412-
+RRR_3_dp1	a0c+p	c=25	v=23	n=24	RK551+|RK1804+|RK17412-
+RRR_2_dp1	a1c+p	c=0	v=23	n=24	RK120-|RK1094-|RK2600-

@@ -1,0 +1,9 @@
+P1a_b_p1_d1_kr_minus : cellule vraie coherente (naif ET solveur) true
+P1a_d_p3_d24_kr_minus : cellule vraie coherente (naif ET solveur) true
+P1b_c_p3_q13_d13_std_minus : cellule vraie coherente (naif ET solveur) true
+P1b_b_p2_q26_d25_std_minus : cellule vraie coherente (naif ET solveur) true
+P1b_c_p4_q19_d5_kr_plus : cellule vraie coherente (naif ET solveur) true
+P1d0_a_p3_std : cellule vraie coherente (naif ET solveur) true
+P1d0_c_p2_kr : cellule vraie coherente (naif ET solveur) true
+P1d0_d_p4_std : cellule vraie coherente (naif ET solveur) true
+R0 (ii) controle positif : 8 temoins, 342 cellules comparees, 22 coherentes cote solveur, ecarts 0 -> IDENTIQUE

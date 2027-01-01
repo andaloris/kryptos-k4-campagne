@@ -1,0 +1,4 @@
+TK01	RETROUVE	variante SKS cle@1 A=V B=B ek+	p=12	flux K77+K1500 cle@1	lignes 1	clair exact 1	flux identique 1
+TK02	RETROUVE	variante KSS cle@3 A=B B=W ek-	p=14	flux K1999+K300 cle@3	lignes 1	clair exact 1	flux identique 1
+TK03	RETROUVE	variante SKK cle@1 A=W B=V ek-	p=17	flux K900+K900 cle@1	lignes 2102	clair exact 1	flux identique 1
+T3k : 3 / 3 retrouves

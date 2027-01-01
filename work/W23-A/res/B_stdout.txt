@@ -1,0 +1,29 @@
+fenetres 17430
+lot B flux 0-17430 L 1-52 (decalages avec arete : 49) ; duree 123.2 s ; 04:43:06
+place a : cellules testees 6832560
+  cellules coherentes : K4 2749901 ; melanges min 2674247 max 2779516 (M07)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 2564641 / 6765 / 984 / 2596091
+   v=1 : 169908 / 22095 / 13388 / 182725
+   v=2 : 15351 / 842 / 699 / 21179
+   v=4 : 0 / 0 / 0 / 1
+   v=5 : 1 / 1 / 1 / 7
+  liste K4 (v >= 3) : 1 cellules
+place b : cellules testees 6832560
+  cellules coherentes : K4 2770522 ; melanges min 2699018 max 2787499 (M03)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 2585664 / 6509 / 1161 / 2599424
+   v=1 : 168818 / 25010 / 13586 / 186455
+   v=2 : 16039 / 825 / 728 / 20932
+   v=4 : 0 / 0 / 0 / 1
+   v=5 : 1 / 1 / 1 / 2
+  liste K4 (v >= 3) : 1 cellules
+place c : cellules testees 6832560
+  cellules coherentes : K4 2684607 ; melanges min 2482752 max 3074824 (M20)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 2511347 / 5099 / 1656 / 2891378
+   v=1 : 161432 / 19434 / 8785 / 222875
+   v=2 : 11603 / 2586 / 913 / 16271
+   v=3 : 223 / 98 / 54 / 852
+   v=4 : 2 / 2 / 1 / 31
+  liste K4 (v >= 3) : 225 cellules

@@ -1,0 +1,16 @@
+﻿jeu reduit pour les temoins : 6266 transpositions distinctes (6457 nominales)
+TEMOIN 1 plante : double rotation w1=14 s1=0 w2=9 s2=1 ; Vig/KRY/PALIMPSEST+3 AVANT, puis Beau/std/ABSCISSA+5 et Var/KRY/KRYPTOS+2 APRES -> UDMGISRWNJMJCWNIZBZNHLVIDEYBBUUEWQRTLMNCIXUQFBCLWKXQGHIFDKYKDKQBGAYZYGEFWMHIARZJMMDTAWQXCCSAITDGK
+temoin 1 : 6266 transpositions distinctes x 13567800 empilements = 8,502E+010 configurations, 20 s
+  ont passe la 1re lettre : 3251219821 (attendu par hasard 3,270E+009)
+  lettres justes d'affilee -> nombre de configurations : 6:175(att 264,6) 7:6(att 10,2) 8:0(att 0,4) 9:0(att 0,0) 10:0(att 0,0) 11:0(att 0,0) 12:0(att 0,0) 13:0(att 0,0) 14:0(att 0,0) 15:0(att 0,0) 16:0(att 0,0) 17:0(att 0,0) 18:0(att 0,0) 19:0(att 0,0) 20:0(att 0,0) 21:0(att 0,0) 22:0(att 0,0) 23:0(att 0,0) 24:1(att 0,0)
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+TEMOIN 1 : RETROUVE (1 description(s) donnent le clair exact)
+  ex. double rotation w1=14 s1=0 w2=9 s2=1 T | couches=3 avant_transpo=1 | Vig/KRY/PALIMPSEST+3 puis Beau/std/ABSCISSA+5 puis Var/KRY/KRYPTOS+2
+TEMOIN 2 plante : colonnes w=6 ordre 3,0,5,1,4,2 sens 1 inverse ; Beau/KRY/KRYPTOS+4 puis Vig/std/PALIMPSEST+7, toutes deux AVANT -> NQTUDQFKVJRGYFNOFODZTCVGZAXNUZKTPDCIEGQMQQMFZGZEVULQPBZHCUCNQLSYKOFRVJITVXPURSPEFRRAUZNXKLXPDMZMS
+temoin 2 : 6266 transpositions distinctes x 13567800 empilements = 8,502E+010 configurations, 20 s
+  ont passe la 1re lettre : 3263181692 (attendu par hasard 3,270E+009)
+  lettres justes d'affilee -> nombre de configurations : 6:178(att 264,6) 7:6(att 10,2) 8:3(att 0,4) 9:0(att 0,0) 10:0(att 0,0) 11:0(att 0,0) 12:72(att 0,0) 13:36(att 0,0) 14:0(att 0,0) 15:8(att 0,0) 16:0(att 0,0) 17:0(att 0,0) 18:0(att 0,0) 19:0(att 0,0) 20:0(att 0,0) 21:0(att 0,0) 22:0(att 0,0) 23:0(att 0,0) 24:4(att 0,0)
+  maximum : 24 lettres sur 24 ; passages 24/24 : 4
+TEMOIN 2 : RETROUVE (1 description(s) donnent le clair exact)
+  ex. colonnes w=6 ordre=2,0,3,1,4,5 sens=1 inverse | couches=2 avant_transpo=2 | Beau/KRY/KRYPTOS+4 puis Vig/std/PALIMPSEST+7
+TEMOINS : tous retrouves

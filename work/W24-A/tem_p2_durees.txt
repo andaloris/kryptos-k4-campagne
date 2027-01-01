@@ -1,0 +1,12 @@
+AA : 0 s pour 4 temoins
+AR : 1 s pour 4 temoins
+RR : 0 s pour 3 temoins
+AG : 2 s pour 4 temoins
+AAA : 0 s pour 5 temoins
+AAR : 0 s pour 4 temoins
+ARR : 0 s pour 4 temoins
+RRR : 12 s pour 3 temoins
+AAG : 2 s pour 4 temoins
+ARG : 3 s pour 4 temoins
+RRG : 14 s pour 3 temoins
+AGG : 6 s pour 4 temoins

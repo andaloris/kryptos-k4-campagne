@@ -1,0 +1,60 @@
+=== Test A ===
+A [base] melanges avec ce variant : 30
+  n_coherents            K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+  n_deficit1             K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+  moins deficit_min      K4=-8  melanges: moyenne -9.10 min -10 max -8  rang K4 (>=): 4/31
+=== Test B ===
+B [base] melanges avec ce variant : 4
+  def0 c>=4              K4=19056  melanges: moyenne 8544.50 min 2538 max 11294  rang K4 (>=): 1/5
+  def0 c>=6              K4=28  melanges: moyenne 7.00 min 0 max 20  rang K4 (>=): 1/5
+  def0 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def0 c max             K4=6  melanges: moyenne 5.50 min 5 max 6  rang K4 (>=): 3/5
+  def1 c>=6              K4=548  melanges: moyenne 147.50 min 0 max 370  rang K4 (>=): 1/5
+  def1 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def1 c max             K4=7  melanges: moyenne 5.75 min 5 max 6  rang K4 (>=): 1/5
+B [base0] melanges avec ce variant : 30
+  def0 c>=4              K4=19056  melanges: moyenne 18263.33 min 1532 max 65790  rang K4 (>=): 12/31
+  def0 c>=6              K4=28  melanges: moyenne 48.53 min 0 max 268  rang K4 (>=): 14/31
+  def0 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+  def0 c max             K4=6  melanges: moyenne 5.77 min 5 max 7  rang K4 (>=): 20/31
+  def1 c>=6              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+  def1 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+  def1 c max             K4=-1  melanges: moyenne -1.00 min -1 max -1  rang K4 (>=): 31/31
+B [p1] melanges avec ce variant : 4
+  def0 c>=4              K4=11690  melanges: moyenne 8651.50 min 3832 max 17198  rang K4 (>=): 2/5
+  def0 c>=6              K4=4  melanges: moyenne 12.50 min 0 max 50  rang K4 (>=): 2/5
+  def0 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def0 c max             K4=6  melanges: moyenne 5.25 min 5 max 6  rang K4 (>=): 2/5
+  def1 c>=6              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def1 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def1 c max             K4=-1  melanges: moyenne -1.00 min -1 max -1  rang K4 (>=): 5/5
+B [m1] melanges avec ce variant : 4
+  def0 c>=4              K4=23232  melanges: moyenne 9594.50 min 3968 max 17058  rang K4 (>=): 1/5
+  def0 c>=6              K4=18  melanges: moyenne 17.50 min 0 max 70  rang K4 (>=): 2/5
+  def0 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def0 c max             K4=6  melanges: moyenne 5.25 min 5 max 6  rang K4 (>=): 2/5
+  def1 c>=6              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def1 c>=8              K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 5/5
+  def1 c max             K4=-1  melanges: moyenne -1.00 min -1 max -1  rang K4 (>=): 5/5
+=== Test C ===
+C [base] melanges avec ce variant : 30
+  justes>=5              K4=81546  melanges: moyenne 75423.87 min 64394 max 89410  rang K4 (>=): 8/31
+  justes>=6              K4=9278  melanges: moyenne 9530.40 min 6734 max 18646  rang K4 (>=): 16/31
+  justes>=7              K4=766  melanges: moyenne 1045.73 min 564 max 5478  rang K4 (>=): 19/31
+  justes>=8              K4=38  melanges: moyenne 117.07 min 20 max 1614  rang K4 (>=): 26/31
+  justes max             K4=9  melanges: moyenne 8.70 min 8 max 10  rang K4 (>=): 21/31
+  justes>=23             K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+C [p1] melanges avec ce variant : 30
+  justes>=5              K4=79678  melanges: moyenne 75719.67 min 62396 max 94344  rang K4 (>=): 9/31
+  justes>=6              K4=9396  melanges: moyenne 9661.33 min 6596 max 18386  rang K4 (>=): 18/31
+  justes>=7              K4=802  melanges: moyenne 1084.80 min 554 max 5432  rang K4 (>=): 19/31
+  justes>=8              K4=22  melanges: moyenne 120.87 min 22 max 1598  rang K4 (>=): 31/31
+  justes max             K4=8  melanges: moyenne 8.83 min 8 max 10  rang K4 (>=): 31/31
+  justes>=23             K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31
+C [m1] melanges avec ce variant : 30
+  justes>=5              K4=81572  melanges: moyenne 75316.33 min 64630 max 91662  rang K4 (>=): 9/31
+  justes>=6              K4=9452  melanges: moyenne 9413.13 min 6896 max 17314  rang K4 (>=): 15/31
+  justes>=7              K4=888  melanges: moyenne 1029.40 min 550 max 4968  rang K4 (>=): 14/31
+  justes>=8              K4=62  melanges: moyenne 118.13 min 24 max 1446  rang K4 (>=): 17/31
+  justes max             K4=8  melanges: moyenne 8.90 min 8 max 10  rang K4 (>=): 31/31
+  justes>=23             K4=0  melanges: moyenne 0.00 min 0 max 0  rang K4 (>=): 31/31

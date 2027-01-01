@@ -1,0 +1,24 @@
+== A1 N>AC stricte (coherents distincts par bande de neff ; K4 | melanges moy [min-max])
+  neff 0-0 : 850 | 849.1 [844-854]
+  neff 1-5 : 73 | 57.9 [51-67]
+  neff 6-9 : 1 | 0.7 [0-4]
+  neff 10-13 : 1 | 0.3 [0-2]
+  neff 14-24 : 0 | 0.0 [0-0]
+== A1 N>AC arc10 (coherents distincts par bande de neff ; K4 | melanges moy [min-max])
+  neff 0-0 : 552 | 552.0 [552-552]
+  neff 1-5 : 110 | 112.8 [103-121]
+  neff 6-9 : 9 | 7.2 [2-11]
+  neff 10-13 : 10 | 6.2 [2-13]
+  neff 14-24 : 0 | 0.1 [0-2]
+== A1 AC>N stricte (coherents distincts par bande de neff ; K4 | melanges moy [min-max])
+  neff 0-0 : 832 | 835.1 [829-842]
+  neff 1-5 : 168 | 164.5 [153-178]
+  neff 6-9 : 97 | 95.8 [81-110]
+  neff 10-13 : 691 | 673.1 [645-703]
+  neff 14-24 : 353 | 357.9 [336-380]
+== A1 AC>N arc10 (coherents distincts par bande de neff ; K4 | melanges moy [min-max])
+  neff 0-0 : 554 | 555.3 [552-560]
+  neff 1-5 : 116 | 113.8 [107-122]
+  neff 6-9 : 76 | 76.5 [69-86]
+  neff 10-13 : 552 | 544.6 [525-567]
+  neff 14-24 : 317 | 315.9 [303-333]

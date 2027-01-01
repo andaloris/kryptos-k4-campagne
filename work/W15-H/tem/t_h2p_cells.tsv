@@ -1,0 +1,12 @@
+C1	0	h2p ac=std ph=0	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C1	0	h2p ac=std ph=1	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C1	0	h2p ac=kry ph=0	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C1	0	h2p ac=kry ph=1	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=312
+C2	0	h2p ac=std ph=0	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=312
+C2	0	h2p ac=std ph=1	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C2	0	h2p ac=kry ph=0	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C2	0	h2p ac=kry ph=1	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C3	0	h2p ac=std ph=0	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C3	0	h2p ac=std ph=1	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=312
+C3	0	h2p ac=kry ph=0	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0
+C3	0	h2p ac=kry ph=1	eq=24	d=13	expFP=7.56E-010	v=6.446	cons=0

@@ -1,0 +1,2 @@
+T generees 194240, groupes 112592
+fini 25 blocs en 50.8 s

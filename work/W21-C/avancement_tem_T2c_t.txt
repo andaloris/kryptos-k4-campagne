@@ -1,0 +1,2 @@
+02:51:40 debut gr flux 0-20000 216 variantes 70 structures
+02:52:15 texte TG01 fini t=35 s

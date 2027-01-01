@@ -1,0 +1,15 @@
+TW01	colonnes w=7 ordre=0123456 sens=0 direct	p1=5 p2=7	std VV	flux std-D	jeu 0	h_independant=17 h_solveur=17	TESTABLE	trouve, fixees=42, erreurs de lecture=0
+TW02	colonnes w=5 ordre=31420 sens=1 inverse	p1=8 p2=6	kry BV	flux kry-S	jeu 0	h_independant=11 h_solveur=11	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+TW03	decimation a=38 b=11	p1=3 p2=9	std VB	flux std-S	jeu 0	h_independant=13 h_solveur=13	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+TW04	colonnes w=3 ordre=120 sens=0 direct	p1=12 p2=10	kry WW	flux kry-D	jeu 0	h_independant=4 h_solveur=4	non testable (h<6)	trouve, fixees=97, erreurs de lecture=0
+TW05	decimation a=1 b=0	p1=7 p2=10	std BB	flux std-D	jeu 0	h_independant=8 h_solveur=8	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+TW06	decimation a=59 b=70	p1=13 p2=4	std BW	flux std-S	jeu 0	h_independant=8 h_solveur=8	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+TW07	colonnes w=8 ordre=52013746 sens=1 inverse	p1=2 p2=26	kry VV	flux kry-D	jeu 0	h_independant=3 h_solveur=3	non testable (h<6)	trouve, fixees=74, erreurs de lecture=0
+TW08	colonnes w=6 ordre=420513 sens=0 inverse	p1=26 p2=2	std WB	flux std-S	jeu 0	h_independant=0 h_solveur=0	non testable (h<6)	trouve, fixees=85, erreurs de lecture=0
+TW09	colonnes w=4 ordre=2031 sens=0 direct	p1=17 p2=16	std VV	flux std-D	jeu 0	h_independant=3 h_solveur=3	non testable (h<6)	trouve, fixees=34, erreurs de lecture=0
+TW10	decimation a=95 b=3	p1=10 p2=11	kry VB	flux kry-S	jeu 0	h_independant=4 h_solveur=4	non testable (h<6)	trouve, fixees=97, erreurs de lecture=0
+TW11	colonnes w=2 ordre=10 sens=0 direct	p1=14 p2=3	kry BB	flux kry-D	jeu 0	h_independant=11 h_solveur=11	TESTABLE	trouve, fixees=26, erreurs de lecture=0
+TW13	colonnes w=5 ordre=20413 sens=0 direct	p1=6 p2=5	kry VB	flux kry-S	jeu 26	h_independant=14	TESTABLE	ABSENT des candidates >= 3 verifs
+TW14	decimation a=60 b=5	p1=7 p2=4	std WV	flux std-D	jeu 25	h_independant=14	TESTABLE	ABSENT des candidates >= 3 verifs
+TW12	colonnes w=7 ordre=6420135 sens=1 inverse	p1=4 p2=9	std VV	flux std-D	jeu 4	h_independant=11	TESTABLE	ABSENT des candidates >= 3 verifs	(lettre connue fausse j=3 : j=3 T->A)
+BILAN : 14 temoins ; testables (h>=6) 9 dont retrouves 6 ; retrouves tous niveaux 11

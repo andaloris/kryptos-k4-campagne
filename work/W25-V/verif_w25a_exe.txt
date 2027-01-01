@@ -1,0 +1,10 @@
+Programme du sous-agent (copie de w25a.exe dans work/W25-Va) lance sur MES temoins, lots entiers -- 19/12/2026 11:22:30
+VP_L1_1 (route x rot2, p=16, flux 3) : RETROUVE ; lignes pour ce texte : 22 ; lecture exacte sur les lettres fixees : oui
+VP_L1_2 (rot2 x route, p=1, flux 0) : RETROUVE ; lignes pour ce texte : 36 ; lecture exacte sur les lettres fixees : oui
+VP_L1_3 (route x rot2, p=11, flux 1) : RETROUVE ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+VP_L1_4 (rot2 x route, p=8, flux 2) : RETROUVE ; lignes pour ce texte : 4 ; lecture exacte sur les lettres fixees : oui
+VP_L2_1 (rot2 x rot2, p=16, flux 2) : RETROUVE ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+VP_L2_2 (rot2 x rot2, p=1, flux 3) : RETROUVE ; lignes pour ce texte : 32 ; lecture exacte sur les lettres fixees : oui
+VP_L2_3 (rot2 x rot2, p=5, flux 0) : RETROUVE ; lignes pour ce texte : 6 ; lecture exacte sur les lettres fixees : oui
+VP_L2_4 (rot2 x rot2, p=13, flux 1) : RETROUVE ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+Bilan : 8 temoins retrouves sur 8 par le programme du sous-agent.

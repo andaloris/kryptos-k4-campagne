@@ -1,0 +1,19 @@
+10:14:45 debut P1a_j25
+fini ou temps ecoule ; tranches restantes : 0
+10:14:45 fin P1a_j25
+10:14:45 debut P1b_j25
+fini ou temps ecoule ; tranches restantes : 0
+10:14:46 fin P1b_j25
+10:14:46 debut P1a_j26
+fini ou temps ecoule ; tranches restantes : 0
+10:14:47 fin P1a_j26
+10:14:47 debut P1b_j26
+fini ou temps ecoule ; tranches restantes : 0
+10:14:47 fin P1b_j26
+10:14:47 debut P2a
+FINI P2a res/P2a_j25_26 0 s
+10:14:48 fin P2a
+10:14:48 debut P2b
+FINI P2b res/P2b_j25_26 1 s
+10:14:49 fin P2b
+FINI

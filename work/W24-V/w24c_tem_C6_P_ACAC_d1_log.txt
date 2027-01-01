@@ -1,0 +1,2 @@
+verif_w24c.js P_ACAC delta 1 -- 19/12/2026 06:11:42 ; configurations 35706, flux 0
+C6 : cellules 285648, coherentes 90055 [0:89454 1:567 2:31 10:1 11:2] (1 s)

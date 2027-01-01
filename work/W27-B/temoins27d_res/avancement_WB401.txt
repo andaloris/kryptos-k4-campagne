@@ -1,0 +1,10 @@
+12:26:33 debut B4 1 textes 324 variantes
+12:26:33 taches 20/96 t=0 s
+12:26:33 taches 40/96 t=0 s
+12:26:33 taches 60/96 t=0 s
+12:26:33 taches 80/96 t=0 s
+13:03:47 debut B4 1 textes 324 variantes
+13:03:47 taches 20/96 t=0 s
+13:03:47 taches 40/96 t=0 s
+13:03:47 taches 60/96 t=0 s
+13:03:47 taches 80/96 t=0 s

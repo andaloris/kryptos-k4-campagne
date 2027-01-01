@@ -1,0 +1,6 @@
+E16-1 A[w=8 sens=1 inv ord=7,6,5,4,3,2,1,0] B[w=8 sens=1 T ord=7,6,5,4,3,2,1,0] subst=entre KRYPTOS C+P p=16 cle=LODESTONEMAGNETS | A et B largeur 8 (max), ordres decroissants, lecture bas-haut, A inverse, subst ENTRE les deux, KRYPTOS C+P, p=16 | tache 31/140
+   ct=LKYOUDUKYBOHMRJJXVIRYQWZAESPAJKWOKZPHHMRIUGOFYOZMOTWXNYORDBNPVVYVCJUHRJOCOETALAXLUEVJSEOGWSOWJDDS
+E16-2 A[w=2 sens=0 T ord=1,0] B[w=8 sens=0 inv ord=7,6,5,4,3,0,2,1] subst=apres std C+P p=15 cle=WESTERNPOINTLAB | A largeur 2 (min) ordre (1,0), B largeur 8 inverse, 5e avant la fin, subst APRES (cle par chiffre final), std C+P, p=15 | tache 133/140
+   ct=DMLTUYAWARRQSWKWLQQIXFIBEACSQXWXAFJNZHVDVTUWOSXBFLDWXVRPPHWQPDSPRRCKQRKAJJODNKCXDSEKALBHIYUEOFAZK
+E16-3 A[w=7 sens=0 inv ord=6,5,4,3,1,2,0] B[w=8 sens=1 inv ord=7,6,5,4,3,2,0,1] subst=avant KRYPTOS C-P p=16 cle=SHADOWFORCESAXIS | A largeur 7 inverse, B largeur 8 inverse bas-haut, subst AVANT (cle par clair), KRYPTOS C-P, p=16 | tache 45/140
+   ct=AJIQHODEEONFMJJLOWQHGWMPGHNFAGEGQXDXFYUSALJAWCFUXNKNSXAYVYLRVEDAFDRMFXDQEIOKPFYSIXBVMKAEXZEWEHPNG

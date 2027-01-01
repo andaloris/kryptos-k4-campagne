@@ -1,0 +1,8 @@
+compare_w22b.js -- 19/12/2026 04:44:56
+B1 delta +1 (verifications >= 1) : 73 valeurs, identiques 73, ecarts 0
+B3 delta +1 (verifications >= 1) : 67 valeurs, identiques 67, ecarts 0
+B2 delta +1 (verifications >= 1) : 108 valeurs, identiques 108, ecarts 0
+B1 delta -1 (verifications >= 1) : 68 valeurs, identiques 68, ecarts 0
+B3 delta -1 (verifications >= 1) : 64 valeurs, identiques 64, ecarts 0
+B2 delta -1 (verifications >= 1) : 99 valeurs, identiques 99, ecarts 0
+total : 479 valeurs, ecarts 0

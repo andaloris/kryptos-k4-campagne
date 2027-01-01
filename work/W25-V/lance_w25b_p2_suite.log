@@ -1,0 +1,11 @@
+DEBUT 11:31:38
+AGG delta 1 textes 1-3 fini 11:37:07
+AGG delta 1 textes 4-6 fini 11:37:07
+NOTE 11:37:09 : les deux chaines AGG delta 1 (textes 1-3 et 4-6) ont ete ARRETEES par la session principale (trop lentes : plus de 9 minutes par texte) ; leurs lignes 'fini' ci-dessus ou ci-dessous ne valent pas resultat.
+ARR delta -1 fini 11:37:32
+ARG delta -1 fini 11:39:24
+ARR delta 1 fini 11:41:51
+AGG delta -1 textes 1-3 fini 11:43:42
+AGG delta -1 textes 4-6 fini 11:43:46
+ARG delta 1 fini 11:50:58
+FINI 11:50:58

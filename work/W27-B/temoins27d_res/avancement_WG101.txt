@@ -1,0 +1,7 @@
+12:26:41 debut G1 1 textes 324 variantes
+12:26:41 taches 1300/1920 t=0 s
+12:26:43 taches 1650/1920 t=2 s
+12:26:43 taches 1700/1920 t=2 s
+12:26:43 taches 1750/1920 t=2 s
+13:03:49 debut G1 1 textes 324 variantes
+13:03:50 taches 1500/1920 t=1 s

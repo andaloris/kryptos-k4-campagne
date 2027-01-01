@@ -1,0 +1,1 @@
+structures 70390000, evaluees (effB >= 6) 0, lignes non ecrites (plafond) 0, t=18 s

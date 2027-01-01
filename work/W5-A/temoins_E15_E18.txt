@@ -1,0 +1,12 @@
+E15-1 w=16 sens=1 mode=T alph=KRYPTOS C+P modele=0(cle par clair) p=16 cle=PIAAANMJMFPUDKTV ord=15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0 | largeur max, lecture bas-haut, ordre decroissant (dernier enumere), KRYPTOS C+P, p=16, cle indexee par le clair
+   ct=UIHIIAWNNJNJOFFVFVJZSPSXIQPQQJMVXWXYXFERNRHCSHHHDEDEDWFRALEAHDRRBDSHMYOVXMNSPNKJXUMPOHCESVMYMBWWH
+E15-2 w=15 sens=1 mode=inv alph=std C+P modele=1(cle par chiffre) p=16 cle=WTGKAYUOKEENVNHV ord=14,13,12,11,10,9,8,7,6,5,4,3,0,1,2 | mode inverse, lecture bas-haut, ordre = 6e avant la fin, std C+P, p=16, cle indexee par le chiffre
+   ct=IVDRNFRKHXXVCWUHSPOCJQCBSLEIRRUOBJVGEGUVTAAIVDONUCLGMUCAGTAKTVQHSLZTJYHHMXLTVWWUFAEWWFBXRENAVLTRT
+E15-3 w=12 sens=0 mode=T alph=KRYPTOS C-P modele=1(cle par chiffre) p=15 cle=VTAWQVYQXRODQQV ord=11,10,9,8,7,6,5,4,3,2,1,0 | largeur min, ordre decroissant, KRYPTOS C-P, p=15, cle indexee par le chiffre
+   ct=WDUBORUOCBEJJERMJMRKEEZGFJJZUIIOUERWGCXYCHOPSGGHJXDFCZVAASXINIBBRAPRCCCXTERAMFPXKTGZOCDKRWKCLXPPF
+E18-1 w=17 sens=1 mode=T alph=KRYPTOS C+P modele=0(cle par clair) p=16 cle=JJJHQLWXTHEPJSXY ord=16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0 | w=17 ordre decroissant (dernier), bas-haut, KRYPTOS C+P, p=16, cle indexee par le clair
+   ct=GZYFTUZFDLEISUAEOLGTWQMMISYNKFYLIYEYKYEIYSYLIMYUNIZITKDYOZEMNTHPLJXFUGFSWNNGJCADSYIKSNBWKFFERPDFC
+E18-2 w=17 sens=0 mode=inv alph=KRYPTOS C+P modele=1(cle par chiffre) p=14 cle=DUUQKBYGRTMVBH ord=16,15,14,13,12,11,10,9,8,7,6,5,4,3,1,0,2 | w=17 mode inverse, haut-bas, 4e avant la fin, KRYPTOS C+P, p=14, cle indexee par le chiffre
+   ct=OHIQEQVAKFEPSZCFSHZHUQJMCIABODIIIIVPSPCHAKSJLNNZJQWKEIWWZJSSVVXAFKHBQOCAJNBJUYKJHMQPZDQCIZECJCFLW
+E18-3 w=17 sens=0 mode=T alph=std C-P modele=1(cle par chiffre) p=16 cle=DAGXRDVRPDPAQHZP ord=16,15,14,13,12,11,10,9,8,7,6,5,4,3,1,2,0 | w=17 T, haut-bas, 3e avant la fin, std C-P, p=16, cle indexee par le chiffre
+   ct=VTIFILNJAFWAKYZIHAKAWKCSGRITUHDGUANBIHJIIKPTDZLTXNZBFULVHWGAIJZDIKKBVUNTWKNMUVSCLROZJWOFBOHISMGCR

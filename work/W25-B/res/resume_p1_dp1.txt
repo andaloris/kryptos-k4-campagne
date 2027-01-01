@@ -1,0 +1,7 @@
+# resume25p1 dp1 : forme, cellules enumerees (K4), testables (K4), attendu hasard, K4 nondeg v>=4, K4 v>=6, melanges v>=6 (min/med/max), melanges v>=4 (min/med/max), rang K4, niveaux K4 sans melange (v>=4), verdict
+F1	1620	1592	4.24e-07	0	0	0/0/0	0/0/0	1/21	-	MORT (K4 sans cellule coherente non degeneree a v>=6)
+F2	1488	1176	1.48e-07	0	0	0/0/0	0/0/1	1/21	-	MORT (K4 sans cellule coherente non degeneree a v>=6)
+F3	21424	14216	1.31e-05	0	0	0/0/0	0/0/0	1/21	-	MORT (K4 sans cellule coherente non degeneree a v>=6)
+F4	7224	5896	1.73e-06	0	0	0/0/0	0/0/0	1/21	-	MORT (K4 sans cellule coherente non degeneree a v>=6)
+F5	1608	1468	5.88e-07	0	0	0/0/0	0/0/0	1/21	-	MORT (K4 sans cellule coherente non degeneree a v>=6)
+R0	1636	1608	6.81e-08	0	0	0/0/0	0/0/0	1/21	-	MORT (K4 sans cellule coherente non degeneree a v>=6)

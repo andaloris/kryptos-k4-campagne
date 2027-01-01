@@ -1,0 +1,1026 @@
+structure AP1>RK Vig,Vig
+structure AP1>RK Vig,Beau
+structure AP1>RK Vig,Var
+structure AP1>RK Beau,Vig
+structure AP1>RK Beau,Beau
+structure AP1>RK Beau,Var
+structure RK>AP1 Vig,Var
+structure AP2>RK Vig,Vig
+structure AP2>RK Vig,Beau
+structure AP2>RK Vig,Var
+structure AP2>RK Beau,Vig
+structure AP2>RK Beau,Beau
+structure AP2>RK Beau,Var
+structure RK>AP2 Vig,Var
+structure AP3>RK Vig,Vig
+structure RK>AP1 Vig,Vig
+structure AP3>RK Vig,Beau
+structure RK>AP1 Beau,Vig
+structure AP3>RK Vig,Var
+structure RK>AP1 Var,Vig
+structure RK>AP1 Vig,Beau
+structure AP3>RK Beau,Vig
+structure RK>AP1 Beau,Beau
+structure AP3>RK Beau,Beau
+structure RK>AP1 Var,Beau
+structure AP3>RK Beau,Var
+structure RK>AP3 Vig,Var
+structure AP1>RK Var,Var
+structure RK>AP2 Vig,Vig
+structure AP4>RK Vig,Vig
+structure RK>AP2 Beau,Vig
+structure AP4>RK Vig,Beau
+structure RK>AP2 Var,Vig
+structure AP4>RK Vig,Var
+structure RK>AP2 Vig,Beau
+structure AP4>RK Beau,Vig
+structure RK>AP2 Beau,Beau
+structure AP4>RK Beau,Beau
+structure RK>AP2 Var,Beau
+structure AP4>RK Beau,Var
+structure AP2>RK Var,Var
+structure RK>AP4 Vig,Var
+structure RK>AP3 Vig,Vig
+structure AP5>RK Vig,Vig
+structure RK>AP3 Beau,Vig
+structure AP5>RK Vig,Beau
+structure RK>AP3 Var,Vig
+structure AP5>RK Vig,Var
+structure RK>AP3 Vig,Beau
+structure AP5>RK Beau,Vig
+structure RK>AP3 Beau,Beau
+structure AP5>RK Beau,Beau
+structure RK>AP3 Var,Beau
+structure AP5>RK Beau,Var
+structure AP3>RK Var,Var
+structure RK>AP5 Vig,Var
+structure RK>AP4 Vig,Vig
+structure AP6>RK Vig,Vig
+structure RK>AP4 Beau,Vig
+structure AP6>RK Vig,Beau
+structure RK>AP4 Var,Vig
+structure RK>AP4 Vig,Beau
+structure AP6>RK Vig,Var
+structure RK>AP4 Beau,Beau
+structure AP6>RK Beau,Vig
+structure RK>AP4 Var,Beau
+structure AP6>RK Beau,Beau
+structure AP4>RK Var,Var
+structure AP6>RK Beau,Var
+structure RK>AP5 Vig,Vig
+structure RK>AP6 Vig,Var
+structure RK>AP5 Beau,Vig
+structure AP7>RK Vig,Vig
+structure RK>AP5 Var,Vig
+structure AP7>RK Vig,Beau
+structure RK>AP5 Vig,Beau
+structure AP7>RK Vig,Var
+structure RK>AP5 Beau,Beau
+structure AP7>RK Beau,Vig
+structure RK>AP5 Var,Beau
+structure AP7>RK Beau,Beau
+structure AP5>RK Var,Var
+structure AP7>RK Beau,Var
+structure RK>AP6 Vig,Vig
+structure RK>AP7 Vig,Var
+structure RK>AP6 Beau,Vig
+structure AP8>RK Vig,Vig
+structure RK>AP6 Var,Vig
+structure AP8>RK Vig,Beau
+structure RK>AP6 Vig,Beau
+structure AP8>RK Vig,Var
+structure RK>AP6 Beau,Beau
+structure AP8>RK Beau,Vig
+structure RK>AP6 Var,Beau
+structure AP8>RK Beau,Beau
+structure AP6>RK Var,Var
+structure AP8>RK Beau,Var
+structure RK>AP7 Vig,Vig
+structure RK>AP8 Vig,Var
+structure RK>AP7 Beau,Vig
+structure AP9>RK Vig,Vig
+structure RK>AP7 Var,Vig
+structure AP9>RK Vig,Beau
+structure RK>AP7 Vig,Beau
+structure AP9>RK Vig,Var
+structure RK>AP7 Beau,Beau
+structure AP9>RK Beau,Vig
+structure RK>AP7 Var,Beau
+structure AP9>RK Beau,Beau
+structure AP7>RK Var,Var
+structure AP9>RK Beau,Var
+structure RK>AP8 Vig,Vig
+structure RK>AP9 Vig,Var
+structure RK>AP8 Beau,Vig
+structure AP10>RK Vig,Vig
+structure RK>AP8 Var,Vig
+structure AP10>RK Vig,Beau
+structure RK>AP8 Vig,Beau
+structure AP10>RK Vig,Var
+structure RK>AP8 Beau,Beau
+structure AP10>RK Beau,Vig
+structure RK>AP8 Var,Beau
+structure AP10>RK Beau,Beau
+structure AP8>RK Var,Var
+structure AP10>RK Beau,Var
+structure RK>AP9 Vig,Vig
+structure RK>AP10 Vig,Var
+structure RK>AP9 Beau,Vig
+structure AP11>RK Vig,Vig
+structure RK>AP9 Var,Vig
+structure AP11>RK Vig,Beau
+structure RK>AP9 Vig,Beau
+structure AP11>RK Vig,Var
+structure RK>AP9 Beau,Beau
+structure AP11>RK Beau,Vig
+structure RK>AP9 Var,Beau
+structure AP11>RK Beau,Beau
+structure AP9>RK Var,Var
+structure RK>AP10 Vig,Vig
+structure AP11>RK Beau,Var
+structure RK>AP10 Beau,Vig
+structure RK>AP11 Vig,Var
+structure RK>AP10 Var,Vig
+structure AP12>RK Vig,Vig
+structure RK>AP10 Vig,Beau
+structure AP12>RK Vig,Beau
+structure RK>AP10 Beau,Beau
+structure AP12>RK Vig,Var
+structure RK>AP10 Var,Beau
+structure AP12>RK Beau,Vig
+structure AP10>RK Var,Var
+structure AP12>RK Beau,Beau
+structure RK>AP11 Vig,Vig
+structure AP12>RK Beau,Var
+structure RK>AP11 Beau,Vig
+structure RK>AP12 Vig,Var
+structure RK>AP11 Var,Vig
+structure AP13>RK Vig,Vig
+structure RK>AP11 Vig,Beau
+structure AP13>RK Vig,Beau
+structure RK>AP11 Beau,Beau
+structure AP13>RK Vig,Var
+structure RK>AP11 Var,Beau
+structure AP13>RK Beau,Vig
+structure AP11>RK Var,Var
+structure AP13>RK Beau,Beau
+structure RK>AP12 Vig,Vig
+structure AP13>RK Beau,Var
+structure RK>AP12 Beau,Vig
+structure RK>AP13 Vig,Var
+structure RK>AP12 Var,Vig
+structure AP14>RK Vig,Vig
+structure RK>AP12 Vig,Beau
+structure AP14>RK Vig,Beau
+structure RK>AP12 Beau,Beau
+structure AP14>RK Vig,Var
+structure RK>AP12 Var,Beau
+structure AP14>RK Beau,Vig
+structure AP12>RK Var,Var
+structure AP14>RK Beau,Beau
+structure RK>AP13 Vig,Vig
+structure AP14>RK Beau,Var
+structure RK>AP13 Beau,Vig
+structure RK>AP14 Vig,Var
+structure RK>AP13 Var,Vig
+structure AP15>RK Vig,Vig
+structure RK>AP13 Vig,Beau
+structure AP15>RK Vig,Beau
+structure RK>AP13 Beau,Beau
+structure AP15>RK Vig,Var
+structure RK>AP13 Var,Beau
+structure AP15>RK Beau,Vig
+structure AP13>RK Var,Var
+structure AP15>RK Beau,Beau
+structure RK>AP14 Vig,Vig
+structure AP15>RK Beau,Var
+structure RK>AP14 Beau,Vig
+structure RK>AP15 Vig,Var
+structure RK>AP14 Var,Vig
+structure AP16>RK Vig,Vig
+structure RK>AP14 Vig,Beau
+structure RK>AP14 Beau,Beau
+structure AP16>RK Vig,Beau
+structure RK>AP14 Var,Beau
+structure AP16>RK Vig,Var
+structure AP14>RK Var,Var
+structure AP16>RK Beau,Vig
+structure RK>AP15 Vig,Vig
+structure AP16>RK Beau,Beau
+structure RK>AP15 Beau,Vig
+structure AP16>RK Beau,Var
+structure RK>AP15 Var,Vig
+structure RK>AP16 Vig,Var
+structure RK>AP15 Vig,Beau
+structure AP17>RK Vig,Vig
+structure RK>AP15 Beau,Beau
+structure AP17>RK Vig,Beau
+structure RK>AP15 Var,Beau
+structure AP17>RK Vig,Var
+structure AP15>RK Var,Var
+structure AP17>RK Beau,Vig
+structure RK>AP16 Vig,Vig
+structure AP17>RK Beau,Beau
+structure RK>AP16 Beau,Vig
+structure AP17>RK Beau,Var
+structure RK>AP16 Var,Vig
+structure RK>AP16 Vig,Beau
+structure RK>AP17 Vig,Var
+structure RK>AP16 Beau,Beau
+structure AP18>RK Vig,Vig
+structure RK>AP16 Var,Beau
+structure AP18>RK Vig,Beau
+structure AP16>RK Var,Var
+structure AP18>RK Vig,Var
+structure RK>AP17 Vig,Vig
+structure AP18>RK Beau,Vig
+structure RK>AP17 Beau,Vig
+structure AP18>RK Beau,Beau
+structure RK>AP17 Var,Vig
+structure AP18>RK Beau,Var
+structure RK>AP17 Vig,Beau
+structure RK>AP18 Vig,Var
+structure RK>AP17 Beau,Beau
+structure AP19>RK Vig,Vig
+structure RK>AP17 Var,Beau
+structure AP19>RK Vig,Beau
+structure AP17>RK Var,Var
+structure AP19>RK Vig,Var
+structure RK>AP18 Vig,Vig
+structure AP19>RK Beau,Vig
+structure RK>AP18 Beau,Vig
+structure AP19>RK Beau,Beau
+structure RK>AP18 Var,Vig
+structure AP19>RK Beau,Var
+structure RK>AP18 Vig,Beau
+structure RK>AP19 Vig,Var
+structure RK>AP18 Beau,Beau
+structure AP20>RK Vig,Vig
+structure RK>AP18 Var,Beau
+structure AP18>RK Var,Var
+structure AP20>RK Vig,Beau
+structure RK>AP19 Vig,Vig
+structure AP20>RK Vig,Var
+structure RK>AP19 Beau,Vig
+structure AP20>RK Beau,Vig
+structure RK>AP19 Var,Vig
+structure AP20>RK Beau,Beau
+structure RK>AP19 Vig,Beau
+structure AP20>RK Beau,Var
+structure RK>AP19 Beau,Beau
+structure RK>AP20 Vig,Var
+structure RK>AP19 Var,Beau
+structure AP21>RK Vig,Vig
+structure AP19>RK Var,Var
+structure AP21>RK Vig,Beau
+structure RK>AP20 Vig,Vig
+structure AP21>RK Vig,Var
+structure RK>AP20 Beau,Vig
+structure AP21>RK Beau,Vig
+structure RK>AP20 Var,Vig
+structure AP21>RK Beau,Beau
+structure RK>AP20 Vig,Beau
+structure AP21>RK Beau,Var
+structure RK>AP20 Beau,Beau
+structure RK>AP21 Vig,Var
+structure RK>AP20 Var,Beau
+structure AP22>RK Vig,Vig
+structure AP20>RK Var,Var
+structure AP22>RK Vig,Beau
+structure RK>AP21 Vig,Vig
+structure AP22>RK Vig,Var
+structure RK>AP21 Beau,Vig
+structure AP22>RK Beau,Vig
+structure RK>AP21 Var,Vig
+structure AP22>RK Beau,Beau
+structure RK>AP21 Vig,Beau
+structure AP22>RK Beau,Var
+structure RK>AP21 Beau,Beau
+structure RK>AP22 Vig,Var
+structure RK>AP21 Var,Beau
+structure AP23>RK Vig,Vig
+structure AP21>RK Var,Var
+structure AP23>RK Vig,Beau
+structure RK>AP22 Vig,Vig
+structure AP23>RK Vig,Var
+structure RK>AP22 Beau,Vig
+structure AP23>RK Beau,Vig
+structure RK>AP22 Var,Vig
+structure RK>AP22 Vig,Beau
+structure AP23>RK Beau,Beau
+structure RK>AP22 Beau,Beau
+structure AP23>RK Beau,Var
+structure RK>AP22 Var,Beau
+structure RK>AP23 Vig,Var
+structure AP22>RK Var,Var
+structure AP24>RK Vig,Vig
+structure RK>AP23 Vig,Vig
+structure AP24>RK Vig,Beau
+structure RK>AP23 Beau,Vig
+structure AP24>RK Vig,Var
+structure RK>AP23 Var,Vig
+structure AP24>RK Beau,Vig
+structure RK>AP23 Vig,Beau
+structure AP24>RK Beau,Beau
+structure RK>AP23 Beau,Beau
+structure AP24>RK Beau,Var
+structure RK>AP23 Var,Beau
+structure RK>AP24 Vig,Var
+structure AP23>RK Var,Var
+structure RK>AP24 Vig,Vig
+structure AP25>RK Vig,Vig
+structure RK>AP24 Beau,Vig
+structure RK>AP24 Var,Vig
+structure AP25>RK Vig,Beau
+structure RK>AP24 Vig,Beau
+structure RK>AP24 Beau,Beau
+structure AP25>RK Vig,Var
+structure RK>AP24 Var,Beau
+structure AP24>RK Var,Var
+structure AP25>RK Beau,Vig
+structure RK>AP25 Vig,Vig
+structure AP25>RK Beau,Beau
+structure AP25>RK Beau,Var
+structure RK>AP25 Beau,Vig
+structure RK>AP25 Vig,Var
+structure RK>AP25 Var,Vig
+structure RK>AP25 Vig,Beau
+structure AP32>RK Vig,Vig
+structure RK>AP25 Beau,Beau
+structure AP32>RK Vig,Beau
+structure RK>AP25 Var,Beau
+structure AP32>RK Vig,Var
+structure AP32>RK Beau,Vig
+structure AP25>RK Var,Var
+structure RK>AP32 Vig,Vig
+structure AP32>RK Beau,Beau
+structure AP32>RK Beau,Var
+structure RK>AP32 Beau,Vig
+structure RK>AP32 Vig,Var
+structure RK>AP32 Var,Vig
+structure AP33>RK Vig,Vig
+structure RK>AP32 Vig,Beau
+structure AP33>RK Vig,Beau
+structure RK>AP32 Beau,Beau
+structure AP33>RK Vig,Var
+structure RK>AP32 Var,Beau
+structure AP33>RK Beau,Vig
+structure AP32>RK Var,Var
+structure AP33>RK Beau,Beau
+structure AP33>RK Beau,Var
+structure RK>AP33 Vig,Vig
+structure RK>AP33 Vig,Var
+structure RK>AP33 Beau,Vig
+structure AP34>RK Vig,Vig
+structure AP34>RK Vig,Beau
+structure RK>AP33 Var,Vig
+structure AP34>RK Vig,Var
+structure AP34>RK Beau,Vig
+structure RK>AP33 Vig,Beau
+structure AP34>RK Beau,Beau
+structure RK>AP33 Beau,Beau
+structure AP34>RK Beau,Var
+structure RK>AP34 Vig,Var
+structure RK>AP33 Var,Beau
+structure AP35>RK Vig,Vig
+structure AP33>RK Var,Var
+structure AP35>RK Vig,Beau
+structure RK>AP34 Vig,Vig
+structure AP35>RK Vig,Var
+structure RK>AP34 Beau,Vig
+structure AP35>RK Beau,Vig
+structure RK>AP34 Var,Vig
+structure AP35>RK Beau,Beau
+structure RK>AP34 Vig,Beau
+structure AP35>RK Beau,Var
+structure RK>AP34 Beau,Beau
+structure RK>AP35 Vig,Var
+structure RK>AP34 Var,Beau
+structure AP36>RK Vig,Vig
+structure AP34>RK Var,Var
+structure AP36>RK Vig,Beau
+structure RK>AP35 Vig,Vig
+structure AP36>RK Vig,Var
+structure RK>AP35 Beau,Vig
+structure AP36>RK Beau,Vig
+structure RK>AP35 Var,Vig
+structure AP36>RK Beau,Beau
+structure RK>AP35 Vig,Beau
+structure AP36>RK Beau,Var
+structure RK>AP35 Beau,Beau
+structure RK>AP36 Vig,Var
+structure RK>AP35 Var,Beau
+structure AP37>RK Vig,Vig
+structure AP35>RK Var,Var
+structure AP37>RK Vig,Beau
+structure RK>AP36 Vig,Vig
+structure AP37>RK Vig,Var
+structure RK>AP36 Beau,Vig
+structure AP37>RK Beau,Vig
+structure RK>AP36 Var,Vig
+structure AP37>RK Beau,Beau
+structure RK>AP36 Vig,Beau
+structure AP37>RK Beau,Var
+structure RK>AP36 Beau,Beau
+structure RK>AP37 Vig,Var
+structure RK>AP36 Var,Beau
+structure AP38>RK Vig,Vig
+structure AP36>RK Var,Var
+structure AP38>RK Vig,Beau
+structure RK>AP37 Vig,Vig
+structure AP38>RK Vig,Var
+structure RK>AP37 Beau,Vig
+structure AP38>RK Beau,Vig
+structure RK>AP37 Var,Vig
+structure AP38>RK Beau,Beau
+structure RK>AP37 Vig,Beau
+structure AP38>RK Beau,Var
+structure RK>AP37 Beau,Beau
+structure RK>AP38 Vig,Var
+structure RK>AP37 Var,Beau
+structure AP39>RK Vig,Vig
+structure AP37>RK Var,Var
+structure AP39>RK Vig,Beau
+structure RK>AP38 Vig,Vig
+structure AP39>RK Vig,Var
+structure RK>AP38 Beau,Vig
+structure AP39>RK Beau,Vig
+structure RK>AP38 Var,Vig
+structure AP39>RK Beau,Beau
+structure RK>AP38 Vig,Beau
+structure AP39>RK Beau,Var
+structure RK>AP38 Beau,Beau
+structure RK>AP39 Vig,Var
+structure RK>AP38 Var,Beau
+structure AP40>RK Vig,Vig
+structure AP38>RK Var,Var
+structure AP40>RK Vig,Beau
+structure RK>AP39 Vig,Vig
+structure AP40>RK Vig,Var
+structure RK>AP39 Beau,Vig
+structure AP40>RK Beau,Vig
+structure RK>AP39 Var,Vig
+structure AP40>RK Beau,Beau
+structure RK>AP39 Vig,Beau
+structure AP40>RK Beau,Var
+structure RK>AP39 Beau,Beau
+structure RK>AP40 Vig,Var
+structure RK>AP39 Var,Beau
+structure AP41>RK Vig,Vig
+structure AP39>RK Var,Var
+structure AP41>RK Vig,Beau
+structure RK>AP40 Vig,Vig
+structure AP41>RK Vig,Var
+structure RK>AP40 Beau,Vig
+structure AP41>RK Beau,Vig
+structure RK>AP40 Var,Vig
+structure AP41>RK Beau,Beau
+structure RK>AP40 Vig,Beau
+structure AP41>RK Beau,Var
+structure RK>AP40 Beau,Beau
+structure RK>AP41 Vig,Var
+structure RK>AP40 Var,Beau
+structure AP42>RK Vig,Vig
+structure AP40>RK Var,Var
+structure AP42>RK Vig,Beau
+structure RK>AP41 Vig,Vig
+structure AP42>RK Vig,Var
+structure RK>AP41 Beau,Vig
+structure AP42>RK Beau,Vig
+structure RK>AP41 Var,Vig
+structure AP42>RK Beau,Beau
+structure RK>AP41 Vig,Beau
+structure AP42>RK Beau,Var
+structure RK>AP41 Beau,Beau
+structure RK>AP42 Vig,Var
+structure RK>AP41 Var,Beau
+structure AP43>RK Vig,Vig
+structure AP41>RK Var,Var
+structure AP43>RK Vig,Beau
+structure RK>AP42 Vig,Vig
+structure AP43>RK Vig,Var
+structure RK>AP42 Beau,Vig
+structure AP43>RK Beau,Vig
+structure RK>AP42 Var,Vig
+structure AP43>RK Beau,Beau
+structure RK>AP42 Vig,Beau
+structure AP43>RK Beau,Var
+structure RK>AP42 Beau,Beau
+structure RK>AP43 Vig,Var
+structure RK>AP42 Var,Beau
+structure AP44>RK Vig,Vig
+structure AP42>RK Var,Var
+structure AP44>RK Vig,Beau
+structure RK>AP43 Vig,Vig
+structure AP44>RK Vig,Var
+structure RK>AP43 Beau,Vig
+structure AP44>RK Beau,Vig
+structure RK>AP43 Var,Vig
+structure AP44>RK Beau,Beau
+structure RK>AP43 Vig,Beau
+structure AP44>RK Beau,Var
+structure RK>AP43 Beau,Beau
+structure RK>AP44 Vig,Var
+structure RK>AP43 Var,Beau
+structure AP45>RK Vig,Vig
+structure AP43>RK Var,Var
+structure AP45>RK Vig,Beau
+structure RK>AP44 Vig,Vig
+structure AP45>RK Vig,Var
+structure RK>AP44 Beau,Vig
+structure AP45>RK Beau,Vig
+structure RK>AP44 Var,Vig
+structure AP45>RK Beau,Beau
+structure RK>AP44 Vig,Beau
+structure AP45>RK Beau,Var
+structure RK>AP44 Beau,Beau
+structure RK>AP45 Vig,Var
+structure RK>AP44 Var,Beau
+structure AP46>RK Vig,Vig
+structure AP44>RK Var,Var
+structure AP46>RK Vig,Beau
+structure RK>AP45 Vig,Vig
+structure AP46>RK Vig,Var
+structure AP46>RK Beau,Vig
+structure RK>AP45 Beau,Vig
+structure AP46>RK Beau,Beau
+structure RK>AP45 Var,Vig
+structure AP46>RK Beau,Var
+structure RK>AP45 Vig,Beau
+structure RK>AP46 Vig,Var
+structure RK>AP45 Beau,Beau
+structure AP47>RK Vig,Vig
+structure RK>AP45 Var,Beau
+structure AP45>RK Var,Var
+structure AP47>RK Vig,Beau
+structure RK>AP46 Vig,Vig
+structure AP47>RK Vig,Var
+structure RK>AP46 Beau,Vig
+structure AP47>RK Beau,Vig
+structure RK>AP46 Var,Vig
+structure AP47>RK Beau,Beau
+structure RK>AP46 Vig,Beau
+structure AP47>RK Beau,Var
+structure RK>AP46 Beau,Beau
+structure RK>AP47 Vig,Var
+structure RK>AP46 Var,Beau
+structure AP48>RK Vig,Vig
+structure AP46>RK Var,Var
+structure AP48>RK Vig,Beau
+structure RK>AP47 Vig,Vig
+structure AP48>RK Vig,Var
+structure RK>AP47 Beau,Vig
+structure AP48>RK Beau,Vig
+structure RK>AP47 Var,Vig
+structure AP48>RK Beau,Beau
+structure RK>AP47 Vig,Beau
+structure AP48>RK Beau,Var
+structure RK>AP47 Beau,Beau
+structure RK>AP48 Vig,Var
+structure RK>AP47 Var,Beau
+structure AP47>RK Var,Var
+structure AP49>RK Vig,Vig
+structure RK>AP48 Vig,Vig
+structure RK>AP48 Beau,Vig
+structure AP49>RK Vig,Beau
+structure RK>AP48 Var,Vig
+structure AP49>RK Vig,Var
+structure RK>AP48 Vig,Beau
+structure RK>AP48 Beau,Beau
+structure AP49>RK Beau,Vig
+structure RK>AP48 Var,Beau
+structure AP48>RK Var,Var
+structure AP49>RK Beau,Beau
+structure RK>AP49 Vig,Vig
+structure AP49>RK Beau,Var
+structure RK>AP49 Beau,Vig
+structure RK>AP49 Vig,Var
+structure AP50>RK Vig,Vig
+structure RK>AP49 Var,Vig
+structure AP50>RK Vig,Beau
+structure RK>AP49 Vig,Beau
+structure AP50>RK Vig,Var
+structure RK>AP49 Beau,Beau
+structure AP50>RK Beau,Vig
+structure RK>AP49 Var,Beau
+structure AP50>RK Beau,Beau
+structure AP49>RK Var,Var
+structure AP50>RK Beau,Var
+structure RK>AP50 Vig,Vig
+structure RK>AP50 Vig,Var
+structure AP26>RK Vig,Vig (non testable, echantillon)
+structure AP26>RK Vig,Beau (non testable, echantillon)
+structure AP26>RK Vig,Var (non testable, echantillon)
+structure AP26>RK Beau,Vig (non testable, echantillon)
+structure AP26>RK Beau,Beau (non testable, echantillon)
+structure AP26>RK Beau,Var (non testable, echantillon)
+structure RK>AP26 Vig,Var (non testable, echantillon)
+structure AP27>RK Vig,Vig (non testable, echantillon)
+structure AP27>RK Vig,Beau (non testable, echantillon)
+structure AP27>RK Vig,Var (non testable, echantillon)
+structure AP27>RK Beau,Vig (non testable, echantillon)
+structure AP27>RK Beau,Beau (non testable, echantillon)
+structure AP27>RK Beau,Var (non testable, echantillon)
+structure RK>AP27 Vig,Var (non testable, echantillon)
+structure AP28>RK Vig,Vig (non testable, echantillon)
+structure AP28>RK Vig,Beau (non testable, echantillon)
+structure AP28>RK Vig,Var (non testable, echantillon)
+structure AP28>RK Beau,Vig (non testable, echantillon)
+structure RK>AP50 Beau,Vig
+structure AP28>RK Beau,Beau (non testable, echantillon)
+structure AP28>RK Beau,Var (non testable, echantillon)
+structure RK>AP28 Vig,Var (non testable, echantillon)
+structure AP29>RK Vig,Vig (non testable, echantillon)
+structure AP29>RK Vig,Beau (non testable, echantillon)
+structure AP29>RK Vig,Var (non testable, echantillon)
+structure AP29>RK Beau,Vig (non testable, echantillon)
+structure AP29>RK Beau,Beau (non testable, echantillon)
+structure AP29>RK Beau,Var (non testable, echantillon)
+structure RK>AP29 Vig,Var (non testable, echantillon)
+structure AP30>RK Vig,Vig (non testable, echantillon)
+structure AP30>RK Vig,Beau (non testable, echantillon)
+structure AP30>RK Vig,Var (non testable, echantillon)
+structure AP30>RK Beau,Vig (non testable, echantillon)
+structure AP30>RK Beau,Beau (non testable, echantillon)
+structure AP30>RK Beau,Var (non testable, echantillon)
+structure RK>AP30 Vig,Var (non testable, echantillon)
+structure AP31>RK Vig,Vig (non testable, echantillon)
+structure AP31>RK Vig,Beau (non testable, echantillon)
+structure AP31>RK Vig,Var (non testable, echantillon)
+structure AP31>RK Beau,Vig (non testable, echantillon)
+structure AP31>RK Beau,Beau (non testable, echantillon)
+structure AP31>RK Beau,Var (non testable, echantillon)
+structure RK>AP31 Vig,Var (non testable, echantillon)
+structure AP51>RK Vig,Vig (non testable, echantillon)
+structure AP51>RK Vig,Beau (non testable, echantillon)
+structure AP51>RK Vig,Var (non testable, echantillon)
+structure AP51>RK Beau,Vig (non testable, echantillon)
+structure AP51>RK Beau,Beau (non testable, echantillon)
+structure AP51>RK Beau,Var (non testable, echantillon)
+structure RK>AP51 Vig,Var (non testable, echantillon)
+structure AP52>RK Vig,Vig (non testable, echantillon)
+structure AP52>RK Vig,Beau (non testable, echantillon)
+structure AP52>RK Vig,Var (non testable, echantillon)
+structure AP52>RK Beau,Vig (non testable, echantillon)
+structure AP52>RK Beau,Beau (non testable, echantillon)
+structure AP52>RK Beau,Var (non testable, echantillon)
+structure RK>AP52 Vig,Var (non testable, echantillon)
+structure AP53>RK Vig,Vig (non testable, echantillon)
+structure AP53>RK Vig,Beau (non testable, echantillon)
+structure AP53>RK Vig,Var (non testable, echantillon)
+structure AP53>RK Beau,Vig (non testable, echantillon)
+structure AP53>RK Beau,Beau (non testable, echantillon)
+structure AP53>RK Beau,Var (non testable, echantillon)
+structure RK>AP50 Var,Vig
+structure RK>AP53 Vig,Var (non testable, echantillon)
+structure AP54>RK Vig,Vig (non testable, echantillon)
+structure AP54>RK Vig,Beau (non testable, echantillon)
+structure AP54>RK Vig,Var (non testable, echantillon)
+structure AP54>RK Beau,Vig (non testable, echantillon)
+structure AP54>RK Beau,Beau (non testable, echantillon)
+structure AP54>RK Beau,Var (non testable, echantillon)
+structure RK>AP54 Vig,Var (non testable, echantillon)
+structure AP55>RK Vig,Vig (non testable, echantillon)
+structure AP55>RK Vig,Beau (non testable, echantillon)
+structure AP55>RK Vig,Var (non testable, echantillon)
+structure AP55>RK Beau,Vig (non testable, echantillon)
+structure AP55>RK Beau,Beau (non testable, echantillon)
+structure AP55>RK Beau,Var (non testable, echantillon)
+structure RK>AP55 Vig,Var (non testable, echantillon)
+structure AP56>RK Vig,Vig (non testable, echantillon)
+structure AP56>RK Vig,Beau (non testable, echantillon)
+structure AP56>RK Vig,Var (non testable, echantillon)
+structure AP56>RK Beau,Vig (non testable, echantillon)
+structure AP56>RK Beau,Beau (non testable, echantillon)
+structure AP56>RK Beau,Var (non testable, echantillon)
+structure RK>AP56 Vig,Var (non testable, echantillon)
+structure AP57>RK Vig,Vig (non testable, echantillon)
+structure AP57>RK Vig,Beau (non testable, echantillon)
+structure AP57>RK Vig,Var (non testable, echantillon)
+structure AP57>RK Beau,Vig (non testable, echantillon)
+structure AP57>RK Beau,Beau (non testable, echantillon)
+structure AP57>RK Beau,Var (non testable, echantillon)
+structure RK>AP57 Vig,Var (non testable, echantillon)
+structure AP58>RK Vig,Vig (non testable, echantillon)
+structure AP58>RK Vig,Beau (non testable, echantillon)
+structure AP58>RK Vig,Var (non testable, echantillon)
+structure AP58>RK Beau,Vig (non testable, echantillon)
+structure AP58>RK Beau,Beau (non testable, echantillon)
+structure AP58>RK Beau,Var (non testable, echantillon)
+structure RK>AP58 Vig,Var (non testable, echantillon)
+structure AP59>RK Vig,Vig (non testable, echantillon)
+structure AP59>RK Vig,Beau (non testable, echantillon)
+structure AP59>RK Vig,Var (non testable, echantillon)
+structure AP59>RK Beau,Vig (non testable, echantillon)
+structure AP59>RK Beau,Beau (non testable, echantillon)
+structure AP59>RK Beau,Var (non testable, echantillon)
+structure RK>AP59 Vig,Var (non testable, echantillon)
+structure AP60>RK Vig,Vig (non testable, echantillon)
+structure AP60>RK Vig,Beau (non testable, echantillon)
+structure AP60>RK Vig,Var (non testable, echantillon)
+structure AP60>RK Beau,Vig (non testable, echantillon)
+structure AP60>RK Beau,Beau (non testable, echantillon)
+structure AP60>RK Beau,Var (non testable, echantillon)
+structure RK>AP60 Vig,Var (non testable, echantillon)
+structure AP61>RK Vig,Vig (non testable, echantillon)
+structure AP61>RK Vig,Beau (non testable, echantillon)
+structure RK>AP50 Vig,Beau
+structure AP61>RK Vig,Var (non testable, echantillon)
+structure AP61>RK Beau,Vig (non testable, echantillon)
+structure AP61>RK Beau,Beau (non testable, echantillon)
+structure AP61>RK Beau,Var (non testable, echantillon)
+structure RK>AP61 Vig,Var (non testable, echantillon)
+structure AP62>RK Vig,Vig (non testable, echantillon)
+structure AP62>RK Vig,Beau (non testable, echantillon)
+structure AP62>RK Vig,Var (non testable, echantillon)
+structure AP62>RK Beau,Vig (non testable, echantillon)
+structure AP62>RK Beau,Beau (non testable, echantillon)
+structure AP62>RK Beau,Var (non testable, echantillon)
+structure RK>AP62 Vig,Var (non testable, echantillon)
+structure AP63>RK Vig,Vig (non testable, echantillon)
+structure AP63>RK Vig,Beau (non testable, echantillon)
+structure AP63>RK Vig,Var (non testable, echantillon)
+structure AP63>RK Beau,Vig (non testable, echantillon)
+structure AP63>RK Beau,Beau (non testable, echantillon)
+structure AP63>RK Beau,Var (non testable, echantillon)
+structure RK>AP63 Vig,Var (non testable, echantillon)
+structure AP64>RK Vig,Vig (non testable, echantillon)
+structure AP64>RK Vig,Beau (non testable, echantillon)
+structure AP64>RK Vig,Var (non testable, echantillon)
+structure AP64>RK Beau,Vig (non testable, echantillon)
+structure AP64>RK Beau,Beau (non testable, echantillon)
+structure AP64>RK Beau,Var (non testable, echantillon)
+structure RK>AP64 Vig,Var (non testable, echantillon)
+structure AP65>RK Vig,Vig (non testable, echantillon)
+structure AP65>RK Vig,Beau (non testable, echantillon)
+structure AP65>RK Vig,Var (non testable, echantillon)
+structure AP65>RK Beau,Vig (non testable, echantillon)
+structure AP65>RK Beau,Beau (non testable, echantillon)
+structure AP65>RK Beau,Var (non testable, echantillon)
+structure RK>AP65 Vig,Var (non testable, echantillon)
+structure AP66>RK Vig,Vig (non testable, echantillon)
+structure AP66>RK Vig,Beau (non testable, echantillon)
+structure AP66>RK Vig,Var (non testable, echantillon)
+structure AP66>RK Beau,Vig (non testable, echantillon)
+structure AP66>RK Beau,Beau (non testable, echantillon)
+structure AP66>RK Beau,Var (non testable, echantillon)
+structure RK>AP66 Vig,Var (non testable, echantillon)
+structure AP67>RK Vig,Vig (non testable, echantillon)
+structure AP67>RK Vig,Beau (non testable, echantillon)
+structure AP67>RK Vig,Var (non testable, echantillon)
+structure AP67>RK Beau,Vig (non testable, echantillon)
+structure AP67>RK Beau,Beau (non testable, echantillon)
+structure AP67>RK Beau,Var (non testable, echantillon)
+structure RK>AP67 Vig,Var (non testable, echantillon)
+structure AP68>RK Vig,Vig (non testable, echantillon)
+structure AP68>RK Vig,Beau (non testable, echantillon)
+structure RK>AP50 Beau,Beau
+structure AP68>RK Vig,Var (non testable, echantillon)
+structure AP68>RK Beau,Vig (non testable, echantillon)
+structure AP68>RK Beau,Beau (non testable, echantillon)
+structure AP68>RK Beau,Var (non testable, echantillon)
+structure RK>AP68 Vig,Var (non testable, echantillon)
+structure AP69>RK Vig,Vig (non testable, echantillon)
+structure AP69>RK Vig,Beau (non testable, echantillon)
+structure AP69>RK Vig,Var (non testable, echantillon)
+structure AP69>RK Beau,Vig (non testable, echantillon)
+structure AP69>RK Beau,Beau (non testable, echantillon)
+structure AP69>RK Beau,Var (non testable, echantillon)
+structure RK>AP69 Vig,Var (non testable, echantillon)
+structure AP70>RK Vig,Vig (non testable, echantillon)
+structure AP70>RK Vig,Beau (non testable, echantillon)
+structure AP70>RK Vig,Var (non testable, echantillon)
+structure AP70>RK Beau,Vig (non testable, echantillon)
+structure AP70>RK Beau,Beau (non testable, echantillon)
+structure AP70>RK Beau,Var (non testable, echantillon)
+structure RK>AP70 Vig,Var (non testable, echantillon)
+structure AP71>RK Vig,Vig (non testable, echantillon)
+structure AP71>RK Vig,Beau (non testable, echantillon)
+structure AP71>RK Vig,Var (non testable, echantillon)
+structure AP71>RK Beau,Vig (non testable, echantillon)
+structure AP71>RK Beau,Beau (non testable, echantillon)
+structure AP71>RK Beau,Var (non testable, echantillon)
+structure RK>AP71 Vig,Var (non testable, echantillon)
+structure AP72>RK Vig,Vig (non testable, echantillon)
+structure AP72>RK Vig,Beau (non testable, echantillon)
+structure AP72>RK Vig,Var (non testable, echantillon)
+structure AP72>RK Beau,Vig (non testable, echantillon)
+structure AP72>RK Beau,Beau (non testable, echantillon)
+structure AP72>RK Beau,Var (non testable, echantillon)
+structure RK>AP72 Vig,Var (non testable, echantillon)
+structure AP73>RK Vig,Vig (non testable, echantillon)
+structure AP73>RK Vig,Beau (non testable, echantillon)
+structure AP73>RK Vig,Var (non testable, echantillon)
+structure AP73>RK Beau,Vig (non testable, echantillon)
+structure AP73>RK Beau,Beau (non testable, echantillon)
+structure AP73>RK Beau,Var (non testable, echantillon)
+structure RK>AP73 Vig,Var (non testable, echantillon)
+structure AP74>RK Vig,Vig (non testable, echantillon)
+structure AP74>RK Vig,Var (non testable, echantillon)
+structure RK>AP50 Var,Beau
+structure AP50>RK Var,Var
+structure RK>AP26 Vig,Vig (non testable, echantillon)
+structure RK>AP26 Beau,Vig (non testable, echantillon)
+structure RK>AP26 Var,Vig (non testable, echantillon)
+structure RK>AP26 Vig,Beau (non testable, echantillon)
+structure RK>AP26 Beau,Beau (non testable, echantillon)
+structure RK>AP26 Var,Beau (non testable, echantillon)
+structure AP26>RK Var,Var (non testable, echantillon)
+structure RK>AP27 Vig,Vig (non testable, echantillon)
+structure RK>AP27 Beau,Vig (non testable, echantillon)
+structure RK>AP27 Var,Vig (non testable, echantillon)
+structure RK>AP27 Vig,Beau (non testable, echantillon)
+structure RK>AP27 Beau,Beau (non testable, echantillon)
+structure RK>AP27 Var,Beau (non testable, echantillon)
+structure AP27>RK Var,Var (non testable, echantillon)
+structure RK>AP28 Vig,Vig (non testable, echantillon)
+structure RK>AP28 Beau,Vig (non testable, echantillon)
+structure RK>AP28 Var,Vig (non testable, echantillon)
+structure RK>AP28 Vig,Beau (non testable, echantillon)
+structure RK>AP28 Beau,Beau (non testable, echantillon)
+structure RK>AP28 Var,Beau (non testable, echantillon)
+structure AP28>RK Var,Var (non testable, echantillon)
+structure RK>AP29 Vig,Vig (non testable, echantillon)
+structure RK>AP29 Beau,Vig (non testable, echantillon)
+structure RK>AP29 Var,Vig (non testable, echantillon)
+structure RK>AP29 Vig,Beau (non testable, echantillon)
+structure RK>AP29 Beau,Beau (non testable, echantillon)
+structure RK>AP29 Var,Beau (non testable, echantillon)
+structure AP29>RK Var,Var (non testable, echantillon)
+structure RK>AP30 Vig,Vig (non testable, echantillon)
+structure RK>AP30 Beau,Vig (non testable, echantillon)
+structure RK>AP30 Var,Vig (non testable, echantillon)
+structure RK>AP30 Vig,Beau (non testable, echantillon)
+structure RK>AP30 Beau,Beau (non testable, echantillon)
+structure RK>AP30 Var,Beau (non testable, echantillon)
+structure AP30>RK Var,Var (non testable, echantillon)
+structure RK>AP31 Vig,Vig (non testable, echantillon)
+structure RK>AP31 Beau,Vig (non testable, echantillon)
+structure RK>AP31 Var,Vig (non testable, echantillon)
+structure RK>AP31 Vig,Beau (non testable, echantillon)
+structure RK>AP31 Beau,Beau (non testable, echantillon)
+structure RK>AP31 Var,Beau (non testable, echantillon)
+structure AP31>RK Var,Var (non testable, echantillon)
+structure RK>AP51 Vig,Vig (non testable, echantillon)
+structure RK>AP51 Beau,Vig (non testable, echantillon)
+structure RK>AP51 Var,Vig (non testable, echantillon)
+structure RK>AP51 Vig,Beau (non testable, echantillon)
+structure RK>AP51 Beau,Beau (non testable, echantillon)
+structure RK>AP51 Var,Beau (non testable, echantillon)
+structure AP51>RK Var,Var (non testable, echantillon)
+structure RK>AP52 Vig,Vig (non testable, echantillon)
+structure RK>AP52 Beau,Vig (non testable, echantillon)
+structure RK>AP52 Var,Vig (non testable, echantillon)
+structure RK>AP52 Vig,Beau (non testable, echantillon)
+structure RK>AP52 Beau,Beau (non testable, echantillon)
+structure RK>AP52 Var,Beau (non testable, echantillon)
+structure AP52>RK Var,Var (non testable, echantillon)
+structure RK>AP53 Vig,Vig (non testable, echantillon)
+structure RK>AP53 Beau,Vig (non testable, echantillon)
+structure RK>AP53 Var,Vig (non testable, echantillon)
+structure RK>AP53 Vig,Beau (non testable, echantillon)
+structure RK>AP53 Beau,Beau (non testable, echantillon)
+structure RK>AP53 Var,Beau (non testable, echantillon)
+structure AP53>RK Var,Var (non testable, echantillon)
+structure RK>AP54 Vig,Vig (non testable, echantillon)
+structure RK>AP54 Beau,Vig (non testable, echantillon)
+structure RK>AP54 Var,Vig (non testable, echantillon)
+structure RK>AP54 Vig,Beau (non testable, echantillon)
+structure RK>AP54 Beau,Beau (non testable, echantillon)
+structure RK>AP54 Var,Beau (non testable, echantillon)
+structure AP54>RK Var,Var (non testable, echantillon)
+structure RK>AP55 Vig,Vig (non testable, echantillon)
+structure RK>AP55 Beau,Vig (non testable, echantillon)
+structure RK>AP55 Var,Vig (non testable, echantillon)
+structure RK>AP55 Vig,Beau (non testable, echantillon)
+structure RK>AP55 Beau,Beau (non testable, echantillon)
+structure RK>AP55 Var,Beau (non testable, echantillon)
+structure AP55>RK Var,Var (non testable, echantillon)
+structure RK>AP56 Vig,Vig (non testable, echantillon)
+structure RK>AP56 Beau,Vig (non testable, echantillon)
+structure RK>AP56 Var,Vig (non testable, echantillon)
+structure RK>AP56 Vig,Beau (non testable, echantillon)
+structure RK>AP56 Beau,Beau (non testable, echantillon)
+structure RK>AP56 Var,Beau (non testable, echantillon)
+structure AP56>RK Var,Var (non testable, echantillon)
+structure RK>AP57 Vig,Vig (non testable, echantillon)
+structure RK>AP57 Beau,Vig (non testable, echantillon)
+structure RK>AP57 Var,Vig (non testable, echantillon)
+structure RK>AP57 Vig,Beau (non testable, echantillon)
+structure RK>AP57 Beau,Beau (non testable, echantillon)
+structure RK>AP57 Var,Beau (non testable, echantillon)
+structure AP57>RK Var,Var (non testable, echantillon)
+structure RK>AP58 Vig,Vig (non testable, echantillon)
+structure RK>AP58 Beau,Vig (non testable, echantillon)
+structure RK>AP58 Var,Vig (non testable, echantillon)
+structure RK>AP58 Vig,Beau (non testable, echantillon)
+structure RK>AP58 Beau,Beau (non testable, echantillon)
+structure RK>AP58 Var,Beau (non testable, echantillon)
+structure AP58>RK Var,Var (non testable, echantillon)
+structure RK>AP59 Vig,Vig (non testable, echantillon)
+structure RK>AP59 Beau,Vig (non testable, echantillon)
+structure RK>AP59 Var,Vig (non testable, echantillon)
+structure RK>AP59 Vig,Beau (non testable, echantillon)
+structure RK>AP59 Beau,Beau (non testable, echantillon)
+structure RK>AP59 Var,Beau (non testable, echantillon)
+structure AP59>RK Var,Var (non testable, echantillon)
+structure RK>AP60 Vig,Vig (non testable, echantillon)
+structure RK>AP60 Beau,Vig (non testable, echantillon)
+structure RK>AP60 Var,Vig (non testable, echantillon)
+structure RK>AP60 Vig,Beau (non testable, echantillon)
+structure RK>AP60 Beau,Beau (non testable, echantillon)
+structure RK>AP60 Var,Beau (non testable, echantillon)
+structure AP60>RK Var,Var (non testable, echantillon)
+structure RK>AP61 Vig,Vig (non testable, echantillon)
+structure RK>AP61 Beau,Vig (non testable, echantillon)
+structure RK>AP61 Var,Vig (non testable, echantillon)
+structure RK>AP61 Vig,Beau (non testable, echantillon)
+structure RK>AP61 Beau,Beau (non testable, echantillon)
+structure RK>AP61 Var,Beau (non testable, echantillon)
+structure AP61>RK Var,Var (non testable, echantillon)
+structure RK>AP62 Vig,Vig (non testable, echantillon)
+structure RK>AP62 Beau,Vig (non testable, echantillon)
+structure RK>AP62 Var,Vig (non testable, echantillon)
+structure RK>AP62 Vig,Beau (non testable, echantillon)
+structure RK>AP62 Beau,Beau (non testable, echantillon)
+structure RK>AP62 Var,Beau (non testable, echantillon)
+structure AP62>RK Var,Var (non testable, echantillon)
+structure RK>AP63 Vig,Vig (non testable, echantillon)
+structure RK>AP63 Beau,Vig (non testable, echantillon)
+structure RK>AP63 Var,Vig (non testable, echantillon)
+structure RK>AP63 Vig,Beau (non testable, echantillon)
+structure RK>AP63 Beau,Beau (non testable, echantillon)
+structure RK>AP63 Var,Beau (non testable, echantillon)
+structure AP63>RK Var,Var (non testable, echantillon)
+structure RK>AP64 Vig,Vig (non testable, echantillon)
+structure RK>AP64 Beau,Vig (non testable, echantillon)
+structure RK>AP64 Var,Vig (non testable, echantillon)
+structure RK>AP64 Vig,Beau (non testable, echantillon)
+structure RK>AP64 Beau,Beau (non testable, echantillon)
+structure RK>AP64 Var,Beau (non testable, echantillon)
+structure AP64>RK Var,Var (non testable, echantillon)
+structure RK>AP65 Vig,Vig (non testable, echantillon)
+structure RK>AP65 Beau,Vig (non testable, echantillon)
+structure RK>AP65 Var,Vig (non testable, echantillon)
+structure RK>AP65 Vig,Beau (non testable, echantillon)
+structure RK>AP65 Beau,Beau (non testable, echantillon)
+structure RK>AP65 Var,Beau (non testable, echantillon)
+structure AP65>RK Var,Var (non testable, echantillon)
+structure RK>AP66 Vig,Vig (non testable, echantillon)
+structure RK>AP66 Beau,Vig (non testable, echantillon)
+structure RK>AP66 Var,Vig (non testable, echantillon)
+structure RK>AP66 Vig,Beau (non testable, echantillon)
+structure RK>AP66 Beau,Beau (non testable, echantillon)
+structure RK>AP66 Var,Beau (non testable, echantillon)
+structure AP66>RK Var,Var (non testable, echantillon)
+structure RK>AP67 Vig,Vig (non testable, echantillon)
+structure RK>AP67 Beau,Vig (non testable, echantillon)
+structure RK>AP67 Var,Vig (non testable, echantillon)
+structure RK>AP67 Vig,Beau (non testable, echantillon)
+structure RK>AP67 Beau,Beau (non testable, echantillon)
+structure RK>AP67 Var,Beau (non testable, echantillon)
+structure AP67>RK Var,Var (non testable, echantillon)
+structure RK>AP68 Vig,Vig (non testable, echantillon)
+structure RK>AP68 Beau,Vig (non testable, echantillon)
+structure RK>AP68 Var,Vig (non testable, echantillon)
+structure RK>AP68 Vig,Beau (non testable, echantillon)
+structure RK>AP68 Beau,Beau (non testable, echantillon)
+structure RK>AP68 Var,Beau (non testable, echantillon)
+structure AP68>RK Var,Var (non testable, echantillon)
+structure RK>AP69 Vig,Vig (non testable, echantillon)
+structure RK>AP69 Beau,Vig (non testable, echantillon)
+structure RK>AP69 Var,Vig (non testable, echantillon)
+structure RK>AP69 Vig,Beau (non testable, echantillon)
+structure RK>AP69 Beau,Beau (non testable, echantillon)
+structure RK>AP69 Var,Beau (non testable, echantillon)
+structure AP69>RK Var,Var (non testable, echantillon)
+structure RK>AP70 Vig,Vig (non testable, echantillon)
+structure RK>AP70 Beau,Vig (non testable, echantillon)
+structure RK>AP70 Var,Vig (non testable, echantillon)
+structure RK>AP70 Vig,Beau (non testable, echantillon)
+structure RK>AP70 Beau,Beau (non testable, echantillon)
+structure RK>AP70 Var,Beau (non testable, echantillon)
+structure AP70>RK Var,Var (non testable, echantillon)
+structure RK>AP71 Vig,Vig (non testable, echantillon)
+structure RK>AP71 Beau,Vig (non testable, echantillon)
+structure RK>AP71 Var,Vig (non testable, echantillon)
+structure RK>AP71 Vig,Beau (non testable, echantillon)
+structure RK>AP71 Beau,Beau (non testable, echantillon)
+structure RK>AP71 Var,Beau (non testable, echantillon)
+structure AP71>RK Var,Var (non testable, echantillon)
+structure RK>AP72 Vig,Vig (non testable, echantillon)
+structure RK>AP72 Beau,Vig (non testable, echantillon)
+structure RK>AP72 Var,Vig (non testable, echantillon)
+structure RK>AP72 Vig,Beau (non testable, echantillon)
+structure RK>AP72 Beau,Beau (non testable, echantillon)
+structure RK>AP72 Var,Beau (non testable, echantillon)
+structure AP72>RK Var,Var (non testable, echantillon)
+structure RK>AP73 Vig,Vig (non testable, echantillon)
+structure RK>AP73 Beau,Vig (non testable, echantillon)
+structure RK>AP73 Var,Vig (non testable, echantillon)
+structure RK>AP73 Vig,Beau (non testable, echantillon)
+structure RK>AP73 Beau,Beau (non testable, echantillon)
+structure RK>AP73 Var,Beau (non testable, echantillon)
+structure AP73>RK Var,Var (non testable, echantillon)
+structure AP74>RK Vig,Beau (non testable, echantillon)
+structure RK>AP74 Vig,Beau (non testable, echantillon)

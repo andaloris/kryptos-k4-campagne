@@ -1,0 +1,5 @@
+03:32:20 texte K4 fini t=147 s fenetres 0-2070
+03:34:48 texte M01 fini t=295 s fenetres 0-2070
+03:37:13 texte M02 fini t=440 s fenetres 0-2070
+03:39:31 texte M03 fini t=578 s fenetres 0-2070
+03:41:51 texte M04 fini t=717 s fenetres 0-2070

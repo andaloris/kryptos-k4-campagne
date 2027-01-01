@@ -1,0 +1,14 @@
+p	classes P1b (sur 650 flux)	classes P1a (sur 25 flux)	flux P1b dont la classe est celle de d*p... (q divise p ou q multiple de p : voir cles)
+1	650	25
+2	626	25
+3	625	25
+4	601	25
+5	625	25
+6	576	25
+7	625	25
+8	576	25
+9	600	25
+10	576	25
+11	625	25
+12	526	25
+total classes P1b (somme sur p 1..12) 7231 sur 650 x 12 = 7 800 couples (flux, p) ; P1a : 25 par p.

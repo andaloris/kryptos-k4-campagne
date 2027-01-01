@@ -1,0 +1,13 @@
+lot C1 place M (X4) AP x none jeu 24 lettres
+cellules 140 ; testables 80 ; mortes (testables ou K4 incoherent) 79 ; duree 0.0 s
+K4 coherent 41 (dont testables 1, v>=6 testables 0) ; melanges coherents min-moy-max 26-46.2-58 ; rang K4 17/21
+rang equitable leave-one-out : K4 1, melanges 0-1.0-4
+histogramme v (K4 coherent TESTABLE) : 1:1
+histogramme v (K4 coherent, toutes) : 0:40 1:1
+histogramme v (melanges coherents testables LOO, somme) : 0:8 1:11
+ALERTES (K4 coherent, v>=6, aucun melange) : 0
+lecture directe : cellules K4 testables lues 1 sur 1 (>=30 fenetres : 0) ; meilleur score K4 aucun (moins de 30 fenetres lisibles partout)
+K4 coherent par decalage (indice lag : nb, v max) : 12:4/v0 30:4/v0 31:4/v0 32:4/v0 33:3/v0 34:1/v0 46:1/v1 47:4/v0 48:3/v0 49:4/v0 50:1/v0 51:4/v0 52:4/v0 
+coherentes par texte (K4 puis M01-M20) : 41 36 58 47 55 53 49 51 39 51 56 45 31 26 47 43 51 45 47 50 43
+par texte, coherentes LOO-testables a v>=3 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+par texte, a v>=6 (toutes coherentes) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

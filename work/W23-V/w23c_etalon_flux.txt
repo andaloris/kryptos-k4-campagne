@@ -1,0 +1,12 @@
+flux std c-p, niveau 2 : K4 15343 ; permutations mediane 14978, maximum 27681 ; atteignent K4 : 144 sur 400
+flux std c-p, niveau 3 : K4 1488 ; permutations mediane 1538, maximum 9789 ; atteignent K4 : 222 sur 400
+flux std c-p, niveau 4 : K4 23 ; permutations mediane 21, maximum 137 ; atteignent K4 : 178 sur 400
+flux std c+p, niveau 2 : K4 15319 ; permutations mediane 14986, maximum 23633 ; atteignent K4 : 134 sur 400
+flux std c+p, niveau 3 : K4 1487 ; permutations mediane 1576, maximum 78008 ; atteignent K4 : 249 sur 400
+flux std c+p, niveau 4 : K4 60 ; permutations mediane 21, maximum 187 ; atteignent K4 : 13 sur 400
+flux KRYPTOS c-p, niveau 2 : K4 49170 ; permutations mediane 13118, maximum 72217 ; atteignent K4 : 2 sur 400
+flux KRYPTOS c-p, niveau 3 : K4 1766 ; permutations mediane 887, maximum 51675 ; atteignent K4 : 71 sur 400
+flux KRYPTOS c-p, niveau 4 : K4 9 ; permutations mediane 8, maximum 2006 ; atteignent K4 : 187 sur 400
+flux KRYPTOS c+p, niveau 2 : K4 17667 ; permutations mediane 14110, maximum 65215 ; atteignent K4 : 92 sur 400
+flux KRYPTOS c+p, niveau 3 : K4 566 ; permutations mediane 843, maximum 57203 ; atteignent K4 : 329 sur 400
+flux KRYPTOS c+p, niveau 4 : K4 7 ; permutations mediane 9, maximum 4920 ; atteignent K4 : 248 sur 400

@@ -1,0 +1,8 @@
+c1.exe run mes2 textes_m2.txt perm=../W15-R/w5c.txt,../W15-R/route.txt,../W15-R/rail.txt,../W15-R/rot.txt from=100000 to=103000 hitv=6  2026-12-18T21:01:55
+permutations ../W15-R/w5c.txt : lues 194240, nouvelles apres dedoublonnage entier 194100
+permutations ../W15-R/route.txt : lues 14760, nouvelles apres dedoublonnage entier 14760
+permutations ../W15-R/rail.txt : lues 4506, nouvelles apres dedoublonnage entier 4506
+permutations ../W15-R/rot.txt : lues 34002, nouvelles apres dedoublonnage entier 33722
+permutations : lues 247508, distinctes 247088
+textes 2 ; L 1-96 ; pmax 20 ; noac False ; naive False ; formes F1 F2 F3 ; tranche 100000-103000
+hits (v >= 6) : 0 ; duree 2.0 s

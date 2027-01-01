@@ -1,0 +1,20 @@
+04:37:42
+04:52:54
+verif_x1f.js lot Ba textes 0-3 de work/W13-K/textes_nul.txt -- 19/12/2026 04:37:42
+K4 (183 s) : cellules avec arete 6832560, coherentes 2749901 [0:2564641 1:169908 2:15351 5:1]
+M01 (386 s) : cellules avec arete 6832560, coherentes 2743791 [0:2574522 1:159822 2:9446 5:1]
+M02 (562 s) : cellules avec arete 6832560, coherentes 2718236 [0:2534525 1:173309 2:10400 4:1 5:1]
+M03 (743 s) : cellules avec arete 6832560, coherentes 2756639 [0:2577054 1:170176 2:9409]
+non resolues (plafond du retour arriere) : 0 ; duree 743 s
+verif_x1f.js lot Bb textes 0-3 de work/W13-K/textes_nul.txt -- 19/12/2026 04:37:42
+K4 (182 s) : cellules avec arete 6832560, coherentes 2770522 [0:2585664 1:168818 2:16039 5:1]
+M01 (385 s) : cellules avec arete 6832560, coherentes 2775733 [0:2588162 1:177412 2:10159]
+M02 (561 s) : cellules avec arete 6832560, coherentes 2762124 [0:2597679 1:153060 2:11385]
+M03 (740 s) : cellules avec arete 6832560, coherentes 2787499 [0:2596709 1:179458 2:11332]
+non resolues (plafond du retour arriere) : 0 ; duree 740 s
+verif_x1f.js lot Bc textes 0-3 de work/W13-K/textes_nul.txt -- 19/12/2026 04:37:42
+K4 (244 s) : cellules avec arete 6832560, coherentes 2684607 [0:2511347 1:161432 2:11603 3:223 4:2]
+M01 (481 s) : cellules avec arete 6832560, coherentes 2701909 [0:2503930 1:185924 2:11321 3:728 4:6]
+M02 (700 s) : cellules avec arete 6832560, coherentes 2496260 [0:2256393 1:222875 2:16271 3:711 4:10]
+M03 (912 s) : cellules avec arete 6832560, coherentes 3026732 [0:2878681 1:139974 2:7927 3:147 4:3]
+non resolues (plafond du retour arriere) : 0 ; duree 912 s

@@ -1,0 +1,24 @@
+E80 (W24-A, 19/12) FEEDBACK key (class D2) and THREE known streams with NO free key.
+    P1: the key k_i (one of the 4 streams d) follows a recurrence with free coefficients in Z26 fed by the text:
+    F1 k_i = a*k_(i-1) + b*x_(i-L) + e; F2 order 2; F3 at distance m (2-12, 30-52); F4 ciphertext and plaintext
+    together; F5 = F1 + g*i; x = ciphertext or plaintext letter, L 1-96; exhaustive enumeration of the
+    coefficients. 7,480 cells per text with 4 equations or more, 4,852 testable. K4 and the 20 shuffles: NO
+    consistent non-degenerate cell at 4 checks or more, in any form: DEAD. Regression a = 0: simple autokey (E5).
+    P2: d_i = c + s1*t1 + s2*t2 + s3*t3, c free, streams among ciphertext autokey AC (L 1-96), sculpture window
+    RK (17,430), Gromark GR (221,082); a system is an unordered set of three distinct signed streams; usable
+    letters i >= largest lag, checks v = n - 1; exact join. Systems per text: AAA 1.9e6, AAR 1.4e9, AAG 1.8e10,
+    ARR 3.5e11, ARG 8.9e12, RRR 2.8e13, AGG 5.6e13, RRG 1.1e15. At 6 checks or more: AAA, RRR, RRG nothing (K4
+    and shuffles); AAR K4 0 (shuffles 0-1); AAG K4 0 (shuffles 0-5): DEAD. ARR K4 3 (shuffles 0-37, mean 4.2);
+    ARG K4 188 (107-4,205, mean 526; K4 rank 14 of 21); AGG K4 3,886 (233-27,542, mean 5,417; rank 7 of 21):
+    NOT DISCRIMINATING. Every consistent K4 system has a lag of 65 or more (9 usable letters or fewer); the best
+    has 8 checks (AGG, lag 65, KRYPTOS c+p, unreadable), the shuffles reach 10. Direct reading impossible there
+    (fewer than 30 windows).
+    Main-session recount (work/W24-V/, separate programs, none of the agent's code): P1 forms F1-F3 identical
+    (126 values: testable cells and consistent cells at 6 or more, 21 texts) and no non-degenerate cell at 4 or
+    more; P2 lots AAA, AAR, AAG, ARR, ARG, AGG identical on the 21 texts (327 values by text and level, 4
+    checks or more), same K4 system at 8 checks. 12 planted witnesses of mine found (6 in P1, 6 in P2).
+    Not recounted: F4, F5, RRR, RRG, the two-stream regressions against E58 and E60. The agent's plan file was
+    rewritten at its last amendment (file created 06:10); its first line dates it 05:36:51, its first program
+    file is from 05:37:00, the witnesses from 05:44, the first K4 pass from 05:50:45.
+    Not done: plaintext autokey as a stream, {RK,GR,GR} (measured: 170 s per text), {GR,GR,GR}, letter-removed
+    and shifted sets.

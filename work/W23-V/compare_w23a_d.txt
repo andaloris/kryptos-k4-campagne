@@ -1,0 +1,14 @@
+niveau 1 : ici 130170, sous-agent 130170
+niveau 2 : ici 12943, sous-agent 12943
+niveau 3 : ici 1191, sous-agent 1191
+niveau 4 : ici 130, sous-agent 130
+niveau 5 : ici 8, sous-agent 8
+K4, lot D place c, decalages 1-12 : niveaux identiques 5, ecarts 0 ; niveau 0 : ici 627634 (cellules avec equation), sous-agent 627634 (toutes)
+mes cellules de K4 a 4 verifications ou plus :
+  tableau 0 L=10 s=1 v=4 : 1
+  tableau 0 L=8 s=1 v=4 : 3
+  tableau 0 L=8 s=1 v=5 : 1
+  tableau 0 L=9 s=1 v=4 : 106
+  tableau 0 L=9 s=1 v=5 : 7
+  tableau 1 L=10 s=1 v=4 : 2
+  tableau 1 L=9 s=1 v=4 : 18

@@ -1,0 +1,18 @@
+B1 TEMOIN W-base flux 6 : exact=4 coherent=4 max=24 -> RETROUVE
+B1 TEMOIN W-err flux 6 : exact=0 coherent=4 max=23 -> RETROUVE
+B2a TEMOIN W-base flux 4 : exact=1 coherent=1 max=24 -> RETROUVE
+B2a TEMOIN W-err flux 4 : exact=0 coherent=1 max=23 -> RETROUVE
+B2b TEMOIN W-base flux 11 : exact=1 coherent=1 max=24 -> RETROUVE
+B2b TEMOIN W-err flux 11 : exact=0 coherent=1 max=23 -> RETROUVE
+B3 TEMOIN W-base flux 2 : exact=1 coherent=1 max=24 -> RETROUVE
+B3 TEMOIN W-err flux 2 : exact=0 coherent=1 max=23 -> RETROUVE
+B4 TEMOIN W-base flux 6 : exact=1 coherent=1 max=24 -> RETROUVE
+B4 TEMOIN W-err flux 6 : exact=0 coherent=1 max=23 -> RETROUVE
+B5 TEMOIN W-base flux 4 : exact=1 coherent=1 max=24 -> RETROUVE
+B5 TEMOIN W-err flux 4 : exact=0 coherent=1 max=23 -> RETROUVE
+B6 TEMOIN W-base flux 9 : exact=11 coherent=47 max=24 -> RETROUVE
+B6 TEMOIN W-err flux 9 : exact=0 coherent=11 max=23 -> RETROUVE
+B7 TEMOIN W-base config 1 : exact=52 coherent=52 -> RETROUVE
+B7 TEMOIN W-err config 1 : exact=0 coherent=52 -> RETROUVE
+B7 TEMOIN W-base config 2 : exact=52 coherent=52 -> RETROUVE
+B7 TEMOIN W-err config 2 : exact=0 coherent=52 -> RETROUVE

@@ -1,0 +1,1 @@
+A3 chiffres 1 flux 111100 systemes balayes 543945600 (x 27 jeux ; L <= 68, >= 6 equations)

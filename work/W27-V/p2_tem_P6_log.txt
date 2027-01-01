@@ -1,0 +1,3 @@
+verif_p2.js lot G2 ; textes 5-5 de work/W27-V/p2_temoins.txt ; v >= 4 ; liste v >= 4 ; decalages 6 ; flux Gromark 221082 -- 19/12/2026 13:22:47
+P6 : systemes evalues 1719133632 ; coherents {"4":307,"5":53,"7":1} (20 s)
+duree 20 s

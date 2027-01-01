@@ -1,0 +1,9 @@
+#D2 fam=a mode=base alphabets=[100000,100100)
+TEXT	Ta1	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+TEXT	Ta2	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+TEXT	Ta3	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+HIT	Ta1	fama	set0	kind0	rem-1	comb0	sgn-1	LP=3	par=7	npar=1	chk=17	alpha=CIDARID:CIDARBEFGHJKLMNOPQSTUVWXYZ	fixed=97	nq=94	avg=-4,27	clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+HIT	Ta2	fama	set0	kind0	rem-1	comb4	sgn1	LP=40	par=11	npar=1	chk=10	alpha=CIDERISH:CIDERSHABFGJKLMNOPQTUVWXYZ	fixed=26	nq=20	avg=-4,26	clair=.....................EASTNORTHEAST...........................INBERLINCLOCK.......................
+HIT	Ta3	fama	set0	kind1	rem4	comb1	sgn1	LP=5	par=3	npar=1	chk=12	alpha=CIDRAP:CIDRAPBEFGHJKLMNOQSTUVWXYZ	fixed=97	nq=94	avg=-4,38	clair=WEKNEWTHEPLACEWELLTOOEASTQORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN
+HIT	Ta3	fama	set0	kind1	rem9	comb1	sgn1	LP=5	par=3	npar=1	chk=12	alpha=CIDRAP:CIDRAPBEFGHJKLMNOQSTUVWXYZ	fixed=97	nq=94	avg=-5,37	clair=YEKNEUTHEPNACEWPLLTOSEASTNORTHGASTOBTHEQWIETVZLLAGGBYTHPRIVEPATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN
+#FIN

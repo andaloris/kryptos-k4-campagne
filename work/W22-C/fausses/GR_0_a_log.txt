@@ -1,0 +1,12 @@
+verif_mv.js GR delta=0 textes 0-9 de work/W22-C/melanges.txt ; flux 221082 ; cellules par texte 24761184 -- 19/12/2026 03:45:20
+M01 : 650 cellules coherentes ; v0:420 v1:196 v2:34 (9 s)
+M02 : 473 cellules coherentes ; v0:344 v1:114 v2:14 v3:1 (17 s)
+M03 : 313 cellules coherentes ; v0:266 v1:44 v2:3 (22 s)
+M04 : 666 cellules coherentes ; v0:479 v1:171 v2:16 (31 s)
+M05 : 945 cellules coherentes ; v0:568 v1:360 v2:14 v3:3 (39 s)
+M06 : 458 cellules coherentes ; v0:362 v1:56 v2:37 v3:3 (47 s)
+M07 : 976 cellules coherentes ; v0:596 v1:349 v2:30 v3:1 (54 s)
+M08 : 549 cellules coherentes ; v0:426 v1:110 v2:13 (61 s)
+M09 : 570 cellules coherentes ; v0:464 v1:93 v2:8 v3:5 (68 s)
+M10 : 244 cellules coherentes ; v0:204 v1:37 v2:3 (78 s)
+non resolus (plafond de recherche atteint, comptes coherents) : 0 ; duree 78 s

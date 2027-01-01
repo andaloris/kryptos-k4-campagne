@@ -1,0 +1,5 @@
+AAG_1_dm1	AAG a0c-p c=6 g=34 AC11-|AC5+|GR1_4107+	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 6/6 v 23/23 ; g plante 34 g rep 34 (meme classe) ; 897 coherents de ce flux pour ce texte
+AAG_2_dm1	AAG a1c+p c=0 g=62 AC2-|AC66+|GR1_73-	v_attendu=6 (n=7, retraits 0)	RETROUVE : c 0/0 v 6/6 ; g plante 62 g rep 34 (meme classe) ; 866 coherents de ce flux pour ce texte
+AAG_3_dm1	AAG a0c+p c=25 g=48 AC30-|AC67-|GR1_90851+	v_attendu=5 (n=6, retraits 0)	RETROUVE : c 25/25 v 5/5 ; g plante 48 g rep 43 (meme classe) ; 808 coherents de ce flux pour ce texte
+AAG_4_dm1	AAG a1c-p c=16 g=62 AC20+|AC21+|GR2_5555-	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 16/16 v 23/23 ; g plante 62 g rep 53 (meme classe) ; 908 coherents de ce flux pour ce texte
+TOTAL lot AAG dm1 : retrouves a v attendu 4 ; temoins a v attendu >= 6 : 3

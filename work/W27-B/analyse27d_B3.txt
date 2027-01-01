@@ -1,0 +1,7 @@
+LOT B3 : systemes evalues par texte (v>=4) K4 = 5.474e+6 ; niveau max observe 5
+niveau	K4	melanges(min..max, moyenne)
+4	0	0..7, moy 2.5
+5	0	0..1, moy 0.1
+meilleure lecture K4 -99 ; meilleur melange -99.000 -> pas d'alerte lecture
+systemes K4 a 6+ : 0 ; alerte : non
+liste K4 a 4+ (hits.tsv) : 0 systemes ; par niveau {}

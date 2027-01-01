@@ -1,0 +1,37 @@
+texte	flux	c	v	systeme	fen	note	fen_strict	note_strict	connues	[DEG]	lecture (hits non listes au-dela de 300000 : 0)
+AAG_1_dp1	a0c-p	c=6	v=22	AC5+|AC11-|GR1_4107+@g58	32	-4.26	26		connues_ok	...........OFTHISCITYEASTNORTHEAST.............................BERLI.CLOCKAREHEARDACROSSTHESQUAR.
+AAG_2_dp1	a0c-p	c=6	v=9	AC25-|AC42+|GR2_08466+@g44	18		15		connues_ok	...............................................................BERLI.CLOCKDBOMCHTYPCK.FGTUJBEQHX.
+AAG_1_dp1	a0c-p	c=2	v=6	AC40-|AC67-|GR2_33957-@g34	19		19		connues_ok	..................................................................LINCLOC.NPYVWYFLKOYGWONNKAAPVR.
+AAG_3_dp1	a0c-p	c=21	v=6	AC35-|AC67+|GR1_83335-@g39	19		19		connues_ok	..................................................................LINCLOC.HMEZGASVQBFIORQUSQSCXY.
+AAG_3_dp1	a0c+p	c=25	v=6	AC31-|AC67-|GR1_90851+@g43	19		19		connues_ok	..................................................................LINCLOC.RLCGNXEPMLWJCKSGKSWOXC.
+AAG_4_dp1	a0c-p	c=16	v=6	AC27+|AC67-|GR2_90024+@g47	19		19		connues_ok	..................................................................LINCLOC.GLVVNCZHOSYNMZEEQJGVPR.
+AAG_3_dp1	a0c-p	c=7	v=6	AC21-|AC67+|GR2_00004-@g52	20		19		connues_ok	..................................................................LINCLO.KAATQGBGBGEATEHEYORZMDQ.
+AAG_3_dp1	a0c+p	c=4	v=6	AC19-|AC67-|GR1_99785+@g54	20		19		connues_ok	..................................................................LINCLO.KJUTZZVLHVEXGRMOLLIRVIS.
+AAG_3_dp1	a0c+p	c=14	v=6	AC19-|AC67-|GR1_11325-@g54	20		19		connues_ok	..................................................................LINCLO.KTUTZZVLHFEXGRMOVLIRVIS.
+AAG_3_dp1	a0c+p	c=8	v=6	AC37-|AC67+|GR1_81382-@g36	20		19		connues_ok	..................................................................LINCLO.KUNDEXNBUFIFEURDJGMCWCD.
+AAG_3_dp1	a0c-p	c=6	v=6	AC29+|AC67-|GR2_63597-@g43	21		19		connues_ok	..................................................................LINCL.CKGLTBBTUVZVAOHESIYWMKAM.
+AAG_3_dp1	a0c-p	c=11	v=6	AC10+|AC67+|GR2_85326-@g61	22		19		connues_ok	..................................................................LINC.OCKKLOQLRAVEOJZAWGGEPFHFM.
+AAG_1_dp1	a0c+p	c=9	v=6	AC32-|AC67+|GR1_60991+@g38	22		19		connues_ok	..................................................................LIN.LOCKTELTERRTKCMTJLYVREXEED.
+AAG_1_dp1	a0c+p	c=19	v=6	AC32-|AC67+|GR1_40119-@g38	22		19		connues_ok	..................................................................LIN.LOCKTELTERRTKCMTJLIVREXEED.
+AAG_1_dp1	a0c+p	c=9	v=6	AC32-|AC67+|GR2_98115+@g37	22		19		connues_ok	..................................................................LI.CLOCKTBSRARVVJZKTLNAUOETEKF.
+AAG_1_dp1	a0c+p	c=19	v=6	AC32-|AC67+|GR2_12995-@g37	22		19		connues_ok	..................................................................LI.CLOCKTLSRARVVTZKTLNAUOETEKF.
+AAG_3_dp1	a0c+p	c=25	v=6	AC30-|AC67-|GR2_106+@g37	22		19		connues_ok	...................................................................INCLOCKXLYZKFNQNWLKIYTMBGVPKW.
+AAG_3_dp1	a0c+p	c=25	v=6	AC30-|AC67-|GR1_90851+@g37	22		19		connues_ok	...................................................................INCLOCKTHEBELLSRANGOUTOVERTOW.
+AAG_4_dp1	a0c+p	c=23	v=6	AC32-|AC67-|GR1_5431+@g35	22		19		connues_ok	...................................................................INCLOCKRKCRJYKGCFSCYLNGVJUGWT.
+AAG_3_dp1	a0c+p	c=25	v=7	AC30-|AC67-|GR1_90851+@g34	22		19		connues_ok	..................................................................LINCLOCKTHEBELLSRANGOUTOVERTOW.
+AAG_3_dp1	a0c+p	c=25	v=7	AC31-|AC67-|GR1_90851+@g44	18		18		connues_ok	..................................................................LINCLOCK.LCGNXEPMLWJCKSGKSWOXC.
+AAG_1_dp1	a0c+p	c=14	v=6	AC29+|AC68-|GR1_11983-@g34	22		19		connues_ok	...................................................................INCLOCKMINQAIHEKRDOPXRNKCXCCI.
+AAG_1_dp1	a0c+p	c=14	v=6	AC30+|AC68-|GR1_11983-@g45	18		18		connues_ok	...................................................................INCLOCK.XVWDTNIBCJGPXZMVWNQKG.
+AAG_2_dp1	a0c-p	c=4	v=6	AC3-|AC68-|GR1_86072-@g34	22		19		connues_ok	...................................................................INCLOCKVZHZBDGTASCEUEHMGZKWEL.
+AAG_2_dp1	a0c-p	c=20	v=6	AC3-|AC68-|GR1_24038+@g34	22		19		connues_ok	...................................................................INCLOCKVZRZBDGTASCEUEHMGZKWEV.
+AAG_3_dp1	a0c-p	c=3	v=6	AC21+|AC68+|GR1_86915+@g34	22		19		connues_ok	...................................................................INCLOCKEKYTDPSEQDOLEDJFOVXDZP.
+AAG_3_dp1	a0c-p	c=3	v=6	AC22+|AC68+|GR1_86915+@g53	18		18		connues_ok	...................................................................INCLOCK.TBHTOKTEIJUKYQDLMXGGA.
+AAG_4_dp1	a1c-p	c=16	v=21	AC20+|AC21+|GR2_5555-@g47	22		19		connues_ok	.....................EASTNORTHEAST.............................BER..NCLOCKWHILETHESTARSTURNEDOVE.
+AAG_2_dp1	a1c+p	c=0	v=8	AC2-|AC66+|GR1_73-@g34	22		19		connues_ok	.................................................................RLINCLOCKANDTHEWINDCARRIEDITAWA.
+AAG_2_dp1	a1c+p	c=16	v=8	AC2-|AC66+|GR1_37+@g34	22		19		connues_ok	.................................................................RLINCLOCKANKTHEWINDCARRIEDOTAWA.
+AAG_3_dp1	a1c+p	c=7	v=6	AC14-|AC67-|GR2_0992+@g57	22		19		connues_ok	..................................................................LINC.OCKIROVNGPYQBJOSATKZVNCIR.
+AAG_3_dp1	a1c+p	c=17	v=6	AC14-|AC67-|GR2_0118-@g57	22		19		connues_ok	..................................................................LINC.OCKIROSNGPYQBJOSLTKZVNCIR.
+AAG_3_dp1	a1c-p	c=7	v=6	AC28-|AC67+|GR1_13994+@g42	22		19		connues_ok	..................................................................LIN.LOCKTIAUXXBOQPHBUGRIGQSDJG.
+AAG_1_dp1	a1c+p	c=11	v=6	AC54+|AC68+|GR1_83129-@g34	18		15		connues_ok	...................................................................INCLOCKWMWUVNPPPKYHR.VYXBMANC.
+AAG_1_dp1	a1c+p	c=1	v=6	AC54+|AC68+|GR1_27981+@g34	18		15		connues_ok	...................................................................INCLOCKWMWUVNPPPKYHR.VYXBMANC.
+AAG_1_dp1	a1c+p	c=24	v=6	AC55-|AC68-|GR2_83311-@g34	18		15		connues_ok	...................................................................INCLOCKYTQDNOBXVQNDYG.DQBSGIL.

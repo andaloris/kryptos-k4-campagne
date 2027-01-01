@@ -1,0 +1,25 @@
+compare_w21a.js -- 19/12/2026 03:06:02
+
+Lots A3, A4 (lettre perdue), tous niveaux de verification : 260 cellules non nulles comparees, ecarts 0
+  A3 delta -1 : 39 cellules, identiques 39 ; sommes agent 938 moi 938
+  A3 delta 1 : 40 cellules, identiques 40 ; sommes agent 1056 moi 1056
+  A4 delta -1 : 90 cellules, identiques 90 ; sommes agent 8013791 moi 8013791
+  A4 delta 1 : 91 cellules, identiques 91 ; sommes agent 10564944 moi 10564944
+
+Lots B6, G3, G4 (lettre perdue), 6 verifications ou plus : 180 cellules non nulles comparees, ecarts 0
+  B6 delta -1 : 2 cellules, identiques 2 ; sommes agent 3 moi 3
+  B6 delta 1 : 17 cellules, identiques 17 ; sommes agent 97 moi 97
+  G3 delta -1 : 24 cellules, identiques 24 ; sommes agent 191 moi 191
+  G3 delta 1 : 44 cellules, identiques 44 ; sommes agent 3577 moi 3577
+  G4 delta -1 : 34 cellules, identiques 34 ; sommes agent 810 moi 810
+  G4 delta 1 : 59 cellules, identiques 59 ; sommes agent 16262 moi 16262
+
+Lots B6, G3, G4, 1 a 5 verifications (si les deux cotes les comptent) : 0 cellules non nulles comparees, ecarts 0
+
+Cle a retroaction (transitions >= 1) : 840 cellules non nulles comparees, ecarts 0
+  R1 : 462 cellules, identiques 462 ; sommes agent 226450 moi 226450
+  R1b0 : 21 cellules, identiques 21 ; sommes agent 0 moi 0
+  R2 : 21 cellules, identiques 21 ; sommes agent 0 moi 0
+  R3 : 336 cellules, identiques 336 ; sommes agent 6786 moi 6786
+
+ECARTS aux niveaux compares des deux cotes (hors 1 a 5 verifications de B6, G3, G4) : 0 ; ecarts au niveau 1 a 5 : 0

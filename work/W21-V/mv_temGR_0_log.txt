@@ -1,0 +1,6 @@
+verif_mv.js GR delta=0 textes 0-9 de work/W21-V/mv_tem_GR_0.txt ; flux 221082 ; cellules par texte 24761184 -- 19/12/2026 03:03:59
+MV01 : 442 cellules coherentes ; v0:357 v1:78 v2:6 v5:1 (5 s)
+MV02 : 465 cellules coherentes ; v0:368 v1:92 v2:5 (8 s)
+MV03 : 905 cellules coherentes ; v0:726 v1:161 v2:18 (11 s)
+MV04 : 543 cellules coherentes ; v0:436 v1:96 v2:9 v3:1 v4:1 (15 s)
+non resolus (plafond de recherche atteint, comptes coherents) : 0 ; duree 15 s

@@ -1,0 +1,6 @@
+verif_mv_j.js GR jeu=1 (23 lettres) delta=0 textes 0-3 de work/W28-V/mvj_temoins_GR.txt ; flux 221082 ; cellules par texte 24761184 -- 26/12/2026 18:30:25
+J5 : 4608 cellules coherentes ; v0:4048 v1:517 v2:43 (5 s)
+J6 : 4224 cellules coherentes ; v0:3133 v1:1009 v2:80 v3:2 (9 s)
+J7 : 1167 cellules coherentes ; v0:979 v1:167 v2:14 v3:7 (13 s)
+J8 : 3682 cellules coherentes ; v0:3172 v1:474 v2:34 v3:1 v6:1 (17 s)
+non resolus (plafond de recherche atteint, comptes coherents) : 0 ; duree 17 s

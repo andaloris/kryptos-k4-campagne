@@ -1,0 +1,16 @@
+T1	D1	word=HELIOGRAVURE	f=10	b=PMAMBAFYPNBK	cfg={"A1":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","A2":"KRYPTOSABCDEFGHIJLMNQUVWXZ","order":1,"s1":1,"e1":1,"s2":1}	clair=0	err_pos=-	delta=0
+T2	D1	word=HEIMGEKEHRT	f=7	b=JLHUDEQCZJIVM	cfg={"A1":"KRYPTOSABCDEFGHIJLMNQUVWXZ","A2":"KRYPTOSABCDEFGHIJLMNQUVWXZ","order":0,"s1":-1,"e1":1,"s2":-1}	clair=1	err_pos=-	delta=0
+T3	D1	word=HEIZUNGSBAUER	f=10	b=WFQFYHCQDCO	cfg={"A1":"KRYPTOSABCDEFGHIJLMNQUVWXZ","A2":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","order":0,"s1":1,"e1":-1,"s2":1}	clair=2	err_pos=-	delta=0
+T4	D1	word=HEIMMUTTER	f=3	b=ACLJYRPUYKHHGRCPCDMTNVZS	cfg={"A1":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","A2":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","order":0,"s1":1,"e1":1,"s2":1}	clair=3	err_pos=-	delta=0
+T5	D1	word=HEGEMONISTIC	f=7	b=UKKLTBLWOPTBYWIWLXWX	cfg={"A1":"KRYPTOSABCDEFGHIJLMNQUVWXZ","A2":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","order":1,"s1":-1,"e1":1,"s2":1}	clair=4	err_pos=-	delta=0
+T6	D1	word=HELMINSKI	f=3	b=MCZNVZXFVAXV	cfg={"A1":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","A2":"KRYPTOSABCDEFGHIJLMNQUVWXZ","order":0,"s1":1,"e1":1,"s2":-1}	clair=0	err_pos=30	delta=0
+T7	D1	word=HEELMAKING	f=1	b=JNKLQRVHJJXMN	cfg={"A1":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","A2":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","order":0,"s1":1,"e1":1,"s2":1}	clair=1	err_pos=-	delta=-1
+Ta1	D2a	alphabet#100010:CIDARID	comb=0	par={"e":-1,"c":7}	LP=3	clair=0	err_pos=-
+Ta2	D2a	alphabet#100020:CIDERISH	comb=4	par={"e":1,"c":11}	LP=40	clair=1	err_pos=-
+Ta3	D2a	alphabet#100030:CIDRAP	comb=1	par={"e":1,"c":3}	LP=5	clair=2	err_pos=25
+Tb1	D2b	alphabet#100040:CIEL	comb=3	par={"e":-1,"c":9}	LP=7	clair=3	err_pos=-
+Tb2	D2b	alphabet#100050:CIENCY	comb=0	par={"e":1,"c":2}	LP=50	clair=4	err_pos=-
+Tb3	D2b	alphabet#100060:CIENTS	comb=2	par={"e":-1,"c":5}	LP=20	clair=0	err_pos=70
+Tc1	D2c	alphabet#100070:CIESIELSKI	comb=0	par={"s":1,"d":3}	LP=11	clair=1	err_pos=-
+Tc2	D2c	alphabet#100080:CIFIAL	comb=3	par={"s":-1,"d":7}	LP=24	clair=2	err_pos=-
+Tc3	D2c	alphabet#100090:CIGALE	comb=2	par={"s":1,"d":5}	LP=16	clair=3	err_pos=22

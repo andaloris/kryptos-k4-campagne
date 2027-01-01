@@ -1,0 +1,37 @@
+JEU DE BASE B2 (jeux 1, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+1	612760	524947/565211.75/603023	5.69e+5	1 sur 21
+2	28431	14389/18650.20/27600	2.03e+4	1 sur 21
+3	383	350/765.10/2566	8.59e+2	19 sur 21
+4	14	6/26.25/115	3.00e+1	10-12 (ex aequo 2) sur 21
+5	1	0/0.65/4	1.29e+0	4-9 (ex aequo 5) sur 21
+6	0	0/0.00/0	4.43e-2	1-21 (ex aequo 20) sur 21
+7	0	0/0.00/0	3.34e-3	1-21 (ex aequo 20) sur 21
+8	0	0/0.00/0	8.95e-5	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	4.62e-6	1-21 (ex aequo 20) sur 21
+10	0	0/0.00/0	9.07e-8	1-21 (ex aequo 20) sur 21
+11	0	0/0.00/0	5.86e-9	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.00/0 ; attendu hasard par texte 4.78e-2 ; rang 1-21 (ex aequo 20) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+JEUX UNE LETTRE RETIREE (1-24 cumules) B2 (jeux 24, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+1	15560379	13594403/14527626.50/15380064	1.46e+7	1 sur 21
+2	700767	410675/499645.70/668970	5.37e+5	1 sur 21
+3	13811	11416/20538.80/57194	2.16e+4	18 sur 21
+4	365	308/716.40/1999	8.11e+2	20 sur 21
+5	16	0/18.10/106	3.10e+1	9 sur 21
+6	0	0/0.40/2	1.69e+0	6-21 (ex aequo 15) sur 21
+7	0	0/0.00/0	6.83e-2	1-21 (ex aequo 20) sur 21
+8	0	0/0.00/0	2.79e-3	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	7.16e-5	1-21 (ex aequo 20) sur 21
+10	0	0/0.00/0	4.21e-6	1-21 (ex aequo 20) sur 21
+11	0	0/0.00/0	6.76e-8	1-21 (ex aequo 20) sur 21
+12	0	0/0.00/0	2.27e-9	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.40/2 ; attendu hasard par texte 1.76e+0 ; rang 6-21 (ex aequo 15) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+Systemes de K4 a v >= 8 : 0
+Systemes de K4 a 6-7 verifications : 0
+Lecture directe base (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange aucun ; systemes lus K4 0, melanges 8
+Lecture directe tous jeux (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange -7.64 ; systemes lus K4 0, melanges 8
+Aucune alerte.

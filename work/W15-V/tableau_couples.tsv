@@ -1,0 +1,326 @@
+p1	p2	ppcm	diviseur	verif_base	verif_min_27jeux	verif_max_27jeux	gauss_ok	classe
+2	2	2	oui	22	21	22	ok	ppcm<=24 (couvert par E34)
+2	3	6	non	20	19	20	ok	ppcm<=24 (couvert par E34)
+2	4	4	oui	20	19	20	ok	ppcm<=24 (couvert par E34)
+2	5	10	non	18	17	18	ok	ppcm<=24 (couvert par E34)
+2	6	6	oui	18	17	18	ok	ppcm<=24 (couvert par E34)
+2	7	14	non	16	15	16	ok	ppcm<=24 (couvert par E34)
+2	8	8	oui	16	15	16	ok	ppcm<=24 (couvert par E34)
+2	9	18	non	14	13	14	ok	ppcm<=24 (couvert par E34)
+2	10	10	oui	14	13	14	ok	ppcm<=24 (couvert par E34)
+2	11	22	non	12	11	12	ok	ppcm<=24 (couvert par E34)
+2	12	12	oui	12	11	12	ok	ppcm<=24 (couvert par E34)
+2	13	26	non	10	9	10	ok	TESTABLE
+2	14	14	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+2	15	30	non	8	7	8	ok	TESTABLE
+2	16	16	oui	8	7	8	ok	ppcm<=24 (couvert par E34)
+2	17	34	non	6	5	6	ok	TESTABLE
+2	18	18	oui	7	6	8	ok	ppcm<=24 (couvert par E34)
+2	19	38	non	9	8	10	ok	TESTABLE
+2	20	20	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+2	21	42	non	11	10	11	ok	TESTABLE
+2	22	22	oui	9	8	10	ok	ppcm<=24 (couvert par E34)
+2	23	46	non	7	6	8	ok	TESTABLE
+2	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+2	25	50	non	3	2	4	ok	NON TESTABLE
+2	26	26	oui	1	0	2	ok	NON TESTABLE
+3	3	3	oui	21	20	21	ok	ppcm<=24 (couvert par E34)
+3	4	12	non	18	17	18	ok	ppcm<=24 (couvert par E34)
+3	5	15	non	17	16	17	ok	ppcm<=24 (couvert par E34)
+3	6	6	oui	18	17	18	ok	ppcm<=24 (couvert par E34)
+3	7	21	non	15	14	15	ok	ppcm<=24 (couvert par E34)
+3	8	24	non	14	13	14	ok	ppcm<=24 (couvert par E34)
+3	9	9	oui	15	14	15	ok	ppcm<=24 (couvert par E34)
+3	10	30	non	12	11	12	ok	TESTABLE
+3	11	33	non	11	10	11	ok	TESTABLE
+3	12	12	oui	12	11	12	ok	ppcm<=24 (couvert par E34)
+3	13	39	non	10	9	11	ok	TESTABLE
+3	14	42	non	11	10	11	ok	TESTABLE
+3	15	15	oui	9	8	9	ok	ppcm<=24 (couvert par E34)
+3	16	48	non	6	5	6	ok	TESTABLE
+3	17	51	non	5	4	5	ok	NON TESTABLE
+3	18	18	oui	7	6	8	ok	ppcm<=24 (couvert par E34)
+3	19	57	non	7	6	8	ok	TESTABLE
+3	20	60	non	9	8	9	ok	TESTABLE
+3	21	21	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+3	22	66	non	7	6	8	ok	TESTABLE
+3	23	69	non	5	4	6	ok	NON TESTABLE
+3	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+3	25	75	non	1	0	2	ok	NON TESTABLE
+3	26	78	non	0	0	0	ok	NON TESTABLE
+4	4	4	oui	20	19	20	ok	ppcm<=24 (couvert par E34)
+4	5	20	non	16	15	16	ok	ppcm<=24 (couvert par E34)
+4	6	12	non	16	15	16	ok	ppcm<=24 (couvert par E34)
+4	7	28	non	14	13	14	ok	TESTABLE
+4	8	8	oui	16	15	16	ok	ppcm<=24 (couvert par E34)
+4	9	36	non	12	11	12	ok	TESTABLE
+4	10	20	non	12	11	12	ok	ppcm<=24 (couvert par E34)
+4	11	44	non	10	9	10	ok	TESTABLE
+4	12	12	oui	12	11	12	ok	ppcm<=24 (couvert par E34)
+4	13	52	non	8	7	8	ok	TESTABLE
+4	14	28	non	9	8	9	ok	TESTABLE
+4	15	60	non	6	5	6	ok	TESTABLE
+4	16	16	oui	8	7	8	ok	ppcm<=24 (couvert par E34)
+4	17	68	non	4	3	4	ok	NON TESTABLE
+4	18	36	non	7	6	8	ok	TESTABLE
+4	19	76	non	7	6	8	ok	TESTABLE
+4	20	20	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+4	21	84	non	9	8	9	ok	TESTABLE
+4	22	44	non	9	8	10	ok	TESTABLE
+4	23	92	non	5	4	6	ok	NON TESTABLE
+4	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+4	25	100	non	1	0	2	ok	NON TESTABLE
+4	26	52	non	1	0	2	ok	NON TESTABLE
+5	5	5	oui	19	18	19	ok	ppcm<=24 (couvert par E34)
+5	6	30	non	14	13	14	ok	TESTABLE
+5	7	35	non	13	12	13	ok	TESTABLE
+5	8	40	non	12	11	12	ok	TESTABLE
+5	9	45	non	11	10	11	ok	TESTABLE
+5	10	10	oui	14	13	14	ok	ppcm<=24 (couvert par E34)
+5	11	55	non	9	8	9	ok	TESTABLE
+5	12	60	non	8	7	8	ok	TESTABLE
+5	13	65	non	7	6	7	ok	TESTABLE
+5	14	70	non	7	6	7	ok	TESTABLE
+5	15	15	oui	9	8	9	ok	ppcm<=24 (couvert par E34)
+5	16	80	non	4	3	4	ok	NON TESTABLE
+5	17	85	non	3	2	3	ok	NON TESTABLE
+5	18	90	non	3	2	4	ok	NON TESTABLE
+5	19	95	non	5	4	6	ok	NON TESTABLE
+5	20	20	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+5	21	105	non	7	6	7	ok	TESTABLE
+5	22	110	non	5	4	6	ok	NON TESTABLE
+5	23	115	non	3	2	4	ok	NON TESTABLE
+5	24	120	non	1	0	2	ok	NON TESTABLE
+5	25	25	oui	3	2	4	ok	NON TESTABLE
+5	26	130	non	0	0	0	ok	NON TESTABLE
+6	6	6	oui	18	17	18	ok	ppcm<=24 (couvert par E34)
+6	7	42	non	12	11	12	ok	TESTABLE
+6	8	24	non	12	11	12	ok	ppcm<=24 (couvert par E34)
+6	9	18	non	12	11	12	ok	ppcm<=24 (couvert par E34)
+6	10	30	non	10	9	10	ok	TESTABLE
+6	11	66	non	8	7	8	ok	TESTABLE
+6	12	12	oui	12	11	12	ok	ppcm<=24 (couvert par E34)
+6	13	78	non	7	6	8	ok	TESTABLE
+6	14	42	non	11	10	11	ok	TESTABLE
+6	15	30	non	6	5	6	ok	TESTABLE
+6	16	48	non	5	4	6	ok	NON TESTABLE
+6	17	102	non	2	1	2	ok	NON TESTABLE
+6	18	18	oui	7	6	8	ok	ppcm<=24 (couvert par E34)
+6	19	114	non	5	4	6	ok	NON TESTABLE
+6	20	60	non	7	6	7	ok	TESTABLE
+6	21	42	non	11	10	11	ok	TESTABLE
+6	22	66	non	5	4	6	ok	NON TESTABLE
+6	23	138	non	3	2	4	ok	NON TESTABLE
+6	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+6	25	150	non	0	0	0	ok	NON TESTABLE
+6	26	78	non	0	0	0	ok	NON TESTABLE
+7	7	7	oui	17	16	17	ok	ppcm<=24 (couvert par E34)
+7	8	56	non	10	9	10	ok	TESTABLE
+7	9	63	non	9	8	9	ok	TESTABLE
+7	10	70	non	8	7	8	ok	TESTABLE
+7	11	77	non	7	6	7	ok	TESTABLE
+7	12	84	non	6	5	6	ok	TESTABLE
+7	13	91	non	5	4	5	ok	NON TESTABLE
+7	14	14	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+7	15	105	non	3	2	3	ok	NON TESTABLE
+7	16	112	non	2	1	2	ok	NON TESTABLE
+7	17	119	non	2	1	2	ok	NON TESTABLE
+7	18	126	non	1	0	2	ok	NON TESTABLE
+7	19	133	non	3	2	4	ok	NON TESTABLE
+7	20	140	non	5	4	5	ok	NON TESTABLE
+7	21	21	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+7	22	154	non	3	2	4	ok	NON TESTABLE
+7	23	161	non	1	0	2	ok	NON TESTABLE
+7	24	168	non	0	0	0	ok	NON TESTABLE
+7	25	175	non	0	0	0	ok	NON TESTABLE
+7	26	182	non	0	0	0	ok	NON TESTABLE
+8	8	8	oui	16	15	16	ok	ppcm<=24 (couvert par E34)
+8	9	72	non	8	7	8	ok	TESTABLE
+8	10	40	non	11	10	11	ok	TESTABLE
+8	11	88	non	6	5	6	ok	TESTABLE
+8	12	24	non	8	7	8	ok	ppcm<=24 (couvert par E34)
+8	13	104	non	4	3	4	ok	NON TESTABLE
+8	14	56	non	5	4	5	ok	NON TESTABLE
+8	15	120	non	2	1	2	ok	NON TESTABLE
+8	16	16	oui	8	7	8	ok	ppcm<=24 (couvert par E34)
+8	17	136	non	1	0	1	ok	NON TESTABLE
+8	18	72	non	3	2	4	ok	NON TESTABLE
+8	19	152	non	3	2	4	ok	NON TESTABLE
+8	20	40	non	11	10	11	ok	TESTABLE
+8	21	168	non	5	4	5	ok	NON TESTABLE
+8	22	88	non	5	4	6	ok	NON TESTABLE
+8	23	184	non	1	0	2	ok	NON TESTABLE
+8	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+8	25	200	non	0	0	0	ok	NON TESTABLE
+8	26	104	non	0	0	0	ok	NON TESTABLE
+9	9	9	oui	15	14	15	ok	ppcm<=24 (couvert par E34)
+9	10	90	non	6	5	6	ok	TESTABLE
+9	11	99	non	5	4	5	ok	NON TESTABLE
+9	12	36	non	7	6	8	ok	TESTABLE
+9	13	117	non	4	3	5	ok	NON TESTABLE
+9	14	126	non	5	4	5	ok	NON TESTABLE
+9	15	45	non	8	7	9	ok	TESTABLE
+9	16	144	non	0	0	0	ok	NON TESTABLE
+9	17	153	non	1	0	1	ok	NON TESTABLE
+9	18	18	oui	7	6	8	ok	ppcm<=24 (couvert par E34)
+9	19	171	non	1	0	2	ok	NON TESTABLE
+9	20	180	non	3	2	3	ok	NON TESTABLE
+9	21	63	non	5	4	5	ok	NON TESTABLE
+9	22	198	non	1	0	2	ok	NON TESTABLE
+9	23	207	non	0	0	0	ok	NON TESTABLE
+9	24	72	non	0	0	0	ok	NON TESTABLE
+9	25	225	non	0	0	0	ok	NON TESTABLE
+9	26	234	non	0	0	0	ok	NON TESTABLE
+10	10	10	oui	14	13	14	ok	ppcm<=24 (couvert par E34)
+10	11	110	non	4	3	4	ok	NON TESTABLE
+10	12	60	non	4	3	4	ok	NON TESTABLE
+10	13	130	non	2	1	2	ok	NON TESTABLE
+10	14	70	non	3	2	3	ok	NON TESTABLE
+10	15	30	non	4	3	4	ok	NON TESTABLE
+10	16	80	non	3	2	3	ok	NON TESTABLE
+10	17	170	non	0	0	0	ok	NON TESTABLE
+10	18	90	non	0	0	0	ok	NON TESTABLE
+10	19	190	non	1	0	2	ok	NON TESTABLE
+10	20	20	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+10	21	210	non	3	2	3	ok	NON TESTABLE
+10	22	110	non	1	0	2	ok	NON TESTABLE
+10	23	230	non	0	0	0	ok	NON TESTABLE
+10	24	120	non	0	0	0	ok	NON TESTABLE
+10	25	50	non	3	2	4	ok	NON TESTABLE
+10	26	130	non	0	0	0	ok	NON TESTABLE
+11	11	11	oui	13	12	13	ok	ppcm<=24 (couvert par E34)
+11	12	132	non	2	1	2	ok	NON TESTABLE
+11	13	143	non	1	0	1	ok	NON TESTABLE
+11	14	154	non	1	0	1	ok	NON TESTABLE
+11	15	165	non	0	0	0	ok	NON TESTABLE
+11	16	176	non	0	0	0	ok	NON TESTABLE
+11	17	187	non	1	0	1	ok	NON TESTABLE
+11	18	198	non	0	0	0	ok	NON TESTABLE
+11	19	209	non	0	0	0	ok	NON TESTABLE
+11	20	220	non	1	0	1	ok	NON TESTABLE
+11	21	231	non	1	0	1	ok	NON TESTABLE
+11	22	22	oui	9	8	10	ok	ppcm<=24 (couvert par E34)
+11	23	253	non	0	0	0	ok	NON TESTABLE
+11	24	264	non	0	0	0	ok	NON TESTABLE
+11	25	275	non	0	0	0	ok	NON TESTABLE
+11	26	286	non	0	0	0	ok	NON TESTABLE
+12	12	12	oui	12	11	12	ok	ppcm<=24 (couvert par E34)
+12	13	156	non	1	0	2	ok	NON TESTABLE
+12	14	84	non	5	4	5	ok	NON TESTABLE
+12	15	60	non	1	0	2	ok	NON TESTABLE
+12	16	48	non	5	4	6	ok	NON TESTABLE
+12	17	204	non	0	0	0	ok	NON TESTABLE
+12	18	36	non	7	6	8	ok	TESTABLE
+12	19	228	non	0	0	0	ok	NON TESTABLE
+12	20	60	non	3	2	3	ok	NON TESTABLE
+12	21	84	non	5	4	5	ok	NON TESTABLE
+12	22	132	non	1	0	2	ok	NON TESTABLE
+12	23	276	non	0	0	0	ok	NON TESTABLE
+12	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+12	25	300	non	0	0	0	ok	NON TESTABLE
+12	26	156	non	0	0	0	ok	NON TESTABLE
+13	13	13	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+13	14	182	non	0	0	0	ok	NON TESTABLE
+13	15	195	non	0	0	0	ok	NON TESTABLE
+13	16	208	non	0	0	0	ok	NON TESTABLE
+13	17	221	non	0	0	0	ok	NON TESTABLE
+13	18	234	non	0	0	0	ok	NON TESTABLE
+13	19	247	non	0	0	0	ok	NON TESTABLE
+13	20	260	non	0	0	0	ok	NON TESTABLE
+13	21	273	non	0	0	0	ok	NON TESTABLE
+13	22	286	non	0	0	0	ok	NON TESTABLE
+13	23	299	non	0	0	0	ok	NON TESTABLE
+13	24	312	non	0	0	0	ok	NON TESTABLE
+13	25	325	non	0	0	0	ok	NON TESTABLE
+13	26	26	oui	1	0	2	ok	NON TESTABLE
+14	14	14	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+14	15	210	non	0	0	0	ok	NON TESTABLE
+14	16	112	non	0	0	0	ok	NON TESTABLE
+14	17	238	non	0	0	0	ok	NON TESTABLE
+14	18	126	non	0	0	0	ok	NON TESTABLE
+14	19	266	non	0	0	0	ok	NON TESTABLE
+14	20	140	non	0	0	0	ok	NON TESTABLE
+14	21	42	non	11	10	11	ok	TESTABLE
+14	22	154	non	0	0	0	ok	NON TESTABLE
+14	23	322	non	0	0	0	ok	NON TESTABLE
+14	24	168	non	0	0	0	ok	NON TESTABLE
+14	25	350	non	0	0	0	ok	NON TESTABLE
+14	26	182	non	0	0	0	ok	NON TESTABLE
+15	15	15	oui	9	8	9	ok	ppcm<=24 (couvert par E34)
+15	16	240	non	0	0	0	ok	NON TESTABLE
+15	17	255	non	0	0	0	ok	NON TESTABLE
+15	18	90	non	0	0	0	ok	NON TESTABLE
+15	19	285	non	0	0	0	ok	NON TESTABLE
+15	20	60	non	1	0	1	ok	NON TESTABLE
+15	21	105	non	0	0	0	ok	NON TESTABLE
+15	22	330	non	0	0	0	ok	NON TESTABLE
+15	23	345	non	0	0	0	ok	NON TESTABLE
+15	24	120	non	0	0	0	ok	NON TESTABLE
+15	25	75	non	0	0	0	ok	NON TESTABLE
+15	26	390	non	0	0	0	ok	NON TESTABLE
+16	16	16	oui	8	7	8	ok	ppcm<=24 (couvert par E34)
+16	17	272	non	0	0	0	ok	NON TESTABLE
+16	18	144	non	0	0	0	ok	NON TESTABLE
+16	19	304	non	0	0	0	ok	NON TESTABLE
+16	20	80	non	3	2	3	ok	NON TESTABLE
+16	21	336	non	0	0	0	ok	NON TESTABLE
+16	22	176	non	0	0	0	ok	NON TESTABLE
+16	23	368	non	0	0	0	ok	NON TESTABLE
+16	24	48	non	5	4	6	ok	NON TESTABLE
+16	25	400	non	0	0	0	ok	NON TESTABLE
+16	26	208	non	0	0	0	ok	NON TESTABLE
+17	17	17	oui	7	6	7	ok	ppcm<=24 (couvert par E34)
+17	18	306	non	0	0	0	ok	NON TESTABLE
+17	19	323	non	0	0	0	ok	NON TESTABLE
+17	20	340	non	0	0	0	ok	NON TESTABLE
+17	21	357	non	0	0	0	ok	NON TESTABLE
+17	22	374	non	0	0	0	ok	NON TESTABLE
+17	23	391	non	0	0	0	ok	NON TESTABLE
+17	24	408	non	0	0	0	ok	NON TESTABLE
+17	25	425	non	0	0	0	ok	NON TESTABLE
+17	26	442	non	0	0	0	ok	NON TESTABLE
+18	18	18	oui	7	6	8	ok	ppcm<=24 (couvert par E34)
+18	19	342	non	0	0	0	ok	NON TESTABLE
+18	20	180	non	0	0	0	ok	NON TESTABLE
+18	21	126	non	0	0	0	ok	NON TESTABLE
+18	22	198	non	0	0	0	ok	NON TESTABLE
+18	23	414	non	0	0	0	ok	NON TESTABLE
+18	24	72	non	0	0	0	ok	NON TESTABLE
+18	25	450	non	0	0	0	ok	NON TESTABLE
+18	26	234	non	0	0	0	ok	NON TESTABLE
+19	19	19	oui	9	8	10	ok	ppcm<=24 (couvert par E34)
+19	20	380	non	0	0	0	ok	NON TESTABLE
+19	21	399	non	0	0	0	ok	NON TESTABLE
+19	22	418	non	0	0	0	ok	NON TESTABLE
+19	23	437	non	0	0	0	ok	NON TESTABLE
+19	24	456	non	0	0	0	ok	NON TESTABLE
+19	25	475	non	0	0	0	ok	NON TESTABLE
+19	26	494	non	0	0	0	ok	NON TESTABLE
+20	20	20	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+20	21	420	non	0	0	0	ok	NON TESTABLE
+20	22	220	non	0	0	0	ok	NON TESTABLE
+20	23	460	non	0	0	0	ok	NON TESTABLE
+20	24	120	non	0	0	0	ok	NON TESTABLE
+20	25	100	non	0	0	0	ok	NON TESTABLE
+20	26	260	non	0	0	0	ok	NON TESTABLE
+21	21	21	oui	11	10	11	ok	ppcm<=24 (couvert par E34)
+21	22	462	non	0	0	0	ok	NON TESTABLE
+21	23	483	non	0	0	0	ok	NON TESTABLE
+21	24	168	non	0	0	0	ok	NON TESTABLE
+21	25	525	non	0	0	0	ok	NON TESTABLE
+21	26	546	non	0	0	0	ok	NON TESTABLE
+22	22	22	oui	9	8	10	ok	ppcm<=24 (couvert par E34)
+22	23	506	non	0	0	0	ok	NON TESTABLE
+22	24	264	non	0	0	0	ok	NON TESTABLE
+22	25	550	non	0	0	0	ok	NON TESTABLE
+22	26	286	non	0	0	0	ok	NON TESTABLE
+23	23	23	oui	7	6	8	ok	ppcm<=24 (couvert par E34)
+23	24	552	non	0	0	0	ok	NON TESTABLE
+23	25	575	non	0	0	0	ok	NON TESTABLE
+23	26	598	non	0	0	0	ok	NON TESTABLE
+24	24	24	oui	5	4	6	ok	ppcm<=24 (couvert par E34)
+24	25	600	non	0	0	0	ok	NON TESTABLE
+24	26	312	non	0	0	0	ok	NON TESTABLE
+25	25	25	oui	3	2	4	ok	NON TESTABLE
+25	26	650	non	0	0	0	ok	NON TESTABLE
+26	26	26	oui	1	0	2	ok	NON TESTABLE

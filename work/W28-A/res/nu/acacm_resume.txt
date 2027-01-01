@@ -1,0 +1,5 @@
+acacm resume Sat Dec 26 2026 19:02:33 GMT+0100 (heure normale d’Europe centrale)
+cellules par texte 37056 ; cellules a v structurel >= vmin : K4 0, melanges min-moy-max 0-0-0 ; v structurel max K4 0, melanges max 0
+coherentes (v >= vmin) : K4 34753 (non resolues 7053), melanges min-moy-max 34349-34828.1-35194 ; rang K4 16/21
+histogramme v K4 : 0:34733 1:20 ; melanges (somme) : 0:696212 1:350
+K4 v>=6 : 0 ; melanges v>=6 (somme) 0 ; verdict : K4 v max 1 < 6 : NON DISCRIMINANT

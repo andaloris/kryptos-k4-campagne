@@ -1,0 +1,2 @@
+(1) (RK,M,AC) = E62 L5 « RK puis AC » : 20000 temoins tires (fenetre, L, signes, tableau, masque au hasard) : test de partition de W18 ET test inverse passes : 20000/20000 ; chiffres perturbes : 20000, verdicts identiques 20000, encore coherents (les deux) 10709
+(2) composition de deux autocles (cle = sortie de l'etage) : 20000 tirages ; ordre (L1,s1) puis (L2,s2) : D(L1,L2,s1,s2) = mu(P) pour tout i >= L1+L2 dans 20000/20000 ; ordre (L2,s2) puis (L1,s1) : meme formule, 20000/20000 (operateur (1 - s1 S^L1)(1 - s2 S^L2) symetrique)

@@ -1,0 +1,32 @@
+JEU DE BASE B3 (jeux 1, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+1	1679	1465/1560.05/1659	1.56e+3	1 sur 21
+2	52	40/50.80/64	5.31e+1	10 sur 21
+3	0	0/1.75/5	1.81e+0	15-21 (ex aequo 6) sur 21
+4	0	0/0.05/1	6.13e-2	2-21 (ex aequo 19) sur 21
+5	0	0/0.00/0	2.06e-3	1-21 (ex aequo 20) sur 21
+6	0	0/0.00/0	6.60e-5	1-21 (ex aequo 20) sur 21
+7	0	0/0.00/0	2.10e-6	1-21 (ex aequo 20) sur 21
+8	0	0/0.00/0	6.32e-8	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	1.83e-9	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.00/0 ; attendu hasard par texte 6.82e-5 ; rang 1-21 (ex aequo 20) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+JEUX UNE LETTRE RETIREE (1-24 cumules) B3 (jeux 24, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+1	44293	39957/41968.60/44074	4.21e+4	1 sur 21
+2	1382	1130/1361.45/1529	1.40e+3	11 sur 21
+3	40	6/46.00/76	4.64e+1	13 sur 21
+4	0	0/0.85/8	1.51e+0	6-21 (ex aequo 15) sur 21
+5	0	0/0.10/2	4.67e-2	2-21 (ex aequo 19) sur 21
+6	0	0/0.00/0	1.46e-3	1-21 (ex aequo 20) sur 21
+7	0	0/0.00/0	4.31e-5	1-21 (ex aequo 20) sur 21
+8	0	0/0.00/0	1.25e-6	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	3.06e-8	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.00/0 ; attendu hasard par texte 1.50e-3 ; rang 1-21 (ex aequo 20) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+Systemes de K4 a v >= 8 : 0
+Systemes de K4 a 6-7 verifications : 0
+Lecture directe base (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange aucun ; systemes lus K4 0, melanges 0
+Lecture directe tous jeux (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange aucun ; systemes lus K4 0, melanges 0
+Aucune alerte.

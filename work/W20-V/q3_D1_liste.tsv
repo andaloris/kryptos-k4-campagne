@@ -1,0 +1,12 @@
+M01	BRIJ|STD|f0|apresF	13|11|1	bif7	coherent
+M01	DIEM|STD|f1|avantF	12|3|0	trif	coherent
+M04	ABUT|STD|f0|avantF	17|4|1	bif6	coherent
+M04	ABUT|STD|f0|avantF	17|4|1	bif7	coherent
+M09	BCMA|KA|f1|avantF	2|0|1	trif	coherent
+M09	FLON|STD|f1|avantF	13|6|0	trif	coherent
+M10	DBRN|KA|f0|avantF	6|4|0	bif6	coherent
+M10	DBRN|KA|f0|avantF	6|4|0	bif7	coherent
+M11	CGIS|STD|f0|avantF	15|9|1	bif7	coherent
+M12	CENE|KA|f1|avantF	15|9|0	trif	coherent
+M16	BMMS|STD|f1|avantF	19|1|1	bif7	coherent
+M18	AMNY|KA|f0|avantF	18|9|1	bif7	coherent

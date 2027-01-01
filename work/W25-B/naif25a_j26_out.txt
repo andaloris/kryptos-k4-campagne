@@ -1,0 +1,1 @@
+jeu 26 : 193280 systemes P2a compares (Gauss mod 2 et 13 vs graphe+cycles), textes K4,M01-M03 + 6 temoins, dont 191 coherents (>= 1 verification) cote solveur ; ecarts 0 -> IDENTIQUE (19 s)

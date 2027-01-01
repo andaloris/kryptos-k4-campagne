@@ -1,0 +1,15 @@
+K4 : 202376 transpositions distinctes (202793 nominales)
+  K4 : 20000/202376 transpositions, 62 s
+  K4 : 40000/202376 transpositions, 125 s
+  K4 : 60000/202376 transpositions, 188 s
+  K4 : 80000/202376 transpositions, 250 s
+  K4 : 100000/202376 transpositions, 313 s
+  K4 : 120000/202376 transpositions, 376 s
+  K4 : 140000/202376 transpositions, 438 s
+  K4 : 160000/202376 transpositions, 499 s
+  K4 : 180000/202376 transpositions, 561 s
+  K4 : 200000/202376 transpositions, 623 s
+K4 : 202376 transpositions distinctes x 13567800 empilements = 2,746E+012 configurations, 630 s
+  ont passe la 1re lettre : 105234007440 (attendu par hasard 1,056E+011)
+  lettres justes d'affilee -> nombre de configurations : 6:8764(att 8546,6) 7:128(att 328,7) 8:8(att 12,6)
+  maximum : 8 lettres sur 24 ; passages 24/24 : 0

@@ -1,0 +1,4 @@
+verif_dlots.js P2A textes 0-1 de work/W28-V/dl_temoins_P2A.txt ; fenetres 17430 -- 26/12/2026 19:35:18
+D3 : cellules 13386240 ; coherentes au jeu 0 : 3664345 ; distinctes coherentes sur un jeu au moins : 4193676 (nouvelles hors jeu 0 : 529331) (12 s)
+D4 : cellules 13386240 ; coherentes au jeu 0 : 3726715 ; distinctes coherentes sur un jeu au moins : 4158481 (nouvelles hors jeu 0 : 431766) (24 s)
+duree 24 s

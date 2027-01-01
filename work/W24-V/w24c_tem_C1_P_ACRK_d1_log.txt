@@ -1,0 +1,2 @@
+verif_w24c.js P_ACRK delta 1 -- 19/12/2026 06:10:56 ; configurations 444, flux 17430
+C1 : cellules 61911360, coherentes 3610239 [0:3580780 1:26560 2:2892 3:4 10:1 11:2] (1 s)

@@ -1,0 +1,5 @@
+AAR_1_dm1	AAR a0c-p c=1 g=34 AC11-|AC5+|RK10+	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 1/1 v 23/23 ; g plante 34 g rep 34 (meme classe) ; 22 coherents de ce flux pour ce texte
+AAR_2_dm1	AAR a1c+p c=0 g=62 AC2-|AC66+|RK2440-	v_attendu=6 (n=7, retraits 0)	RETROUVE : c 0/0 v 6/6 ; g plante 62 g rep 34 (meme classe) ; 18 coherents de ce flux pour ce texte
+AAR_3_dm1	AAR a0c+p c=25 g=48 AC30-|AC60-|RK3298+	v_attendu=10 (n=11, retraits 0)	RETROUVE : c 25/25 v 10/10 ; g plante 48 g rep 43 (meme classe) ; 38 coherents de ce flux pour ce texte
+AAR_4_dm1	AAR a1c-p c=13 g=62 AC1+|AC67+|RK17412-	v_attendu=5 (n=6, retraits 0)	RETROUVE : c 13/13 v 5/5 ; g plante 62 g rep 34 (meme classe) ; 25 coherents de ce flux pour ce texte
+TOTAL lot AAR dm1 : retrouves a v attendu 4 ; temoins a v attendu >= 6 : 3

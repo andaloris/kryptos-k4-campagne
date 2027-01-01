@@ -1,0 +1,35 @@
+fini ou temps ecoule ; tranches restantes : 0 ; duree 22 s
+c5 resume Sat Dec 19 2026 14:40:54 GMT+0100 (heure normale d’Europe centrale)
+JEU 0 : cellules 17131320 ; testables(E50) 17131320 ; mortes 17131320 ; K4 coherent 0 (testables 0)
+JEU 0 : cellules coherentes par texte : K4 0, melanges min-moy-max 0-0-0 ; rang K4 1/21 ; dans les cellules testables K4 0, melanges 0-0.0-0 ; rang 1/21 ; rang equitable leave-one-out 1/21 (K4 0, melanges 0-0.0-0)
+JEU 0 : histogramme v (K4 coherent TESTABLE) : 
+JEU 0 : histogramme v (K4 coherent, toutes) : 
+JEU 0 : histogramme v (melanges coherents, somme des 20) : 
+K4 : cellules coherentes a v >= 4 a au moins un jeu (liste 0 lignes, plafond 200 000 par tranche) -> c5_k4v4.tsv
+jeu	K4_coherents	K4_nouveaux(hors jeu 0)	melanges_min-moy-max	melanges_nouveaux_min-moy-max	rang_K4	vmax_K4	vmax_melanges_max	K4_v>=4	K4_v>=6	mel_v>=6_somme	verdict
+0	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+1	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+2	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+3	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+4	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+5	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+6	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+7	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+8	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+9	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+10	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+11	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+12	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+13	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+14	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+15	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+16	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+17	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+18	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+19	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+20	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+21	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+22	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+23	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+24	0	0	0-0-0	0-0-0	1	-1	-1	0	0	0	K4 v max -1 < 6 : NON DISCRIMINANT
+

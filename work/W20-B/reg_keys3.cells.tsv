@@ -1,0 +1,9 @@
+label	E	K4	M05	M08	M10	M12	M13	M15	nonresolus
+A2|trif|11|7|enc|KA|f1|p3	-	0	0	0	0	0	1	0	0
+A2|trif|16|4|dec|KA|f0|p3	-	0	0	0	0	0	0	1	0
+A3|bif6|17|0|enc|KA|f1|p3	-	0	0	0	0	1	0	0	0
+A3|bif7|17|0|enc|KA|f1|p3	-	0	0	0	0	1	0	0	0
+A3|bif7|17|3|dec|STD|f0|p3	-	0	0	1	0	0	0	0	0
+A3|bif7|6|5|enc|STD|f1|p3	-	0	0	1	0	0	0	0	0
+A3|trif|15|5|enc|KA|f1|p3	-	0	1	0	0	0	0	0	0
+A3|trif|17|8|dec|KA|f0|p3	-	0	0	0	1	0	0	0	0

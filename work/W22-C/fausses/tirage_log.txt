@@ -1,0 +1,7 @@
+tirage.js graine 7
+GR_0 : 7790 disponibles (types b, p 6-7), 160 tirees
+RK_0 : 474 disponibles (types b, p 6-7), 60 tirees
+GR_1 : 4518 disponibles (types bd, p 6-7), 80 tirees
+GR_-1 : 2644 disponibles (types d, p 6-7), 80 tirees
+RK_1 : 93 disponibles (types b, p 6-7), 30 tirees
+RK_-1 : 143 disponibles (types bd, p 6-7), 30 tirees

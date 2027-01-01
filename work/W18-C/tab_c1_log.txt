@@ -1,0 +1,7 @@
+c1.exe struct tab_c1 perm=../W15-R/w5c.txt,../W15-R/route.txt,../W15-R/rail.txt,../W15-R/rot.txt  2026-12-18T21:01:39
+permutations ../W15-R/w5c.txt : lues 194240, nouvelles apres dedoublonnage entier 194100
+permutations ../W15-R/route.txt : lues 14760, nouvelles apres dedoublonnage entier 14760
+permutations ../W15-R/rail.txt : lues 4506, nouvelles apres dedoublonnage entier 4506
+permutations ../W15-R/rot.txt : lues 34002, nouvelles apres dedoublonnage entier 33722
+permutations : lues 247508, distinctes 247088
+duree 5.7 s

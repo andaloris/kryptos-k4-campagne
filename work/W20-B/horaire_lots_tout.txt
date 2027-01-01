@@ -1,0 +1,21 @@
+Q1_rall debut Sat Dec 19 00:08:44     2026
+Q1_rall fin Sat Dec 19 00:16:24     2026
+Q1_mc debut Sat Dec 19 00:16:24     2026
+Q1_mc fin Sat Dec 19 00:16:28     2026
+Q2_rall debut Sat Dec 19 00:16:28     2026
+Q2_rall fin Sat Dec 19 00:24:33     2026
+Q2_mc debut Sat Dec 19 00:24:33     2026
+Q2_mc fin Sat Dec 19 00:24:38     2026
+Q1_w5clo debut Sat Dec 19 00:24:38     2026
+Q1_w5clo fin Sat Dec 19 00:29:17     2026
+Q2_w5clo debut Sat Dec 19 00:29:17     2026
+Q2_w5clo fin Sat Dec 19 00:34:22     2026
+Q1_w5c8a debut Sat Dec 19 00:34:22     2026
+Q1_w5c8a fin Sat Dec 19 00:37:41     2026
+Q1_w5c8b debut Sat Dec 19 00:37:41     2026
+Q1_w5c8b fin Sat Dec 19 00:41:01     2026
+Q2_w5c8a debut Sat Dec 19 00:41:01     2026
+Q2_w5c8a fin Sat Dec 19 00:44:37     2026
+Q2_w5c8b debut Sat Dec 19 00:44:37     2026
+Q2_w5c8b fin Sat Dec 19 00:48:15     2026
+FINI Sat Dec 19 00:48:15     2026

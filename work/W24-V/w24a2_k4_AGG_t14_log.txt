@@ -1,0 +1,8 @@
+verif_w24a2.js AGG -- 19/12/2026 06:17:47 ; flux Gromark nul : indice 0
+M14 : requetes 244073976, systemes coherents a 4 verifications ou plus 1355583 [4:1324670 5:24771 6:6115 7:23 8:4] (24 s)
+M15 : requetes 244073976, systemes coherents a 4 verifications ou plus 2505935 [4:2454376 5:51326 6:227 7:5 8:1] (48 s)
+M16 : requetes 244073976, systemes coherents a 4 verifications ou plus 1185084 [4:1120643 5:55119 6:9315 7:6 8:1] (71 s)
+M17 : requetes 244073976, systemes coherents a 4 verifications ou plus 1204258 [4:1148534 5:53313 6:2378 7:33] (95 s)
+M18 : requetes 244073976, systemes coherents a 4 verifications ou plus 1888971 [4:1673757 5:211458 6:3673 7:83] (119 s)
+M19 : requetes 244073976, systemes coherents a 4 verifications ou plus 1282411 [4:1250524 5:22756 6:9060 7:19 8:52] (142 s)
+M20 : requetes 244073976, systemes coherents a 4 verifications ou plus 5875288 [4:5801243 5:53418 6:20609 7:15 8:3] (167 s)

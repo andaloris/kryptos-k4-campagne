@@ -1,0 +1,12 @@
+LOT ARR : coherents par v (K4 | melanges min/moy/max | rang K4) ; attendu hasard v>=6 par texte (tableau) = 16.4
+v=4	1922	1726/5737.70/14844	19 sur 21
+v=5	31	21/136.25/647	19 sur 21
+v=6	3	0/4.15/37	6-9 (ex aequo 3) sur 21
+v=7	0	0/0.05/1	2-21 (ex aequo 19) sur 21
+v>=6 : K4 3 ; melanges 0/4.20/37 ; rang 6-9 (ex aequo 3) sur 21
+v>=4 : K4 1956 ; melanges 1747/5878.15/14931 ; rang 20 sur 21
+v>=8 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ; v>=10 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ; v>=12 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Lecture directe (v>=6, >= 30 fenetres) : systemes lus K4 0, melanges 0 ; meilleur K4 aucun ; meilleur melange aucun
+Coherents de K4 a v>=6 : 3 (voir hits)
+Aucune alerte.
+VERDICT ARR : NON DISCRIMINANT (K4 dans la distribution des melanges)

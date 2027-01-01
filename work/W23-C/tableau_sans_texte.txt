@@ -1,0 +1,8 @@
+W23-C TABLEAU SANS TEXTE (jeu de base, 24 lettres connues). 250 couples ppcm>24 ; d 1..25 ; q = p1 ou p2 (un seul si p1=p2) ; s = +-1 ; f = 4 flux.
+C1 | autocle chiffre + pas progressif | systemes(>=1 verif) 1438800 | systemes testables(>=6) 546800 | cellules>=1 3619 | cellules>=6 1367 | attendu hasard coherents testables par texte 2.72e-4
+   decalages L avec au moins une cellule testable : 29
+C2 | autocle clair + pas progressif | systemes(>=1 verif) 194000 | systemes testables(>=6) 46400 | cellules>=1 486 | cellules>=6 116 | attendu hasard coherents testables par texte 5.43e-5
+   decalages L avec au moins une cellule testable : 5
+C3 | deux pas progressifs | systemes(>=1 verif) 325000 | systemes testables(>=6) 137500 | cellules>=1 130 | cellules>=6 55 | attendu hasard coherents testables par texte 6.08e-5
+C4 | fenetre sculpture (17430) + pas progressif | systemes(>=1 verif) 913332000 | systemes testables(>=6) 383460000 | cellules>=1 132 | cellules>=6 55 | attendu hasard coherents testables par texte 1.70e-1
+C5 | Gromark (221082) + pas progressif | systemes(>=1 verif) 11584696800 | systemes testables(>=6) 4863804000 | cellules>=1 132 | cellules>=6 55 | attendu hasard coherents testables par texte 2.15e+0

@@ -1,0 +1,9 @@
+# resume25 reg0 : par lot ; colonnes : lot, K4 v>=4, K4 v>=6, melanges v>=6 (min/med/max), melanges v>=4 (min/med/max), v_max K4, v_max melanges, rang K4 (v>=6, 1 = le plus eleve de 21), niveaux ou K4 a un systeme et aucun melange, verdict
+AAA	0	0	0/0/0	0/0/2	0	5	1/21	-	MORT (aucun systeme coherent de K4 a v>=6)
+AAR	34	0	0/0/1	14/22/65	5	6	2/21	-	MORT (aucun systeme coherent de K4 a v>=6)
+AAG	1007	0	0/2/5	842/1060/1421	5	6	14/21	-	MORT (aucun systeme coherent de K4 a v>=6)
+ARR	1956	3	0/2/37	1747/4378/14931	6	7	6/21	-	K4 a des systemes a v>=6 mais chaque niveau a aussi un melange : NON DISCRIMINANT
+ARG	175246	188	107/332/4205	108667/321139/773935	7	7	14/21	-	K4 a des systemes a v>=6 mais chaque niveau a aussi un melange : NON DISCRIMINANT
+AGG	971951	3886	233/2818/27542	276265/1888971/5875288	8	10	7/21	-	K4 a des systemes a v>=6 mais chaque niveau a aussi un melange : NON DISCRIMINANT
+RRR	0	0	0/0/0	0/0/0	0	0	1/21	-	MORT (aucun systeme coherent de K4 a v>=6)
+RRG	0	0	0/0/0	0/0/0	0	0	1/21	-	MORT (aucun systeme coherent de K4 a v>=6)

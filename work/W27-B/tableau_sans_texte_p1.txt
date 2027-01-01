@@ -1,0 +1,16 @@
+W27-B TABLEAU SANS TEXTE, partie 1 (E75 sous lettre perdue ou ajoutee). 250 couples ppcm>24 ; d 1..25 ; q = p1 ou p2 ; s = +-1 ; f = 4 flux ; indices vrais ; aucun texte lu.
+C1 | jeu 0 | autocle chiffre + pas (configurations g dedoublonnees) | systemes(>=1 verif) 1.439e+6 | testables(>=6) 5.468e+5 | cellules>=1 3619 | cellules>=6 1367 | attendu hasard testables par texte 2.72e-4 | configurations (L,g) 96 ; L avec cellule testable 29
+C2 | jeu 0 | autocle clair + pas | systemes(>=1 verif) 1.940e+5 | testables(>=6) 4.640e+4 | cellules>=1 486 | cellules>=6 116 | attendu hasard testables par texte 5.43e-5 | configurations (L,g) 96 ; L avec cellule testable 5
+C3 | jeu 0 | deux pas progressifs | systemes(>=1 verif) 3.250e+5 | testables(>=6) 1.375e+5 | cellules>=1 130 | cellules>=6 55 | attendu hasard testables par texte 6.08e-5 | 
+C4 | jeu 0 | fenetre sculpture (17430) + pas progressif | systemes(>=1 verif) 9.133e+8 | testables(>=6) 3.835e+8 | cellules>=1 132 | cellules>=6 55 | attendu hasard testables par texte 1.70e-1 | 
+C5 | jeu 0 | Gromark (221082) + pas progressif | systemes(>=1 verif) 1.158e+10 | testables(>=6) 4.864e+9 | cellules>=1 132 | cellules>=6 55 | attendu hasard testables par texte 2.15e+0 | 
+C1 | jeu 25 | autocle chiffre + pas (configurations g dedoublonnees) | systemes(>=1 verif) 1.249e+7 | testables(>=6) 5.484e+6 | cellules>=1 31321 | cellules>=6 13711 | attendu hasard testables par texte 4.27e-3 | configurations (L,g) 404 ; L avec cellule testable 29
+C2 | jeu 25 | autocle clair + pas | systemes(>=1 verif) 1.866e+5 | testables(>=6) 4.480e+4 | cellules>=1 467 | cellules>=6 112 | attendu hasard testables par texte 5.06e-5 | configurations (L,g) 96 ; L avec cellule testable 5
+C3 | jeu 25 | deux pas progressifs | systemes(>=1 verif) 2.875e+5 | testables(>=6) 1.425e+5 | cellules>=1 115 | cellules>=6 57 | attendu hasard testables par texte 1.07e-4 | 
+C4 | jeu 25 | fenetre sculpture (17430) + pas progressif | systemes(>=1 verif) 8.053e+8 | testables(>=6) 3.974e+8 | cellules>=1 116 | cellules>=6 57 | attendu hasard testables par texte 2.97e-1 | 
+C5 | jeu 25 | Gromark (221082) + pas progressif | systemes(>=1 verif) 1.021e+10 | testables(>=6) 5.041e+9 | cellules>=1 116 | cellules>=6 57 | attendu hasard testables par texte 3.77e+0 | 
+C1 | jeu 26 | autocle chiffre + pas (configurations g dedoublonnees) | systemes(>=1 verif) 1.374e+7 | testables(>=6) 4.993e+6 | cellules>=1 34574 | cellules>=6 12482 | attendu hasard testables par texte 4.28e-3 | configurations (L,g) 444 ; L avec cellule testable 29
+C2 | jeu 26 | autocle clair + pas | systemes(>=1 verif) 1.968e+5 | testables(>=6) 4.360e+4 | cellules>=1 494 | cellules>=6 109 | attendu hasard testables par texte 4.66e-5 | configurations (L,g) 96 ; L avec cellule testable 5
+C3 | jeu 26 | deux pas progressifs | systemes(>=1 verif) 3.075e+5 | testables(>=6) 1.575e+5 | cellules>=1 123 | cellules>=6 63 | attendu hasard testables par texte 1.79e-4 | 
+C4 | jeu 26 | fenetre sculpture (17430) + pas progressif | systemes(>=1 verif) 8.645e+8 | testables(>=6) 4.392e+8 | cellules>=1 125 | cellules>=6 63 | attendu hasard testables par texte 5.00e-1 | 
+C5 | jeu 26 | Gromark (221082) + pas progressif | systemes(>=1 verif) 1.097e+10 | testables(>=6) 5.571e+9 | cellules>=1 125 | cellules>=6 63 | attendu hasard testables par texte 6.35e+0 | 

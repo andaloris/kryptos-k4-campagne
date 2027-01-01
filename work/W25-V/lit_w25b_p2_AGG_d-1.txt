@@ -1,0 +1,5 @@
+lit_w25b_p2.js -- 19/12/2026 11:31:38 ; work/W25-V/w25b_p2_AGG_d-1_liste.tsv ; systemes de K4 a 8 verifications ou plus : 2
+v	flux	c	systeme	lettres_63-73	connues_justes	lettres_74-96	note_74-96
+10	kry c-p	22	AC34-|GR10982[4443/1]-|GR211734[95302/2]-@g34	BERLINCLOCK	11/11	QXAFWSXOLPEWATVFMBZQDAU	-8.32
+8	kry c+p	1	AC64-|GR7966[2935/1]-|GR15911[6907/2]-@g34	??RLINCLOCK	9/9	GEHEIFVJKXIOEGKZMKANILV	-7.92
+meilleure note 74-96 : -7.92 ; systemes dont les lettres connues lisibles ne sont pas toutes justes : 0

@@ -1,0 +1,22 @@
+texte	p	q1	d1	q2	d2	flux	verifications
+B1	7	4	3	11	20	std c-p	17
+B1	14	4	3	11	20	std c-p	11
+B2	20	1	12	26	1	kry c+p	11
+B2	20	1	25	26	1	kry c+p	11
+B2	20	2	11	26	1	kry c+p	11
+B2	20	2	24	26	1	kry c+p	11
+B2	20	4	9	26	1	kry c+p	11
+B2	20	4	22	26	1	kry c+p	11
+B2	20	5	8	26	1	kry c+p	11
+B2	20	5	21	26	1	kry c+p	11
+B2	20	8	3	22	25	kry c+p	11
+B2	20	8	18	26	1	kry c+p	11
+B2	20	10	3	26	1	kry c+p	11
+B2	20	10	16	26	1	kry c+p	11
+B2	20	19	6	26	1	kry c+p	11
+B2	20	19	19	26	1	kry c+p	11
+B2	20	20	6	26	1	kry c+p	11
+B2	20	20	19	26	1	kry c+p	11
+B2	20	21	6	26	1	kry c+p	11
+B2	20	21	19	26	1	kry c+p	11
+B2	20	22	4	26	5	kry c+p	11

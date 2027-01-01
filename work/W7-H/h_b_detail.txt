@@ -1,0 +1,12 @@
+B1 p=1 K4=non melanges 0/200
+B1 p=2 K4=non melanges 3/200
+B1 p=3 K4=non melanges 0/200
+B1 p=4 K4=non melanges 7/200
+B1 p=5 K4=non melanges 6/200
+B1 p=6 K4=coherent melanges 150/200
+B2 p=1 K4=non melanges 0/200
+B2 p=2 K4=non melanges 1/200
+B2 p=3 K4=non melanges 4/200
+B2 p=4 K4=non melanges 3/200
+B2 p=5 K4=coherent melanges 157/200
+B2 p=6 K4=coherent melanges 170/200

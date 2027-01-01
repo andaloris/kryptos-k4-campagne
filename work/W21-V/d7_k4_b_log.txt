@@ -1,0 +1,9 @@
+verif_d7.js run textes 7-13 de work/W13-K/textes_nul.txt ; fenetres 17430 ; structures a effB >= 6 : 70 ; systemes par texte 263541600 -- 19/12/2026 03:22:18
+M07 : 0 systemes coherents {} (126 s)
+M08 : 0 systemes coherents {} (251 s)
+M09 : 0 systemes coherents {} (373 s)
+M10 : 0 systemes coherents {} (496 s)
+M11 : 0 systemes coherents {} (618 s)
+M12 : 0 systemes coherents {} (742 s)
+M13 : 0 systemes coherents {} (865 s)
+duree 865 s

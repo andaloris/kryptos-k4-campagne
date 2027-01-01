@@ -1,0 +1,4 @@
+lot G1 : textes compares K4
+  comptes (texte, v) : 4 identiques, 0 ecarts
+  K4 : v4:14656 v5:609 v6:30 v7:1
+  systemes de K4 a v >= 6 : 31 communs, 0 chez l agent seulement, 0 chez moi seulement ; lectures sans desaccord 31, avec desaccord 0

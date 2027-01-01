@@ -1,0 +1,9 @@
+textes presents dans les comptes : 2 ; K4 + melanges demandes : 21
+niveau	K4 (a ce niveau)	melanges : min	moyenne	max	rang K4 (nb de melanges >= K4, sur 20)	K4 cumule (>= niveau)	melanges cumule : max
+6	2	0	0.10	2	1	2	2
+K4 testable (>= 6) : 2 systemes coherents ; melanges (par texte) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0
+ALERTE (>= 8 verifications la ou aucun melange n'en a) : non
+Lecture directe hors mots connus (>= 30 fenetres de 4 lettres) : meilleure note K4 -8.17 ; meilleur melange -7.928 ; ALERTE lecture (K4 > -5,2 ET > melange + 0,3) : non
+hits K4 enregistres (coherents a effB/v >= recmin) : 2
+  K4 : K4 | KKS flux@1 V ea- eb+ | 11 | 7 | 6 | fenetres#4786 | 97 | 76 | -8.170 | NQWURSFOCAJLKFOZTZCZDEASTNORTHEASTYLYQLOSBZIRVOPIJQXQIUCNPOWHXWBERLINCLOCKEQEXJZVVIDWGBQFOYGPFOGI
+  K4 : K4 | KKS flux@2 W ea- eb+ | 11 | 7 | 6 | fenetres#4786 | 97 | 76 | -8.170 | NQWURSFOCAJLKFOZTZCZDEASTNORTHEASTYLYQLOSBZIRVOPIJQXQIUCNPOWHXWBERLINCLOCKEQEXJZVVIDWGBQFOYGPFOGI

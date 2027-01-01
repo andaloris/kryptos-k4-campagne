@@ -1,0 +1,27 @@
+Recomptage W18-C lot C2 par la session principale -- 18/12/2026 21:40:31
+
+1. routes, rail, rotations : route 14760 lues, 12608 groupes ; rail 4506 lues, 4202 groupes ; rot 34002 lues, 33652 groupes ; appels du noyau 84776160
+    cellules coherentes : K4 6598, melanges 6428 a 7794
+    cote clair, K4 (melanges min-max) par periode : p1 0 (0-0) ; p2 0 (0-0) ; p3 0 (0-0) ; p4 0 (0-0) ; p5 0 (0-0) ; p6 0 (0-0) ; p7 0 (0-0) ; p8 0 (0-0) ; p9 0 (0-1) ; p10 3 (1-8)
+    cote chiffre, K4 (melanges min-max) par periode : p1 0 (0-0) ; p2 0 (0-0) ; p3 0 (0-0) ; p4 0 (0-0) ; p5 0 (0-1) ; p6 5 (0-9) ; p7 54 (52-82) ; p8 421 (385-506) ; p9 302 (221-330) ; p10 5813 (5641-6968)
+    comparaison a c2_main_parTexte.tsv (famille, cote, periode, texte) : 1260 lignes identiques, 0 ecart(s), 0 ligne(s) du sous-agent hors portee
+    (25 s)
+2. colonnes de largeur 2 a 7 (portee de E27 pour les colonnes) : w5c 23648 lues, 16080 groupes ; appels du noyau 27014400
+    cellules coherentes : K4 1049, melanges 727 a 5788
+    cote clair, K4 (melanges min-max) par periode : p1 0 (0-0) ; p2 0 (0-0) ; p3 0 (0-0) ; p4 0 (0-0) ; p5 0 (0-0) ; p6 0 (0-0) ; p7 0 (0-0) ; p8 0 (0-0) ; p9 0 (0-0) ; p10 1 (0-5)
+    cote chiffre, K4 (melanges min-max) par periode : p1 0 (0-0) ; p2 0 (0-0) ; p3 0 (0-0) ; p4 0 (0-0) ; p5 0 (0-1) ; p6 1 (0-5) ; p7 5 (2-44) ; p8 24 (22-456) ; p9 24 (23-249) ; p10 994 (675-5266)
+    comparaison a reg_c2b_parTexte.tsv (famille, cote, periode, texte) : 420 lignes identiques, 0 ecart(s), 0 ligne(s) du sous-agent hors portee
+    (31 s)
+3. decimations a*i+b mod 97 (complement) : decimations 9312 lues, 9312 groupes ; appels du noyau 15644160
+    cellules coherentes : K4 1369, melanges 1222 a 1494
+    cote clair, K4 (melanges min-max) par periode : p1 0 (0-0) ; p2 0 (0-0) ; p3 0 (0-0) ; p4 0 (0-0) ; p5 0 (0-0) ; p6 0 (0-0) ; p7 0 (0-0) ; p8 0 (0-0) ; p9 0 (0-0) ; p10 0 (0-4)
+    cote chiffre, K4 (melanges min-max) par periode : p1 0 (0-0) ; p2 0 (0-0) ; p3 0 (0-0) ; p4 0 (0-0) ; p5 0 (0-0) ; p6 1 (0-3) ; p7 12 (6-24) ; p8 79 (51-125) ; p9 99 (58-108) ; p10 1178 (1082-1289)
+    (35 s)
+
+4. Colonnes 2 a 7, cote clair, p = 10, K4 : cellules coherentes et solution explicite
+  colonnes_w=6_ordre=315420_sens=0_direct#11548 ; tableau std ; cle indexee par i ; composantes 1 ; rangs touches 10, lettres claires 13, verifications 2
+    cle (rang 0 a 9) : 5 20 16 9 15 23 19 21 13 9 ; masque : A>25 B>3 C>20 E>11 H>5 I>10 K>0 L>13 N>19 O>12 R>15 S>2 T>23 ; 24 equations et injectivite verifiees : oui
+    clair partiel : .S.TERSKSIHO.II.O..I.EASTNORTHEASTK.B.O.AIIKCE.LC.CK...LBSLAHIOBERLINCLOCK...AT.RO.N.B....H.LCS.I
+  total : 1 cellule(s) coherente(s) pour K4 (sous-agent : 1 ; E27 : 0)
+
+Duree : 35 s

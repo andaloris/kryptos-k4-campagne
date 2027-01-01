@@ -1,0 +1,4 @@
+W5C distinctes naif 194100 vs 194100
+RALL distinctes naif 52988 vs 52988
+MC distinctes naif 468 vs 468
+lignes de distribution comparees : 73, ecarts : 0

@@ -1,0 +1,2 @@
+194240 transpositions engendrees, 112624 groupes, textes 21, periodes 2-26
+jeu 0 fini, 70390000 structures, t=126 s

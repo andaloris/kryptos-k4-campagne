@@ -1,0 +1,10 @@
+temoins partie 2, verif_p2.js -- 19/12/2026 13:23:10
+P1 ; B3 ; KSK cle@1 A=W B=B ek- ; AC,AP ; AC5 ; AP3 ; p 7 ; RETROUVE ; v 11 ; lecture 76 justes, 0 fausses ; note -4.428 ; coherents listes 2
+P2 ; B3 ; SKK cle@3 A=V B=W ek+ ; AP,AC ; AP40 ; AC17 ; p 3 ; RETROUVE ; v 8 ; lecture 26 justes, 0 fausses ; note -4.953 ; coherents listes 6
+P3 ; B5 ; KKS cle@2 A=B B=V ek- ; AP,RK ; AP2 ; fen#12345 ; p 13 ; RETROUVE ; v 8 ; lecture 37 justes, 0 fausses ; note -3.554 ; coherents listes 35
+P4 ; B5 ; SSK cle@1 A=W B=W ek+ ; RK,AP ; fen#0 ; AP41 ; p 4 ; RETROUVE ; v 7 ; lecture 26 justes, 0 fausses ; note -5.238 ; coherents listes 3
+P5 ; G2 ; KSS cle@3 A=V B=B ek- ; AP,GR ; AP1 ; gr#200000 ; p 20 ; RETROUVE ; v 10 ; lecture 24 justes, 0 fausses ; note  ; coherents listes 15
+P6 ; G2 ; SKS cle@2 A=B B=W ek+ ; GR,AP ; gr#7 ; AP6 ; p 5 ; RETROUVE ; v 7 ; lecture 76 justes, 0 fausses ; note -4.428 ; coherents listes 361
+P7 ; B1 ; SKK cle@2 A=W B=V ek- ; AC,AC ; AC30 ; AC1 ; p 19 ; RETROUVE ; v 4 ; lecture 48 justes, 0 fausses ; note -3.989 ; coherents listes 4
+P8 ; B4 ; KKS cle@1 A=B B=B ek- ; AP,AP ; AP3 ; AP42 ; p 2 ; RETROUVE ; v 6 ; lecture 26 justes, 0 fausses ; note -4.505 ; coherents listes 6
+retrouves avec lecture juste : 8 sur 8

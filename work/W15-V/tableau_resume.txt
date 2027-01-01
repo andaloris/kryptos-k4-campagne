@@ -1,0 +1,21 @@
+Couples p1<=p2 de 2 a 26 : 325
+ppcm <= 24 (non traites ici, E34) : 75
+ppcm > 24 : 250 dont TESTABLES (>= 6 verifications, jeu de base) 55, NON TESTABLES 195
+parmi les ppcm > 24, p1 divise p2 (equivalents a UNE seule cle de periode p2 = 25 ou 26) : 5 dont testables 0
+Desaccords Gauss / cycles : 0
+Histogramme verifications (jeu de base, ppcm>24) :
+  0 verifications : 118 couples
+  1 verifications : 25 couples
+  2 verifications : 6 couples
+  3 verifications : 19 couples
+  4 verifications : 7 couples
+  5 verifications : 20 couples
+  6 verifications : 7 couples
+  7 verifications : 13 couples
+  8 verifications : 7 couples
+  9 verifications : 7 couples
+  10 verifications : 5 couples
+  11 verifications : 9 couples
+  12 verifications : 4 couples
+  13 verifications : 1 couples
+  14 verifications : 2 couples

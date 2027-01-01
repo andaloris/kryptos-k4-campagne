@@ -1,0 +1,23 @@
+JEU DE BASE G1 (jeux 1, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+1	6950252	6376744/7149178.00/7605894	7.19e+6	18 sur 21
+2	262256	228241/265000.90/294786	2.56e+5	14 sur 21
+3	9892	8335/10909.60/13463	1.09e+4	16 sur 21
+4	480	169/419.35/928	3.79e+2	8 sur 21
+5	10	3/12.25/28	1.64e+1	13-15 (ex aequo 2) sur 21
+6	0	0/0.45/2	5.60e-1	9-21 (ex aequo 12) sur 21
+7	0	0/0.05/1	4.23e-2	2-21 (ex aequo 19) sur 21
+8	0	0/0.00/0	1.13e-3	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	5.86e-5	1-21 (ex aequo 20) sur 21
+10	0	0/0.00/0	1.15e-6	1-21 (ex aequo 20) sur 21
+11	0	0/0.00/0	7.41e-8	1-21 (ex aequo 20) sur 21
+12	0	0/0.00/0	1.18e-9	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.50/2 ; attendu hasard par texte 6.04e-1 ; rang 10-21 (ex aequo 11) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Niveau par niveau (jeu de base) : v=6 K4 0 vs max melange 2 => pas plus que les melanges ; v=7 K4 0 vs max melange 1 => pas plus que les melanges
+
+Systemes de K4 a v >= 8 : 0
+Systemes de K4 a 6-7 verifications : 0
+Lecture directe base (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange -7.59 ; systemes lus K4 0, melanges 7
+Lecture directe tous jeux (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange -7.59 ; systemes lus K4 0, melanges 7
+Aucune alerte.

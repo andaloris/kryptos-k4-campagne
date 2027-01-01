@@ -1,0 +1,43 @@
+chiffre=GZYFTUZFDLEISUAEOLGTWQMMISYNKFYLIYEYKYEIYSYLIMYUNIZITKDYOZEMNTHPLJXFUGFSWNNGJCADSYIKSNBWKFFERPDFC cribs=24 fils=2
+  reprise w17_d0_m0 : 4080/4080 taches deja faites
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+  w17_d0_m0 : 4080/4080 taches, 0,00E+000 noeuds, 0 compatibles, 0 s
+FINI w=17 sens=0 mode=0 taches=4080 noeuds=0 compatibles=0 secondes=0.0
+  reprise w17_d1_m0 : 4079/4080 taches deja faites
+FINI w=17 sens=1 mode=0 taches=4080 noeuds=49188250 compatibles=44 secondes=6.2
+TOUT FINI

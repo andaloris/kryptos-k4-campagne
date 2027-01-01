@@ -1,0 +1,6 @@
+lit_w25b_p2.js -- 19/12/2026 11:35:41 ; work/W25-V/w25b_p2_ARR_d-1_liste.tsv ; systemes de K4 a 6 verifications ou plus : 3
+v	flux	c	systeme	lettres_63-73	connues_justes	lettres_74-96	note_74-96
+6	std c+p	2	AC66-|RK2670+|RK6227+@g34	????INCLOCK	7/7	HLJODXKITSPIKQXBBZPSZWK	-8.07
+6	std c-p	4	AC66+|RK798+|RK7243-@g34	????INCLOCK	7/7	RKGHSFKFPLNHLLCRZHAYSZH	-8.38
+6	kry c-p	16	AC66+|RK489-|RK3665-@g34	????INCLOCK	7/7	RZZQAQDHBBQXPFTOCJSYMPD	-8.47
+meilleure note 74-96 : -8.07 ; systemes dont les lettres connues lisibles ne sont pas toutes justes : 0

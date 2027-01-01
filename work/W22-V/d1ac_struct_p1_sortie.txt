@@ -1,0 +1,10 @@
+B1 delta 1 : systemes (1 verification ou plus) K4 5185120, autres 5185120 a 5185120 ; a 6 ou plus K4 3016256 (10 s)
+    K4 par nombre de verifications : 1:16173 2:691 3:32 4:1 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B3 delta 1 : systemes (1 verification ou plus) K4 1724208, autres 1724208 a 1724208 ; a 6 ou plus K4 584816 (15 s)
+    K4 par nombre de verifications : 1:11323 2:314 3:4 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B2 delta 1 : systemes (1 verification ou plus) K4 2127575520, autres 2127575520 a 2127575520 ; a 6 ou plus K4 1737422400 (24 s)
+    K4 par nombre de verifications : 1:2011526 2:112416 3:3496 4:97 5:8 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 6 (somme 9) ; 0 0 0 0 1 0 0 0 0 0 6 0 0 0 1 0 0 0 1 0
+Duree : 24 s

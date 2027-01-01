@@ -1,0 +1,22 @@
+id	lot	jeu	cellule vraie (flux,type,p,A,si)	flux dans catalogue	verifs vraie cellule	melanges coherents dans la cellule	testable	cellules coherentes du temoin (balayage)	retrouve	lecture: lues/fausses
+P1_a_p7_std_gr5	P1	0	43327,a,7,0,0	oui	5	0	true	853	true	60/0
+P1_c_p7_kr_gr5	P1	0	31985,c,7,1,0	oui	2	0	true	415	true	49/0
+D1a_+_lo_a_p7_0	D1a	26	96,a,7,0,0	oui	5	0	true	103	true	62/0
+D1a_-_lo_a_p5_4	D1a	25	858,a,5,1,1	oui	7	0	true	10	true	60/0
+D1b_+_lo_a_p7_0	D1b	26	7015,a,7,0,0	oui	5	0	true	8	true	57/0
+C:\Users\utilisateur\Desktop\k4-campagne\work\W21-B\cells21.js:66
+  const inv = new Array(26).fill(-1); for (let v = 0; v < 26; v++) if (detail.mask[v] >= 0) inv[detail.mask[v]] = v;
+                                                                                  ^
+
+TypeError: Cannot read properties of undefined (reading '0')
+    at Object.readCell (C:\Users\utilisateur\Desktop\k4-campagne\work\W21-B\cells21.js:66:83)
+    at Object.<anonymous> (C:\Users\utilisateur\Desktop\k4-campagne\work\W21-B\wit21.js:29:122)
+    at Module._compile (node:internal/modules/cjs/loader:1871:14)
+    at Object..js (node:internal/modules/cjs/loader:2002:10)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.18.0

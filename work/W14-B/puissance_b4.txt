@@ -1,0 +1,1 @@
+dispositions avec v max >= 6 (B4, jeu de base): classe 0 3513/83160, classe 1 3379/83160 ; v max >= 8: 1474, 1449

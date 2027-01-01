@@ -1,0 +1,6 @@
+verif_w23c_d.js delta -1 lots C4,C5 -- 19/12/2026 13:28:24
+C4 : systemes par texte 805266000, testables (6 verifications ou plus) 397404000 (2 s)
+    K4 par nombre de verifications : 1:1341474 2:178301 3:1748 4:232 ; niveau maximal K4 4, melanges 14 ; coherents a 6 ou plus : K4 0, melanges 3763 22 0
+C5 : systemes par texte 10213988400, testables (6 verifications ou plus) 5040669600 (15 s)
+    K4 par nombre de verifications : 1:17101307 2:2671239 3:26042 4:3821 5:40 ; niveau maximal K4 5, melanges 14 ; coherents a 6 ou plus : K4 0, melanges 5800 3 22
+duree 15 s

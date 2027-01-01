@@ -1,0 +1,14 @@
+JEU DE BASE R1 (jeux 1, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+5	0	0/0.00/0	1.17e-2	1-21 (ex aequo 20) sur 21
+7	0	0/0.00/0	5.20e-5	1-21 (ex aequo 20) sur 21
+8	0	0/0.00/0	6.66e-7	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	7.70e-8	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.00/0 ; attendu hasard par texte 5.28e-5 ; rang 1-21 (ex aequo 20) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+Systemes de K4 a v >= 8 : 0
+Systemes de K4 a 6-7 verifications : 0
+Lecture directe base (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange aucun ; systemes lus K4 0, melanges 0
+Lecture directe tous jeux (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange aucun ; systemes lus K4 0, melanges 0
+Aucune alerte.

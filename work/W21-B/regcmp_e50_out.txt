@@ -1,0 +1,3 @@
+lignes comparees 28 ; ecarts 0
+histogramme K4 origine 10 6 0 0 0 0 0 0 0 | nouveau 10 6 0 0 0 0 0 0 0
+histogramme melanges (somme) origine 531 108 25 4 0 0 0 0 0 | nouveau 531 108 25 4 0 0 0 0 0 => IDENTIQUE

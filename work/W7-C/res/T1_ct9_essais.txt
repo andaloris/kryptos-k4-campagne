@@ -1,0 +1,1 @@
+chiffres 1 flux 21216 configs 48 systemes 1018368 (x 26 periodes x 27 jeux)

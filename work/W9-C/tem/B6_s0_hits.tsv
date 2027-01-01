@@ -1,0 +1,21 @@
+B6a	B6	W(L12,mots2,s1)+GR S+E-|W(L12,mots2,s13)+GR S+E-|W(L12,mot1,s1)+GR S+E-|W(L12,mot1,s13)+GR S+E-	std/KA	GR1_84	retrait:0,12	15.6	44		
+B6c	B6	W(L4,mots2,s2)+GR S+E+|W(L4,mots2,s6)+GR S+E+|W(L4,mots2,s10)+GR S+E+|W(L4,mots2,s14)+GR S+E+|W(L4,mots2,s18)+GR S+E+	std/std	GR1_81259	delta:1	28.3	43		
+B6a	B6	W(L8,mots2,s2)+GR S+E-|W(L8,mots2,s10)+GR S+E-|W(L8,mots2,s18)+GR S+E-	std/KA	GR1_84	retrait:12	21.2	43		
+B6c	B6	W(L12,mots2,s2)+GR S+E+|W(L11,mots2,s3)+GR S+E+|W(L11,mots2,s14)+GR S+E+|W(L12,mots2,s14)+GR S+E+|W(L11,mot1,s3)+GR S+E+|W(L11,mot1,s14)+GR S+E+	std/std	GR1_81259	delta:1	18.4	42		
+B6a	B6	W(L6,mots2,s3)+GR S+E+|W(L6,mots2,s9)+GR S+E+|W(L6,mots2,s15)+GR S+E+|W(L6,mots2,s21)+GR S+E+	std/KA	GR1_26	base	25.5	42		
+B6a	B6	W(L12,mots2,s3)+GR S+E-|W(L11,mots2,s4)+GR S+E-|W(L10,mots2,s5)+GR S+E-|W(L10,mots2,s15)+GR S+E-|W(L11,mots2,s15)+GR S+E-|W(L12,mots2,s15)+GR S+E-|W(L10,mot1,s5)+GR S+E-|W(L10,mot1,s15)+GR S+E-	std/KA	GR1_84	base	19.8	40		
+B6c	B6	W(L8,mots2,s6)+GR S+E+|W(L8,mots2,s14)+GR S+E+	std/std	GR1_81259	delta:1	22.6	39		
+B6a	B6	W(L9,mots2,s6)+GR S+E-|W(L9,mots2,s15)+GR S+E-	std/KA	GR1_84	base	21.2	39		
+B6b	B6	W(L10,mot1,s0)+GR S+E-|W(L10,mot1,s10)+GR S+E-|W(L10,mot1,s20)+GR S+E-	KA/KA	GR2_7133	retrait:4,18	18.4	45		
+B6b	B6	W(L4,mot1,s2)+GR S+E-|W(L4,mot1,s6)+GR S+E-|W(L4,mot1,s10)+GR S+E-|W(L4,mot1,s14)+GR S+E-|W(L4,mot1,s18)+GR S+E-	KA/KA	GR2_7133	retrait:4	26.9	43		
+B6b	B6	W(L10,mot1,s2)+GR S+E-|W(L10,mot1,s12)+GR S+E-	KA/KA	GR2_7133	retrait:4	18.4	43		
+B6b	B6	W(L6,mot1,s4)+GR S+E-|W(L6,mot1,s10)+GR S+E-|W(L6,mot1,s16)+GR S+E-	KA/KA	GR2_7133	retrait:4	24.1	41		
+B6b	B6	W(L10,mot1,s4)+GR S+E-|W(L10,mot1,s14)+GR S+E-	KA/KA	GR2_7133	retrait:4	18.4	41		
+B6a	B6	W(L12,mot1,s4)+GR S+E+|W(L12,mot1,s16)+GR S+E+	std/KA	GR1_26	retrait:0	15.6	41		
+B6b	B6	W(L12,mot1,s4)+GR S+E+|W(L12,mot1,s16)+GR S+E+	KA/KA	GR2_3977	retrait:19	15.6	41		
+B6b	B6	W(L10,mot1,s6)+GR S+E-|W(L10,mot1,s16)+GR S+E-	KA/KA	GR2_7133	base	19.8	39		
+B6b	B6	W(L12,mot1,s6)+GR S+E+|W(L12,mot1,s18)+GR S+E+	KA/KA	GR2_3977	retrait:19	15.6	39		
+B6c	B6	W(L11,mot1,s7)+GR S+E+|W(L11,mot1,s18)+GR S+E+	std/std	GR1_81259	delta:1	18.4	38		
+B6a	B6	W(L10,mot1,s8)+GR S+E+|W(L10,mot1,s18)+GR S+E+	std/KA	GR1_26	base	19.8	37		
+B6b	B6	W(L10,mot1,s8)+GR S+E+|W(L10,mot1,s18)+GR S+E+	KA/KA	GR2_3977	retrait:19	18.4	37		
+B6b	B6	W(L12,mot1,s10)+GR S+E-	KA/KA	GR2_7133	retrait:4	15.6	35		

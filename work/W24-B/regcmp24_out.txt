@@ -1,0 +1,1 @@
+R0 (i) : 24 tranches, 672 groupes (type,p<=7) compares, 126 cellules coherentes de K4 comparees, ecarts 0 -> IDENTIQUE a E70

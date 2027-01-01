@@ -1,0 +1,12 @@
+Recomptage W14-B, jeu de base : 31 textes lus (attendu 31) -- 18/12/2026 18:43:38
+B4 classe 0 | K4 par v (v>=3) [3:2] | v>=4 K4 0, melanges 0-0, rang 1/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B4 classe 1 | K4 par v (v>=3) [] | v>=4 K4 0, melanges 0-0, rang 1/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B5 classe 0 | K4 par v (v>=3) [3:4] | v>=4 K4 0, melanges 0-2, rang 2/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B5 classe 1 | K4 par v (v>=3) [] | v>=4 K4 0, melanges 0-0, rang 1/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B6 classe 0 | K4 par v (v>=3) [3:45] | v>=4 K4 0, melanges 0-8, rang 6/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B6 classe 1 | K4 par v (v>=3) [3:41] | v>=4 K4 0, melanges 0-8, rang 9/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B7 classe 0 | K4 par v (v>=3) [4:4] | v>=4 K4 4, melanges 0-26, rang 21/31 | v>=6 K4 0, melanges 0-0, rang 1/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+B7 classe 1 | K4 par v (v>=3) [4:8] | v>=4 K4 8, melanges 0-24, rang 15/31 | v>=6 K4 0, melanges 0-4, rang 2/31 | v>=8 K4 0, melanges 0-0, rang 1/31
+E33 classe 0 : K4 meilleur 6/23 a orig/G/Tbot/dir/dr0/dc1 ; melanges meilleur 5-9 ; dispositions a 10 justes ou plus, tous textes : 0
+E33 classe 1 : K4 meilleur 6/23 a flip/G/Ttop/dir/dr-21/dc1 ; melanges meilleur 5-8 ; dispositions a 10 justes ou plus, tous textes : 0
+essais par texte : {"dispositions":166320,"E33":3991680,"B4":1330560,"B5":2661120,"B6":63866880,"B7":766402560}

@@ -1,0 +1,101 @@
+Recomptage W15-R par la session principale -- 18/12/2026 19:45:12
+
+== Section 1 : familles ==
+route : 14760 permutations dans le fichier, 12608 groupes (attendu 12608), dont deja dans W5-C : 0
+rail : 4506 permutations dans le fichier, 4270 groupes (attendu 4270), dont deja dans W5-C : 0 ; regeneration a part : 4512 engendrees, 4276 groupes, 4270 hors W5-C ; communs avec le fichier 4270 ; seulement ici 0 ; seulement dans le fichier 0
+rot : 34002 permutations dans le fichier, 33940 groupes (attendu 33940), dont deja dans W5-C : 0 ; regeneration a part : 17860 engendrees, 34832 groupes, 33940 hors W5-C ; communs avec le fichier 33940 ; seulement ici 0 ; seulement dans le fichier 0
+
+== Section 2 : jeu de base, K4, par famille (flux std-D / std-S / kry-D / kry-S) ==
+route : 12608 groupes, 7880000 structures ; comptes IDENTIQUES a ceux du sous-agent
+  h=0 : ici 2017888 / 2017888 / 2017888 / 2017888 ; sous-agent 2017888 / 2017888 / 2017888 / 2017888  identique
+  h=1 : ici 36366 / 35305 / 35922 / 35046 ; sous-agent 36366 / 35305 / 35922 / 35046  identique
+  h=2 : ici 1001 / 989 / 951 / 960 ; sous-agent 1001 / 989 / 951 / 960  identique
+  h=3 : ici 32 / 30 / 55 / 59 ; sous-agent 32 / 30 / 55 / 59  identique
+  h=4 : ici 1 / 1 / 1 / 2 ; sous-agent 1 / 1 / 1 / 2  identique
+  meilleure lecture hors mots connus : ici -6.113 [kry-S p1=12 p2=19 h=0 route_w=37_mk=1_id=18_idx=0_inverse#11164] ; sous-agent -6.113 [kry-S p1=12 p2=19 h=0 route_w=37_mk=1_id=18_idx=0_inverse#11164]
+  part des structures a h >= 6 : 33.4 %
+rail : 4270 groupes, 2668750 structures ; comptes IDENTIQUES a ceux du sous-agent
+  h=0 : ici 646578 / 646578 / 646578 / 646578 ; sous-agent 646578 / 646578 / 646578 / 646578  identique
+  h=1 : ici 13729 / 13291 / 13174 / 13298 ; sous-agent 13729 / 13291 / 13174 / 13298  identique
+  h=2 : ici 382 / 395 / 357 / 364 ; sous-agent 382 / 395 / 357 / 364  identique
+  h=3 : ici 9 / 15 / 6 / 20 ; sous-agent 9 / 15 / 6 / 20  identique
+  meilleure lecture hors mots connus : ici -6.624 [std-D p1=9 p2=24 h=0 rail_r=4_off=2_sens=1_inverse#19] ; sous-agent -6.624 [std-D p1=9 p2=24 h=0 rail_r=4_off=2_sens=1_inverse#19]
+  part des structures a h >= 6 : 33.1 %
+rot : 33940 groupes, 21212500 structures ; comptes IDENTIQUES a ceux du sous-agent
+  h=0 : ici 5271698 / 5271698 / 5271698 / 5271698 ; sous-agent 5271698 / 5271698 / 5271698 / 5271698  identique
+  h=1 : ici 105600 / 105117 / 104594 / 104650 ; sous-agent 105600 / 105117 / 104594 / 104650  identique
+  h=2 : ici 2869 / 2737 / 2927 / 2898 ; sous-agent 2869 / 2737 / 2927 / 2898  identique
+  h=3 : ici 114 / 90 / 102 / 89 ; sous-agent 114 / 90 / 102 / 89  identique
+  h=4 : ici 6 / 2 / 4 / 4 ; sous-agent 6 / 2 / 4 / 4  identique
+  meilleure lecture hors mots connus : ici -6.223 [kry-S p1=11 p2=18 h=0 rot1_w=33_s=0_mk=0_inverse#161] ; sous-agent -6.223 [kry-S p1=11 p2=18 h=0 rot1_w=33_s=0_mk=0_inverse#161]
+  part des structures a h >= 6 : 33.2 %
+Total des trois familles : h=1:616092 h=2:16830 h=3:621 h=4:21  (sous-agent : h=1 616092 ; h=2 16830 ; h=3 621 ; h=4 21 ; rien au-dessus)
+
+== Section 3 : jeux 11 (sans A en 31) et 21 (sans L en 70) ==
+jeu 11 (sans couple 10 (A@31), 23 lettres connues)
+  route : comptes identiques a ceux du sous-agent (groupes definis sur les 24 positions du jeu de base, comme lui : 12608 ; sur les 23 lettres utilisees : 12600 groupes, soit 8 comptes en double chez lui) ; systemes coherents a h >= 5 : 2
+    std-S p1=2 p2=25 h=8 route_w=7_mk=0_id=21_idx=0_inverse#1453
+    std-S p1=4 p2=25 h=6 route_w=7_mk=0_id=21_idx=0_inverse#1453
+  rail : comptes identiques a ceux du sous-agent (groupes definis sur les 24 positions du jeu de base, comme lui : 4270 ; sur les 23 lettres utilisees : 4270 groupes, soit 0 comptes en double chez lui) ; systemes coherents a h >= 5 : 0
+  rot : comptes identiques a ceux du sous-agent (groupes definis sur les 24 positions du jeu de base, comme lui : 33940 ; sur les 23 lettres utilisees : 33940 groupes, soit 0 comptes en double chez lui) ; systemes coherents a h >= 5 : 0
+jeu 21 (sans couple 20 (L@70), 23 lettres connues)
+  route : comptes identiques a ceux du sous-agent (groupes definis sur les 24 positions du jeu de base, comme lui : 12608 ; sur les 23 lettres utilisees : 12600 groupes, soit 8 comptes en double chez lui) ; systemes coherents a h >= 5 : 3
+    std-S p1=2 p2=25 h=8 route_w=7_mk=0_id=21_idx=0_inverse#1453
+    std-S p1=4 p2=25 h=6 route_w=7_mk=0_id=21_idx=0_inverse#1453
+    kry-S p1=19 p2=4 h=5 route_w=17_mk=0_id=37_idx=0_direct#4458
+  rail : comptes identiques a ceux du sous-agent (groupes definis sur les 24 positions du jeu de base, comme lui : 4270 ; sur les 23 lettres utilisees : 4270 groupes, soit 0 comptes en double chez lui) ; systemes coherents a h >= 5 : 0
+  rot : comptes identiques a ceux du sous-agent (groupes definis sur les 24 positions du jeu de base, comme lui : 33940 ; sur les 23 lettres utilisees : 33940 groupes, soit 0 comptes en double chez lui) ; systemes coherents a h >= 5 : 2
+    std-D p1=15 p2=5 h=5 rot2_w1=39_s1=0_w2=41_s2=1_mk=1_direct#30484
+    kry-S p1=9 p2=12 h=5 rot2_w1=45_s1=0_w2=18_s2=1_mk=1_inverse#32649
+
+Systeme std-S p1=2 p2=25 route_w=7_mk=0_id=21_idx=0_inverse#1453
+  jeu 0 : incoherent (lettres en defaut aux positions 70), h=9, lettres fixees 55, fenetres hors mots connus 10 note -7.081, fenetres sans lettre connue 3 note -6.373
+    clair : .D...F..F..O...G.ODDAEASTNORTHEAST.L.U..OTOM..A...S...V....S..OBERLINCTOCKMVYC.C..A..K......A.FBU
+  jeu 11 : COHERENT, h=8, lettres fixees 55, fenetres hors mots connus 10 note -7.081, fenetres sans lettre connue 3 note -6.373
+    clair : .D...F..F..O...G.ODDAEASTNORTHESST.L.U..OTOM..A...S...V....S..OBERLINCLOCKMVYC.C..A..K......A.FBM
+    position 31 : lettre connue A, lettre predite par le systeme S
+  jeu 21 : COHERENT, h=8, lettres fixees 55, fenetres hors mots connus 10 note -7.081, fenetres sans lettre connue 3 note -6.373
+    clair : .D...F..F..O...G.ODDAEASTNORTHEAST.L.U..OTOM..A...S...V....S..OBERLINCTOCKMVYC.C..A..K......A.FBU
+    position 70 : lettre connue L, lettre predite par le systeme T
+  detail (position i, T[i], lettre du chiffre lue, d, rang cle 1, rang cle 2) :
+    21>3 R d=21 (1,3) | 22>2 K d=10 (0,2) | 23>1 B d=19 (1,1) | 24>0 O d=7 (0,0) | 25>7 O d=1 (1,7) | 26>14 O d=2 (0,14) | 27>21 F d=22 (1,21) | 28>28 R d=10 (0,3) | 29>35 T d=0 (1,10) | 30>42 S d=22 (0,17) | 31>49 A d=0 (1,24) | 32>56 I d=0 (0,6) | 33>63 N d=6 (1,13) | 63>57 A d=1 (1,7) | 64>64 Y d=2 (0,14) | 65>71 F d=22 (1,21) | 66>78 Z d=10 (0,3) | 67>79 X d=5 (1,4) | 68>80 T d=6 (0,5) | 69>81 J d=11 (1,6) | 70>74 W d=7 (0,24) | 71>67 T d=7 (1,17) | 72>60 N d=15 (0,10) | 73>53 L d=21 (1,3)
+  positions connues laissees en place par T (T[i] = i) : 2 sur 24 ; decalage constant T[i]-i : -18,-20,-22,-24,-12,-6,0,6,12,18,24,30,4,-4
+
+Systeme std-S p1=4 p2=25 route_w=7_mk=0_id=21_idx=0_inverse#1453
+  jeu 0 : incoherent (lettres en defaut aux positions 31), h=7, lettres fixees 55, fenetres hors mots connus 10 note -7.081, fenetres sans lettre connue 3 note -6.373
+    clair : .D...F..F..O...G.ODDAEASTNORTHESST.L.U..OTOM..A...S...V....S..OBERLINCLOCKMVYC.C..A..K......A.FBM
+  jeu 11 : COHERENT, h=6, lettres fixees 55, fenetres hors mots connus 10 note -7.081, fenetres sans lettre connue 3 note -6.373
+    clair : .D...F..F..O...G.ODDAEASTNORTHESST.L.U..OTOM..A...S...V....S..OBERLINCLOCKMVYC.C..A..K......A.FBM
+    position 31 : lettre connue A, lettre predite par le systeme S
+  jeu 21 : COHERENT, h=6, lettres fixees 55, fenetres hors mots connus 10 note -7.081, fenetres sans lettre connue 3 note -6.373
+    clair : .D...F..F..O...G.ODDAEASTNORTHEAST.L.U..OTOM..A...S...V....S..OBERLINCTOCKMVYC.C..A..K......A.FBU
+    position 70 : lettre connue L, lettre predite par le systeme T
+  detail (position i, T[i], lettre du chiffre lue, d, rang cle 1, rang cle 2) :
+    21>3 R d=21 (1,3) | 22>2 K d=10 (2,2) | 23>1 B d=19 (3,1) | 24>0 O d=7 (0,0) | 25>7 O d=1 (1,7) | 26>14 O d=2 (2,14) | 27>21 F d=22 (3,21) | 28>28 R d=10 (0,3) | 29>35 T d=0 (1,10) | 30>42 S d=22 (2,17) | 31>49 A d=0 (3,24) | 32>56 I d=0 (0,6) | 33>63 N d=6 (1,13) | 63>57 A d=1 (3,7) | 64>64 Y d=2 (0,14) | 65>71 F d=22 (1,21) | 66>78 Z d=10 (2,3) | 67>79 X d=5 (3,4) | 68>80 T d=6 (0,5) | 69>81 J d=11 (1,6) | 70>74 W d=7 (2,24) | 71>67 T d=7 (3,17) | 72>60 N d=15 (0,10) | 73>53 L d=21 (1,3)
+  positions connues laissees en place par T (T[i] = i) : 2 sur 24 ; decalage constant T[i]-i : -18,-20,-22,-24,-12,-6,0,6,12,18,24,30,4,-4
+
+== Section 3 bis : la route signalee, flux std-S, jeu de base, autres periodes (p1 sur le clair, p2 sur le chiffre) ==
+  p1=1 p2=25 : incoherent (defaut en 28,66,69,70,71,72), h=10, lettres fixees 55, clair .S...F..Q..D...V.ODSLEASTNOREHEAST.A.U..ZIZB..L...D...G....S..OBERWINREDNKXKJR.R..A..K......A.QQF
+  p1=1 p2=50 : COHERENT, h=5, lettres fixees 37, clair .S...............OD..EASTNORTHEAST...U................V....S..OBERLINCLOCK.....C..A..K......A..BM
+  p1=1 p2=75 : incoherent (defaut en 66), h=1, lettres fixees 33, clair .....F..Q.........OSLEASTNORTHEAST.A.....IZB...................BERWINCLOCK.......................
+  p1=2 p2=25 : incoherent (defaut en 70), h=9, lettres fixees 55, clair .D...F..F..O...G.ODDAEASTNORTHEAST.L.U..OTOM..A...S...V....S..OBERLINCTOCKMVYC.C..A..K......A.FBU
+  p1=2 p2=50 : COHERENT, h=5, lettres fixees 36, clair .................OD..EASTNORTHEAST...U................V....S..OBERLINCLOCK.....C..A..K......A..BM
+  p1=2 p2=75 : COHERENT, h=0, lettres fixees 33, clair .....F..F.........DDAEASTNORTHEAST.L.....TOM...................BERLINCLOCK.......................
+  p1=4 p2=25 : incoherent (defaut en 31), h=7, lettres fixees 55, clair .D...F..F..O...G.ODDAEASTNORTHESST.L.U..OTOM..A...S...V....S..OBERLINCLOCKMVYC.C..A..K......A.FBM
+  p1=4 p2=50 : COHERENT, h=3, lettres fixees 36, clair .................OD..EASTNORTHEAST...U................V....S..OBERLINCLOCK.....C..A..K......A..BM
+  p1=4 p2=75 : COHERENT, h=0, lettres fixees 27, clair ..................D..EASTNORTHEAST.......TO....................BERLINCLOCK.......................
+  coherent sur les 24 lettres : std-S p1=1 p2=50 h=5 fixees 37 fenetres 1 note -4.464 clair .S...............OD..EASTNORTHEAST...U................V....S..OBERLINCLOCK.....C..A..K......A..BM
+  coherent sur les 24 lettres : std-S p1=2 p2=50 h=5 fixees 36 fenetres 1 note -4.464 clair .................OD..EASTNORTHEAST...U................V....S..OBERLINCLOCK.....C..A..K......A..BM
+  coherent sur les 24 lettres : std-S p1=19 p2=10 h=4 fixees 29 fenetres 3 note -6.427 clair ..L.D................EASTNORTHEASTQM..........................OBERLINCLOCK.......................
+  coherent sur les 24 lettres : std-S p1=19 p2=50 h=4 fixees 25 fenetres 1 note -4.464 clair .....................EASTNORTHEAST............................OBERLINCLOCK.......................
+  coherent sur les 24 lettres : std-S p1=38 p2=10 h=4 fixees 27 fenetres 3 note -6.427 clair .....................EASTNORTHEASTQM..........................OBERLINCLOCK.......................
+  coherent sur les 24 lettres : std-S p1=38 p2=50 h=4 fixees 25 fenetres 1 note -4.464 clair .....................EASTNORTHEAST............................OBERLINCLOCK.......................
+  total des systemes coherents a h >= 4 pour cette route, periodes 1 a 52 des deux cotes : 6 sur 10816
+
+== Section 4 : hasard attendu a h >= 8 sur les 24 jeux "une lettre en moins" (structures du sous-agent x 4 flux x 26^-h) ==
+route : attendu a h >= 8 : 1.38e-4 ; a h >= 6 : 1.30e-1
+rail : attendu a h >= 8 : 4.62e-5 ; a h >= 6 : 4.34e-2
+rot : attendu a h >= 8 : 3.68e-4 ; a h >= 6 : 3.48e-1
+trois familles, 24 jeux : attendu a h >= 8 : 5.53e-4 (un meme systeme compte dans chaque jeu ou il apparait) ; a h >= 6 : 5.21e-1
+
+Duree : 81 s

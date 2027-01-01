@@ -1,0 +1,11 @@
+lot	texte	detail	p	v
+B1	DA02	L1=1 L2=30 s1=-1 s2=-1 flux=3 g=62	4	11
+B1	DA02	L1=1 L2=30 s1=-1 s2=-1 flux=3 g=62	8	7
+B3	DA06	L1=40 L2=41 s1=-1 s2=1 flux=0 g=34	2	9
+B3	DA06	L1=40 L2=41 s1=-1 s2=1 flux=0 g=34	4	7
+B4	DA08	L1=1 L2=40 s1=1 s2=-1 flux=1 g=0	1	9
+B4	DA08	L1=1 L2=40 s1=1 s2=-1 flux=1 g=0	2	8
+B4	DA08	L1=1 L2=40 s1=1 s2=-1 flux=1 g=0	3	7
+B4	DA08	L1=1 L2=40 s1=1 s2=-1 flux=1 g=0	4	6
+B2	DA04	L=8 s1=-1 s2=1 flux=1 g=34 fenetre=1654	20	11
+B5	DA10	L=6 s1=1 s2=-1 flux=3 g=0 fenetre=2105	5	7

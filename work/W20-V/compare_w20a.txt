@@ -1,0 +1,38 @@
+== P1 MC
+  lignes (texte,m) : 21 ; cellules testees agent=19656 moi=19656 ; lignes ou le nombre teste differe : 0
+  coherentes : agent=1 (+0 non resolues) moi=1 (non resolues 0)
+  lignes egales=21 dans la marge des non resolues=0 HORS MARGE=0
+  K4, cellules coherentes : agent=0 moi=0 ; seulement agent=0 seulement moi=0
+== P1 RALL
+  lignes (texte,m) : 21 ; cellules testees agent=2225496 moi=2225496 ; lignes ou le nombre teste differe : 0
+  coherentes : agent=0 (+0 non resolues) moi=0 (non resolues 0)
+  lignes egales=21 dans la marge des non resolues=0 HORS MARGE=0
+  K4, cellules coherentes : agent=0 moi=0 ; seulement agent=0 seulement moi=0
+== P1 W5C
+  lignes (texte,m) : 21 ; cellules testees agent=8152200 moi=8152200 ; lignes ou le nombre teste differe : 0
+  coherentes : agent=2 (+0 non resolues) moi=2 (non resolues 0)
+  lignes egales=21 dans la marge des non resolues=0 HORS MARGE=0
+  K4, cellules coherentes : agent=0 moi=0 ; seulement agent=0 seulement moi=0
+== P2 MC
+  lignes (texte,m) : 126 ; cellules testees agent=5397 moi=5397 ; lignes ou le nombre teste differe : 0
+  coherentes : agent=197 (+0 non resolues) moi=197 (non resolues 0)
+  lignes egales=126 dans la marge des non resolues=0 HORS MARGE=0
+  K4, cellules coherentes : agent=8 moi=8 ; seulement agent=0 seulement moi=0
+== P2 RALL
+  lignes (texte,m) : 147 ; cellules testees agent=767592 moi=767592 ; lignes ou le nombre teste differe : 0
+  coherentes : agent=17759 (+64 non resolues) moi=17761 (non resolues 0)
+  lignes egales=145 dans la marge des non resolues=2 HORS MARGE=0
+  K4, cellules coherentes : agent=709 moi=709 ; seulement agent=0 seulement moi=0
+== P2 W5C
+  lignes (texte,m) : 126 ; cellules testees agent=815010 moi=815010 ; lignes ou le nombre teste differe : 0
+  coherentes : agent=40777 (+284 non resolues) moi=40778 (non resolues 0)
+  lignes egales=125 dans la marge des non resolues=1 HORS MARGE=0
+  K4, cellules coherentes : agent=1329 moi=1329 ; seulement agent=0 seulement moi=0
+== BILAN
+P1	MC	0	0	0	0	0
+P1	RALL	0	0	0	0	0
+P1	W5C	0	0	0	0	0
+P2	MC	0	0	0	0	0
+P2	RALL	0	0	0	0	64
+P2	W5C	0	0	0	0	284
+ACCORD (aux non resolues de l'agent pres)

@@ -1,0 +1,246 @@
+id	v_attendu	delta	g	lot	parametres	tableau	signes	nk
+T001_dp_P_AC	11	1	34	P AC	L=1	tab0	s1=1 s2=1	nk=24
+T002_dp_P_AC	0	1	63	P AC	L=96	tab1	s1=-1 s2=1	nk=0
+T003_dp_P_AC	2	1	48	P AC	L=33	tab0	s1=1 s2=-1	nk=12
+T004_dp_P_RK	11	1	34	P RK	fenetre#15338	tab0	s1=1 s2=1	nk=24
+T005_dp_P_RK	11	1	63	P RK	fenetre#21215	tab1	s1=-1 s2=1	nk=24
+T006_dp_P_RK	11	1	48	P RK	fenetre#0	tab0	s1=1 s2=-1	nk=24
+T007_dp_P_GR	11	1	34	P GR	primer 73 regle 1	tab0	s1=1 s2=1	nk=24
+T008_dp_P_GR	11	1	63	P GR	primer 48215 regle 2	tab1	s1=-1 s2=1	nk=24
+T009_dp_P_GR	11	1	48	P GR	primer 90413 regle 1	tab0	s1=1 s2=-1	nk=24
+T010_dp_P_PG	11	1	34	P PG	q=26 d=25	tab0	s1=1 s2=1	nk=24
+T011_dp_P_PG	11	1	63	P PG	q=2 d=1	tab1	s1=-1 s2=1	nk=24
+T012_dp_P_PG	11	1	48	P PG	q=7 d=13	tab0	s1=1 s2=-1	nk=24
+T013_dp_C_RK	8	1	34	C RK	fenetre#6345	tab0	s1=1 s2=1	nk=24
+T014_dp_C_RK	7	1	63	C RK	fenetre#21215	tab1	s1=-1 s2=1	nk=24
+T015_dp_C_RK	7	1	48	C RK	fenetre#0	tab0	s1=1 s2=-1	nk=24
+T016_dp_C_GR	9	1	34	C GR	primer 73 regle 1	tab0	s1=1 s2=1	nk=24
+T017_dp_C_GR	6	1	63	C GR	primer 48215 regle 2	tab1	s1=-1 s2=1	nk=24
+T018_dp_C_GR	8	1	48	C GR	primer 90413 regle 1	tab0	s1=1 s2=-1	nk=24
+T019_dp_C_PG	8	1	34	C PG	q=26 d=25	tab0	s1=1 s2=1	nk=24
+T020_dp_C_PG	8	1	63	C PG	q=2 d=1	tab1	s1=-1 s2=1	nk=24
+T021_dp_C_PG	8	1	48	C PG	q=7 d=13	tab0	s1=1 s2=-1	nk=24
+T022_dp_P_ACRK	11	1	34	P AC,RK	L=1 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T023_dp_P_ACRK	0	1	63	P AC,RK	L=96 / fenetre#0	tab1	s1=-1 s2=1	nk=0
+T024_dp_P_ACRK	2	1	48	P AC,RK	L=33 / fenetre#8031	tab0	s1=1 s2=-1	nk=12
+T025_dp_P_RKRK	11	1	34	P RK,RK	fenetre#19609 / fenetre#19616	tab0	s1=1 s2=1	nk=24
+T026_dp_P_RKRK	11	1	63	P RK,RK	fenetre#21215 / fenetre#7	tab1	s1=-1 s2=1	nk=24
+T027_dp_P_RKRK	11	1	48	P RK,RK	fenetre#0 / fenetre#9	tab0	s1=1 s2=-1	nk=24
+T028_dp_P_GRRK	11	1	34	P GR,RK	primer 73 regle 1 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T029_dp_P_GRRK	11	1	63	P GR,RK	primer 48215 regle 2 / fenetre#0	tab1	s1=-1 s2=1	nk=24
+T030_dp_P_GRRK	11	1	48	P GR,RK	primer 90413 regle 1 / fenetre#18480	tab0	s1=1 s2=-1	nk=24
+T031_dp_P_GRGR	11	1	34	P GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T032_dp_P_GRGR	11	1	63	P GR,GR	primer 90413 regle 2 / primer 73 regle 1	tab1	s1=-1 s2=1	nk=24
+T033_dp_P_GRGR	11	1	48	P GR,GR	primer 12345 regle 1 / primer 05 regle 2	tab0	s1=1 s2=-1	nk=24
+T034_dp_P_ACGR	11	1	34	P AC,GR	L=1 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T035_dp_P_ACGR	0	1	63	P AC,GR	L=96 / primer 90413 regle 1	tab1	s1=-1 s2=1	nk=0
+T036_dp_P_ACGR	2	1	48	P AC,GR	L=33 / primer 73 regle 2	tab0	s1=1 s2=-1	nk=12
+T037_dp_C_RKRK	8	1	34	C RK,RK	fenetre#19861 / fenetre#19868	tab0	s1=1 s2=1	nk=24
+T038_dp_C_RKRK	8	1	63	C RK,RK	fenetre#21215 / fenetre#7	tab1	s1=-1 s2=1	nk=24
+T039_dp_C_RKRK	8	1	48	C RK,RK	fenetre#0 / fenetre#9	tab0	s1=1 s2=-1	nk=24
+T040_dp_C_GRRK	9	1	34	C GR,RK	primer 73 regle 1 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T041_dp_C_GRRK	7	1	63	C GR,RK	primer 48215 regle 2 / fenetre#0	tab1	s1=-1 s2=1	nk=24
+T042_dp_C_GRRK	5	1	48	C GR,RK	primer 90413 regle 1 / fenetre#8718	tab0	s1=1 s2=-1	nk=24
+T043_dp_C_GRGR	9	1	34	C GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T044_dp_C_GRGR	10	1	63	C GR,GR	primer 90413 regle 2 / primer 73 regle 1	tab1	s1=-1 s2=1	nk=24
+T045_dp_C_GRGR	5	1	48	C GR,GR	primer 12345 regle 1 / primer 05 regle 2	tab0	s1=1 s2=-1	nk=24
+T046_dp_P_ACPG	11	1	34	P AC,PG	L=1 / q=2 d=1	tab0	s1=1 s2=1	nk=24
+T047_dp_P_ACPG	0	1	63	P AC,PG	L=96 / q=7 d=13	tab1	s1=-1 s2=1	nk=0
+T048_dp_P_ACPG	2	1	48	P AC,PG	L=33 / q=26 d=25	tab0	s1=1 s2=-1	nk=12
+T049_dp_P_PGRK	11	1	34	P PG,RK	q=26 d=25 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T050_dp_P_PGRK	11	1	63	P PG,RK	q=2 d=1 / fenetre#0	tab1	s1=-1 s2=1	nk=24
+T051_dp_P_PGRK	11	1	48	P PG,RK	q=7 d=13 / fenetre#1981	tab0	s1=1 s2=-1	nk=24
+T052_dp_P_PGGR	11	1	34	P PG,GR	q=26 d=25 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T053_dp_P_PGGR	11	1	63	P PG,GR	q=2 d=1 / primer 90413 regle 1	tab1	s1=-1 s2=1	nk=24
+T054_dp_P_PGGR	11	1	48	P PG,GR	q=7 d=13 / primer 73 regle 2	tab0	s1=1 s2=-1	nk=24
+T055_dp_P_PGPG	11	1	34	P PG,PG	q=26 d=25 / q=3 d=2	tab0	s1=1 s2=1	nk=24
+T056_dp_P_PGPG	11	1	63	P PG,PG	q=2 d=1 / q=13 d=12	tab1	s1=-1 s2=1	nk=24
+T057_dp_P_PGPG	11	1	48	P PG,PG	q=7 d=13 / q=9 d=19	tab0	s1=1 s2=-1	nk=24
+T058_dp_C_PGRK	7	1	34	C PG,RK	q=26 d=25 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T059_dp_C_PGRK	8	1	63	C PG,RK	q=2 d=1 / fenetre#0	tab1	s1=-1 s2=1	nk=24
+T060_dp_C_PGRK	6	1	48	C PG,RK	q=7 d=13 / fenetre#6817	tab0	s1=1 s2=-1	nk=24
+T061_dp_C_PGGR	7	1	34	C PG,GR	q=26 d=25 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T062_dp_C_PGGR	6	1	63	C PG,GR	q=2 d=1 / primer 90413 regle 1	tab1	s1=-1 s2=1	nk=24
+T063_dp_C_PGGR	10	1	48	C PG,GR	q=7 d=13 / primer 73 regle 2	tab0	s1=1 s2=-1	nk=24
+T064_dp_C_PGPG	6	1	34	C PG,PG	q=26 d=25 / q=3 d=2	tab0	s1=1 s2=1	nk=24
+T065_dp_C_PGPG	9	1	63	C PG,PG	q=2 d=1 / q=13 d=12	tab1	s1=-1 s2=1	nk=24
+T066_dp_C_PGPG	9	1	48	C PG,PG	q=7 d=13 / q=9 d=19	tab0	s1=1 s2=-1	nk=24
+T067_dp_M_RKRK	9	1	34	M RK,RK	fenetre#13670 / fenetre#13677	tab0	s1=-1 s2=1	nk=24
+T068_dp_M_RKRK	11	1	63	M RK,RK	fenetre#21215 / fenetre#7	tab1	s1=1 s2=-1	nk=24
+T069_dp_M_RKRK	6	1	48	M RK,RK	fenetre#0 / fenetre#9	tab0	s1=-1 s2=-1	nk=24
+T070_dp_M_RKAC	12	1	34	M RK,AC	fenetre#2274 / L=1	tab0	s1=-1 s2=1	nk=24
+T071_dp_M_RKAC	0	1	63	M RK,AC	fenetre#21215 / L=96	tab1	s1=1 s2=-1	nk=0
+T072_dp_M_RKAC	2	1	48	M RK,AC	fenetre#0 / L=33	tab0	s1=-1 s2=-1	nk=12
+T073_dp_M_GRAC	10	1	34	M GR,AC	primer 73 regle 1 / L=1	tab0	s1=-1 s2=1	nk=24
+T074_dp_M_GRAC	0	1	63	M GR,AC	primer 48215 regle 2 / L=96	tab1	s1=1 s2=-1	nk=0
+T075_dp_M_GRAC	4	1	48	M GR,AC	primer 90413 regle 1 / L=33	tab0	s1=-1 s2=-1	nk=12
+T076_dp_M_PGAC	9	1	34	M PG,AC	q=26 d=25 / L=1	tab0	s1=-1 s2=1	nk=24
+T077_dp_M_PGAC	0	1	63	M PG,AC	q=2 d=1 / L=96	tab1	s1=1 s2=-1	nk=0
+T078_dp_M_PGAC	2	1	48	M PG,AC	q=7 d=13 / L=33	tab0	s1=-1 s2=-1	nk=12
+T079_dp_M_RKGR	7	1	34	M RK,GR	fenetre#19022 / primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T080_dp_M_RKGR	11	1	63	M RK,GR	fenetre#21215 / primer 90413 regle 1	tab1	s1=1 s2=-1	nk=24
+T081_dp_M_RKGR	6	1	48	M RK,GR	fenetre#0 / primer 73 regle 2	tab0	s1=-1 s2=-1	nk=24
+T082_dp_M_GRRK	10	1	34	M GR,RK	primer 73 regle 1 / fenetre#21215	tab0	s1=-1 s2=1	nk=24
+T083_dp_M_GRRK	7	1	63	M GR,RK	primer 48215 regle 2 / fenetre#0	tab1	s1=1 s2=-1	nk=24
+T084_dp_M_GRRK	9	1	48	M GR,RK	primer 90413 regle 1 / fenetre#18189	tab0	s1=-1 s2=-1	nk=24
+T085_dp_M_GRGR	10	1	34	M GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T086_dp_M_GRGR	10	1	63	M GR,GR	primer 90413 regle 2 / primer 73 regle 1	tab1	s1=1 s2=-1	nk=24
+T087_dp_M_GRGR	9	1	48	M GR,GR	primer 12345 regle 1 / primer 05 regle 2	tab0	s1=-1 s2=-1	nk=24
+T088_dp_M_RKPG	6	1	34	M RK,PG	fenetre#9014 / q=2 d=1	tab0	s1=-1 s2=1	nk=24
+T089_dp_M_RKPG	11	1	63	M RK,PG	fenetre#21215 / q=7 d=13	tab1	s1=1 s2=-1	nk=24
+T090_dp_M_RKPG	6	1	48	M RK,PG	fenetre#0 / q=26 d=25	tab0	s1=-1 s2=-1	nk=24
+T091_dp_M_GRPG	10	1	34	M GR,PG	primer 73 regle 1 / q=2 d=1	tab0	s1=-1 s2=1	nk=24
+T092_dp_M_GRPG	7	1	63	M GR,PG	primer 48215 regle 2 / q=7 d=13	tab1	s1=1 s2=-1	nk=24
+T093_dp_M_GRPG	9	1	48	M GR,PG	primer 90413 regle 1 / q=26 d=25	tab0	s1=-1 s2=-1	nk=24
+T094_dp_M_PGRK	9	1	34	M PG,RK	q=26 d=25 / fenetre#21215	tab0	s1=-1 s2=1	nk=24
+T095_dp_M_PGRK	7	1	63	M PG,RK	q=2 d=1 / fenetre#0	tab1	s1=1 s2=-1	nk=24
+T096_dp_M_PGRK	8	1	48	M PG,RK	q=7 d=13 / fenetre#17636	tab0	s1=-1 s2=-1	nk=24
+T097_dp_M_PGGR	9	1	34	M PG,GR	q=26 d=25 / primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T098_dp_M_PGGR	7	1	63	M PG,GR	q=2 d=1 / primer 90413 regle 1	tab1	s1=1 s2=-1	nk=24
+T099_dp_M_PGGR	8	1	48	M PG,GR	q=7 d=13 / primer 73 regle 2	tab0	s1=-1 s2=-1	nk=24
+T100_dp_M_PGPG	9	1	34	M PG,PG	q=26 d=25 / q=3 d=2	tab0	s1=-1 s2=1	nk=24
+T101_dp_M_PGPG	7	1	63	M PG,PG	q=2 d=1 / q=13 d=12	tab1	s1=1 s2=-1	nk=24
+T102_dp_M_PGPG	8	1	48	M PG,PG	q=7 d=13 / q=9 d=19	tab0	s1=-1 s2=-1	nk=24
+T103_dp_P_ACAC	11	1	34	P AC,AC	L=1 / L=2	tab0	s1=1 s2=1	nk=24
+T104_dp_P_ACAC	0	1	63	P AC,AC	L=95 / L=96	tab1	s1=-1 s2=1	nk=0
+T105_dp_P_ACAC	2	1	48	P AC,AC	L=21 / L=40	tab0	s1=1 s2=-1	nk=10
+T106_dm_P_AC	11	-1	34	P AC	L=1	tab1	s1=1 s2=1	nk=24
+T107_dm_P_AC	0	-1	62	P AC	L=96	tab0	s1=-1 s2=1	nk=0
+T108_dm_P_AC	2	-1	48	P AC	L=33	tab1	s1=1 s2=-1	nk=12
+T109_dm_P_RK	11	-1	34	P RK	fenetre#12178	tab1	s1=1 s2=1	nk=24
+T110_dm_P_RK	11	-1	62	P RK	fenetre#21215	tab0	s1=-1 s2=1	nk=24
+T111_dm_P_RK	11	-1	48	P RK	fenetre#0	tab1	s1=1 s2=-1	nk=24
+T112_dm_P_GR	11	-1	34	P GR	primer 73 regle 1	tab1	s1=1 s2=1	nk=24
+T113_dm_P_GR	11	-1	62	P GR	primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T114_dm_P_GR	11	-1	48	P GR	primer 90413 regle 1	tab1	s1=1 s2=-1	nk=24
+T115_dm_P_PG	11	-1	34	P PG	q=26 d=25	tab1	s1=1 s2=1	nk=24
+T116_dm_P_PG	11	-1	62	P PG	q=2 d=1	tab0	s1=-1 s2=1	nk=24
+T117_dm_P_PG	11	-1	48	P PG	q=7 d=13	tab1	s1=1 s2=-1	nk=24
+T118_dm_C_RK	8	-1	34	C RK	fenetre#8203	tab1	s1=1 s2=1	nk=24
+T119_dm_C_RK	5	-1	62	C RK	fenetre#21215	tab0	s1=-1 s2=1	nk=24
+T120_dm_C_RK	10	-1	48	C RK	fenetre#0	tab1	s1=1 s2=-1	nk=24
+T121_dm_C_GR	9	-1	34	C GR	primer 73 regle 1	tab1	s1=1 s2=1	nk=24
+T122_dm_C_GR	7	-1	62	C GR	primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T123_dm_C_GR	8	-1	48	C GR	primer 90413 regle 1	tab1	s1=1 s2=-1	nk=24
+T124_dm_C_PG	9	-1	34	C PG	q=26 d=25	tab1	s1=1 s2=1	nk=24
+T125_dm_C_PG	10	-1	62	C PG	q=2 d=1	tab0	s1=-1 s2=1	nk=24
+T126_dm_C_PG	8	-1	48	C PG	q=7 d=13	tab1	s1=1 s2=-1	nk=24
+T127_dm_P_ACRK	11	-1	34	P AC,RK	L=1 / fenetre#21215	tab1	s1=1 s2=1	nk=24
+T128_dm_P_ACRK	0	-1	62	P AC,RK	L=96 / fenetre#0	tab0	s1=-1 s2=1	nk=0
+T129_dm_P_ACRK	2	-1	48	P AC,RK	L=33 / fenetre#15852	tab1	s1=1 s2=-1	nk=12
+T130_dm_P_RKRK	11	-1	34	P RK,RK	fenetre#4271 / fenetre#4278	tab1	s1=1 s2=1	nk=24
+T131_dm_P_RKRK	11	-1	62	P RK,RK	fenetre#21215 / fenetre#7	tab0	s1=-1 s2=1	nk=24
+T132_dm_P_RKRK	11	-1	48	P RK,RK	fenetre#0 / fenetre#9	tab1	s1=1 s2=-1	nk=24
+T133_dm_P_GRRK	11	-1	34	P GR,RK	primer 73 regle 1 / fenetre#21215	tab1	s1=1 s2=1	nk=24
+T134_dm_P_GRRK	11	-1	62	P GR,RK	primer 48215 regle 2 / fenetre#0	tab0	s1=-1 s2=1	nk=24
+T135_dm_P_GRRK	11	-1	48	P GR,RK	primer 90413 regle 1 / fenetre#11820	tab1	s1=1 s2=-1	nk=24
+T136_dm_P_GRGR	11	-1	34	P GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab1	s1=1 s2=1	nk=24
+T137_dm_P_GRGR	11	-1	62	P GR,GR	primer 90413 regle 2 / primer 73 regle 1	tab0	s1=-1 s2=1	nk=24
+T138_dm_P_GRGR	11	-1	48	P GR,GR	primer 12345 regle 1 / primer 05 regle 2	tab1	s1=1 s2=-1	nk=24
+T139_dm_P_ACGR	11	-1	34	P AC,GR	L=1 / primer 48215 regle 2	tab1	s1=1 s2=1	nk=24
+T140_dm_P_ACGR	0	-1	62	P AC,GR	L=96 / primer 90413 regle 1	tab0	s1=-1 s2=1	nk=0
+T141_dm_P_ACGR	2	-1	48	P AC,GR	L=33 / primer 73 regle 2	tab1	s1=1 s2=-1	nk=12
+T142_dm_C_RKRK	10	-1	34	C RK,RK	fenetre#7198 / fenetre#7205	tab1	s1=1 s2=1	nk=24
+T143_dm_C_RKRK	8	-1	62	C RK,RK	fenetre#21215 / fenetre#7	tab0	s1=-1 s2=1	nk=24
+T144_dm_C_RKRK	6	-1	48	C RK,RK	fenetre#0 / fenetre#9	tab1	s1=1 s2=-1	nk=24
+T145_dm_C_GRRK	10	-1	34	C GR,RK	primer 73 regle 1 / fenetre#21215	tab1	s1=1 s2=1	nk=24
+T146_dm_C_GRRK	8	-1	62	C GR,RK	primer 48215 regle 2 / fenetre#0	tab0	s1=-1 s2=1	nk=24
+T147_dm_C_GRRK	9	-1	48	C GR,RK	primer 90413 regle 1 / fenetre#10092	tab1	s1=1 s2=-1	nk=24
+T148_dm_C_GRGR	10	-1	34	C GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab1	s1=1 s2=1	nk=24
+T149_dm_C_GRGR	8	-1	62	C GR,GR	primer 90413 regle 2 / primer 73 regle 1	tab0	s1=-1 s2=1	nk=24
+T150_dm_C_GRGR	9	-1	48	C GR,GR	primer 12345 regle 1 / primer 05 regle 2	tab1	s1=1 s2=-1	nk=24
+T151_dm_P_ACPG	11	-1	34	P AC,PG	L=1 / q=2 d=1	tab1	s1=1 s2=1	nk=24
+T152_dm_P_ACPG	0	-1	62	P AC,PG	L=96 / q=7 d=13	tab0	s1=-1 s2=1	nk=0
+T153_dm_P_ACPG	2	-1	48	P AC,PG	L=33 / q=26 d=25	tab1	s1=1 s2=-1	nk=12
+T154_dm_P_PGRK	11	-1	34	P PG,RK	q=26 d=25 / fenetre#21215	tab1	s1=1 s2=1	nk=24
+T155_dm_P_PGRK	11	-1	62	P PG,RK	q=2 d=1 / fenetre#0	tab0	s1=-1 s2=1	nk=24
+T156_dm_P_PGRK	11	-1	48	P PG,RK	q=7 d=13 / fenetre#3398	tab1	s1=1 s2=-1	nk=24
+T157_dm_P_PGGR	11	-1	34	P PG,GR	q=26 d=25 / primer 48215 regle 2	tab1	s1=1 s2=1	nk=24
+T158_dm_P_PGGR	11	-1	62	P PG,GR	q=2 d=1 / primer 90413 regle 1	tab0	s1=-1 s2=1	nk=24
+T159_dm_P_PGGR	11	-1	48	P PG,GR	q=7 d=13 / primer 73 regle 2	tab1	s1=1 s2=-1	nk=24
+T160_dm_P_PGPG	11	-1	34	P PG,PG	q=26 d=25 / q=3 d=2	tab1	s1=1 s2=1	nk=24
+T161_dm_P_PGPG	11	-1	62	P PG,PG	q=2 d=1 / q=13 d=12	tab0	s1=-1 s2=1	nk=24
+T162_dm_P_PGPG	11	-1	48	P PG,PG	q=7 d=13 / q=9 d=19	tab1	s1=1 s2=-1	nk=24
+T163_dm_C_PGRK	8	-1	34	C PG,RK	q=26 d=25 / fenetre#21215	tab1	s1=1 s2=1	nk=24
+T164_dm_C_PGRK	10	-1	62	C PG,RK	q=2 d=1 / fenetre#0	tab0	s1=-1 s2=1	nk=24
+T165_dm_C_PGRK	10	-1	48	C PG,RK	q=7 d=13 / fenetre#5558	tab1	s1=1 s2=-1	nk=24
+T166_dm_C_PGGR	8	-1	34	C PG,GR	q=26 d=25 / primer 48215 regle 2	tab1	s1=1 s2=1	nk=24
+T167_dm_C_PGGR	8	-1	62	C PG,GR	q=2 d=1 / primer 90413 regle 1	tab0	s1=-1 s2=1	nk=24
+T168_dm_C_PGGR	7	-1	48	C PG,GR	q=7 d=13 / primer 73 regle 2	tab1	s1=1 s2=-1	nk=24
+T169_dm_C_PGPG	13	-1	34	C PG,PG	q=26 d=25 / q=3 d=2	tab1	s1=1 s2=1	nk=24
+T170_dm_C_PGPG	8	-1	62	C PG,PG	q=2 d=1 / q=13 d=12	tab0	s1=-1 s2=1	nk=24
+T171_dm_C_PGPG	8	-1	48	C PG,PG	q=7 d=13 / q=9 d=19	tab1	s1=1 s2=-1	nk=24
+T172_dm_M_RKRK	7	-1	34	M RK,RK	fenetre#16481 / fenetre#16488	tab1	s1=-1 s2=1	nk=24
+T173_dm_M_RKRK	5	-1	62	M RK,RK	fenetre#21215 / fenetre#7	tab0	s1=1 s2=-1	nk=24
+T174_dm_M_RKRK	7	-1	48	M RK,RK	fenetre#0 / fenetre#9	tab1	s1=-1 s2=-1	nk=24
+T175_dm_M_RKAC	8	-1	34	M RK,AC	fenetre#15399 / L=1	tab1	s1=-1 s2=1	nk=24
+T176_dm_M_RKAC	0	-1	62	M RK,AC	fenetre#21215 / L=96	tab0	s1=1 s2=-1	nk=0
+T177_dm_M_RKAC	3	-1	48	M RK,AC	fenetre#0 / L=33	tab1	s1=-1 s2=-1	nk=12
+T178_dm_M_GRAC	9	-1	34	M GR,AC	primer 73 regle 1 / L=1	tab1	s1=-1 s2=1	nk=24
+T179_dm_M_GRAC	0	-1	62	M GR,AC	primer 48215 regle 2 / L=96	tab0	s1=1 s2=-1	nk=0
+T180_dm_M_GRAC	2	-1	48	M GR,AC	primer 90413 regle 1 / L=33	tab1	s1=-1 s2=-1	nk=12
+T181_dm_M_PGAC	9	-1	34	M PG,AC	q=26 d=25 / L=1	tab1	s1=-1 s2=1	nk=24
+T182_dm_M_PGAC	0	-1	62	M PG,AC	q=2 d=1 / L=96	tab0	s1=1 s2=-1	nk=0
+T183_dm_M_PGAC	2	-1	48	M PG,AC	q=7 d=13 / L=33	tab1	s1=-1 s2=-1	nk=12
+T184_dm_M_RKGR	9	-1	34	M RK,GR	fenetre#10849 / primer 48215 regle 2	tab1	s1=-1 s2=1	nk=24
+T185_dm_M_RKGR	5	-1	62	M RK,GR	fenetre#21215 / primer 90413 regle 1	tab0	s1=1 s2=-1	nk=24
+T186_dm_M_RKGR	7	-1	48	M RK,GR	fenetre#0 / primer 73 regle 2	tab1	s1=-1 s2=-1	nk=24
+T187_dm_M_GRRK	9	-1	34	M GR,RK	primer 73 regle 1 / fenetre#21215	tab1	s1=-1 s2=1	nk=24
+T188_dm_M_GRRK	8	-1	62	M GR,RK	primer 48215 regle 2 / fenetre#0	tab0	s1=1 s2=-1	nk=24
+T189_dm_M_GRRK	6	-1	48	M GR,RK	primer 90413 regle 1 / fenetre#15724	tab1	s1=-1 s2=-1	nk=24
+T190_dm_M_GRGR	9	-1	34	M GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab1	s1=-1 s2=1	nk=24
+T191_dm_M_GRGR	9	-1	62	M GR,GR	primer 90413 regle 2 / primer 73 regle 1	tab0	s1=1 s2=-1	nk=24
+T192_dm_M_GRGR	10	-1	48	M GR,GR	primer 12345 regle 1 / primer 05 regle 2	tab1	s1=-1 s2=-1	nk=24
+T193_dm_M_RKPG	8	-1	34	M RK,PG	fenetre#16363 / q=2 d=1	tab1	s1=-1 s2=1	nk=24
+T194_dm_M_RKPG	5	-1	62	M RK,PG	fenetre#21215 / q=7 d=13	tab0	s1=1 s2=-1	nk=24
+T195_dm_M_RKPG	7	-1	48	M RK,PG	fenetre#0 / q=26 d=25	tab1	s1=-1 s2=-1	nk=24
+T196_dm_M_GRPG	9	-1	34	M GR,PG	primer 73 regle 1 / q=2 d=1	tab1	s1=-1 s2=1	nk=24
+T197_dm_M_GRPG	8	-1	62	M GR,PG	primer 48215 regle 2 / q=7 d=13	tab0	s1=1 s2=-1	nk=24
+T198_dm_M_GRPG	6	-1	48	M GR,PG	primer 90413 regle 1 / q=26 d=25	tab1	s1=-1 s2=-1	nk=24
+T199_dm_M_PGRK	9	-1	34	M PG,RK	q=26 d=25 / fenetre#21215	tab1	s1=-1 s2=1	nk=24
+T200_dm_M_PGRK	6	-1	62	M PG,RK	q=2 d=1 / fenetre#0	tab0	s1=1 s2=-1	nk=24
+T201_dm_M_PGRK	8	-1	48	M PG,RK	q=7 d=13 / fenetre#5982	tab1	s1=-1 s2=-1	nk=24
+T202_dm_M_PGGR	9	-1	34	M PG,GR	q=26 d=25 / primer 48215 regle 2	tab1	s1=-1 s2=1	nk=24
+T203_dm_M_PGGR	6	-1	62	M PG,GR	q=2 d=1 / primer 90413 regle 1	tab0	s1=1 s2=-1	nk=24
+T204_dm_M_PGGR	8	-1	48	M PG,GR	q=7 d=13 / primer 73 regle 2	tab1	s1=-1 s2=-1	nk=24
+T205_dm_M_PGPG	9	-1	34	M PG,PG	q=26 d=25 / q=3 d=2	tab1	s1=-1 s2=1	nk=24
+T206_dm_M_PGPG	6	-1	62	M PG,PG	q=2 d=1 / q=13 d=12	tab0	s1=1 s2=-1	nk=24
+T207_dm_M_PGPG	8	-1	48	M PG,PG	q=7 d=13 / q=9 d=19	tab1	s1=-1 s2=-1	nk=24
+T208_dm_P_ACAC	11	-1	34	P AC,AC	L=1 / L=2	tab1	s1=1 s2=1	nk=24
+T209_dm_P_ACAC	0	-1	62	P AC,AC	L=95 / L=96	tab0	s1=-1 s2=1	nk=0
+T210_dm_P_ACAC	2	-1	48	P AC,AC	L=21 / L=40	tab1	s1=1 s2=-1	nk=11
+T211_d0_P_AC	11	0	0	P AC	L=1	tab0	s1=1 s2=1	nk=24
+T212_d0_P_RK	11	0	0	P RK	fenetre#9525	tab0	s1=1 s2=1	nk=24
+T213_d0_P_GR	11	0	0	P GR	primer 73 regle 1	tab0	s1=1 s2=1	nk=24
+T214_d0_P_PG	11	0	0	P PG	q=26 d=25	tab0	s1=1 s2=1	nk=24
+T215_d0_C_RK	8	0	0	C RK	fenetre#13976	tab0	s1=1 s2=1	nk=24
+T216_d0_C_GR	10	0	0	C GR	primer 73 regle 1	tab0	s1=1 s2=1	nk=24
+T217_d0_C_PG	8	0	0	C PG	q=26 d=25	tab0	s1=1 s2=1	nk=24
+T218_d0_P_ACRK	11	0	0	P AC,RK	L=1 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T219_d0_P_RKRK	11	0	0	P RK,RK	fenetre#1159 / fenetre#1166	tab0	s1=1 s2=1	nk=24
+T220_d0_P_GRRK	11	0	0	P GR,RK	primer 73 regle 1 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T221_d0_P_GRGR	11	0	0	P GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T222_d0_P_ACGR	11	0	0	P AC,GR	L=1 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T223_d0_C_RKRK	10	0	0	C RK,RK	fenetre#7582 / fenetre#7589	tab0	s1=1 s2=1	nk=24
+T224_d0_C_GRRK	8	0	0	C GR,RK	primer 73 regle 1 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T225_d0_C_GRGR	9	0	0	C GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T226_d0_P_ACPG	11	0	0	P AC,PG	L=1 / q=2 d=1	tab0	s1=1 s2=1	nk=24
+T227_d0_P_PGRK	11	0	0	P PG,RK	q=26 d=25 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T228_d0_P_PGGR	11	0	0	P PG,GR	q=26 d=25 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T229_d0_P_PGPG	11	0	0	P PG,PG	q=26 d=25 / q=3 d=2	tab0	s1=1 s2=1	nk=24
+T230_d0_C_PGRK	8	0	0	C PG,RK	q=26 d=25 / fenetre#21215	tab0	s1=1 s2=1	nk=24
+T231_d0_C_PGGR	9	0	0	C PG,GR	q=26 d=25 / primer 48215 regle 2	tab0	s1=1 s2=1	nk=24
+T232_d0_C_PGPG	7	0	0	C PG,PG	q=26 d=25 / q=3 d=2	tab0	s1=1 s2=1	nk=24
+T233_d0_M_RKRK	10	0	0	M RK,RK	fenetre#14901 / fenetre#14908	tab0	s1=-1 s2=1	nk=24
+T234_d0_M_RKAC	7	0	0	M RK,AC	fenetre#1762 / L=1	tab0	s1=-1 s2=1	nk=24
+T235_d0_M_GRAC	10	0	0	M GR,AC	primer 73 regle 1 / L=1	tab0	s1=-1 s2=1	nk=24
+T236_d0_M_PGAC	9	0	0	M PG,AC	q=26 d=25 / L=1	tab0	s1=-1 s2=1	nk=24
+T237_d0_M_RKGR	10	0	0	M RK,GR	fenetre#20848 / primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T238_d0_M_GRRK	10	0	0	M GR,RK	primer 73 regle 1 / fenetre#21215	tab0	s1=-1 s2=1	nk=24
+T239_d0_M_GRGR	10	0	0	M GR,GR	primer 73 regle 1 / primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T240_d0_M_RKPG	6	0	0	M RK,PG	fenetre#9949 / q=2 d=1	tab0	s1=-1 s2=1	nk=24
+T241_d0_M_GRPG	10	0	0	M GR,PG	primer 73 regle 1 / q=2 d=1	tab0	s1=-1 s2=1	nk=24
+T242_d0_M_PGRK	9	0	0	M PG,RK	q=26 d=25 / fenetre#21215	tab0	s1=-1 s2=1	nk=24
+T243_d0_M_PGGR	9	0	0	M PG,GR	q=26 d=25 / primer 48215 regle 2	tab0	s1=-1 s2=1	nk=24
+T244_d0_M_PGPG	9	0	0	M PG,PG	q=26 d=25 / q=3 d=2	tab0	s1=-1 s2=1	nk=24
+T245_d0_P_ACAC	11	0	0	P AC,AC	L=1 / L=2	tab0	s1=1 s2=1	nk=24

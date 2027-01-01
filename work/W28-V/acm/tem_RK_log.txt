@@ -1,0 +1,4 @@
+verif_acm.js RK textes 0-2 de work/W28-V/acm_temoins_RK.txt ; VMIN 4 -- 26/12/2026 19:41:14
+N4 : cellules 13386240 ; a v >= 4 : 2273817 ; v max 15 ; coherentes a v >= 4 : 1 (non resolues 0) ; 8:1 (13 s)
+N5 : cellules 13386240 ; a v >= 4 : 2257365 ; v max 15 ; coherentes a v >= 4 : 21 (non resolues 0) ; 10:21 (23 s)
+N6 : cellules 13386240 ; a v >= 4 : 2279959 ; v max 15 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (33 s)

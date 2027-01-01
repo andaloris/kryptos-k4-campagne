@@ -1,0 +1,12 @@
+texte	forme	flux	nature	L	m	equations	solutions	v	trivial
+Y1	F2	std c-p	C	1	1	20	1	16.00	-
+Y1	F2	std c-p	P	1	1	20	1	16.00	-
+Y2	F2	kry c+p	C	2	1	20	1	16.00	-
+Y2	F2	kry c+p	P	2	1	20	1	16.00	-
+Y3	F2	kry c-p	C	35	1	9	13	5.79	-
+Y3	F2	kry c-p	C	40	1	9	13	5.79	-
+Y3	F2	kry c-p	C	67	1	7	13	3.79	-
+Y3	F2	kry c-p	P	8	1	8	13	4.79	b0
+Y3	F2	kry c-p	P	9	1	6	26	3.00	b0
+Y3	F2	kry c-p	P	40	1	9	13	5.79	-
+Y4	F2	std c+p	C	7	1	20	1	16.00	-

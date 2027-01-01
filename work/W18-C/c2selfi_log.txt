@@ -1,0 +1,3 @@
+c2.exe self c2selfi textes_nul.txt perm=ident  2026-12-18T21:35:45
+identite seule
+groupes distincts : 1

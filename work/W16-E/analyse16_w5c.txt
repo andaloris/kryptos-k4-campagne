@@ -1,0 +1,22 @@
+
+== w5c : couples NOUVEAUX, jeu de base, tous flux ==
+h	K4	melanges min..max (moyenne)	rang K4 (1 = plus haut)	cumul h>=k : K4	melanges min..max	nb melanges >= K4	rang cumul
+1	4233860	4268058..4546198 (4379225.0)	21/21	4314140	4346651..4629248	20	21/21
+2	78383	75388..91535 (80439.1)	14/21	80280	77045..93500	13	14/21
+3	1851	1506..2352 (1940.9)	15/21	1897	1550..2398	15	16/21
+4	45	33..112 (53.6)	14/21	46	35..113	14	14/21
+5	1	0..3 (0.9)	6/21	1	0..3	11	6/21
+
+== tout : couples NOUVEAUX, jeu de base, tous flux ==
+h	K4	melanges min..max (moyenne)	rang K4 (1 = plus haut)	cumul h>=k : K4	melanges min..max	nb melanges >= K4	rang cumul
+1	4233860	4268058..4546198 (4379225.0)	21/21	4314140	4346651..4629248	20	21/21
+2	78383	75388..91535 (80439.1)	14/21	80280	77045..93500	13	14/21
+3	1851	1506..2352 (1940.9)	15/21	1897	1550..2398	15	16/21
+4	45	33..112 (53.6)	14/21	46	35..113	14	14/21
+5	1	0..3 (0.9)	6/21	1	0..3	11	6/21
+
+== lectures directes hors mots connus, couples NOUVEAUX (lignes ecrites : h>=4 ou note >= -5.8 ; note -99 = < 30 fenetres) ==
+K4 meilleure note ecrite : -99.000 [w5c kry-S p1=44 p2=25 h=4 decimation_a=24_b=71#2302] ; meilleur melange : -5.752 ; (seuil alerte -5,2 et +0,3 sur le meilleur melange)
+Aucune alerte.
+
+== systemes de K4 a h >= 5 (couples nouveaux ET anciens, marques) ==

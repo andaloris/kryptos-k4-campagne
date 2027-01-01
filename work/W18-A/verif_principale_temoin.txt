@@ -1,0 +1,24 @@
+Temoins plantes des jointures de verif_principale.js -- 18/12/2026 21:54:47
+
+(P) {RK,RK} tableau KRYPTOS, cellule plantee 9489- 17103- : 485 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(P) {RK,RK} tableau KRYPTOS, cellule plantee 698- 14301- : 88 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(P) {GR,RK} tableau KRYPTOS, cellule plantee 372+ 105828- : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(P) {GR,RK} tableau std, cellule plantee 2350+ 179874+ : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(P) {GR,GR} tableau std, cellule plantee 44054+ 107120+ : 53 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(P) {GR,GR} tableau std, cellule plantee 57622+ 186782+ : 9 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(C) {RK,RK} tableau std, cellule plantee 442+ 1636+ : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(C) {RK,RK} tableau std, cellule plantee 11796- 15539- : 3 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(C) {GR,RK} tableau std, cellule plantee 8300+ 138106+ : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(C) {GR,RK} tableau std, cellule plantee 15739- 14223- : 2 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(C) {GR,GR} tableau KRYPTOS, cellule plantee 20341- 24527- : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(C) {GR,GR} tableau std, cellule plantee 3976+ 164770+ : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {RK,RK} tableau std, cellule plantee 7438+ 2056+ : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {RK,RK} tableau std, cellule plantee 5823+ 13103- : 2 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {GR,RK} tableau KRYPTOS, cellule plantee 129120+ 10760+ : 42 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {GR,RK} tableau std, cellule plantee 108118- 12382+ : 2 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {RK,GR} tableau std, cellule plantee 15388+ 101520+ : 2 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {RK,GR} tableau KRYPTOS, cellule plantee 3317- 171763- : 22 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {GR,GR} tableau KRYPTOS, cellule plantee 126257- 106595- : 1 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+(M) {GR,GR} tableau KRYPTOS, cellule plantee 149388+ 190680+ : 2 cellule(s) coherente(s) trouvee(s), plantee RETROUVEE
+
+Bilan : 20 temoins retrouves sur 20

@@ -1,0 +1,12 @@
+Nombre de digrammes par cellule : 1536 identiques au sous-agent, 0 ecart(s) ; cellules a 0 digramme : 392
+Seuil >= 1 digramme(s), cellules ou le texte focal est coherent et au plus 1 des 20 autres : K4:5 M01:7 M02:5 M03:7 M04:5 M05:5 M06:7 M07:5 M08:6 M09:7 M10:5 M11:7 M12:5 M13:2 M14:1 M15:2 M16:10 M17:5 M18:12 M19:0 M20:7
+  K4 = 5 ; melanges min 0, mediane 5, max 12 ; melanges >= K4 : 16/20
+Seuil >= 8 digramme(s), cellules ou le texte focal est coherent et au plus 1 des 20 autres : K4:0 M01:0 M02:1 M03:0 M04:1 M05:0 M06:2 M07:0 M08:2 M09:0 M10:0 M11:1 M12:0 M13:0 M14:0 M15:2 M16:0 M17:1 M18:0 M19:0 M20:1
+  K4 = 0 ; melanges min 0, mediane 0, max 2 ; melanges >= K4 : 20/20
+Cellules de K4 (coherent, au plus 1 melange coherent, >= 1 digramme) :
+  B1|T=std|s=+1|L=30|ph=0|sq=6 : 7 digrammes, 1 melange(s) coherent(s)
+  B1|T=std|s=+1|L=30|ph=1|sq=6 : 6 digrammes, 0 melange(s) coherent(s)
+  B1|T=std|s=+1|L=30|ph=1|sq=5 : 6 digrammes, 0 melange(s) coherent(s)
+  B1|T=kry|s=+1|L=28|ph=1|sq=6 : 7 digrammes, 1 melange(s) coherent(s)
+  B1|T=kry|s=-1|L=63|ph=1|sq=5 : 5 digrammes, 1 melange(s) coherent(s)
+Cellules a >= 8 digrammes : 440 ; K4 coherent dans 0 ; melanges coherents par texte : 0 1 0 1 0 2 0 2 0 0 1 0 0 0 2 0 1 0 0 1

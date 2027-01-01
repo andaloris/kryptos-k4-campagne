@@ -1,0 +1,1026 @@
+structure AP1>GR Vig,Vig
+structure GR>AP1 Beau,Vig
+structure GR>AP1 Vig,Vig
+structure AP1>GR Beau,Vig
+structure AP1>GR Vig,Var
+structure GR>AP1 Beau,Beau
+structure GR>AP1 Vig,Beau
+structure GR>AP1 Vig,Var
+structure GR>AP2 Vig,Vig
+structure AP2>GR Vig,Var
+structure AP1>GR Beau,Var
+structure AP1>GR Vig,Beau
+structure GR>AP2 Vig,Beau
+structure GR>AP1 Var,Vig
+structure AP1>GR Var,Var
+structure AP2>GR Beau,Var
+structure AP2>GR Vig,Beau
+structure AP2>GR Var,Var
+structure AP1>GR Beau,Beau
+structure GR>AP2 Var,Vig
+structure GR>AP1 Var,Beau
+structure AP3>GR Vig,Beau
+structure GR>AP3 Var,Vig
+structure AP2>GR Beau,Beau
+structure AP2>GR Vig,Vig
+structure GR>AP2 Var,Beau
+structure GR>AP2 Beau,Vig
+structure AP3>GR Beau,Beau
+structure AP3>GR Vig,Vig
+structure GR>AP3 Var,Beau
+structure AP2>GR Beau,Vig
+structure GR>AP3 Beau,Vig
+structure AP4>GR Vig,Vig
+structure GR>AP2 Beau,Beau
+structure AP3>GR Beau,Vig
+structure GR>AP4 Beau,Vig
+structure GR>AP2 Vig,Var
+structure GR>AP3 Beau,Beau
+structure AP4>GR Beau,Vig
+structure GR>AP3 Vig,Vig
+structure GR>AP3 Vig,Var
+structure GR>AP4 Beau,Beau
+structure AP3>GR Vig,Var
+structure GR>AP4 Vig,Vig
+structure GR>AP4 Vig,Var
+structure GR>AP3 Vig,Beau
+structure GR>AP5 Vig,Vig
+structure AP4>GR Vig,Var
+structure AP3>GR Beau,Var
+structure GR>AP4 Vig,Beau
+structure AP5>GR Vig,Var
+structure GR>AP5 Vig,Beau
+structure AP4>GR Beau,Var
+structure AP3>GR Var,Var
+structure AP5>GR Beau,Var
+structure AP4>GR Var,Var
+structure AP4>GR Vig,Beau
+structure AP5>GR Var,Var
+structure GR>AP4 Var,Vig
+structure AP5>GR Vig,Beau
+structure AP6>GR Vig,Beau
+structure GR>AP5 Var,Vig
+structure AP4>GR Beau,Beau
+structure GR>AP6 Var,Vig
+structure AP5>GR Beau,Beau
+structure GR>AP4 Var,Beau
+structure AP6>GR Beau,Beau
+structure GR>AP5 Var,Beau
+structure AP5>GR Vig,Vig
+structure GR>AP6 Var,Beau
+structure AP6>GR Vig,Vig
+structure GR>AP5 Beau,Vig
+structure AP7>GR Vig,Vig
+structure GR>AP6 Beau,Vig
+structure GR>AP7 Beau,Vig
+structure AP5>GR Beau,Vig
+structure AP6>GR Beau,Vig
+structure AP7>GR Beau,Vig
+structure GR>AP5 Beau,Beau
+structure GR>AP6 Beau,Beau
+structure GR>AP7 Beau,Beau
+structure GR>AP5 Vig,Var
+structure GR>AP6 Vig,Var
+structure GR>AP7 Vig,Var
+structure GR>AP6 Vig,Vig
+structure GR>AP7 Vig,Vig
+structure GR>AP8 Vig,Vig
+structure AP6>GR Vig,Var
+structure AP7>GR Vig,Var
+structure AP8>GR Vig,Var
+structure GR>AP7 Vig,Beau
+structure GR>AP6 Vig,Beau
+structure GR>AP8 Vig,Beau
+structure AP7>GR Beau,Var
+structure AP6>GR Beau,Var
+structure AP8>GR Beau,Var
+structure AP7>GR Var,Var
+structure AP8>GR Var,Var
+structure AP6>GR Var,Var
+structure AP8>GR Vig,Beau
+structure AP9>GR Vig,Beau
+structure AP7>GR Vig,Beau
+structure GR>AP8 Var,Vig
+structure GR>AP9 Var,Vig
+structure GR>AP7 Var,Vig
+structure AP8>GR Beau,Beau
+structure AP9>GR Beau,Beau
+structure AP7>GR Beau,Beau
+structure GR>AP8 Var,Beau
+structure GR>AP9 Var,Beau
+structure GR>AP7 Var,Beau
+structure AP9>GR Vig,Vig
+structure AP10>GR Vig,Vig
+structure AP8>GR Vig,Vig
+structure GR>AP9 Beau,Vig
+structure GR>AP10 Beau,Vig
+structure GR>AP8 Beau,Vig
+structure AP9>GR Beau,Vig
+structure AP10>GR Beau,Vig
+structure AP8>GR Beau,Vig
+structure GR>AP9 Beau,Beau
+structure GR>AP10 Beau,Beau
+structure GR>AP8 Beau,Beau
+structure GR>AP9 Vig,Var
+structure GR>AP10 Vig,Var
+structure GR>AP8 Vig,Var
+structure GR>AP11 Vig,Vig
+structure GR>AP10 Vig,Vig
+structure GR>AP9 Vig,Vig
+structure AP11>GR Vig,Var
+structure AP10>GR Vig,Var
+structure AP9>GR Vig,Var
+structure GR>AP11 Vig,Beau
+structure GR>AP10 Vig,Beau
+structure GR>AP9 Vig,Beau
+structure AP11>GR Beau,Var
+structure AP10>GR Beau,Var
+structure AP9>GR Beau,Var
+structure AP11>GR Var,Var
+structure AP10>GR Var,Var
+structure AP12>GR Vig,Beau
+structure AP9>GR Var,Var
+structure AP11>GR Vig,Beau
+structure GR>AP12 Var,Vig
+structure AP10>GR Vig,Beau
+structure GR>AP11 Var,Vig
+structure AP12>GR Beau,Beau
+structure GR>AP10 Var,Vig
+structure AP11>GR Beau,Beau
+structure GR>AP12 Var,Beau
+structure AP10>GR Beau,Beau
+structure GR>AP11 Var,Beau
+structure AP13>GR Vig,Vig
+structure GR>AP10 Var,Beau
+structure AP12>GR Vig,Vig
+structure GR>AP13 Beau,Vig
+structure AP11>GR Vig,Vig
+structure GR>AP12 Beau,Vig
+structure AP13>GR Beau,Vig
+structure GR>AP11 Beau,Vig
+structure AP12>GR Beau,Vig
+structure GR>AP13 Beau,Beau
+structure AP11>GR Beau,Vig
+structure GR>AP12 Beau,Beau
+structure GR>AP13 Vig,Var
+structure GR>AP11 Beau,Beau
+structure GR>AP14 Vig,Vig
+structure GR>AP12 Vig,Var
+structure GR>AP11 Vig,Var
+structure GR>AP13 Vig,Vig
+structure AP14>GR Vig,Var
+structure GR>AP12 Vig,Vig
+structure AP13>GR Vig,Var
+structure GR>AP14 Vig,Beau
+structure GR>AP13 Vig,Beau
+structure AP12>GR Vig,Var
+structure AP14>GR Beau,Var
+structure AP13>GR Beau,Var
+structure AP14>GR Var,Var
+structure GR>AP12 Vig,Beau
+structure AP13>GR Var,Var
+structure AP15>GR Vig,Beau
+structure AP12>GR Beau,Var
+structure AP14>GR Vig,Beau
+structure GR>AP15 Var,Vig
+structure AP12>GR Var,Var
+structure GR>AP14 Var,Vig
+structure AP15>GR Beau,Beau
+structure AP13>GR Vig,Beau
+structure GR>AP15 Var,Beau
+structure AP14>GR Beau,Beau
+structure GR>AP13 Var,Vig
+structure AP16>GR Vig,Vig
+structure GR>AP14 Var,Beau
+structure AP13>GR Beau,Beau
+structure GR>AP16 Beau,Vig
+structure GR>AP13 Var,Beau
+structure AP15>GR Vig,Vig
+structure AP16>GR Beau,Vig
+structure GR>AP15 Beau,Vig
+structure AP14>GR Vig,Vig
+structure GR>AP16 Beau,Beau
+structure AP15>GR Beau,Vig
+structure GR>AP14 Beau,Vig
+structure GR>AP16 Vig,Var
+structure GR>AP15 Beau,Beau
+structure AP14>GR Beau,Vig
+structure GR>AP17 Vig,Vig
+structure GR>AP14 Beau,Beau
+structure GR>AP15 Vig,Var
+structure AP17>GR Vig,Var
+structure GR>AP14 Vig,Var
+structure GR>AP16 Vig,Vig
+structure GR>AP17 Vig,Beau
+structure GR>AP15 Vig,Vig
+structure AP16>GR Vig,Var
+structure AP17>GR Beau,Var
+structure AP15>GR Vig,Var
+structure GR>AP16 Vig,Beau
+structure AP17>GR Var,Var
+structure GR>AP15 Vig,Beau
+structure AP16>GR Beau,Var
+structure AP18>GR Vig,Beau
+structure AP15>GR Beau,Var
+structure AP16>GR Var,Var
+structure GR>AP18 Var,Vig
+structure AP15>GR Var,Var
+structure AP17>GR Vig,Beau
+structure AP18>GR Beau,Beau
+structure AP16>GR Vig,Beau
+structure GR>AP17 Var,Vig
+structure GR>AP18 Var,Beau
+structure AP17>GR Beau,Beau
+structure GR>AP16 Var,Vig
+structure AP19>GR Vig,Vig
+structure GR>AP17 Var,Beau
+structure AP16>GR Beau,Beau
+structure GR>AP19 Beau,Vig
+structure AP18>GR Vig,Vig
+structure GR>AP16 Var,Beau
+structure AP19>GR Beau,Vig
+structure GR>AP18 Beau,Vig
+structure AP17>GR Vig,Vig
+structure GR>AP19 Beau,Beau
+structure AP18>GR Beau,Vig
+structure GR>AP17 Beau,Vig
+structure GR>AP18 Beau,Beau
+structure GR>AP19 Vig,Var
+structure AP17>GR Beau,Vig
+structure GR>AP18 Vig,Var
+structure GR>AP20 Vig,Vig
+structure GR>AP17 Beau,Beau
+structure GR>AP19 Vig,Vig
+structure AP20>GR Vig,Var
+structure GR>AP17 Vig,Var
+structure AP19>GR Vig,Var
+structure GR>AP20 Vig,Beau
+structure GR>AP18 Vig,Vig
+structure GR>AP19 Vig,Beau
+structure AP18>GR Vig,Var
+structure AP20>GR Beau,Var
+structure AP19>GR Beau,Var
+structure GR>AP18 Vig,Beau
+structure AP20>GR Var,Var
+structure AP19>GR Var,Var
+structure AP18>GR Beau,Var
+structure AP20>GR Vig,Beau
+structure AP21>GR Vig,Beau
+structure AP18>GR Var,Var
+structure GR>AP20 Var,Vig
+structure GR>AP21 Var,Vig
+structure AP19>GR Vig,Beau
+structure AP20>GR Beau,Beau
+structure AP21>GR Beau,Beau
+structure GR>AP19 Var,Vig
+structure GR>AP20 Var,Beau
+structure GR>AP21 Var,Beau
+structure AP19>GR Beau,Beau
+structure AP21>GR Vig,Vig
+structure AP22>GR Vig,Vig
+structure GR>AP19 Var,Beau
+structure GR>AP21 Beau,Vig
+structure GR>AP22 Beau,Vig
+structure AP20>GR Vig,Vig
+structure AP22>GR Beau,Vig
+structure AP21>GR Beau,Vig
+structure GR>AP20 Beau,Vig
+structure GR>AP22 Beau,Beau
+structure GR>AP21 Beau,Beau
+structure AP20>GR Beau,Vig
+structure GR>AP22 Vig,Var
+structure GR>AP21 Vig,Var
+structure GR>AP20 Beau,Beau
+structure GR>AP23 Vig,Vig
+structure GR>AP22 Vig,Vig
+structure GR>AP20 Vig,Var
+structure AP23>GR Vig,Var
+structure AP22>GR Vig,Var
+structure GR>AP21 Vig,Vig
+structure GR>AP23 Vig,Beau
+structure GR>AP22 Vig,Beau
+structure AP23>GR Beau,Var
+structure AP21>GR Vig,Var
+structure AP22>GR Beau,Var
+structure GR>AP21 Vig,Beau
+structure AP23>GR Var,Var
+structure AP22>GR Var,Var
+structure AP21>GR Beau,Var
+structure AP24>GR Vig,Beau
+structure AP23>GR Vig,Beau
+structure GR>AP24 Var,Vig
+structure AP21>GR Var,Var
+structure GR>AP23 Var,Vig
+structure AP24>GR Beau,Beau
+structure AP22>GR Vig,Beau
+structure AP23>GR Beau,Beau
+structure GR>AP24 Var,Beau
+structure GR>AP23 Var,Beau
+structure GR>AP22 Var,Vig
+structure AP22>GR Beau,Beau
+structure AP24>GR Vig,Vig
+structure AP25>GR Vig,Vig
+structure GR>AP24 Beau,Vig
+structure GR>AP22 Var,Beau
+structure AP24>GR Beau,Vig
+structure GR>AP25 Beau,Vig
+structure AP23>GR Vig,Vig
+structure GR>AP24 Beau,Beau
+structure GR>AP23 Beau,Vig
+structure AP25>GR Beau,Vig
+structure GR>AP24 Vig,Var
+structure AP23>GR Beau,Vig
+structure GR>AP25 Beau,Beau
+structure GR>AP23 Beau,Beau
+structure GR>AP25 Vig,Var
+structure GR>AP25 Vig,Vig
+structure GR>AP23 Vig,Var
+structure AP25>GR Vig,Var
+structure GR>AP32 Vig,Vig
+structure GR>AP24 Vig,Vig
+structure AP32>GR Vig,Var
+structure AP24>GR Vig,Var
+structure GR>AP25 Vig,Beau
+structure GR>AP32 Vig,Beau
+structure GR>AP24 Vig,Beau
+structure AP32>GR Beau,Var
+structure AP25>GR Beau,Var
+structure AP24>GR Beau,Var
+structure AP32>GR Var,Var
+structure AP25>GR Var,Var
+structure AP24>GR Var,Var
+structure AP33>GR Vig,Beau
+structure AP32>GR Vig,Beau
+structure GR>AP33 Var,Vig
+structure GR>AP32 Var,Vig
+structure AP25>GR Vig,Beau
+structure AP33>GR Beau,Beau
+structure AP32>GR Beau,Beau
+structure GR>AP25 Var,Vig
+structure GR>AP33 Var,Beau
+structure GR>AP32 Var,Beau
+structure AP33>GR Vig,Vig
+structure AP34>GR Vig,Vig
+structure AP25>GR Beau,Beau
+structure GR>AP33 Beau,Vig
+structure GR>AP34 Beau,Vig
+structure GR>AP25 Var,Beau
+structure AP33>GR Beau,Vig
+structure AP34>GR Beau,Vig
+structure AP32>GR Vig,Vig
+structure GR>AP33 Beau,Beau
+structure GR>AP34 Beau,Beau
+structure GR>AP32 Beau,Vig
+structure GR>AP33 Vig,Var
+structure GR>AP34 Vig,Var
+structure GR>AP34 Vig,Vig
+structure AP32>GR Beau,Vig
+structure GR>AP35 Vig,Vig
+structure GR>AP32 Beau,Beau
+structure AP34>GR Vig,Var
+structure AP35>GR Vig,Var
+structure GR>AP32 Vig,Var
+structure GR>AP34 Vig,Beau
+structure GR>AP35 Vig,Beau
+structure GR>AP33 Vig,Vig
+structure AP34>GR Beau,Var
+structure AP35>GR Beau,Var
+structure AP33>GR Vig,Var
+structure AP34>GR Var,Var
+structure AP35>GR Var,Var
+structure GR>AP33 Vig,Beau
+structure AP35>GR Vig,Beau
+structure AP33>GR Beau,Var
+structure GR>AP35 Var,Vig
+structure AP36>GR Vig,Beau
+structure AP33>GR Var,Var
+structure GR>AP36 Var,Vig
+structure AP35>GR Beau,Beau
+structure AP34>GR Vig,Beau
+structure GR>AP35 Var,Beau
+structure AP36>GR Beau,Beau
+structure GR>AP34 Var,Vig
+structure GR>AP36 Var,Beau
+structure AP36>GR Vig,Vig
+structure AP34>GR Beau,Beau
+structure GR>AP36 Beau,Vig
+structure AP37>GR Vig,Vig
+structure GR>AP34 Var,Beau
+structure AP36>GR Beau,Vig
+structure GR>AP37 Beau,Vig
+structure AP35>GR Vig,Vig
+structure GR>AP36 Beau,Beau
+structure AP37>GR Beau,Vig
+structure GR>AP35 Beau,Vig
+structure GR>AP36 Vig,Var
+structure GR>AP37 Beau,Beau
+structure AP35>GR Beau,Vig
+structure GR>AP37 Vig,Vig
+structure GR>AP35 Beau,Beau
+structure GR>AP37 Vig,Var
+structure AP37>GR Vig,Var
+structure GR>AP35 Vig,Var
+structure GR>AP38 Vig,Vig
+structure GR>AP37 Vig,Beau
+structure GR>AP36 Vig,Vig
+structure AP38>GR Vig,Var
+structure AP37>GR Beau,Var
+structure AP36>GR Vig,Var
+structure GR>AP38 Vig,Beau
+structure AP37>GR Var,Var
+structure GR>AP36 Vig,Beau
+structure AP38>GR Beau,Var
+structure AP38>GR Vig,Beau
+structure AP36>GR Beau,Var
+structure AP38>GR Var,Var
+structure GR>AP38 Var,Vig
+structure AP36>GR Var,Var
+structure AP39>GR Vig,Beau
+structure AP38>GR Beau,Beau
+structure AP37>GR Vig,Beau
+structure GR>AP39 Var,Vig
+structure GR>AP38 Var,Beau
+structure GR>AP37 Var,Vig
+structure AP39>GR Beau,Beau
+structure AP39>GR Vig,Vig
+structure AP37>GR Beau,Beau
+structure GR>AP39 Var,Beau
+structure GR>AP39 Beau,Vig
+structure GR>AP37 Var,Beau
+structure AP40>GR Vig,Vig
+structure AP39>GR Beau,Vig
+structure AP38>GR Vig,Vig
+structure GR>AP40 Beau,Vig
+structure GR>AP39 Beau,Beau
+structure GR>AP38 Beau,Vig
+structure AP40>GR Beau,Vig
+structure GR>AP39 Vig,Var
+structure AP38>GR Beau,Vig
+structure GR>AP40 Beau,Beau
+structure GR>AP40 Vig,Vig
+structure GR>AP38 Beau,Beau
+structure GR>AP40 Vig,Var
+structure AP40>GR Vig,Var
+structure GR>AP38 Vig,Var
+structure GR>AP41 Vig,Vig
+structure GR>AP39 Vig,Vig
+structure GR>AP40 Vig,Beau
+structure AP41>GR Vig,Var
+structure AP39>GR Vig,Var
+structure AP40>GR Beau,Var
+structure GR>AP41 Vig,Beau
+structure GR>AP39 Vig,Beau
+structure AP40>GR Var,Var
+structure AP41>GR Beau,Var
+structure AP39>GR Beau,Var
+structure AP41>GR Vig,Beau
+structure AP41>GR Var,Var
+structure AP39>GR Var,Var
+structure GR>AP41 Var,Vig
+structure AP42>GR Vig,Beau
+structure AP40>GR Vig,Beau
+structure AP41>GR Beau,Beau
+structure GR>AP42 Var,Vig
+structure GR>AP40 Var,Vig
+structure GR>AP41 Var,Beau
+structure AP42>GR Beau,Beau
+structure AP40>GR Beau,Beau
+structure AP42>GR Vig,Vig
+structure GR>AP42 Var,Beau
+structure GR>AP40 Var,Beau
+structure GR>AP42 Beau,Vig
+structure AP43>GR Vig,Vig
+structure AP41>GR Vig,Vig
+structure AP42>GR Beau,Vig
+structure GR>AP43 Beau,Vig
+structure GR>AP41 Beau,Vig
+structure GR>AP42 Beau,Beau
+structure AP43>GR Beau,Vig
+structure AP41>GR Beau,Vig
+structure GR>AP42 Vig,Var
+structure GR>AP43 Beau,Beau
+structure GR>AP41 Beau,Beau
+structure GR>AP43 Vig,Var
+structure GR>AP43 Vig,Vig
+structure GR>AP41 Vig,Var
+structure GR>AP44 Vig,Vig
+structure AP43>GR Vig,Var
+structure GR>AP42 Vig,Vig
+structure AP44>GR Vig,Var
+structure GR>AP43 Vig,Beau
+structure AP42>GR Vig,Var
+structure GR>AP44 Vig,Beau
+structure AP43>GR Beau,Var
+structure GR>AP42 Vig,Beau
+structure AP44>GR Beau,Var
+structure AP43>GR Var,Var
+structure AP42>GR Beau,Var
+structure AP44>GR Var,Var
+structure AP44>GR Vig,Beau
+structure AP45>GR Vig,Beau
+structure AP42>GR Var,Var
+structure GR>AP44 Var,Vig
+structure GR>AP45 Var,Vig
+structure AP43>GR Vig,Beau
+structure AP44>GR Beau,Beau
+structure AP45>GR Beau,Beau
+structure GR>AP43 Var,Vig
+structure GR>AP44 Var,Beau
+structure GR>AP45 Var,Beau
+structure AP43>GR Beau,Beau
+structure AP45>GR Vig,Vig
+structure AP46>GR Vig,Vig
+structure GR>AP43 Var,Beau
+structure GR>AP45 Beau,Vig
+structure GR>AP46 Beau,Vig
+structure AP44>GR Vig,Vig
+structure AP45>GR Beau,Vig
+structure AP46>GR Beau,Vig
+structure GR>AP44 Beau,Vig
+structure GR>AP45 Beau,Beau
+structure GR>AP46 Beau,Beau
+structure GR>AP46 Vig,Var
+structure GR>AP45 Vig,Var
+structure AP44>GR Beau,Vig
+structure GR>AP47 Vig,Vig
+structure GR>AP46 Vig,Vig
+structure GR>AP44 Beau,Beau
+structure AP47>GR Vig,Var
+structure AP46>GR Vig,Var
+structure GR>AP44 Vig,Var
+structure GR>AP47 Vig,Beau
+structure GR>AP46 Vig,Beau
+structure GR>AP45 Vig,Vig
+structure AP47>GR Beau,Var
+structure AP46>GR Beau,Var
+structure AP45>GR Vig,Var
+structure AP47>GR Var,Var
+structure AP46>GR Var,Var
+structure GR>AP45 Vig,Beau
+structure AP48>GR Vig,Beau
+structure AP47>GR Vig,Beau
+structure AP45>GR Beau,Var
+structure GR>AP48 Var,Vig
+structure GR>AP47 Var,Vig
+structure AP45>GR Var,Var
+structure AP48>GR Beau,Beau
+structure AP47>GR Beau,Beau
+structure AP46>GR Vig,Beau
+structure GR>AP48 Var,Beau
+structure GR>AP47 Var,Beau
+structure GR>AP46 Var,Vig
+structure AP49>GR Vig,Vig
+structure AP48>GR Vig,Vig
+structure AP46>GR Beau,Beau
+structure GR>AP49 Beau,Vig
+structure GR>AP48 Beau,Vig
+structure GR>AP46 Var,Beau
+structure AP49>GR Beau,Vig
+structure AP48>GR Beau,Vig
+structure AP47>GR Vig,Vig
+structure GR>AP49 Beau,Beau
+structure GR>AP48 Beau,Beau
+structure GR>AP49 Vig,Var
+structure GR>AP47 Beau,Vig
+structure GR>AP48 Vig,Var
+structure GR>AP50 Vig,Vig
+structure AP47>GR Beau,Vig
+structure GR>AP49 Vig,Vig
+structure AP50>GR Vig,Var
+structure GR>AP47 Beau,Beau
+structure AP49>GR Vig,Var
+structure GR>AP50 Vig,Beau
+structure GR>AP47 Vig,Var
+structure GR>AP49 Vig,Beau
+structure AP50>GR Beau,Var
+structure GR>AP48 Vig,Vig
+structure AP49>GR Beau,Var
+structure AP50>GR Var,Var
+structure AP26>GR Vig,Vig (non testable, echantillon)
+structure GR>AP26 Beau,Vig (non testable, echantillon)
+structure AP26>GR Beau,Vig (non testable, echantillon)
+structure GR>AP26 Beau,Beau (non testable, echantillon)
+structure GR>AP26 Vig,Var (non testable, echantillon)
+structure GR>AP27 Vig,Vig (non testable, echantillon)
+structure AP27>GR Vig,Var (non testable, echantillon)
+structure GR>AP27 Vig,Beau (non testable, echantillon)
+structure AP27>GR Beau,Var (non testable, echantillon)
+structure AP27>GR Var,Var (non testable, echantillon)
+structure AP28>GR Vig,Beau (non testable, echantillon)
+structure GR>AP28 Var,Vig (non testable, echantillon)
+structure AP28>GR Beau,Beau (non testable, echantillon)
+structure GR>AP28 Var,Beau (non testable, echantillon)
+structure AP29>GR Vig,Vig (non testable, echantillon)
+structure GR>AP29 Beau,Vig (non testable, echantillon)
+structure AP29>GR Beau,Vig (non testable, echantillon)
+structure GR>AP29 Beau,Beau (non testable, echantillon)
+structure GR>AP29 Vig,Var (non testable, echantillon)
+structure GR>AP30 Vig,Vig (non testable, echantillon)
+structure AP30>GR Vig,Var (non testable, echantillon)
+structure GR>AP30 Vig,Beau (non testable, echantillon)
+structure AP30>GR Beau,Var (non testable, echantillon)
+structure AP30>GR Var,Var (non testable, echantillon)
+structure AP31>GR Vig,Beau (non testable, echantillon)
+structure GR>AP31 Var,Vig (non testable, echantillon)
+structure AP31>GR Beau,Beau (non testable, echantillon)
+structure GR>AP31 Var,Beau (non testable, echantillon)
+structure AP51>GR Vig,Vig (non testable, echantillon)
+structure GR>AP51 Beau,Vig (non testable, echantillon)
+structure AP51>GR Beau,Vig (non testable, echantillon)
+structure GR>AP51 Beau,Beau (non testable, echantillon)
+structure GR>AP51 Vig,Var (non testable, echantillon)
+structure GR>AP52 Vig,Vig (non testable, echantillon)
+structure AP52>GR Vig,Var (non testable, echantillon)
+structure GR>AP52 Vig,Beau (non testable, echantillon)
+structure AP52>GR Beau,Var (non testable, echantillon)
+structure AP52>GR Var,Var (non testable, echantillon)
+structure AP53>GR Vig,Beau (non testable, echantillon)
+structure GR>AP53 Var,Vig (non testable, echantillon)
+structure AP53>GR Beau,Beau (non testable, echantillon)
+structure GR>AP53 Var,Beau (non testable, echantillon)
+structure AP54>GR Vig,Vig (non testable, echantillon)
+structure GR>AP54 Beau,Vig (non testable, echantillon)
+structure AP54>GR Beau,Vig (non testable, echantillon)
+structure GR>AP54 Beau,Beau (non testable, echantillon)
+structure GR>AP54 Vig,Var (non testable, echantillon)
+structure GR>AP55 Vig,Vig (non testable, echantillon)
+structure AP55>GR Vig,Var (non testable, echantillon)
+structure GR>AP55 Vig,Beau (non testable, echantillon)
+structure AP55>GR Beau,Var (non testable, echantillon)
+structure AP55>GR Var,Var (non testable, echantillon)
+structure AP56>GR Vig,Beau (non testable, echantillon)
+structure GR>AP56 Var,Vig (non testable, echantillon)
+structure AP56>GR Beau,Beau (non testable, echantillon)
+structure GR>AP56 Var,Beau (non testable, echantillon)
+structure AP57>GR Vig,Vig (non testable, echantillon)
+structure GR>AP57 Beau,Vig (non testable, echantillon)
+structure AP57>GR Beau,Vig (non testable, echantillon)
+structure GR>AP57 Beau,Beau (non testable, echantillon)
+structure GR>AP57 Vig,Var (non testable, echantillon)
+structure GR>AP58 Vig,Vig (non testable, echantillon)
+structure AP58>GR Vig,Var (non testable, echantillon)
+structure GR>AP58 Vig,Beau (non testable, echantillon)
+structure AP58>GR Beau,Var (non testable, echantillon)
+structure AP58>GR Var,Var (non testable, echantillon)
+structure AP59>GR Vig,Beau (non testable, echantillon)
+structure GR>AP59 Var,Vig (non testable, echantillon)
+structure AP59>GR Beau,Beau (non testable, echantillon)
+structure GR>AP59 Var,Beau (non testable, echantillon)
+structure AP60>GR Vig,Vig (non testable, echantillon)
+structure GR>AP60 Beau,Vig (non testable, echantillon)
+structure AP60>GR Beau,Vig (non testable, echantillon)
+structure GR>AP60 Beau,Beau (non testable, echantillon)
+structure GR>AP60 Vig,Var (non testable, echantillon)
+structure GR>AP61 Vig,Vig (non testable, echantillon)
+structure AP61>GR Vig,Var (non testable, echantillon)
+structure GR>AP61 Vig,Beau (non testable, echantillon)
+structure AP61>GR Beau,Var (non testable, echantillon)
+structure AP61>GR Var,Var (non testable, echantillon)
+structure AP62>GR Vig,Beau (non testable, echantillon)
+structure GR>AP62 Var,Vig (non testable, echantillon)
+structure AP62>GR Beau,Beau (non testable, echantillon)
+structure GR>AP62 Var,Beau (non testable, echantillon)
+structure AP63>GR Vig,Vig (non testable, echantillon)
+structure GR>AP63 Beau,Vig (non testable, echantillon)
+structure AP63>GR Beau,Vig (non testable, echantillon)
+structure GR>AP63 Beau,Beau (non testable, echantillon)
+structure GR>AP63 Vig,Var (non testable, echantillon)
+structure GR>AP64 Vig,Vig (non testable, echantillon)
+structure AP64>GR Vig,Var (non testable, echantillon)
+structure GR>AP64 Vig,Beau (non testable, echantillon)
+structure AP64>GR Beau,Var (non testable, echantillon)
+structure AP64>GR Var,Var (non testable, echantillon)
+structure AP65>GR Vig,Beau (non testable, echantillon)
+structure GR>AP65 Var,Vig (non testable, echantillon)
+structure AP65>GR Beau,Beau (non testable, echantillon)
+structure GR>AP65 Var,Beau (non testable, echantillon)
+structure AP66>GR Vig,Vig (non testable, echantillon)
+structure GR>AP66 Beau,Vig (non testable, echantillon)
+structure AP66>GR Beau,Vig (non testable, echantillon)
+structure GR>AP66 Beau,Beau (non testable, echantillon)
+structure GR>AP66 Vig,Var (non testable, echantillon)
+structure GR>AP67 Vig,Vig (non testable, echantillon)
+structure AP67>GR Vig,Var (non testable, echantillon)
+structure GR>AP67 Vig,Beau (non testable, echantillon)
+structure AP67>GR Beau,Var (non testable, echantillon)
+structure AP67>GR Var,Var (non testable, echantillon)
+structure AP68>GR Vig,Beau (non testable, echantillon)
+structure GR>AP68 Var,Vig (non testable, echantillon)
+structure AP68>GR Beau,Beau (non testable, echantillon)
+structure GR>AP68 Var,Beau (non testable, echantillon)
+structure AP69>GR Vig,Vig (non testable, echantillon)
+structure GR>AP69 Beau,Vig (non testable, echantillon)
+structure AP69>GR Beau,Vig (non testable, echantillon)
+structure GR>AP69 Beau,Beau (non testable, echantillon)
+structure GR>AP69 Vig,Var (non testable, echantillon)
+structure GR>AP70 Vig,Vig (non testable, echantillon)
+structure AP70>GR Vig,Var (non testable, echantillon)
+structure GR>AP70 Vig,Beau (non testable, echantillon)
+structure AP70>GR Beau,Var (non testable, echantillon)
+structure AP70>GR Var,Var (non testable, echantillon)
+structure AP71>GR Vig,Beau (non testable, echantillon)
+structure GR>AP71 Var,Vig (non testable, echantillon)
+structure AP71>GR Beau,Beau (non testable, echantillon)
+structure GR>AP71 Var,Beau (non testable, echantillon)
+structure AP72>GR Vig,Vig (non testable, echantillon)
+structure GR>AP72 Beau,Vig (non testable, echantillon)
+structure AP72>GR Beau,Vig (non testable, echantillon)
+structure GR>AP72 Beau,Beau (non testable, echantillon)
+structure GR>AP72 Vig,Var (non testable, echantillon)
+structure GR>AP73 Vig,Vig (non testable, echantillon)
+structure AP73>GR Vig,Var (non testable, echantillon)
+structure GR>AP73 Vig,Beau (non testable, echantillon)
+structure AP73>GR Beau,Var (non testable, echantillon)
+structure AP73>GR Var,Var (non testable, echantillon)
+structure AP74>GR Vig,Var (non testable, echantillon)
+structure AP48>GR Vig,Var
+structure AP49>GR Var,Var
+structure GR>AP48 Vig,Beau
+structure AP50>GR Vig,Beau
+structure GR>AP50 Var,Vig
+structure AP48>GR Beau,Var
+structure AP50>GR Beau,Beau
+structure AP48>GR Var,Var
+structure GR>AP50 Var,Beau
+structure GR>AP26 Vig,Vig (non testable, echantillon)
+structure AP26>GR Vig,Var (non testable, echantillon)
+structure GR>AP26 Vig,Beau (non testable, echantillon)
+structure AP26>GR Beau,Var (non testable, echantillon)
+structure AP26>GR Var,Var (non testable, echantillon)
+structure AP27>GR Vig,Beau (non testable, echantillon)
+structure GR>AP27 Var,Vig (non testable, echantillon)
+structure AP27>GR Beau,Beau (non testable, echantillon)
+structure GR>AP27 Var,Beau (non testable, echantillon)
+structure AP28>GR Vig,Vig (non testable, echantillon)
+structure GR>AP28 Beau,Vig (non testable, echantillon)
+structure AP28>GR Beau,Vig (non testable, echantillon)
+structure GR>AP28 Beau,Beau (non testable, echantillon)
+structure GR>AP28 Vig,Var (non testable, echantillon)
+structure GR>AP29 Vig,Vig (non testable, echantillon)
+structure AP29>GR Vig,Var (non testable, echantillon)
+structure GR>AP29 Vig,Beau (non testable, echantillon)
+structure AP29>GR Beau,Var (non testable, echantillon)
+structure AP29>GR Var,Var (non testable, echantillon)
+structure AP30>GR Vig,Beau (non testable, echantillon)
+structure GR>AP30 Var,Vig (non testable, echantillon)
+structure AP30>GR Beau,Beau (non testable, echantillon)
+structure GR>AP30 Var,Beau (non testable, echantillon)
+structure AP31>GR Vig,Vig (non testable, echantillon)
+structure GR>AP31 Beau,Vig (non testable, echantillon)
+structure AP31>GR Beau,Vig (non testable, echantillon)
+structure GR>AP31 Beau,Beau (non testable, echantillon)
+structure GR>AP31 Vig,Var (non testable, echantillon)
+structure GR>AP51 Vig,Vig (non testable, echantillon)
+structure AP51>GR Vig,Var (non testable, echantillon)
+structure GR>AP51 Vig,Beau (non testable, echantillon)
+structure AP51>GR Beau,Var (non testable, echantillon)
+structure AP51>GR Var,Var (non testable, echantillon)
+structure AP52>GR Vig,Beau (non testable, echantillon)
+structure GR>AP52 Var,Vig (non testable, echantillon)
+structure AP52>GR Beau,Beau (non testable, echantillon)
+structure GR>AP52 Var,Beau (non testable, echantillon)
+structure AP53>GR Vig,Vig (non testable, echantillon)
+structure GR>AP53 Beau,Vig (non testable, echantillon)
+structure AP53>GR Beau,Vig (non testable, echantillon)
+structure GR>AP53 Beau,Beau (non testable, echantillon)
+structure GR>AP53 Vig,Var (non testable, echantillon)
+structure GR>AP54 Vig,Vig (non testable, echantillon)
+structure AP54>GR Vig,Var (non testable, echantillon)
+structure GR>AP54 Vig,Beau (non testable, echantillon)
+structure AP54>GR Beau,Var (non testable, echantillon)
+structure AP54>GR Var,Var (non testable, echantillon)
+structure AP55>GR Vig,Beau (non testable, echantillon)
+structure GR>AP55 Var,Vig (non testable, echantillon)
+structure AP55>GR Beau,Beau (non testable, echantillon)
+structure GR>AP55 Var,Beau (non testable, echantillon)
+structure AP56>GR Vig,Vig (non testable, echantillon)
+structure GR>AP56 Beau,Vig (non testable, echantillon)
+structure AP56>GR Beau,Vig (non testable, echantillon)
+structure GR>AP56 Beau,Beau (non testable, echantillon)
+structure GR>AP56 Vig,Var (non testable, echantillon)
+structure GR>AP57 Vig,Vig (non testable, echantillon)
+structure AP57>GR Vig,Var (non testable, echantillon)
+structure GR>AP57 Vig,Beau (non testable, echantillon)
+structure AP57>GR Beau,Var (non testable, echantillon)
+structure AP57>GR Var,Var (non testable, echantillon)
+structure AP58>GR Vig,Beau (non testable, echantillon)
+structure GR>AP58 Var,Vig (non testable, echantillon)
+structure AP58>GR Beau,Beau (non testable, echantillon)
+structure GR>AP58 Var,Beau (non testable, echantillon)
+structure AP59>GR Vig,Vig (non testable, echantillon)
+structure GR>AP59 Beau,Vig (non testable, echantillon)
+structure AP59>GR Beau,Vig (non testable, echantillon)
+structure GR>AP59 Beau,Beau (non testable, echantillon)
+structure GR>AP59 Vig,Var (non testable, echantillon)
+structure GR>AP60 Vig,Vig (non testable, echantillon)
+structure AP60>GR Vig,Var (non testable, echantillon)
+structure GR>AP60 Vig,Beau (non testable, echantillon)
+structure AP60>GR Beau,Var (non testable, echantillon)
+structure AP60>GR Var,Var (non testable, echantillon)
+structure AP61>GR Vig,Beau (non testable, echantillon)
+structure GR>AP61 Var,Vig (non testable, echantillon)
+structure AP61>GR Beau,Beau (non testable, echantillon)
+structure GR>AP61 Var,Beau (non testable, echantillon)
+structure AP62>GR Vig,Vig (non testable, echantillon)
+structure GR>AP62 Beau,Vig (non testable, echantillon)
+structure AP62>GR Beau,Vig (non testable, echantillon)
+structure GR>AP62 Beau,Beau (non testable, echantillon)
+structure GR>AP62 Vig,Var (non testable, echantillon)
+structure GR>AP63 Vig,Vig (non testable, echantillon)
+structure AP63>GR Vig,Var (non testable, echantillon)
+structure GR>AP63 Vig,Beau (non testable, echantillon)
+structure AP63>GR Beau,Var (non testable, echantillon)
+structure AP63>GR Var,Var (non testable, echantillon)
+structure AP64>GR Vig,Beau (non testable, echantillon)
+structure GR>AP64 Var,Vig (non testable, echantillon)
+structure AP64>GR Beau,Beau (non testable, echantillon)
+structure GR>AP64 Var,Beau (non testable, echantillon)
+structure AP65>GR Vig,Vig (non testable, echantillon)
+structure GR>AP65 Beau,Vig (non testable, echantillon)
+structure AP65>GR Beau,Vig (non testable, echantillon)
+structure GR>AP65 Beau,Beau (non testable, echantillon)
+structure GR>AP65 Vig,Var (non testable, echantillon)
+structure GR>AP66 Vig,Vig (non testable, echantillon)
+structure AP66>GR Vig,Var (non testable, echantillon)
+structure GR>AP66 Vig,Beau (non testable, echantillon)
+structure AP66>GR Beau,Var (non testable, echantillon)
+structure AP66>GR Var,Var (non testable, echantillon)
+structure AP67>GR Vig,Beau (non testable, echantillon)
+structure GR>AP67 Var,Vig (non testable, echantillon)
+structure AP67>GR Beau,Beau (non testable, echantillon)
+structure GR>AP67 Var,Beau (non testable, echantillon)
+structure AP68>GR Vig,Vig (non testable, echantillon)
+structure GR>AP68 Beau,Vig (non testable, echantillon)
+structure AP68>GR Beau,Vig (non testable, echantillon)
+structure GR>AP68 Beau,Beau (non testable, echantillon)
+structure GR>AP68 Vig,Var (non testable, echantillon)
+structure GR>AP69 Vig,Vig (non testable, echantillon)
+structure AP69>GR Vig,Var (non testable, echantillon)
+structure GR>AP69 Vig,Beau (non testable, echantillon)
+structure AP69>GR Beau,Var (non testable, echantillon)
+structure AP69>GR Var,Var (non testable, echantillon)
+structure AP70>GR Vig,Beau (non testable, echantillon)
+structure GR>AP70 Var,Vig (non testable, echantillon)
+structure AP70>GR Beau,Beau (non testable, echantillon)
+structure GR>AP70 Var,Beau (non testable, echantillon)
+structure AP71>GR Vig,Vig (non testable, echantillon)
+structure GR>AP71 Beau,Vig (non testable, echantillon)
+structure AP71>GR Beau,Vig (non testable, echantillon)
+structure GR>AP71 Beau,Beau (non testable, echantillon)
+structure GR>AP71 Vig,Var (non testable, echantillon)
+structure GR>AP72 Vig,Vig (non testable, echantillon)
+structure AP72>GR Vig,Var (non testable, echantillon)
+structure GR>AP72 Vig,Beau (non testable, echantillon)
+structure AP72>GR Beau,Var (non testable, echantillon)
+structure AP72>GR Var,Var (non testable, echantillon)
+structure AP73>GR Vig,Beau (non testable, echantillon)
+structure GR>AP73 Var,Vig (non testable, echantillon)
+structure AP73>GR Beau,Beau (non testable, echantillon)
+structure GR>AP73 Var,Beau (non testable, echantillon)
+structure AP74>GR Vig,Vig (non testable, echantillon)
+structure GR>AP74 Vig,Beau (non testable, echantillon)
+structure AP49>GR Vig,Beau
+structure GR>AP49 Var,Vig
+structure AP49>GR Beau,Beau
+structure GR>AP49 Var,Beau
+structure AP50>GR Vig,Vig
+structure GR>AP50 Beau,Vig
+structure AP50>GR Beau,Vig
+structure GR>AP50 Beau,Beau
+structure GR>AP50 Vig,Var
+structure AP26>GR Vig,Beau (non testable, echantillon)
+structure GR>AP26 Var,Vig (non testable, echantillon)
+structure AP26>GR Beau,Beau (non testable, echantillon)
+structure GR>AP26 Var,Beau (non testable, echantillon)
+structure AP27>GR Vig,Vig (non testable, echantillon)
+structure GR>AP27 Beau,Vig (non testable, echantillon)
+structure AP27>GR Beau,Vig (non testable, echantillon)
+structure GR>AP27 Beau,Beau (non testable, echantillon)
+structure GR>AP27 Vig,Var (non testable, echantillon)
+structure GR>AP28 Vig,Vig (non testable, echantillon)
+structure AP28>GR Vig,Var (non testable, echantillon)
+structure GR>AP28 Vig,Beau (non testable, echantillon)
+structure AP28>GR Beau,Var (non testable, echantillon)
+structure AP28>GR Var,Var (non testable, echantillon)
+structure AP29>GR Vig,Beau (non testable, echantillon)
+structure GR>AP29 Var,Vig (non testable, echantillon)
+structure AP29>GR Beau,Beau (non testable, echantillon)
+structure GR>AP29 Var,Beau (non testable, echantillon)
+structure AP30>GR Vig,Vig (non testable, echantillon)
+structure GR>AP30 Beau,Vig (non testable, echantillon)
+structure AP30>GR Beau,Vig (non testable, echantillon)
+structure GR>AP30 Beau,Beau (non testable, echantillon)
+structure GR>AP30 Vig,Var (non testable, echantillon)
+structure GR>AP31 Vig,Vig (non testable, echantillon)
+structure AP31>GR Vig,Var (non testable, echantillon)
+structure GR>AP31 Vig,Beau (non testable, echantillon)
+structure AP31>GR Beau,Var (non testable, echantillon)
+structure AP31>GR Var,Var (non testable, echantillon)
+structure AP51>GR Vig,Beau (non testable, echantillon)
+structure GR>AP51 Var,Vig (non testable, echantillon)
+structure AP51>GR Beau,Beau (non testable, echantillon)
+structure GR>AP51 Var,Beau (non testable, echantillon)
+structure AP52>GR Vig,Vig (non testable, echantillon)
+structure GR>AP52 Beau,Vig (non testable, echantillon)
+structure AP52>GR Beau,Vig (non testable, echantillon)
+structure GR>AP52 Beau,Beau (non testable, echantillon)
+structure GR>AP52 Vig,Var (non testable, echantillon)
+structure GR>AP53 Vig,Vig (non testable, echantillon)
+structure AP53>GR Vig,Var (non testable, echantillon)
+structure GR>AP53 Vig,Beau (non testable, echantillon)
+structure AP53>GR Beau,Var (non testable, echantillon)
+structure AP53>GR Var,Var (non testable, echantillon)
+structure AP54>GR Vig,Beau (non testable, echantillon)
+structure GR>AP54 Var,Vig (non testable, echantillon)
+structure AP54>GR Beau,Beau (non testable, echantillon)
+structure GR>AP54 Var,Beau (non testable, echantillon)
+structure AP55>GR Vig,Vig (non testable, echantillon)
+structure GR>AP55 Beau,Vig (non testable, echantillon)
+structure AP55>GR Beau,Vig (non testable, echantillon)
+structure GR>AP55 Beau,Beau (non testable, echantillon)
+structure GR>AP55 Vig,Var (non testable, echantillon)
+structure GR>AP56 Vig,Vig (non testable, echantillon)
+structure AP56>GR Vig,Var (non testable, echantillon)
+structure GR>AP56 Vig,Beau (non testable, echantillon)
+structure AP56>GR Beau,Var (non testable, echantillon)
+structure AP56>GR Var,Var (non testable, echantillon)
+structure AP57>GR Vig,Beau (non testable, echantillon)
+structure GR>AP57 Var,Vig (non testable, echantillon)
+structure AP57>GR Beau,Beau (non testable, echantillon)
+structure GR>AP57 Var,Beau (non testable, echantillon)
+structure AP58>GR Vig,Vig (non testable, echantillon)
+structure GR>AP58 Beau,Vig (non testable, echantillon)
+structure AP58>GR Beau,Vig (non testable, echantillon)
+structure GR>AP58 Beau,Beau (non testable, echantillon)
+structure GR>AP58 Vig,Var (non testable, echantillon)
+structure GR>AP59 Vig,Vig (non testable, echantillon)
+structure AP59>GR Vig,Var (non testable, echantillon)
+structure GR>AP59 Vig,Beau (non testable, echantillon)
+structure AP59>GR Beau,Var (non testable, echantillon)
+structure AP59>GR Var,Var (non testable, echantillon)
+structure AP60>GR Vig,Beau (non testable, echantillon)
+structure GR>AP60 Var,Vig (non testable, echantillon)
+structure AP60>GR Beau,Beau (non testable, echantillon)
+structure GR>AP60 Var,Beau (non testable, echantillon)
+structure AP61>GR Vig,Vig (non testable, echantillon)
+structure GR>AP61 Beau,Vig (non testable, echantillon)
+structure AP61>GR Beau,Vig (non testable, echantillon)
+structure GR>AP61 Beau,Beau (non testable, echantillon)
+structure GR>AP61 Vig,Var (non testable, echantillon)
+structure GR>AP62 Vig,Vig (non testable, echantillon)
+structure AP62>GR Vig,Var (non testable, echantillon)
+structure GR>AP62 Vig,Beau (non testable, echantillon)
+structure AP62>GR Beau,Var (non testable, echantillon)
+structure AP62>GR Var,Var (non testable, echantillon)
+structure AP63>GR Vig,Beau (non testable, echantillon)
+structure GR>AP63 Var,Vig (non testable, echantillon)
+structure AP63>GR Beau,Beau (non testable, echantillon)
+structure GR>AP63 Var,Beau (non testable, echantillon)
+structure AP64>GR Vig,Vig (non testable, echantillon)
+structure GR>AP64 Beau,Vig (non testable, echantillon)
+structure AP64>GR Beau,Vig (non testable, echantillon)
+structure GR>AP64 Beau,Beau (non testable, echantillon)
+structure GR>AP64 Vig,Var (non testable, echantillon)
+structure GR>AP65 Vig,Vig (non testable, echantillon)
+structure AP65>GR Vig,Var (non testable, echantillon)
+structure GR>AP65 Vig,Beau (non testable, echantillon)
+structure AP65>GR Beau,Var (non testable, echantillon)
+structure AP65>GR Var,Var (non testable, echantillon)
+structure AP66>GR Vig,Beau (non testable, echantillon)
+structure GR>AP66 Var,Vig (non testable, echantillon)
+structure AP66>GR Beau,Beau (non testable, echantillon)
+structure GR>AP66 Var,Beau (non testable, echantillon)
+structure AP67>GR Vig,Vig (non testable, echantillon)
+structure GR>AP67 Beau,Vig (non testable, echantillon)
+structure AP67>GR Beau,Vig (non testable, echantillon)
+structure GR>AP67 Beau,Beau (non testable, echantillon)
+structure GR>AP67 Vig,Var (non testable, echantillon)
+structure GR>AP68 Vig,Vig (non testable, echantillon)
+structure AP68>GR Vig,Var (non testable, echantillon)
+structure GR>AP68 Vig,Beau (non testable, echantillon)
+structure AP68>GR Beau,Var (non testable, echantillon)
+structure AP68>GR Var,Var (non testable, echantillon)
+structure AP69>GR Vig,Beau (non testable, echantillon)
+structure GR>AP69 Var,Vig (non testable, echantillon)
+structure AP69>GR Beau,Beau (non testable, echantillon)
+structure GR>AP69 Var,Beau (non testable, echantillon)
+structure AP70>GR Vig,Vig (non testable, echantillon)
+structure GR>AP70 Beau,Vig (non testable, echantillon)
+structure AP70>GR Beau,Vig (non testable, echantillon)
+structure GR>AP70 Beau,Beau (non testable, echantillon)
+structure GR>AP70 Vig,Var (non testable, echantillon)
+structure GR>AP71 Vig,Vig (non testable, echantillon)
+structure AP71>GR Vig,Var (non testable, echantillon)
+structure GR>AP71 Vig,Beau (non testable, echantillon)
+structure AP71>GR Beau,Var (non testable, echantillon)
+structure AP71>GR Var,Var (non testable, echantillon)
+structure AP72>GR Vig,Beau (non testable, echantillon)
+structure GR>AP72 Var,Vig (non testable, echantillon)
+structure AP72>GR Beau,Beau (non testable, echantillon)
+structure GR>AP72 Var,Beau (non testable, echantillon)
+structure AP73>GR Vig,Vig (non testable, echantillon)
+structure GR>AP73 Beau,Vig (non testable, echantillon)
+structure AP73>GR Beau,Vig (non testable, echantillon)
+structure GR>AP73 Beau,Beau (non testable, echantillon)
+structure GR>AP73 Vig,Var (non testable, echantillon)
+structure AP74>GR Vig,Beau (non testable, echantillon)

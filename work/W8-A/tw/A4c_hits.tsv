@@ -1,0 +1,7 @@
+A4c.txt	A4 AP>AC	AP:std Beau L1=6 AC:std Vig L2=2	base	base	verifs=18	25.5
+A4c.txt	A4 AP>AC	AP:std Var L1=6 AC:std Beau L2=2	base	base	verifs=18	25.5
+A4c.txt	A4 AC>AP	AC:std Vig L2=2 AP:std Beau L1=6	base	base	verifs=18	25.5
+A4c.txt	A4 AC>AP	AC:std Beau L2=2 AP:std Var L1=6	base	base	verifs=18	25.5
+A4c.txt	A4 AP>AC	AP:KA Vig L1=8 AC:std Var L2=48	base	base	verifs=3	4.2
+A4c.txt	A4 AP>AC	AP:std Var L1=32 AC:KA Var L2=21	base	base	verifs=3	4.2
+A4c.txt	A4 AP>AC	AP:KA Var L1=49 AC:std Var L2=34	retrait	retrait:3	verifs=3	4.2

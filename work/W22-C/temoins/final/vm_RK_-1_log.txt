@@ -1,0 +1,6 @@
+verif_mv.js RK delta=-1 textes 0-9 de work/W22-C/temoins/tem_RK_-1_textes.txt ; flux 17430 ; cellules par texte 1952160 -- 19/12/2026 04:11:32
+T17bm : 4 cellules coherentes ; v2:3 v4:1 (1 s)
+T18bm : 2 cellules coherentes ; v2:1 v3:1 (1 s)
+T35dm : 16 cellules coherentes ; v0:10 v1:5 v2:1 (1 s)
+T36dm : 55 cellules coherentes ; v1:6 v2:3 v3:4 v4:42 (2 s)
+non resolus (plafond de recherche atteint, comptes coherents) : 0 ; duree 2 s

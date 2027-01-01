@@ -1,0 +1,21 @@
+famille	cote	p	K4	melanges min/moy/max	melanges >= K4
+route	clair	10	0	0/1.1/4	20/20
+route	chiffre	6	0	0/1.5/5	20/20
+route	chiffre	7	11	6/16.1/37	16/20
+route	chiffre	8	105	68/108.3/167	9/20
+route	chiffre	9	60	37/63.3/102	10/20
+route	chiffre	10	1435	1192/1604.7/2094	14/20
+rail	clair	10	0	0/0.4/2	20/20
+rail	chiffre	6	1	0/0.6/2	7/20
+rail	chiffre	7	8	0/5.2/10	4/20
+rail	chiffre	8	31	23/37.6/56	15/20
+rail	chiffre	9	29	15/25.0/38	3/20
+rail	chiffre	10	460	421/536.0/718	17/20
+rot	clair	9	0	0/0.1/1	20/20
+rot	clair	10	3	0/3.0/7	12/20
+rot	chiffre	5	0	0/0.1/1	20/20
+rot	chiffre	6	4	0/3.0/6	10/20
+rot	chiffre	7	35	33/45.4/57	19/20
+rot	chiffre	8	285	240/286.6/328	9/20
+rot	chiffre	9	213	154/188.2/235	2/20
+rot	chiffre	10	3918	3936/4093.3/4348	20/20

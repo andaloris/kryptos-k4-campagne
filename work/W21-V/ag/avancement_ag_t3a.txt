@@ -1,0 +1,4 @@
+03:44:57 texte D7K1 fini t=2 s
+03:45:00 texte D7K2 fini t=5 s
+03:45:04 texte D7K3 fini t=9 s
+03:45:07 texte D7K4 fini t=12 s

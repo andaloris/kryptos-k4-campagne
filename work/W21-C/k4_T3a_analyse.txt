@@ -1,0 +1,11 @@
+textes presents dans les comptes : 20 ; K4 + melanges demandes : 21
+niveau	K4 (a ce niveau)	melanges : min	moyenne	max	rang K4 (nb de melanges >= K4, sur 20)	K4 cumule (>= niveau)	melanges cumule : max
+6	0	0	0.00	0	20	3	25
+7	3	0	5.75	25	16	3	25
+K4 testable (>= 6) : 3 systemes coherents ; melanges (par texte) : 1 5 25 4 5 7 2 0 8 4 3 6 5 6 4 8 6 10 1 5
+ALERTE (>= 8 verifications la ou aucun melange n'en a) : non
+Lecture directe hors mots connus (>= 30 fenetres de 4 lettres) : meilleure note K4 -8.145 ; meilleur melange -7.729 ; ALERTE lecture (K4 > -5,2 ET > melange + 0,3) : non
+hits K4 enregistres (coherents a effB/v >= recmin) : 3
+  K4 : K4 | KSK cle@2 A=V B=B ek- | 18 | 7 | 10750/5409 | 91 | 53 | -8.145 | OL.WFUEAZTPQLPGGRREP.EASTNORTHEASTDRPR.QVMSHFNESWBEJGHSB.EFECNIBERLINCLOCK.JHXRXUEJCLHMOJLHM.RYAM
+  K4 : K4 | SKK cle@2 A=W B=W ek+ | 17 | 7 | 14340/2697 | 97 | 76 | -8.298 | EFFCLQBORMRZMFCHCVUGAEASTNORTHEASTMTLHWYVULUFZNZRGJUYVCYFKNAXQRBERLINCLOCKGMRGEVSPPDIONVUQOLZWBVF
+  K4 : K4 | KSK cle@2 A=W B=B ek- | 18 | 7 | 11495/5409 | 91 | 53 | -8.145 | OL.WFUEAZTPQLPGGRREP.EASTNORTHEASTDRPR.QVMSHFNESWBEJGHSB.EFECNIBERLINCLOCK.JHXRXUEJCLHMOJLHM.RYAM

@@ -1,0 +1,4 @@
+FINI w=13 sens=0 mode=0 taches=1716 noeuds=31040017 compatibles=0 secondes=0.8
+FINI w=13 sens=1 mode=0 taches=1716 noeuds=30694485 compatibles=1 secondes=0.8
+FINI w=13 sens=0 mode=1 taches=1 noeuds=698324 compatibles=0 secondes=0.1
+FINI w=13 sens=1 mode=1 taches=1 noeuds=658031 compatibles=0 secondes=0.1

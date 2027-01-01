@@ -1,0 +1,2 @@
+verif_w24c.js M_PGAC delta 1 -- 19/12/2026 06:11:42 ; configurations 444, flux 575
+C8 : cellules 2042400, coherentes 120672 [0:120132 1:500 2:36 6:2 7:2] (0 s)

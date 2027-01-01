@@ -1,0 +1,8 @@
+B6 k4_regA_B6 pmax 20 : 4 s
+R3 k4_regB_R3 pmax 24 : 2 s
+G4 k4_regC_G4p1 pmax 1 : 2 s
+G3 k4_G3 pmax 20 : 62 s
+G4 k4_G4 pmax 20 : 65 s
+G2 k4_G2 pmax 20 : 52 s
+G1 k4_G1 pmax 20 : 146 s
+FINI

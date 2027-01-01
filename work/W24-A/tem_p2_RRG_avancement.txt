@@ -1,0 +1,9 @@
+05:46:45 lot RRG a0 s0 fini, 9.1 s, recherches 3645449640
+05:46:55 lot RRG a1 s0 fini, 19.6 s, recherches 7290899280
+05:46:55 FINI lot RRG, 19.6 s, recherches 7290899280, systemes DEG 0
+05:55:53 lot RRG a0 s0 fini, 7.3 s, recherches 3645449640
+05:56:00 lot RRG a1 s0 fini, 14.0 s, recherches 7290899280
+05:56:00 FINI lot RRG, 14.0 s, recherches 7290899280, systemes DEG 0
+06:09:35 lot RRG a0 s0 fini, 7.0 s, recherches 3645449640
+06:09:41 lot RRG a1 s0 fini, 13.3 s, recherches 7290899280
+06:09:41 FINI lot RRG, 13.3 s, recherches 7290899280, systemes DEG 0

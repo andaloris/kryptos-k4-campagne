@@ -1,0 +1,23 @@
+== r_h5taall (x) : textes 21, jeux 25 ==
+-- jeu de base (0)
+   cellules                       K4 = 1351104   melanges : moyenne 1351104.00 [1351104, 1351104]   rang K4 1/21 (ex aequo avec 20)
+   testables (v>=6)               K4 = 1351104   melanges : moyenne 1351104.00 [1351104, 1351104]   rang K4 1/21 (ex aequo avec 20)
+   coherentes lineaires           K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- jeux 1-24 (une lettre retiree)
+   cellules                       K4 = 32426496   melanges : moyenne 0.00 [0, 0]   rang K4 1/21
+   testables (v>=6)               K4 = 32426496   melanges : moyenne 0.00 [0, 0]   rang K4 1/21
+   coherentes lineaires           K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- par groupe, jeu de base : cellules / testables / coherentes inversibles (K4) | melanges : somme des coherentes inversibles
+   h4a        1351104 / 1351104 / 0 | 0
+-- candidats coherents inversibles : K4 0, melanges 0
+   v maximal : K4 NaN, melanges NaN   (jeu de base : K4 NaN, melanges NaN)
+   lecture (>= 30 fenetres hors mots connus) : K4 0 systemes, meilleure note NaN ; melanges 0, meilleure note NaN
+-- ALERTE (a) K4 a v>=8 (jeu de base) : 0 systemes, melanges 0 -> non ; (b) lecture > -5,2 et > melanges + 0,3 : non

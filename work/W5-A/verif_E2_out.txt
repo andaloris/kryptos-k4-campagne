@@ -1,0 +1,2 @@
+E2-1 : lignes de compatibles=1, dont le bit (alphabet, forme, p=16)=1 => SIGNALE
+E2-2 : lignes de compatibles=1, dont le bit (alphabet, forme, p=14)=1 => SIGNALE

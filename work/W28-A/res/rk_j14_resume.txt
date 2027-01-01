@@ -1,0 +1,8 @@
+resume rk_j14 (Sat Dec 19 2026 14:39:32 GMT+0100 (heure normale d’Europe centrale))
+flux 17430 (rk), jeu 14, textes ../W13-K/textes_nul.txt
+cellules par texte 1952160 ; testables 1952059 ; mortes 1951958 ; K4 coherent 101 (testables 101, v>=6 : 0)
+cellules coherentes : K4 101, melanges min-moy-max 53-222.8-1399 ; rang K4 19/21 (1 + nb de melanges strictement plus coherents)
+histogramme v, K4 : v0:78 v1:21 v2:2
+histogramme v, melanges (somme) : v0:3825 v1:552 v2:72 v3:7
+ALERTES (K4 coherent v>=6, aucun melange) : 0
+lecture directe (>=30 fenetres) : K4 27 lectures, meilleure -7.53 (34 fenetres) ; meilleur melange -6.76 ; tranches ou le plafond de lectures a ete atteint : 0

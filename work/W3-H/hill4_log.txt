@@ -1,0 +1,6 @@
+﻿TEMOIN 1 [aucune phi=1 affine] : 9632 systemes, 1 coherents, clair exact retrouve par 1 (dont configuration plantee : 1), note -4.286, solutions 4, inversible true
+TEMOIN 2 [externe/Beau/KRY/ABSCISSA+3 phi=2 affine] : 9632 systemes, 1 coherents, clair exact retrouve par 1 (dont configuration plantee : 1), note -4.311, solutions 16, inversible true
+TEMOIN 3 [interne/Vig/std/PALIMPSEST+5 phi=0 lineaire] : 9632 systemes, 2 coherents, clair exact retrouve par 2 (dont configuration plantee : 1), note -4.276, solutions 4, inversible true
+TEMOINS : tous retrouves
+K4 : 9632 systemes testes, 0 coherents (affines : 0, lineaires : 0)
+HASARD : 300 chiffres melanges, coherents par chiffre en moyenne : affines 0.007, lineaires 0.000

@@ -1,0 +1,10 @@
+texte	variante	cycles	nb_coherents
+TG02	KKS flux@1 W ea+ eb-	9	2
+TG02	KKS flux@1 W ea+ eb-	10	1
+TG02	KKS flux@1 W ea+ eb-	14	1
+TG02	KKS flux@1 B ea- eb-	9	2
+TG02	KKS flux@1 B ea- eb-	10	1
+TG02	KKS flux@1 B ea- eb-	14	1
+TG02	KKS flux@2 W ea+ eb-	9	2
+TG02	KKS flux@2 W ea+ eb-	10	1
+TG02	KKS flux@2 W ea+ eb-	14	1

@@ -1,0 +1,12 @@
+Cases lues : 144 (attendu 144), distinctes : 144
+ÉQUIVALENTE : 13
+COUVERTE : 10
+VIDE ET TESTABLE : 96
+NON TESTABLE : 25
+Vides et testables (96) : M→RK M→W M→QG V→G V→AP V→AC V→GR V→RK V→W V→GRID V→N Q→G Q→AC Q→GR Q→RK G→M G→V G→Q G→G G→AP G→AC G→GR G→RK G→W G→QG G→N AP→M AP→V AP→G AP→AP AP→AC AP→GR AP→RK AP→W AP→GRID AP→QG AP→N AC→M AC→V AC→G AC→AP AC→AC AC→GR AC→RK AC→W AC→GRID AC→QG AC→N GR→V GR→Q GR→G GR→AP GR→AC GR→GR GR→RK GR→W GR→GRID GR→QG GR→N RK→M RK→V RK→Q RK→G RK→AP RK→AC RK→GR RK→RK RK→W RK→GRID RK→QG RK→N W→M W→V W→G W→AP W→AC W→GR W→RK GRID→V GRID→AP GRID→AC GRID→GR GRID→RK QG→M QG→G QG→AC QG→GR QG→RK QG→N N→V N→G N→AP N→AC N→GR N→RK N→QG
+N->N std Vig : 6 lettres connues hors de [0,18] -> MORT (meme avec une erreur)
+N->N std Beau : 3 lettres connues hors de [0,18] -> MORT (meme avec une erreur)
+N->N std Var : 7 lettres connues hors de [0,18] -> MORT (meme avec une erreur)
+N->N KA Vig : 4 lettres connues hors de [0,18] -> MORT (meme avec une erreur)
+N->N KA Beau : 6 lettres connues hors de [0,18] -> MORT (meme avec une erreur)
+N->N KA Var : 9 lettres connues hors de [0,18] -> MORT (meme avec une erreur)

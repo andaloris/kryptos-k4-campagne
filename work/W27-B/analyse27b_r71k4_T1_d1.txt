@@ -1,0 +1,10 @@
+PASSAGE r71k4_T1_d1 : niveau max observe 6
+niveau	K4	melanges min..max, moyenne, nb de melanges >= K4
+6	3	0..0, moy 0.0, 0/20 >= K4
+  ALERTE comptes niveau 6
+meilleure lecture K4 -99 ; meilleur melange -99.000 -> pas d'alerte lecture
+verdict comptes : ALERTE
+lignes K4 (coherents a niveau >= seuil, avec lecture) : 3
+  K4 | SSK flux@1 W ea+ eb- | 19 | 2 | 6 | fenetres#5078 | 56 | 26 | -99.000 | ..HMBQFSTAUAFOMVFP...EASTNORTHEAST..............................BERLINCLOCK...ZFCJOHRDQBTMJIVE...
+  K4 | SSK flux@1 B ea- eb- | 19 | 2 | 6 | fenetres#5078 | 56 | 26 | -99.000 | ..HMBQFSTAUAFOMVFP...EASTNORTHEAST..............................BERLINCLOCK...ZFCJOHRDQBTMJIVE...
+  K4 | SSK flux@2 W ea+ eb- | 19 | 2 | 6 | fenetres#5078 | 56 | 26 | -99.000 | ..HMBQFSTAUAFOMVFP...EASTNORTHEAST..............................BERLINCLOCK...ZFCJOHRDQBTMJIVE...

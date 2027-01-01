@@ -1,0 +1,9 @@
+02:15:51 debut THEM tous work/W20-V/q3_THEM
+source=THEM mots=132 (BETWEEN .. INTERPRETATION) textes=tous tests=29085000 coherents(lignes)=1 non_resolus=0 temps_s=14.5 fils=3 fin=19/12/2026 02:16:06
+02:16:06 debut FILE:work/W20-V/q3_mots_agent.txt tous work/W20-V/q3_MOTS
+source=FILE:work/W20-V/q3_mots_agent.txt mots=34 (ABUT .. VILLAGESOUP) textes=tous tests=7483140 coherents(lignes)=47 non_resolus=0 temps_s=5.0 fils=3 fin=19/12/2026 02:16:11
+02:16:11 debut DICT:11-11:0:100000 K4 work/W20-V/q3_L11
+source=DICT:11-11:0:100000 mots=73014 (AARONOVITCH .. ZYSTOSKOPIE) textes=K4 tests=767696160 coherents(lignes)=8 non_resolus=0 temps_s=352.2 fils=3 fin=19/12/2026 02:22:04
+02:22:04 debut DICT:4-4:0:12000 tous work/W20-V/q3_D1
+source=DICT:4-4:0:12000 mots=12000 (AAAA .. HECK) textes=tous tests=2634938040 coherents(lignes)=12 non_resolus=0 temps_s=937.6 fils=3 fin=19/12/2026 02:37:41
+02:37:41 FINI

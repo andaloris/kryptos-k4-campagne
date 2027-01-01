@@ -1,0 +1,15 @@
+texte	v	systemes_coherents
+AG_1	4	18
+AG_1	5	5
+AG_1	23	1
+AG_2	4	17
+AG_2	23	1
+AG_3	5	3
+AG_3	6	1
+AG_4	4	4
+AG_4	5	1
+AG_4	10	1
+AG_1	total_v>=4	24
+AG_2	total_v>=4	18
+AG_3	total_v>=4	4
+AG_4	total_v>=4	6

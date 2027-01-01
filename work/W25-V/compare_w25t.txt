@@ -1,0 +1,38 @@
+# compare_w25t : session principale contre sous-agent W25-T
+
+## Nul NJ (permutation des 97 lettres de K4) : marges ; moi N=40000000, sous-agent N=1e8
+  fA	moi 22642 (5.66e-4)	sous-agent 5.70e-4
+  fB	moi 13527 (3.38e-4)	sous-agent 3.40e-4
+  fS3	moi 191248 (4.78e-3)	sous-agent 4.80e-3
+  fS4	moi 1799084 (4.50e-2)	sous-agent 4.50e-2
+  fS6	moi 2278 (5.70e-5)	sous-agent 5.70e-5
+  fC2	moi 8729 (2.18e-4)	sous-agent 2.20e-4
+  fPAR	moi 3124476 (7.81e-2)	sous-agent 7.80e-2
+
+## Nul NJ : dependances (lift) ; moi [IC 95 %] contre sous-agent
+  fA_fB	moi 37 lift=4.83 [3.50-6.67]	sous-agent 5.4
+  fS3_fS6	moi 222 lift=20.38 [17.87-23.25]	sous-agent 23.5
+  fS6_fPAR	moi 693 lift=3.89 [3.62-4.20]	sous-agent 4.1
+  fS4_fC2	moi 391 lift=1.00 [0.90-1.10]	sous-agent 1.05
+
+## Nul NU (24 lettres chiffrees uniformes), N=100000000
+  P(fS3) = 4.769e-3 (476947) ; P(JB) = 5.969e-5 (5969)
+  sous-agent (deduit de ses LR) : P(fS3) = 4.794e-3 ; P(JB) = 6.070e-5
+
+## Famille R14, variante tout, N=2000000
+  P(fS3) moi 0.1600, sous-agent 0.1592 ; P(JB) moi 6.151e-3, sous-agent 6.191e-3
+  LR(fS3) moi 33.6 [33.4-33.7], sous-agent 33.2 ; LR(JB) moi 103.0 [99.9-106.3], sous-agent 102
+  DIAGNOSTIC POST HOC de la session principale (parite des 24 valeurs c + p ; K4 : 8 impaires, donc "melange") :
+    tirages a une seule parite : R14 0.3756, NU 1.70e-7 ; tirages "melange" (minorite >= 8) : R14 0.5961, NU 0.9361
+    parmi les tirages R14 ou JB est vrai (12302) : une seule parite 12232 (99.4 %), melange 60 (0.5 %)
+    LR(JB ET melange) = 0.71 [0.55-0.92] (R14 60 sur 2000000 ; NU 4203 sur 100000000)
+    LR(fS3 ET melange) = 0.58 [0.57-0.60] (R14 4308 ; NU 368702)
+
+## Famille R14, variante clair_nt, N=2000000
+  P(fS3) moi 0.1595, sous-agent 0.1594 ; P(JB) moi 6.167e-3, sous-agent 6.266e-3
+  LR(fS3) moi 33.4 [33.3-33.6], sous-agent 33.3 ; LR(JB) moi 103.3 [100.2-106.6], sous-agent 103
+  DIAGNOSTIC POST HOC de la session principale (parite des 24 valeurs c + p ; K4 : 8 impaires, donc "melange") :
+    tirages a une seule parite : R14 0.3748, NU 1.70e-7 ; tirages "melange" (minorite >= 8) : R14 0.5971, NU 0.9361
+    parmi les tirages R14 ou JB est vrai (12334) : une seule parite 12243 (99.3 %), melange 77 (0.6 %)
+    LR(JB ET melange) = 0.92 [0.73-1.15] (R14 77 sur 2000000 ; NU 4203 sur 100000000)
+    LR(fS3 ET melange) = 0.58 [0.56-0.60] (R14 4289 ; NU 368702)

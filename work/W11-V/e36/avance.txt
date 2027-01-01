@@ -1,0 +1,3 @@
+A2 E36-T1s.txt fini en 8 s
+A2 E36-T1.txt fini en 9 s
+A4 E36-T2.txt fini en 15 s

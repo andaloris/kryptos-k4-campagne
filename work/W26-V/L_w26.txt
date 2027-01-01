@@ -1,0 +1,25 @@
+Update of 19/12 (W26-L; detail work/W26-L/litterature_v2.md, 27 more attempts numbered 32-58, 10 of grade A; pages
+read through an automatic reader, figures taken from its summaries; L6 and the Paradigm rules read at source by
+the main session). No new fact after 14/12: K5 unpublished, no method published or announced.
+L6 (akaalias 0199, 20/10/2026, A) Turning grille 10x10, every card (4^25), both turning senses, three empty
+    squares at the start or the end, copied out by rows, + a key before or after (free key of 1-6 letters, or
+    200,563 keywords of 7-28 letters, 24 conventions): no card fits K4; 4/4 planted grilles found. Copied out by
+    columns (0201): free keys 1-4 and keywords, negative, but the keyword witnesses were not finished. Free keys
+    of 7-26 letters: not done (cost).
+L7 (Phuderoso cycle 77, 04/11/2026, A) "Coordinate" key: free column key + free row key on a grid of w columns
+    behind 165,065 transpositions, std/KRYPTOS, Vigenere/Beaufort/variant, key before or after; 5/5 testable
+    witnesses: none. Covers the ADDITIVE part of our hour-scale track "2D key of the sculpture after a
+    transposition" if our transpositions are in that bank: compare before launching.
+L8 (akaalias 0160-0162, 16/10/2026, B: shuffles only, no planted witness) Key before AND after a transposition
+    (844 natural-order readings, periods 2-14); transposition, key, transposition (712,336 ordered pairs, p
+    1-26); three transposition stages + key: nothing below p 20. Natural orders and theme words only.
+L9 (keithadler, 29/09/2026, B) Keyword columns w 12-30 + ONE periodic key (115k words); free trifid cube p 2-24;
+    one wrong, lost or added letter on periodic, progressive and running keys: none. (akaalias 0185, A) free
+    trifid cube p 16-97. (akaalias 0262, A) Gromark-type with a free alphabet, 445 rules, 3/3 witnesses.
+    (akaalias 0248, A) keyword tableaux and sums of three keywords from word lists. (Phuderoso 107, 156, A)
+    Alberti disk turning at each W; Vigenere-Hill-Vigenere behind the 165,065 transpositions: none.
+    Cross-check with the 11 hour-scale tracks of the map: NONE is fully published as negative (published only
+    for natural orders, keyword orders or word lists). Nothing published on our non-discriminating zones (E70,
+    E75, E77, E80, E83). Solution claims: unchanged, grade C, not used (solvekryptos now calls its text a
+    "reconstruction": 37 positions are computed back from the plaintext, so the ciphertext returns by
+    construction). Paradigm rules (read 19/12): $1 fee per K4 submission, no prize for K4, no stated limit.

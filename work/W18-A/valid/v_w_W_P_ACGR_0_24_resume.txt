@@ -1,0 +1,10 @@
+lot v_w_W_P_ACGR_0_24 (P) AC,GR jeu base
+flux : 96 x 80 ; cellules 61440 ; testables 44021 ; mortes 43999 ; duree 0.2 s
+K4 coherent 17117 (dont testables 22, v>=6 testables 0) ; melanges coherents min-moy-max 17032-17096.7-17149 ; rang K4 8/21
+rang equitable leave-one-out : K4 22, melanges 24-50.5-78 ; rang 21/21
+histogramme v (K4 coherent TESTABLE) : 1:11 2:11
+histogramme v (K4 coherent, toutes) : 0:17095 1:11 2:11
+histogramme v (melanges coherents testables LOO, somme) : 1:859 2:150 3:1
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 22 ; meilleur score K4 aucun
+coherentes par texte : 17117 17088 17091 17075 17145 17138 17060 17118 17132 17112 17066 17035 17112 17089 17032 17149 17111 17047 17063 17134 17137

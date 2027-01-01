@@ -1,0 +1,1493 @@
+[
+ {
+  "id": "AAA_1_dm1",
+  "partie": 2,
+  "lot": "AAA",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 3,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 5,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 9,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 15,
+    "sg": 1
+   }
+  ],
+  "chiffre": "LQWKHQXMGDUSKVXTRFNGSLZRMLPQCBAKZZLEXWLJHFHWKHTJJXLTUZGUXMPUEGDWEMBTRLOMOPWLGKHPFZRHJEWTDKXGPYYAT"
+ },
+ {
+  "id": "AAA_2_dm1",
+  "partie": 2,
+  "lot": "AAA",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 1,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 2,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 3,
+    "sg": -1
+   }
+  ],
+  "chiffre": "VJPNPUPMWWLBXIJGXHBLQVFMVAKVNWPKQZYNYIOZWNAXCRUHZRIWYEOEHTFMPKWWIGDZEWYEASUZJFEYTQAEOVGELKHSYWXVA"
+ },
+ {
+  "id": "AAA_3_dm1",
+  "partie": 2,
+  "lot": "AAA",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 30,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 45,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 66,
+    "sg": -1
+   }
+  ],
+  "chiffre": "DVPMVDGSVKOZXVDVOOGLLVZHGMLIGSYUWSGXMKQTFUDZUMXCQLBMCXULIBJWDSOITZWVAFBHZUTJVBUUANBSIRNPXHUTHFHXC"
+ },
+ {
+  "id": "AAA_4_dm1",
+  "partie": 2,
+  "lot": "AAA",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 9,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 10,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 50,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 67,
+    "sg": 1
+   }
+  ],
+  "chiffre": "GWQSJGMWRJIFQKYKCBHGCSDIIYWMRDPVZYPYJGZQJNIIQSKINGNVUVRGDJHQLZTMJCGZWIRYRTZHDMHGBNVMVPEYHTKFENCUJ"
+ },
+ {
+  "id": "AAR_1_dm1",
+  "partie": 2,
+  "lot": "AAR",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 1,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 5,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 11,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 10,
+    "sg": 1,
+    "win": "LYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTED"
+   }
+  ],
+  "chiffre": "UMCVAFJYQQBLGEVDGAIOACIDFESNEJTNWUPPZFVDAMYHAMFGKCFVFEICAVKEBHNUKZIINWPKRHDPWRXYPCMMJOJCGUIFDXCKA"
+ },
+ {
+  "id": "AAR_2_dm1",
+  "partie": 2,
+  "lot": "AAR",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 2,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 66,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K3|rev",
+    "off": 100,
+    "sg": -1,
+    "win": "IPWETSMTTHAAINDDESBITRNTREEAMRAOTOEAUTEUTOIFSAOFEETBLREEYGETAMATANEWEHHMAPSRBTFIERCYATCNEEHQYETYO"
+   }
+  ],
+  "chiffre": "ACEHKKYIAFIKJNEGQVOKXHYYNQLXGGURUJILFLMCQSGPHODYHVEBGJLYVNBZVJPIUPUTXGEQHRLADVXWCHDGRTQDFVUQRHIHQ"
+ },
+ {
+  "id": "AAR_3_dm1",
+  "partie": 2,
+  "lot": "AAR",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 30,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 60,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "tab:rows_full",
+    "off": 400,
+    "sg": 1,
+    "win": "GHMFGHIJLMNQUVWXZKRYPTOSABCDEFGHINGHIJLMNQUVWXZKRYPTOSABCDEFGHIJLOHIJLMNQUVWXZKRYPTOSABCDEFGHIJLP"
+   }
+  ],
+  "chiffre": "JCBRBKOBGWBPRQZSNYXJAONZGNNLKXSEOCQRAAAZDWJJOTALCNKNGHLPWGWPQEHRLCBKTAETZFBAGILOMSDYQQCNBPVEDIGUF"
+ },
+ {
+  "id": "AAR_4_dm1",
+  "partie": 2,
+  "lot": "AAR",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 13,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 1,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 67,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "morse:E_0123456",
+    "off": 4,
+    "sg": -1,
+    "win": "RTUALLYEEEEEEINVISIBLEEDIGETALEEEINTERPRETATITEESHADOWEEFORCESEEEEELUCIDEEEMEMORYETISYOURPOSITION"
+   }
+  ],
+  "chiffre": "JGJNVVJSKCTFOHESFUWJWDNYTWTHXBUTFHGGZWVCIFZFMVZQFUBYRUEXMIHSFZICVZMCHYGCLITKDFVQZCYUFIPOIFBPXXATE"
+ },
+ {
+  "id": "AAG_1_dm1",
+  "partie": 2,
+  "lot": "AAG",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 6,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 5,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 11,
+    "sg": -1
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": 1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   }
+  ],
+  "chiffre": "SUZUPBLUZHHVPGHITQJKKZDALBLNMUHQUJGKASHVYVRWIREGIIJWCNEFXXFRFHSMTBCQQYHWRWTQNLWMWUENPBLRHJAVCHLPH"
+ },
+ {
+  "id": "AAG_2_dm1",
+  "partie": 2,
+  "lot": "AAG",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 2,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 66,
+    "sg": 1
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "73",
+    "sg": -1,
+    "digits": "73033695493257291011235831459437077415617853819099875279651673033695493257291011235831459437077415"
+   }
+  ],
+  "chiffre": "ICKVFMZVDDJAZXDCOSRTTBDTCYBMOJAVGNRLQJITQBWDYTMIBEGQWPELXFJTHKXTFMLZQHYJOTPEHKOGUSMDWAOMCXANDBTCS"
+ },
+ {
+  "id": "AAG_3_dm1",
+  "partie": 2,
+  "lot": "AAG",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 30,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 67,
+    "sg": -1
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "90851",
+    "sg": 1,
+    "digits": "90851983607196780535858833361669772564971036813949423336566911250237525027752942713698495723429576"
+   }
+  ],
+  "chiffre": "MVXRWMOVBKVAGBKDOTJQTAHPJPOOHYPNRWRNYBDGXVDJPMDPFOOJDCGPZIWUTLUJERDWGENCGCQPNNUEWEWXYULLAWLXIMVHH"
+ },
+ {
+  "id": "AAG_4_dm1",
+  "partie": 2,
+  "lot": "AAG",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 16,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 20,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 21,
+    "sg": 1
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "5555",
+    "sg": -1,
+    "digits": "55550505500500055550505500500055550505500500055550505500500055550505500500055550505500500055550505"
+   }
+  ],
+  "chiffre": "IZVBWIZZPWCLARNINGITEIGUZUTIVTYMIWIDBPYDCZZYMKEWAKXRCRJKVJBJBZBLWEQJFXHNNKWUJXBGYQPOSZRZGRUPACTNW"
+ },
+ {
+  "id": "ARR_1_dm1",
+  "partie": 2,
+  "lot": "ARR",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 8,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 8,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 10,
+    "sg": 1,
+    "win": "LYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTED"
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K3|rev",
+    "off": 100,
+    "sg": -1,
+    "win": "IPWETSMTTHAAINDDESBITRNTREEAMRAOTOEAUTEUTOIFSAOFEETBLREEYGETAMATANEWEHHMAPSRBTFIERCYATCNEEHQYETYO"
+   }
+  ],
+  "chiffre": "TENYOASKCUQBHKWQFMYJIXJFQOUBEZTTPFJGTNESVZKEOITSFZJIFWWSZDWRUPEOXQTPTOYRIEMOUCKBDCHZVLUSINCKPXRRA"
+ },
+ {
+  "id": "ARR_2_dm1",
+  "partie": 2,
+  "lot": "ARR",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 1,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "tab:rows_full",
+    "off": 400,
+    "sg": -1,
+    "win": "GHMFGHIJLMNQUVWXZKRYPTOSABCDEFGHINGHIJLMNQUVWXZKRYPTOSABCDEFGHIJLOHIJLMNQUVWXZKRYPTOSABCDEFGHIJLP"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K123eng",
+    "off": 50,
+    "sg": 1,
+    "win": "NCEOFIQLUSIONITWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWA"
+   }
+  ],
+  "chiffre": "YOPXJOQKLFGLRTHRWXFYSFNFOCVIEUVLOCGMFJFOZOZOEFAQOGLOJOXPHQHDZOXOULRYBKOLMMUZSALIWDXYUATZBXZASHOLG"
+ },
+ {
+  "id": "ARR_3_dm1",
+  "partie": 2,
+  "lot": "ARR",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 24,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 30,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K123",
+    "off": 20,
+    "sg": -1,
+    "win": "DKRNSHGNFIVJYQTQUXQBQVYUVLLTREVJYQTMKYRDMFDVFPJUDEEHZWETZYVGWHKKQETGFQJNCEGGWHKKDQMCPFQZDQMMIAGPF"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2cor",
+    "off": 120,
+    "sg": -1,
+    "win": "ANUNKNOWNLOCATIONXDOESLANGLEYKNOWABOUTTHISTHEYSHOULDITSBURIEDOUTTHERESOMEWHEREXWHOKNOWSTHEEXACTLO"
+   }
+  ],
+  "chiffre": "ZXDLSILICQENYLBQGTMVQHPMXUOKQDLYPAIBMIMOAKHMIQSQQNRYXNOVHLYHAKIIRGDFWZTNHPRMACZTYUAPKKQHLHJOGFZJO"
+ },
+ {
+  "id": "ARR_4_dm1",
+  "partie": 2,
+  "lot": "ARR",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 3,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 40,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K123eng",
+    "off": 333,
+    "sg": 1,
+    "win": "IFTYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTMINUTESFORTYFOURSECONDSWESTIDBYRO"
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K2",
+    "off": 250,
+    "sg": 1,
+    "win": "TGPUAECNUVPDJMQCLQUMUNEDFQELZZVRRGKFFVOEEXBDMVPNFQXEZLGREDNQFMPNZGLFLPMRJQYALMGNUVPDXVKPDQUMEBEDM"
+   }
+  ],
+  "chiffre": "KJUWWPLUCXHFODEVBHKFHVHWOOISFRNJPTHZTFRPXDNOZUMKYOOFXZSQDZIDQMQHHJLGWUAGCULCYNZHBLSKQVQUXWLBBOJUU"
+ },
+ {
+  "id": "ARG_1_dm1",
+  "partie": 2,
+  "lot": "ARG",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 9,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 8,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 10,
+    "sg": 1,
+    "win": "LYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTED"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": -1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   }
+  ],
+  "chiffre": "YTKWDSYCVJFSBJZKCQGGRLYLXSHTXADFIXATFSTFWHJSFDDLIDINVZQKAEYYVNEFNPAUJPALLWIHUWAYIUMVSCVQVHLGUJOCJ"
+ },
+ {
+  "id": "ARG_2_dm1",
+  "partie": 2,
+  "lot": "ARG",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 1,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "tab:rows_full",
+    "off": 400,
+    "sg": -1,
+    "win": "GHMFGHIJLMNQUVWXZKRYPTOSABCDEFGHINGHIJLMNQUVWXZKRYPTOSABCDEFGHIJLOHIJLMNQUVWXZKRYPTOSABCDEFGHIJLP"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "73",
+    "sg": 1,
+    "digits": "73033695493257291011235831459437077415617853819099875279651673033695493257291011235831459437077415"
+   }
+  ],
+  "chiffre": "JEFGMQQHFQNBVRIFSCXFQQZWUOECENFKOODQHGLGLLIGOGKNXMJZJODQMEQVCGLJFZEUYPXBMNFRRXIRYCXNRITLJXELZSIUJ"
+ },
+ {
+  "id": "ARG_3_dm1",
+  "partie": 2,
+  "lot": "ARG",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 30,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K123",
+    "off": 20,
+    "sg": -1,
+    "win": "DKRNSHGNFIVJYQTQUXQBQVYUVLLTREVJYQTMKYRDMFDVFPJUDEEHZWETZYVGWHKKQETGFQJNCEGGWHKKDQMCPFQZDQMMIAGPF"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "90851",
+    "sg": -1,
+    "digits": "90851983607196780535858833361669772564971036813949423336566911250237525027752942713698495723429576"
+   }
+  ],
+  "chiffre": "RLQUCNSCKCMPQZDXUMNFNVTFIYXJOILSSDSQISFBQFQCHVWIMZNDNXYWHKJIBNQEJKYDRSXNPBXMFWNZPAEHCRFVHLIUJYSYQ"
+ },
+ {
+  "id": "ARG_4_dm1",
+  "partie": 2,
+  "lot": "ARG",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 2,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 40,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K2",
+    "off": 250,
+    "sg": 1,
+    "win": "TGPUAECNUVPDJMQCLQUMUNEDFQELZZVRRGKFFVOEEXBDMVPNFQXEZLGREDNQFMPNZGLFLPMRJQYALMGNUVPDXVKPDQUMEBEDM"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "260",
+    "sg": 1,
+    "digits": "26028808664060066628464848608442602880866406006662846484860844260288086640600666284648486084426028"
+   }
+  ],
+  "chiffre": "FCJVXZQLUEYMIOZUATPJFFXKVWXQGNGFINCGSDTQECRKTQMPDWGJCVFWAPOYDMALFSEMUIEMSAKIETRUUZPFZRMMOCMPMGFMJ"
+ },
+ {
+  "id": "AGG_1_dm1",
+  "partie": 2,
+  "lot": "AGG",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 12,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 8,
+    "sg": 1
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": 1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "260",
+    "sg": -1,
+    "digits": "26028808664060066628464848608442602880866406006662846484860844260288086640600666284648486084426028"
+   }
+  ],
+  "chiffre": "WUFYNHXTBMNGCTXJAYOGNGHNJUIPNAZGPAICROEWGEINYWDLKLZBRSXNEIXCXNQATOBVWDLZBOOXUFBIFGBHTFGKIWSLALZOB"
+ },
+ {
+  "id": "AGG_2_dm1",
+  "partie": 2,
+  "lot": "AGG",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 2,
+    "sg": -1
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "73",
+    "sg": -1,
+    "digits": "73033695493257291011235831459437077415617853819099875279651673033695493257291011235831459437077415"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "90851",
+    "sg": -1,
+    "digits": "90851983607196780535858833361669772564971036813949423336566911250237525027752942713698495723429576"
+   }
+  ],
+  "chiffre": "SCRLDHNWDCCAWMOADPNYTOYZHTKDFMQENWNBVUTMTQDMAUDIFYORYNPURYAOVXVQCYMWPEUYQLEALFFXHTITHPYHUGDNYVMAW"
+ },
+ {
+  "id": "AGG_3_dm1",
+  "partie": 2,
+  "lot": "AGG",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 30,
+    "sg": 1
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": -1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "5555",
+    "sg": 1,
+    "digits": "55550505500500055550505500500055550505500500055550505500500055550505500500055550505500500055550505"
+   }
+  ],
+  "chiffre": "EZUKQHZVUCFWTOWYSPCILSCEYHQCDNYUYUWZWMSFRORRKLCPRRYLQJTNIKCVMWYZPBJGVSNXQYWXDWJHFSPNICKSCDPOCGWXX"
+ },
+ {
+  "id": "AGG_4_dm1",
+  "partie": 2,
+  "lot": "AGG",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 1,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 40,
+    "sg": -1
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "73",
+    "sg": 1,
+    "digits": "73033695493257291011235831459437077415617853819099875279651673033695493257291011235831459437077415"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "12345",
+    "sg": 1,
+    "digits": "12345357988267608336816949753362869804578492523177548429226114872525977746441008510836181979906689"
+   }
+  ],
+  "chiffre": "GQIOJHXRSZOEPKFHMSCVVJNXFTLFLVULIMVTFVRDAAAOSEJQVYJMYEFJDLFKLXRXXUZDMSFUYUNZZBJOHFTPNYPQIJOSCGNGV"
+ },
+ {
+  "id": "RRR_1_dm1",
+  "partie": 2,
+  "lot": "RRR",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 10,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 10,
+    "sg": 1,
+    "win": "LYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTED"
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K3|rev",
+    "off": 100,
+    "sg": -1,
+    "win": "IPWETSMTTHAAINDDESBITRNTREEAMRAOTOEAUTEUTOIFSAOFEETBLREEYGETAMATANEWEHHMAPSRBTFIERCYATCNEEHQYETYO"
+   },
+   {
+    "type": "RK",
+    "nom": "tab:rows_full",
+    "off": 400,
+    "sg": 1,
+    "win": "GHMFGHIJLMNQUVWXZKRYPTOSABCDEFGHINGHIJLMNQUVWXZKRYPTOSABCDEFGHIJLOHIJLMNQUVWXZKRYPTOSABCDEFGHIJLP"
+   }
+  ],
+  "chiffre": "BNBFWJCVWESVPHCFEEBISIDJNFAXCJSXJGTUBTQMQZXUSTOBWTZVMEXCXISPWBRGJANHJKHRAGPWZNNWOYMGRDMUJQBSCVHKF"
+ },
+ {
+  "id": "RRR_2_dm1",
+  "partie": 2,
+  "lot": "RRR",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K123eng",
+    "off": 50,
+    "sg": -1,
+    "win": "NCEOFIQLUSIONITWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWA"
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K123",
+    "off": 20,
+    "sg": -1,
+    "win": "DKRNSHGNFIVJYQTQUXQBQVYUVLLTREVJYQTMKYRDMFDVFPJUDEEHZWETZYVGWHKKQETGFQJNCEGGWHKKDQMCPFQZDQMMIAGPF"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2cor",
+    "off": 120,
+    "sg": -1,
+    "win": "ANUNKNOWNLOCATIONXDOESLANGLEYKNOWABOUTTHISTHEYSHOULDITSBURIEDOUTTHERESOMEWHEREXWHOKNOWSTHEEXACTLO"
+   }
+  ],
+  "chiffre": "FDBLWXBFGPGIMZHQUGZNXSCROHQHTUEJTDUFTKSCYXOSTTMYPMWKJVPEDUKDNPQJDWVJRGVAUYVWSCYKVITDTVWGPJNRYBBCA"
+ },
+ {
+  "id": "RRR_3_dm1",
+  "partie": 2,
+  "lot": "RRR",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "ct:K2",
+    "off": 250,
+    "sg": 1,
+    "win": "TGPUAECNUVPDJMQCLQUMUNEDFQELZZVRRGKFFVOEEXBDMVPNFQXEZLGREDNQFMPNZGLFLPMRJQYALMGNUVPDXVKPDQUMEBEDM"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K123eng",
+    "off": 333,
+    "sg": 1,
+    "win": "IFTYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTMINUTESFORTYFOURSECONDSWESTIDBYRO"
+   },
+   {
+    "type": "RK",
+    "nom": "morse:E_0123456",
+    "off": 4,
+    "sg": -1,
+    "win": "RTUALLYEEEEEEINVISIBLEEDIGETALEEEINTERPRETATITEESHADOWEEFORCESEEEEELUCIDEEEMEMORYETISYOURPOSITION"
+   }
+  ],
+  "chiffre": "NNDECAFFYNHLWSKUJUPLIMMAIEGEXKOAHHATVNNDJDCSIJXANKZZPULDMUXJAIGQXPYLAHFHQIJFHKJABVDXVLLTXBXUKFUXS"
+ },
+ {
+  "id": "RRG_1_dm1",
+  "partie": 2,
+  "lot": "RRG",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 15,
+  "delta": -1,
+  "g": 34,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 10,
+    "sg": 1,
+    "win": "LYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTED"
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K3|rev",
+    "off": 100,
+    "sg": -1,
+    "win": "IPWETSMTTHAAINDDESBITRNTREEAMRAOTOEAUTEUTOIFSAOFEETBLREEYGETAMATANEWEHHMAPSRBTFIERCYATCNEEHQYETYO"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": 1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   }
+  ],
+  "chiffre": "EMUMAIGTWFTSEYSPLDYSNXWEAODFGOXEOZGYGZSIPWUNDFCQVQLOBZSNINYTFGWFKXNMOIHPSDBLQEZUJKLSKUAASVDAKXNNC"
+ },
+ {
+  "id": "RRG_2_dm1",
+  "partie": 2,
+  "lot": "RRG",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": -1,
+  "g": 62,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K123eng",
+    "off": 50,
+    "sg": -1,
+    "win": "NCEOFIQLUSIONITWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWA"
+   },
+   {
+    "type": "RK",
+    "nom": "ct:K123",
+    "off": 20,
+    "sg": -1,
+    "win": "DKRNSHGNFIVJYQTQUXQBQVYUVLLTREVJYQTMKYRDMFDVFPJUDEEHZWETZYVGWHKKQETGFQJNCEGGWHKKDQMCPFQZDQMMIAGPF"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "73",
+    "sg": -1,
+    "digits": "73033695493257291011235831459437077415617853819099875279651673033695493257291011235831459437077415"
+   }
+  ],
+  "chiffre": "FKPAQETTYEIVQVRJGEBWACUKUKAQWLRHRDVGXZTVDVTLAOIJZTSPKXYDZLHIVONEEXTMWQNCEBFCBCGWMRSOIXNIYUKCNIDSQ"
+ },
+ {
+  "id": "RRG_3_dm1",
+  "partie": 2,
+  "lot": "RRG",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": -1,
+  "g": 48,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "ct:K2",
+    "off": 250,
+    "sg": 1,
+    "win": "TGPUAECNUVPDJMQCLQUMUNEDFQELZZVRRGKFFVOEEXBDMVPNFQXEZLGREDNQFMPNZGLFLPMRJQYALMGNUVPDXVKPDQUMEBEDM"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K123eng",
+    "off": 333,
+    "sg": 1,
+    "win": "IFTYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTMINUTESFORTYFOURSECONDSWESTIDBYRO"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "90851",
+    "sg": 1,
+    "digits": "90851983607196780535858833361669772564971036813949423336566911250237525027752942713698495723429576"
+   }
+  ],
+  "chiffre": "NGFJOULMIRSQJGEXRRARBVYLTNNDYBYNSWPRFILBOWFRYDENFGPDULKKWERGLNZWGTESSGJUTOUQYQESUAITJMRLAXTKFRPOL"
+ },
+ {
+  "id": "F1_1_dm1",
+  "partie": 1,
+  "form": "F1",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 34,
+  "params": {
+   "L": 10
+  },
+  "coef": [
+   7,
+   3,
+   11
+  ],
+  "chiffre": "ERRSQLBYILLIZQTGSHAHKTJKFWMJAKOIIQKKZNRLNYLDNVDWCOYKVTZFMNDOMZWNSLQPESORWSRYINRASUOJYQPVYBBQDTYKL"
+ },
+ {
+  "id": "F1_2_dm1",
+  "partie": 1,
+  "form": "F1",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "N": "P",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 5
+  },
+  "coef": [
+   25,
+   25,
+   25
+  ],
+  "chiffre": "YWATHJCMUUJZSFZTQTPZBPNKKCAOCQGIVIGDMCGLAXPYQLQWZZRJPNPLFZVPSKGSIQXYAONNPQINXTPJBUMJOAUCJKWYPVHWT"
+ },
+ {
+  "id": "F1_3_dm1",
+  "partie": 1,
+  "form": "F1",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 48,
+  "params": {
+   "L": 40
+  },
+  "coef": [
+   1,
+   0,
+   4
+  ],
+  "chiffre": "JHLWDNYUAVLLJBTOTSIFNRMLMWLPRXMUIFMRRSLBNVKMDEIXOVBIPYOVMZQLCXIEFWGNMBWXNJEUBIJGKHMHYJFDIROJACLHU"
+ },
+ {
+  "id": "F1_4_dm1",
+  "partie": 1,
+  "form": "F1",
+  "clair": 3,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 1
+  },
+  "coef": [
+   0,
+   1,
+   0
+  ],
+  "chiffre": "IPTPPIKRDDQITXMFGEXEIMMEXKYPIPTTLESDGLTKDKKDEYPCGJJUFYFJWEKRKCODHYJREGRFHRNUCNRKRVNGGXPICTGKNBWAR"
+ },
+ {
+  "id": "F2_1_dm1",
+  "partie": 1,
+  "form": "F2",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 34,
+  "params": {
+   "L": 10
+  },
+  "coef": [
+   2,
+   5,
+   7,
+   9
+  ],
+  "chiffre": "UXFKVYZOBBSPEXKDZURNKIBCTPUGZMTQLEGECYIJTMYZFCVQFKBGWLMAJEAYPGPAUBBXCYKRNEKXEZLVRCUWCUSYNZIJLYGQL"
+ },
+ {
+  "id": "F2_2_dm1",
+  "partie": 1,
+  "form": "F2",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 1
+  },
+  "coef": [
+   25,
+   25,
+   25,
+   0
+  ],
+  "chiffre": "MECSLPSMDCPVUGVBOPRYQLGEKFKIFQWSNLDQAHHSKZBVXZPSJZAERGYKOJRRNRNICZJHCPMBGTIMLNUHARFCDWODDUJIPOOKI"
+ },
+ {
+  "id": "F2_3_dm1",
+  "partie": 1,
+  "form": "F2",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "N": "P",
+  "delta": -1,
+  "g": 48,
+  "params": {
+   "L": 12
+  },
+  "coef": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "chiffre": "OBHVHSGKRROTNJRKVGYCYOQRJDBTSAIIRDSQCXKUKGOXKTAVGUZHEATJSXFNBQUENZECEIMYZEQSJDZFWICIRRHGHOMRXJUPU"
+ },
+ {
+  "id": "F2_4_dm1",
+  "partie": 1,
+  "form": "F2",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 40
+  },
+  "coef": [
+   3,
+   8,
+   5,
+   17
+  ],
+  "chiffre": "YPTAETAGJQBLVPSPXCADMEHFXVXRGUBERVBIIYZMSSDRLCECYQVDCBCBPOEUFYJLODNVKFVWNHFQEIKNKSTZXDWLXEBPLXDAY"
+ },
+ {
+  "id": "F3_1_dm1",
+  "partie": 1,
+  "form": "F3",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 34,
+  "params": {
+   "m": 2,
+   "L": 10
+  },
+  "coef": [
+   4,
+   9,
+   6
+  ],
+  "chiffre": "UDQDHFTCYNPFRQUVNACELVDCJOTBLLZDFDDOHTNMTHTCLNQXXQJQFUTRHSBKCTNBJUWGUMLXVJHRCPAQCUFBCNIZLDWGJNWIO"
+ },
+ {
+  "id": "F3_2_dm1",
+  "partie": 1,
+  "form": "F3",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "m": 40,
+   "L": 1
+  },
+  "coef": [
+   25,
+   1,
+   25
+  ],
+  "chiffre": "SOCQTLFMTMMOXAQRQQTSDQUGJQSGRBEEICNVCWFJUUVTUFVISEXWADISJMCCJLASROKZLYHFDHNRBJJAHNXGQXZTMCVEUUFTX"
+ },
+ {
+  "id": "F3_3_dm1",
+  "partie": 1,
+  "form": "F3",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 48,
+  "params": {
+   "m": 44,
+   "L": 5
+  },
+  "coef": [
+   3,
+   11,
+   8
+  ],
+  "chiffre": "SMJDRUJIONRDTVGEBGJGSPEELZTSRFATOHWKTDEKCEQSWPUYXDIWPVOUIUHIBCAMWUYMLATTJTZOKUFQOGHJPEGOXPFHJJNGH"
+ },
+ {
+  "id": "F3_4_dm1",
+  "partie": 1,
+  "form": "F3",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "N": "P",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "m": 6,
+   "L": 2
+  },
+  "coef": [
+   5,
+   7,
+   2
+  ],
+  "chiffre": "EPUAXFLIPRXNDBWRTNRIEMHHHJCIXEGHRUNSOFDJZQFKBVBJNUBJZSNMQESRMELLCXOJCOFPMJFVWPAWFPJGOVUZEXYUFAMAQ"
+ },
+ {
+  "id": "F3_5_dm1",
+  "partie": 1,
+  "form": "F3",
+  "clair": 4,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 55,
+  "params": {
+   "m": 52,
+   "L": 4
+  },
+  "coef": [
+   2,
+   2,
+   2
+  ],
+  "chiffre": "CRHMOPJLXUZZWHSXEEBCVRXMFHBZZQGYZLIKWLKXENOOEAINGSZJIZREMLJKZRGJOLPMHYXQSQKNDNKTZCFODYNYJOSDKTZGX"
+ },
+ {
+  "id": "F4_1_dm1",
+  "partie": 1,
+  "form": "F4",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 34,
+  "params": {
+   "L1": 10,
+   "L2": 1
+  },
+  "coef": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "chiffre": "QWJIJVEINKVXOFYCKCYXNHNFQJJIXEKUGVYUZJBMCGAFJCBHZFPIACYIXAYIDOONRKRJCUPNBXHGAFVBIPJXUIYWDMOECAWRJ"
+ },
+ {
+  "id": "F4_2_dm1",
+  "partie": 1,
+  "form": "F4",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L1": 1,
+   "L2": 6
+  },
+  "coef": [
+   25,
+   25,
+   25,
+   25
+  ],
+  "chiffre": "JCPWZEGXXGSPKXGITIEAHCOLHEFDNIMTZJSBBDKOUAWBKJRGWMBGPKVBTKEGUTGOTQIKXNYXXOIFAMHXHMWXVSBMSPIIREDJK"
+ },
+ {
+  "id": "F4_3_dm1",
+  "partie": 1,
+  "form": "F4",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 48,
+  "params": {
+   "L1": 40,
+   "L2": 3
+  },
+  "coef": [
+   9,
+   1,
+   21,
+   3
+  ],
+  "chiffre": "LAFWGFHFLSMBWPCMPCJDIKGOAGCALFBQJYMPSCEXKLSLJDUNJSWOHFOSXXJLGJDRTUOUBFUWTGEXANOIZNNCHXTBAEOZCDZFF"
+ },
+ {
+  "id": "F4_4_dm1",
+  "partie": 1,
+  "form": "F4",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L1": 2,
+   "L2": 2
+  },
+  "coef": [
+   0,
+   12,
+   13,
+   14
+  ],
+  "chiffre": "ESROQGJYPNLRHEJANVFSGNBRWNCVCNPILPIICEALEEWQZIPMVNFZSNCNEDJOIYQQWUBBFYSTTWQMVGJOZABEGLARIRMXNBTTE"
+ },
+ {
+  "id": "F5_1_dm1",
+  "partie": 1,
+  "form": "F5",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 34,
+  "params": {
+   "L": 10
+  },
+  "coef": [
+   3,
+   4,
+   3,
+   5
+  ],
+  "chiffre": "JXBHIKDUNTDYCEPSJHEPLZMOOUYFKCYYFKBLRPVVABZHOIAAQFLLSXXOHOLUJYDVMIEMPLAGAXZNECZIXERGTRRATWXCCXFXQ"
+ },
+ {
+  "id": "F5_2_dm1",
+  "partie": 1,
+  "form": "F5",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "N": "P",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 2
+  },
+  "coef": [
+   25,
+   7,
+   25,
+   1
+  ],
+  "chiffre": "EXTEBNIBADFZBCLJYOMAUBBBBGMOXIEGQGGJQDBDGMRJWJFIWVBXCZGDTQWTULBKKAHKNLVYAKDUPIGLULTLIBIZDHBASWGLI"
+ },
+ {
+  "id": "F5_3_dm1",
+  "partie": 1,
+  "form": "F5",
+  "clair": 2,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 48,
+  "params": {
+   "L": 30
+  },
+  "coef": [
+   1,
+   3,
+   13,
+   9
+  ],
+  "chiffre": "SWJJSOMOOETFBRDHXCWXNERYZRTLLSAGIGMPWWSMSZAXCWWNBQBUZCGJRWMLWOVKBHQKZZOCJAWZGAMYXVNLMPSVALCKETNZI"
+ },
+ {
+  "id": "F5_4_dm1",
+  "partie": 1,
+  "form": "F5",
+  "clair": 3,
+  "a": 1,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 1
+  },
+  "coef": [
+   1,
+   5,
+   25,
+   3
+  ],
+  "chiffre": "SYJSZUHWZZREQFLEWKCYXVGAWWZKXTKYDSTSDXYJTYSZRPUFCCDYIRWEOSCWGMCUEIFEXEMRFFOQUZTBHDGRRCNANWBUGQGXD"
+ },
+ {
+  "id": "R0_1_dm1",
+  "partie": 1,
+  "form": "R0",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 34,
+  "params": {
+   "L": 10
+  },
+  "coef": [
+   0,
+   1,
+   0
+  ],
+  "chiffre": "XYJNDUPVRROMOGKCHXZKMQOYDPVOSRQQGRMIGJAJFUIXRBNJUBHBQJVTSAINAIUKZKDIVPLWWUZBHPZPCZWWQPZHSWGRMQQGD"
+ },
+ {
+  "id": "R0_2_dm1",
+  "partie": 1,
+  "form": "R0",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 7
+  },
+  "coef": [
+   0,
+   25,
+   3
+  ],
+  "chiffre": "JAZHJUHSCNMSYRBDKKTFCDFWZSFNIPUWLGOYVQUASMWYJWZJQITZUPYFPANTEBDCIUNDZFPCZDFEAVSNVYZFXJCSFNAJCGKDB"
+ },
+ {
+  "id": "R0_3_dm1",
+  "partie": 1,
+  "form": "R0",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "N": "P",
+  "delta": -1,
+  "g": 48,
+  "params": {
+   "L": 3
+  },
+  "coef": [
+   0,
+   1,
+   0
+  ],
+  "chiffre": "FLWJAOUXSEWENHEYTLLXXPOWLNECUHNTPLMNAHBDZAXNWIKIPFHZILUUCZJNRVLQWCQWEJXZABVVGSDTQMULFLMTNAZPXCQVG"
+ },
+ {
+  "id": "R0_4_dm1",
+  "partie": 1,
+  "form": "R0",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "N": "C",
+  "delta": -1,
+  "g": 62,
+  "params": {
+   "L": 40
+  },
+  "coef": [
+   0,
+   7,
+   9
+  ],
+  "chiffre": "SKHIPKGRNQLBALNXFIPEPPQCUDVBHGDDZPTOMSNPPWDHFTWCWPOTWYKSBZLVBDZRORMVSFGSDYRZAVDJMIQODJLMIIWPUNNQK"
+ }
+]

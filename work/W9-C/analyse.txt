@@ -1,0 +1,104 @@
+== B1 {G,GR} ==
+K4 : base 1 retrait 155 delta 47 (total 203, fort 0)
+melanges base : 2.0 [0-7] ; >=1 : 12/20
+melanges retrait : 456.2 [93-3799] ; >=1 : 20/20
+melanges total : 505.4 [144-3820] ; >=1 : 20/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 19 (ex 19)  base : 11 (ex 13)
+clairs fixes : K4 4 (meilleur -7.275 G17+GR S+E- KA/KA GR2_6201 retrait) ; melanges meilleur -7.182
+lignes K4 (203) ; meilleures notes de clair : -7.275 [G17+GR S+E- KA/KA retrait:0,22] ; -7.380 [G17+GR S-E- std/std retrait:0,22] ; -7.413 [G17+GR S-E+ std/std retrait:11,16]
+ALERTE (note > -5,2) : 0
+info : B1 {G,GR} | fragment 0/1 | parametres 96 | systemes_uniques 96 | testables 96 | du_fragment 96+0 | flux 221082 (avant fusion 222200) | combinaisons_alphabets 4 | chiffres 21 | essais_testables_fragment 5348415744 | echantillon_flux 1/736 | seuil_corrige 9.95 structures_au_dessus 84 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,4,4,4,8,76 | duree_s 644
+
+== B2 {G,RK} ==
+K4 : base 0 retrait 46 delta 9 (total 55, fort 0)
+melanges base : 0.3 [0-3] ; >=1 : 4/20
+melanges retrait : 74.0 [20-420] ; >=1 : 20/20
+melanges total : 83.6 [23-471] ; >=1 : 20/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 12 (ex 12)  base : 5 (ex 21)
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -7.584
+lignes K4 (55) ; meilleures notes de clair : - [G24+RK S+E+ std/std/std delta:-1] ; - [G24+RK S+E+ std/std/std retrait:0,19] ; - [G24+RK S+E+ std/KA/std retrait:2,21]
+ALERTE (note > -5,2) : 0
+info : B2 {G,RK} | fragment 0/1 | parametres 96 | systemes_uniques 96 | testables 96 | du_fragment 96+0 | flux 17430 (avant fusion 17430) | combinaisons_alphabets 8 | chiffres 21 | essais_testables_fragment 843333120 | echantillon_flux 1/58 | seuil_corrige 9.14 structures_au_dessus 88 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,4,4,4,8,76 | duree_s 72
+
+== B3 {AP,GR} ==
+K4 : base 1528 retrait 3012 delta 3130 (total 7670, fort 0)
+melanges base : 2305.7 [1307-3344] ; >=1 : 20/20
+melanges retrait : 5781.6 [3401-8082] ; >=1 : 20/20
+melanges total : 12564.9 [8838-17550] ; >=1 : 20/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 21 (ex 21)  base : 19 (ex 19)
+non testables (echantillon) coherents : K4 462344/493640 (93.7 %) ; melanges 93.7 %
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (7670) ; meilleures notes de clair : - [GR>AP18 Var,Beau (+1) KA/std retrait:7,14] ; - [AP24>GR Vig,Beau std/std retrait:1,20] ; - [AP24>GR Vig,Beau std/std retrait:1,20]
+ALERTE (note > -5,2) : 0
+info : B3 {AP,GR} | fragment 0/3 | parametres 1728 | systemes_uniques 1026 | testables 616 | du_fragment 206+137 | flux 221082 (avant fusion 222200) | combinaisons_alphabets 4 | chiffres 21 | essais_testables_fragment 11476808784 | echantillon_flux 1/736 | seuil_corrige 9.95 structures_au_dessus 406 | histogramme_lfp_max(0..11+) 340,42,28,0,42,28,0,42,28,70,0,406 | duree_s 885
+
+== B4 {AP,RK} ==
+K4 : base 203 retrait 340 delta 293 (total 836, fort 0)
+melanges base : 357.6 [108-1275] ; >=1 : 20/20
+melanges retrait : 1030.4 [347-2379] ; >=1 : 20/20
+melanges total : 2130.7 [799-6278] ; >=1 : 20/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 20 (ex 20)  base : 12 (ex 12)
+non testables (echantillon) coherents : K4 925304/987280 (93.7 %) ; melanges 93.7 %
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (836) ; meilleures notes de clair : - [AP24>RK Vig,Var KA/KA/std retrait:3,22] ; - [RK>AP24 Vig,Var KA/KA/std retrait:0,19] ; - [AP25>RK Vig,Vig std/std/std base]
+ALERTE (note > -5,2) : 0
+info : B4 {AP,RK} | fragment 0/2 | parametres 1728 | systemes_uniques 1026 | testables 616 | du_fragment 308+205 | flux 17430 (avant fusion 17430) | combinaisons_alphabets 8 | chiffres 21 | essais_testables_fragment 2705693760 | echantillon_flux 1/58 | seuil_corrige 9.14 structures_au_dessus 476 | histogramme_lfp_max(0..11+) 340,42,28,0,42,28,0,42,28,70,0,406 | duree_s 212
+
+== B5 {GR,GR} ==
+K4 : base 0 retrait 0 delta 0 (total 0, fort 0)
+melanges base : 0.0 [0-0] ; >=1 : 0/20
+melanges retrait : 0.0 [0-0] ; >=1 : 0/20
+melanges total : 0.0 [0-0] ; >=1 : 0/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 1 (ex 21)  base : 1 (ex 21)
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (0) ; meilleures notes de clair : 
+ALERTE (note > -5,2) : 0
+info : B5 {GR,GR} | flux 221082 (avant fusion 222200) | chiffres 21 | alphabets 4 | S 2 | types 3 | paires ordonnees par type et S : 221082^2 = 4.89e+10 | duree_s 32
+
+== B6 {GR,W} ==
+K4 : base 0 retrait 0 delta 0 (total 0, fort 0)
+melanges base : 0.0 [0-0] ; >=1 : 0/20
+melanges retrait : 0.0 [0-0] ; >=1 : 0/20
+melanges total : 0.0 [0-0] ; >=1 : 0/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 1 (ex 21)  base : 1 (ex 21)
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (0) ; meilleures notes de clair : 
+ALERTE (note > -5,2) : 0
+info : B6 {GR,W} | fragment 0/3 | parametres 2112 | systemes_uniques 480 | testables 480 | du_fragment 160+0 | flux 221082 (avant fusion 222200) | combinaisons_alphabets 4 | chiffres 21 | essais_testables_fragment 8914026240 | echantillon_flux 1/736 | seuil_corrige 9.95 structures_au_dessus 480 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,0,0,0,0,480 | duree_s 719
+
+== B7 {GR,GRID} ==
+K4 : base 1552 retrait 17406 delta 4466 (total 23424, fort 0)
+melanges base : 2327.7 [1125-11676] ; >=1 : 20/20
+melanges retrait : 19673.8 [12824-32991] ; >=1 : 20/20
+melanges total : 26078.0 [16579-48744] ; >=1 : 20/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 15 (ex 15)  base : 17 (ex 17)
+non testables (echantillon) coherents : K4 49561/57792 (85.8 %) ; melanges 85.8 %
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (23424) ; meilleures notes de clair : - [GRID(w15,o5)+GR S+E- std/KA retrait:5,21] ; - [GRID(w15,o6)+GR S-E+ std/std retrait:5,21] ; - [GRID(w15,o6)+GR S-E+ KA/KA retrait:6,22]
+ALERTE (note > -5,2) : 0
+info : B7 {GR,GRID} | fragment 0/3 | parametres 4700 | systemes_uniques 1088 | testables 1040 | du_fragment 347+16 | flux 221082 (avant fusion 222200) | combinaisons_alphabets 4 | chiffres 21 | essais_testables_fragment 19332294408 | echantillon_flux 1/736 | seuil_corrige 9.95 structures_au_dessus 680 | histogramme_lfp_max(0..11+) 4,16,28,0,24,56,0,92,84,104,0,680 | duree_s 1523
+
+== B8 {RK,W} ==
+K4 : base 0 retrait 0 delta 0 (total 0, fort 0)
+melanges base : 0.0 [0-0] ; >=1 : 0/20
+melanges retrait : 0.0 [0-0] ; >=1 : 0/20
+melanges total : 0.0 [0-0] ; >=1 : 0/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 1 (ex 21)  base : 1 (ex 21)
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (0) ; meilleures notes de clair : 
+ALERTE (note > -5,2) : 0
+info : B8 {RK,W} | fragment 0/2 | parametres 2112 | systemes_uniques 480 | testables 480 | du_fragment 240+0 | flux 17430 (avant fusion 17430) | combinaisons_alphabets 8 | chiffres 21 | essais_testables_fragment 2108332800 | echantillon_flux 1/58 | seuil_corrige 9.14 structures_au_dessus 480 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,0,0,0,0,480 | duree_s 144
+
+== B9 {RK,GRID} ==
+K4 : base 249 retrait 10139 delta 552 (total 10940, fort 0)
+melanges base : 230.5 [74-920] ; >=1 : 20/20
+melanges retrait : 3171.7 [1154-20355] ; >=1 : 20/20
+melanges total : 3866.8 [1476-21176] ; >=1 : 20/20 ; fort : 0.0 [0-0] ; >=1 : 0/20
+rang K4 /21 (total) : 2 (ex 2)  base : 5 (ex 5)
+non testables (echantillon) coherents : K4 98679/115584 (85.4 %) ; melanges 85.7 %
+clairs fixes : K4 0 (meilleur -99.000 ) ; melanges meilleur -99.000
+lignes K4 (10940) ; meilleures notes de clair : - [GRID(w16,o7)+RK S+E- std/std/std retrait:12,15] ; - [GRID(w16,o7)+RK S+E- KA/std/KA retrait:12,15] ; - [GRID(w17,o1)+RK S+E- std/std/std retrait:11,16]
+ALERTE (note > -5,2) : 0
+info : B9 {RK,GRID} | fragment 0/3 | parametres 4700 | systemes_uniques 1088 | testables 1040 | du_fragment 347+16 | flux 17430 (avant fusion 17430) | combinaisons_alphabets 8 | chiffres 21 | essais_testables_fragment 3048297840 | echantillon_flux 1/58 | seuil_corrige 9.14 structures_au_dessus 784 | histogramme_lfp_max(0..11+) 4,16,28,0,24,56,0,92,84,104,0,680 | duree_s 247
+
+

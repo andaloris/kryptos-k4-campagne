@@ -1,0 +1,26 @@
+E77 (W23-A, 19/12) FREE mask THEN autokey on the MASKED text (model X1 of E72, left open there) + a THIRD stage
+    known everywhere, COMPLETE test chaining the equations through the unknown positions: y_i = mu(A(P_i)),
+    A(C_i) = y_i + s*y_(i-L) + stream; L 1-96, s = +/-1, std/KRYPTOS. Lots: A ciphertext autokey (lag 1-96);
+    B sculpture window (17,430) at three places (a after the autokey, b between mask and autokey, c before the
+    mask); C free periodic key and progressive key, p 1-8; D Gromark (221,082), places a, b, c, lags 1-52;
+    E letter-removed sets (no stream, and A). K4 against 20 shuffles, 5.9e9 cell-texts.
+    No K4 cell at 6 checks or more in any lot. Places a and b: a consistent cell has 6 to 11 checks at lags 1-6,
+    4-5 at lags 7-9, 2 or less beyond; K4 is consistent in none at lags 1-6: DEAD there. At lags 7-9 K4 has
+    cells at 5 checks (B: one in place a, one in place b, both at lag 9; D: 14 and 9) and the shuffles have as
+    many or more (up to 7 in B, 33 and 58 in D): NOT DISCRIMINATING. A: K4 consistent at 0-2 checks only, like
+    the shuffles. C: 1 check at most: WEAK. E: nothing.
+    Curiosity, not retained (D, place c): K4 has 138 cells at 4 checks or more, 131 of them at lag 9 with sign +,
+    against 1-91 (median 19) for 100 permutations of K4. Against 100 texts that keep the ciphertext letters at
+    the crib positions: median 42, maximum 143, one reaches K4 (about 0.02, before correction for the nine
+    lot-places and three levels looked at). Cause of the first gap: EAST...EAST repeats at distance 9 and the four
+    ciphertext letters facing the second EAST (G, K, S, S) all have an even std rank, which satisfies four parity
+    checks at once. No such cell reaches 6 checks; a planted system at lag 9 in place c shows 2 checks only (main
+    session), so the region is not testable. Readings of the 8 cells at 5: -6.2 to -7.7. Do not build on it.
+    Controls: regression without stream identical to the E20 arbitration (267 cells of 384, none at lags 1-12);
+    the agent's 31 witnesses found; 600 cases against a naive Gauss, no disagreement. Main session
+    (work/W23-V/verif_x1f.js, separate code written before the agent returned): lot A identical on K4 + 20
+    shuffles; B identical at the three places on K4 + 3 shuffles; D place c identical for K4 at lags 1-12, every
+    level; my 14 witnesses found (4 A, 6 B, 4 D).
+    Not recounted by the main session: C, E, D places a and b, D beyond lag 12, the two calibrations.
+    Not covered: Gromark primers over 5 digits, streams other than ciphertext autokey on the removed sets,
+    shifted sets; the 130 cells at 4 checks were not read.

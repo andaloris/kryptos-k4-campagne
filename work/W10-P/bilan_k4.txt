@@ -1,0 +1,36 @@
+Totaux par texte (systemes testes, coherents, notes >= 30 quadgrammes) :
+K4 : {"tested":1153515168,"cons":356582890,"scored":105552883}
+melanges (moyenne de 20) : tested 1.154e+9, cons 357029416, scored 105963832
+
+Par (famille, p ou L) : K4 teste/coherents/notes, meilleur K4 | melanges (somme sur 20) coherents/notes, meilleur melange
+A 25 : K4 15177904/1946/1946 best -6.806 (BIG QIII) | melanges 228730/228730 best -6.287
+A 26 : K4 22766760/7849986/7849986 best -6.008 (BIG QI) | melanges 157759337/157759337 best -5.509
+A 27 : K4 22766760/22766760/15177904 best -5.929 (BIG QII) | melanges 455335200/303558080 best -5.391
+A 28 : K4 22766760/22766760/15177904 best -5.889 (BIG QII) | melanges 455335200/303558080 best -5.462
+A 29 : K4 22766760/15436822/7589048 best -6.179 (BIG QII) | melanges 309369872/151780960 best -6.171
+A 30 : K4 22766760/7853390/258934 best -6.606 (BIG QII) | melanges 157795054/5812222 best -6.338
+A 31 : K4 22766760/265152/5600 best -6.444 (BIG QIII) | melanges 6024498/205730 best -6.382
+A 32 : K4 15177904/6234/634 best -7.06 (BIG QIII) | melanges 212690/6978 best -6.341
+A 33 : K4 7588920/634/0 best -99 () | melanges 6976/0 best -99
+A 49 : K4 7588920/0/0 best -99 () | melanges 11184/0 best -99
+A 50 : K4 15177904/1946/0 best -99 () | melanges 228730/0 best -99
+A 51 : K4 22766760/261114/0 best -99 () | melanges 5992863/0 best -99
+A 52 : K4 22766760/7849986/0 best -99 () | melanges 157759337/0 best -99
+B 10 : K4 56916846/0/0 best -99 () | melanges 3232/3232 best -7.192
+B 11 : K4 56916846/19102/19102 best -6.842 (BIG QI) | melanges 1498158/1498158 best -6.393
+B 12 : K4 56916846/981956/981956 best -6.58 (BIG QI) | melanges 27769502/27769502 best -6.234
+B 25 : K4 56916846/37945605/1329 best -6.956 (BIG QII) | melanges 758902235/16715 best -6.85
+B 26 : K4 56916846/38739326/795050 best -6.522 (BIG QI) | melanges 772736230/13850710 best -6.263
+B 27 : K4 56916846/56916846/18972570 best -6.32 (BIG QIII) | melanges 1138336920/379451400 best -5.772
+B 28 : K4 56916846/56916846/18972570 best -6.409 (BIG QI) | melanges 1138336920/379451400 best -6.076
+B 29 : K4 56916846/38697393/18972570 best -6.327 (BIG QIII) | melanges 773034845/379451400 best -5.989
+B 30 : K4 56916846/19746225/752721 best -6.473 (BIG QI) | melanges 394281751/14141647 best -6.016
+B 31 : K4 56916846/775744/21368 best -6.468 (BIG QIII) | melanges 14873053/697460 best -6.354
+B 32 : K4 56916846/23312/1691 best -6.951 (BIG QII) | melanges 732786/34908 best -6.532
+B 33 : K4 56916846/1946/0 best -99 () | melanges 35459/0 best -99
+B 49 : K4 56916846/869/0 best -99 () | melanges 22544/0 best -99
+B 50 : K4 56916846/19587/0 best -99 () | melanges 606757/0 best -99
+B 51 : K4 56916846/883036/0 best -99 () | melanges 16968177/0 best -99
+B 52 : K4 56916846/19854367/0 best -99 () | melanges 396390088/0 best -99
+
+NON TESTABLES (aucun systeme note pour K4, toutes cases du p ou L) : A 33, A 49, A 50, A 51, A 52, B 10, B 33, B 49, B 50, B 51, B 52

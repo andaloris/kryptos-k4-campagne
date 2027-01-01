@@ -1,0 +1,29 @@
+Recomptage W18-A par la session principale -- 18/12/2026 21:53:04
+
+Catalogues : fenetres 17430 (attendu 17430) ; Gromark 222200 engendres, 221082 distincts (attendu 222200 et 221082) ; progressives 575 (attendu 575)
+
+(P) : 11 egalites par cellule ; candidats sortis des tables et passes au test complet : 0 ; 11 s
+(C) : egalites par texte (K4 puis M01-M20) : 10 8 6 8 7 6 8 6 8 8 9 8 12 8 8 10 7 8 9 5 9 ; candidats passes au test complet : 6153 ; 21 s
+(M) : jointures faites ; 32 s
+
+1. Lots a autocle, enumeration directe (cellules coherentes par texte) ; 32 s
+  L0_P_AC : K4 108, melanges 104 a 108 ; textes identiques au sous-agent : 21 sur 21 ; histogramme de v pour K4 identique
+  L4_P_ACPG : K4 123138, melanges 119716 a 124012 ; textes identiques au sous-agent : 21 sur 21 ; histogramme de v pour K4 identique
+  L5_M_PGAC : K4 126836, melanges 123996 a 129574 ; textes identiques au sous-agent : 21 sur 21 ; histogramme de v pour K4 identique
+  L5_M_RKAC : K4 3855912, melanges 3765228 a 3950165 ; textes identiques au sous-agent : 21 sur 21 ; histogramme de v pour K4 identique
+  L2_P_ACGR : K4 47300721, melanges 47261507 a 47318439 ; textes identiques au sous-agent : 3 sur 3 ; histogramme de v pour K4 identique
+  L5_M_GRAC : K4 48961849, melanges 48382576 a 49418176 ; textes identiques au sous-agent : 3 sur 3 ; histogramme de v pour K4 identique
+
+2. Lots sans autocle, jointures (cellules coherentes par texte)
+  L1_P_RKRK : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L2_P_GRRK : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L2_P_GRGR : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L3_C_RKRK : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L3_C_GRRK : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L3_C_GRGR : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L5_M_RKRK : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L5_M_RKGR : K4 0, melanges 0 a 1 ; textes identiques au sous-agent : 21 sur 21
+  L5_M_GRRK : K4 0, melanges 0 a 0 ; textes identiques au sous-agent : 21 sur 21
+  L5_M_GRGR : K4 0, melanges 0 a 2 ; textes identiques au sous-agent : 21 sur 21
+
+Bilan : 16 lots identiques, 0 avec ecart. Duree : 32 s

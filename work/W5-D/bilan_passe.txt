@@ -1,0 +1,25 @@
+Bilan de la passe W5-D, tranche (a) -- 18/12/2026 22:21:27
+Lignes : 4608 ; configurations distinctes : 4608 (attendu 4608)
+Par nombre de lettres connues incoherentes (meilleur etat de chaque configuration) : 0:14 1:109 2:220 3:324 4:388 5:448 6:409 7:449 8:435 9:438 10:409 11:369 12:260 13:163 14:105 15:40 16:14 17:11 18:3
+
+Configurations a 0 lettre incoherente : 14
+  rangs de cle laisses libres : 0:5 1:2 4:6 5:1
+  dont cle entierement fixee (clair complet) : 5
+  meilleur clair complet (hors mots connus) : t13_14_d00_i00_c3_m0_p16 quad -6.062 ; hors mots connus 76 fenetres a -6.508 ; RLPQHSCONNWKHOLSUVIILEASTNORTHEASTTLAIRAKZCOTKNAYSTSURNTFDBTZVEBERLINCLOCKHEWSMYAHTDULOGAWAGGOWAS
+  meilleur hors mots connus avec au moins 30 fenetres : t13_14_d00_i00_c3_m0_p16 quad -6.062 ; hors mots connus 76 fenetres a -6.508 ; RLPQHSCONNWKHOLSUVIILEASTNORTHEASTTLAIRAKZCOTKNAYSTSURNTFDBTZVEBERLINCLOCKHEWSMYAHTDULOGAWAGGOWAS
+  les 8 meilleures notes du programme (quadgramme moyen sur fenetres fixees, mots connus compris) :
+    t14_12_d00_i00_c1_m1_p16 quad -5.005 ; hors mots connus 17 fenetres a -5.877 ; R?O?ESPREV??A?RBG?DDFEASTNORTHEASTGW???ZU??K?I?MSTER??A??R?U?OGBERLINCLOCK?B?WQ?UKWEGIP??DNCM?JFT
+    t12_14_d00_i00_c1_m1_p15 quad -5.122 ; hors mots connus 8 fenetres a -7.238 ; ?O?Y?H??H?Z?BW??R?R??EASTNORTHEASTJ?VSL?MK?HP??K?MPWV?VF???F?FABERLINCLOCKGBM??X?SCJJ?ZO??GW???OI
+    t14_14_d00_i00_c3_m1_p15 quad -5.123 ; hors mots connus 11 fenetres a -6.664 ; ?Q?YMPH?DH?P?D?OHR???EASTNORTHEASTK?WEG??K?A?MIJ???KAPQZY?IG?LEBERLINCLOCK?UTE??EA?ITMILBL?GGO?L?
+    t14_11_d00_i00_c2_m1_p16 quad -5.224 ; hors mots connus 11 fenetres a -6.931 ; WJKN???NBS?YN?Q?HO?CAEASTNORTHEASTAWRX??Y?NMA?DWE?MZIM?F?QZR?HIBERLINCLOCK?BA??X?Y?NQ?G?XJ?ILXO?E
+    t12_14_d00_i00_c3_m1_p15 quad -5.426 ; hors mots connus 13 fenetres a -7.148 ; ?OBS?JKNP??JMWYSI?DAGEASTNORTHEASTDL?????M??HDBL?OZQT?IZ?S?PUJ?BERLINCLOCKD?B??ED?GN??OAK?L??KWCN
+    t13_12_d00_i00_c1_m1_p16 quad -5.440 ; hors mots connus 14 fenetres a -7.057 ; AB??UEIOMW?VR???UK?WBEASTNORTHEASTIU?L??Y?K??YPD??SOQS?II?FDM?QBERLINCLOCK?EEVRK?II?P?N?YOOTIF?MM
+    t12_13_d00_i00_c3_m1_p15 quad -5.568 ; hors mots connus 16 fenetres a -7.128 ; N?WM???XHIWX?KVP?Y?XVEASTNORTHEASTCKI?A??KMBEEQU?QIWXBA??EQ???NBERLINCLOCKR?ED?O?K?R??JBU?GC?VXJ?
+    t14_14_d00_i00_c1_m0_p14 quad -5.889 ; hors mots connus 48 fenetres a -6.529 ; MOEMAW?UGBEICOEZUREX?EASTNORTHEAST?TWARSAHFIXSCF?OVBEEABSTCYKD?BERLINCLOCKCR?RDBEGAPUPRUZO?NIDCRZ
+
+Lignes CANDIDAT (0 incoherente et quadgramme moyen > -5,2) : 3
+  t12_14_d00_i00_c1_m1_p15 quad -5.122 ; hors mots connus 8 fenetres a -7.238 ; ?O?Y?H??H?Z?BW??R?R??EASTNORTHEASTJ?VSL?MK?HP??K?MPWV?VF???F?FABERLINCLOCKGBM??X?SCJJ?ZO??GW???OI ; cle KU?BJH?P?ABR?J?
+  t14_12_d00_i00_c1_m1_p16 quad -5.005 ; hors mots connus 17 fenetres a -5.877 ; R?O?ESPREV??A?RBG?DDFEASTNORTHEASTGW???ZU??K?I?MSTER??A??R?U?OGBERLINCLOCK?B?WQ?UKWEGIP??DNCM?JFT ; cle ?R?UWZDJ?UAZVG?C
+  t14_14_d00_i00_c3_m1_p15 quad -5.123 ; hors mots connus 11 fenetres a -6.664 ; ?Q?YMPH?DH?P?D?OHR???EASTNORTHEASTK?WEG??K?A?MIJ???KAPQZY?IG?LEBERLINCLOCK?UTE??EA?ITMILBL?GGO?L? ; cle QZLHC??CUS?OD?B
+
+Configurations a 0 incoherente par periode : p14:2 p15:4 p16:8

@@ -1,0 +1,9 @@
+@tem/B1_avance.txt 96 B1 {G,GR} temoins
+@tem/B2_avance.txt 96 B2 {G,RK} temoins
+@tem/B3_avance.txt 1026 B3 {AP,GR} temoins
+@tem/B4_avance.txt 1026 B4 {AP,RK} temoins
+@tem/B5_avance.txt 12 B5 {GR,GR} temoins
+@tem/B6_avance.txt 480 B6 {GR,W} temoins
+@tem/B7_avance.txt 1088 B7 {GR,GRID} temoins
+@tem/B8_avance.txt 480 B8 {RK,W} temoins
+@tem/B9_avance.txt 1088 B9 {RK,GRID} temoins

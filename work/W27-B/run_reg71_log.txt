@@ -1,0 +1,5 @@
+12:18:11 debut reg T1
+12:29:55 fin reg T1
+12:29:55 debut reg T3a
+12:30:50 fin reg T3a
+12:30:50 TOUT FINI

@@ -1,0 +1,36 @@
+M1a (M1) RETROUVE attendu [V5+G7 Beau std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 17.0 ; 32 coincidences testables en tout pour ce temoin clair fixe, 0 lettre(s) differente(s) du clair de controle
+M1b (M1) RETROUVE attendu [V4+G6 Vig KA/KA retrait:10] ; 1 ligne(s) a ces parametres (classes retrait:10), lfp 20.1 ; 77 coincidences testables en tout pour ce temoin clair fixe, 1 lettre(s) differente(s) du clair de controle
+M1c (M1) RETROUVE attendu [V4+G5 Vig std/std delta:1] ; 1 ligne(s) a ces parametres (classes delta:1), lfp 21.5 ; 67 coincidences testables en tout pour ce temoin clair fixe, 0 lettre(s) differente(s) du clair de controle
+M2a (M2) RETROUVE attendu [V3+W(L4,mots2,s9) Vig std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 25.5 ; 1076 coincidences testables en tout pour ce temoin
+M2b (M2) RETROUVE attendu [V5+W(L2,mot1,s3) Beau KA/std retrait:16] ; 1 ligne(s) a ces parametres (classes retrait:16), lfp 24.1 ; 1247 coincidences testables en tout pour ce temoin
+M3a (M3) RETROUVE attendu [V3+GRID(w6,o2) Vig std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 18.4 ; 1332 coincidences testables en tout pour ce temoin
+M3b (M3) RETROUVE attendu [V2+GRID(w5,o1) Beau KA/KA retrait:3] ; 1 ligne(s) a ces parametres (classes retrait:3), lfp 17.3 ; 89 coincidences testables en tout pour ce temoin
+M3c (M3) RETROUVE attendu [V3+GRID(w6,o2) Vig std/std delta:-1] ; 1 ligne(s) a ces parametres (classes delta:-1), lfp 18.4 ; 99 coincidences testables en tout pour ce temoin
+M4a (M4) RETROUVE attendu [V4+N S- std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 5.6 ; 1 coincidences testables en tout pour ce temoin
+M4b (M4) ECHEC attendu [V3+N S+ KA/std retrait:15] ; 1 ligne(s) a ces parametres (classes base), lfp - ; 2 coincidences testables en tout pour ce temoin
+M4c (M4) RETROUVE attendu [V3+N S+ std/std delta:1] ; 1 ligne(s) a ces parametres (classes delta:1), lfp 6.4 ; 2 coincidences testables en tout pour ce temoin
+M5a (M5) RETROUVE attendu [G4+G9 Vig std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 15.6 ; 14 coincidences testables en tout pour ce temoin clair fixe, 0 lettre(s) differente(s) du clair de controle
+M5b (M5) RETROUVE attendu [G3+G5 Beau KA/std retrait:20] ; 1 ligne(s) a ces parametres (classes retrait:20), lfp 21.2 ; 25 coincidences testables en tout pour ce temoin clair fixe, 1 lettre(s) differente(s) du clair de controle
+M6a (M6) RETROUVE attendu [G5+W(L3,mot1,s5) Vig std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 22.6 ; 925 coincidences testables en tout pour ce temoin
+M6b (M6) RETROUVE attendu [G4+W(L2,mots2,s12) Beau KA/KA retrait:1] ; 1 ligne(s) a ces parametres (classes retrait:1), lfp 24.1 ; 2906 coincidences testables en tout pour ce temoin
+M7a (M7) RETROUVE attendu [G5+N d3 S+ std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 4.9 ; 3 coincidences testables en tout pour ce temoin
+M7b (M7) RETROUVE attendu [G4+N d6 S+ KA/KA retrait:3] ; 1 ligne(s) a ces parametres (classes retrait:3,14), lfp 4.0 ; 2 coincidences testables en tout pour ce temoin
+M8a (M8) RETROUVE attendu [G4>AP7 Vig,Beau std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 18.4 ; 20 coincidences testables en tout pour ce temoin clair fixe, 0 lettre(s) differente(s) du clair de controle
+M8b (M8) RETROUVE attendu [AP5>G6 Var,Beau KA/std retrait:7] ; 1 ligne(s) a ces parametres (classes retrait:7), lfp 15.6 ; 8 coincidences testables en tout pour ce temoin clair fixe, 1 lettre(s) differente(s) du clair de controle
+M9a (M9) RETROUVE attendu [AP3>AP8 Vig,Var std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 18.4 ; 1 coincidences testables en tout pour ce temoin clair fixe, 0 lettre(s) differente(s) du clair de controle
+M9b (M9) RETROUVE attendu [AP2>AP6 Vig,Beau KA/std retrait:1] ; 1 ligne(s) a ces parametres (classes retrait:1), lfp 21.2 ; 1 coincidences testables en tout pour ce temoin clair fixe, 1 lettre(s) differente(s) du clair de controle
+M10a (M10) RETROUVE attendu [AP3>W(L2,mots2,s4) Vig,Vig std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 22.6 ; 392 coincidences testables en tout pour ce temoin
+M10b (M10) RETROUVE attendu [W(L3,mot1,s10)>AP4 Beau,Var KA/KA retrait:4] ; 1 ligne(s) a ces parametres (classes retrait:4), lfp 24.1 ; 510 coincidences testables en tout pour ce temoin
+M11a (M11) RETROUVE attendu [AP4>GRID(w5,o0) Vig,Vig std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 11.3 ; 198 coincidences testables en tout pour ce temoin
+M11b (M11) RETROUVE attendu [GRID(w4,o3)>AP3 Beau,Beau KA/std retrait:6] ; 1 ligne(s) a ces parametres (classes retrait:6), lfp 14.1 ; 290 coincidences testables en tout pour ce temoin
+M12a (M12) RETROUVE attendu [AP4>N Vig,Vig std/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 6.6 ; 1 coincidences testables en tout pour ce temoin
+M12b (M12) RETROUVE attendu [AP3>N Beau,Var KA/KA retrait:12] ; 1 ligne(s) a ces parametres (classes retrait:9,12), lfp 7.1 ; 1 coincidences testables en tout pour ce temoin
+M12c (M12) ECHEC attendu [N>AP5 Vig,Var std/std base] ; 0 ligne(s) a ces parametres (classes ), lfp - ; 0 coincidences testables en tout pour ce temoin
+M12d (M12) RETROUVE attendu [N>AP2 Beau,Vig KA/std retrait:14] ; 1 ligne(s) a ces parametres (classes retrait:14,20), lfp 6.7 ; 1 coincidences testables en tout pour ce temoin
+M13a (M13) RETROUVE attendu [AC5>W(L2,mots2,s2) Vig,Vig std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 25.5 ; 213 coincidences testables en tout pour ce temoin
+M13b (M13) RETROUVE attendu [W(L4,mots2,s7)>AC3 Beau,Var std/KA retrait:19] ; 1 ligne(s) a ces parametres (classes retrait:19), lfp 26.9 ; 66 coincidences testables en tout pour ce temoin
+M14a (M14) RETROUVE attendu [AC3>GRID(w6,o1) Beau,Vig KA/KA base] ; 1 ligne(s) a ces parametres (classes base), lfp 24.1 ; 73 coincidences testables en tout pour ce temoin
+M14b (M14) RETROUVE attendu [GRID(w3,o2)>AC6 Vig,Vig std/KA retrait:8] ; 1 ligne(s) a ces parametres (classes retrait:8), lfp 15.6 ; 139 coincidences testables en tout pour ce temoin
+M4d (M4) RETROUVE attendu [V4+N S+ std/std retrait:16] ; 1 ligne(s) a ces parametres (classes retrait:16), lfp 4.0 ; 1 coincidences testables en tout pour ce temoin
+M12e (M12) RETROUVE attendu [N>AP3 Vig,Var std/std base] ; 1 ligne(s) a ces parametres (classes base), lfp 5.7 ; 3 coincidences testables en tout pour ce temoin
+TEMOINS RETROUVES : 33/35

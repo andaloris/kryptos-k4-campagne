@@ -1,0 +1,4 @@
+XR1	diagonales zigzag w=5	fichier: route_w=5_mk=0_id=36_idx=0_direct#882	p1=3 p2=40	std VV	flux std-D	h_independant=9 h_solveur=9	TESTABLE	trouve, fixees=28, erreurs de lecture=0
+XR2	diagonales zigzag w=5	fichier: route_w=5_mk=0_id=36_idx=0_direct#882	p1=40 p2=40	kry BV	flux kry-S	h_independant=11 h_solveur=11	TESTABLE	trouve, fixees=26, erreurs de lecture=0
+XR3	spirale horaire vers exterieur w=12 coin 3	fichier: route_w=12_mk=0_id=27_idx=0_direct#3118	p1=30 p2=45	std VB	flux std-S	h_independant=0	non testable (h<6)	ABSENT des candidates >= 3 verifs
+BILAN route : 3 temoins ; testables (h>=6) 2 dont retrouves 2 ; retrouves tous niveaux 2

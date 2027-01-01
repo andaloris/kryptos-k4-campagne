@@ -1,0 +1,7 @@
+lot	texte	detail	p	v
+B3	DA06	L1=41 L2=42 s1=-1 s2=1 flux=0 g=0	2	9
+B3	DA06	L1=41 L2=42 s1=-1 s2=1 flux=0 g=0	4	7
+B4	DA08	L1=1 L2=41 s1=1 s2=-1 flux=1 g=0	1	9
+B4	DA08	L1=1 L2=41 s1=1 s2=-1 flux=1 g=0	2	8
+B4	DA08	L1=1 L2=41 s1=1 s2=-1 flux=1 g=0	3	7
+B4	DA08	L1=1 L2=41 s1=1 s2=-1 flux=1 g=0	4	6

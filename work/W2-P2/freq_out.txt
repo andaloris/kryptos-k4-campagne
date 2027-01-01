@@ -1,0 +1,6 @@
+﻿L1 S= GJKLO LLR(K4)= -0.02 P_H0(LLR>=obs)= 0.2041 P_H1(LLR<=obs)= 0.19184 H1 median LLR= 1.47 | IoC K4= 0.0361 P_H1(IoC<=obs)= 0.1015
+   planted controls rejected H0 at 5%: 24 / 50
+L2 S= IJKLM LLR(K4)= -1.73 P_H0(LLR>=obs)= 0.5079 P_H1(LLR<=obs)= 0.03275 H1 median LLR= 1.67 | IoC K4= 0.0361 P_H1(IoC<=obs)= 0.0957
+   planted controls rejected H0 at 5%: 37 / 50
+K_only S= K LLR(K4)= -10.75 P_H0(LLR>=obs)= 0.3956 P_H1(LLR<=obs)= 0.00005 H1 median LLR= 11.90 | IoC K4= 0.0361 P_H1(IoC<=obs)= 0.0001
+   planted controls rejected H0 at 5%: 50 / 50

@@ -1,0 +1,8 @@
+resume reg_gr_j0 (Sat Dec 19 2026 14:14:14 GMT+0100 (heure normale d’Europe centrale))
+flux 221082 (gr), jeu 0, textes res/textes_regression.txt
+cellules par texte 24761184 ; testables 24761031 ; mortes 24760384 ; K4 coherent 650 (testables 647, v>=6 : 0)
+cellules coherentes : K4 650, melanges min-moy-max 220-554.3-1798 ; rang K4 5/21 (1 + nb de melanges strictement plus coherents)
+histogramme v, K4 : v0:420 v1:196 v2:34
+histogramme v, melanges (somme) : v0:8509 v1:2281 v2:276 v3:20
+ALERTES (K4 coherent v>=6, aucun melange) : 0
+lecture directe (>=30 fenetres) : K4 281 lectures, meilleure -6.42 (34 fenetres) ; meilleur melange -6.06 ; tranches ou le plafond de lectures a ete atteint : 0

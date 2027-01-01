@@ -1,0 +1,22 @@
+construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,1 s
+melange 0 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 3 s
+melange 1 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 7 s
+melange 2 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 9 s
+melange 3 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 12 s
+melange 4 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 14 s
+melange 5 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 17 s
+melange 6 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 19 s
+melange 7 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 20 s
+melange 8 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 23 s
+melange 9 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 25 s
+melange 10 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 27 s
+melange 11 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 28 s
+melange 12 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 30 s
+melange 13 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 31 s
+melange 14 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 33 s
+melange 15 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 35 s
+melange 16 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 37 s
+melange 17 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 39 s
+melange 18 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 41 s
+melange 19 : compat nouvelles=0 E6=0 ; meilleure note nouvelles=-99,000 ; candidats=0 ; 43 s
+BASELINE 20 melanges : compat nouvelles moyenne=0,00 (max 0) ; compat E6 moyenne=0,00 ; meilleure note nouvelles tous melanges=-99,000

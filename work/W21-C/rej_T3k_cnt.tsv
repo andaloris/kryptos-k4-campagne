@@ -1,0 +1,11 @@
+texte	variante	effB	nb_coherents
+TK01	SKS cle@1 A=V B=B ek+	7	1
+TK01	SKS cle@1 A=V B=B ek+	12	1
+TK02	KSS cle@3 A=B B=W ek-	11	1
+TK02	KSS cle@3 A=B B=B ek+	11	1
+TK03	SKK cle@1 A=V B=W ek-	7	2102
+TK03	SKK cle@1 A=W B=V ek-	7	2102
+TK03	SKK cle@1 A=B B=B ek-	7	2102
+TK03	KKS cle@3 A=V B=W ek-	7	2102
+TK03	KKS cle@3 A=W B=V ek-	7	2102
+TK03	KKS cle@3 A=B B=B ek-	7	2102

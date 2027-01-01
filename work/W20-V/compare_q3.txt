@@ -1,0 +1,18 @@
+== q3_MOTS contre q3_E_tous.hits.tsv, q3_D1.hits.tsv, q3_calib11.hits.tsv, q3_calib11_M1a3.hits.tsv (textes : tous)
+  lignes coherentes : moi 47, agent 47 ; communes 47 ; seulement moi 0 ; seulement agent 0
+  mes lignes par texte et etage : K4 apresF=10 ; K4 avantF=17 ; M01 apresF=1 ; M01 avantF=2 ; M02 avantF=4 ; M03 avantF=2 ; M04 avantF=2 ; M09 avantF=3 ; M10 avantF=2 ; M11 avantF=1 ; M12 avantF=1 ; M16 avantF=1 ; M18 avantF=1
+M02	KNOWS|KA|f1|avantF	17|1|0	bif7	coherent
+q3_them.avancement
+q3_them.hits.tsv
+q3_them.log
+q3_them.tsv
+texte	nom	structure	famille	statut
+M02	KNOWS|KA|f1|avantF	17|1|enc	bif7	coherent
+lot Q3 mots=../W4-K/mots.txt nombre=132 textes=K4,M01,M02,M03,M04,M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18,M19,M20 stages=2,3
+secondes=9 ; unions-find=18627840 mortes avant recherche=18627668 recherches=173 passes au 2e niveau (limite 20 000 puis 3 000 000 noeuds)=0 NON RESOLUS finaux=0
+== q3_L11 contre q3_E11.hits.tsv (textes : K4)
+  lignes coherentes : moi 8, agent 8 ; communes 8 ; seulement moi 0 ; seulement agent 0
+  mes lignes par texte et etage : K4 apresF=4 ; K4 avantF=4
+== q3_D1 contre q3_D1.hits.tsv (textes : tous)
+  lignes coherentes : moi 12, agent 12 ; communes 12 ; seulement moi 0 ; seulement agent 0
+  mes lignes par texte et etage : M01 apresF=1 ; M01 avantF=1 ; M04 avantF=2 ; M09 avantF=2 ; M10 avantF=2 ; M11 avantF=1 ; M12 avantF=1 ; M16 avantF=1 ; M18 avantF=1

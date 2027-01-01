@@ -1,0 +1,2 @@
+# lot B2 pmax 20 ; systemes = (alphabet, forme, flux, signes, p) avec v >= 1 ; v = verifications
+jeu 0	systemes(v>=1) 2,7972E+008	systemes(v>=6) 2,0721E+008	attendu hasard par texte (v>=6) 4,766E-002	histogramme v:nb 1:1,48E+007 2:1,37E+007 3:1,51E+007 4:1,37E+007 5:1,53E+007 6:1,37E+007 7:2,68E+007 8:1,87E+007 9:2,51E+007 10:1,28E+007 11:2,15E+007 12:8,92E+006 13:8,65E+006 14:8,37E+006 15:8,09E+006 16:7,81E+006 17:7,53E+006 18:7,25E+006 19:6,97E+006 20:6,69E+006 21:6,41E+006 22:6,14E+006 23:5,86E+006

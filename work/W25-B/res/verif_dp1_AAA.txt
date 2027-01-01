@@ -1,0 +1,5 @@
+AAA_1_dp1	AAA a0c-p c=3 g=55 AC15+|AC5+|AC9-	v_attendu=21 (n=22, retraits 2)	RETROUVE : c 3/3 v 21/21 ; g plante 55 g rep 55 (meme classe) ; 1 coherents de ce flux pour ce texte
+AAA_2_dp1	AAA a1c+p c=0 g=63 AC1-|AC2-|AC3-	v_attendu=20 (n=21, retraits 3)	RETROUVE : c 0/0 v 20/20 ; g plante 63 g rep 63 (meme classe) ; 3 coherents de ce flux pour ce texte
+AAA_3_dp1	AAA a0c+p c=25 g=34 AC30+|AC45+|AC66-	v_attendu=8 (n=9, retraits 0)	RETROUVE : c 25/25 v 8/8 ; g plante 34 g rep 34 (meme classe) ; 4 coherents de ce flux pour ce texte
+AAA_4_dp1	AAA a1c-p c=9 g=48 AC10+|AC50-|AC67+	v_attendu=7 (n=8, retraits 0)	RETROUVE : c 9/9 v 7/7 ; g plante 48 g rep 34 (meme classe) ; 3 coherents de ce flux pour ce texte
+TOTAL lot AAA dp1 : retrouves a v attendu 4 ; temoins a v attendu >= 6 : 4

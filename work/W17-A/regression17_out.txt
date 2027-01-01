@@ -1,0 +1,6 @@
+W17-A regression s = 0 : K4 + 200 melanges (W6-F), jeu de base, 250 couples ppcm > 24, 4 flux
+K4 coherent dans 2 cellule(s) (couple, flux) : 9,19,f3 ; 12,15,f3 ; tally K4 par verifications : 1:2
+  9,19,f3 : melanges coherents 10/200 (W15-V/E39 : 10/200)
+  12,15,f3 : melanges coherents 6/200 (W15-V/E39 : 6/200)
+(7,19) (7,20) (7,21) incoherents pour K4 : oui
+REGRESSION : IDENTIQUE a W15-V (R nul) / E39.

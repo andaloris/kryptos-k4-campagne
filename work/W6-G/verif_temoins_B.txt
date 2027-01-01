@@ -1,0 +1,4 @@
+tB1 w=14 L=11 ordre=[13,12,11,10,9,8,7,6,5,4,3,2,0,1] : RETROUVE (deficit=0 c=13)
+tB2 w=9 L=6 ordre=[5,0,4,3,2,7,8,1,6] : RETROUVE (deficit=0 c=18)
+tB3 w=12 L=17 ordre=[9,10,1,7,4,5,6,0,11,3,2,8] : RETROUVE (deficit=0 c=9)
+tB4 w=14 L=13 ordre=[13,12,11,10,9,8,7,6,5,4,3,1,2,0] : RETROUVE (deficit=0 c=11)

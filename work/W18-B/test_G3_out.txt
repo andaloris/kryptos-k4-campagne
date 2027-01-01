@@ -1,0 +1,3 @@
+lot G3 NG 400 NW 500 : systemes a v>=6 naif 11 solveur 11 ; comptes par v identiques sur 8 textes sur 8 ; ecarts 0
+totaux par v (naif, textes cumules) : 7:1 8:1 9:2 11:2 12:1 13:1 14:1 16:1 19:1
+plantes testables retrouves par le naif : 4 sur 4 (certains ont v < 6 : non testables)

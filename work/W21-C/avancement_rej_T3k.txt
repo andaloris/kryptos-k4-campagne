@@ -1,0 +1,3 @@
+03:24:57 texte TK01 fini t=152 s fenetres 0-2070
+03:27:24 texte TK02 fini t=300 s fenetres 0-2070
+03:29:52 texte TK03 fini t=448 s fenetres 0-2070

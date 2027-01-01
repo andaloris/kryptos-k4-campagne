@@ -1,0 +1,1 @@
+flux 5:54286:R1 L1 9 s1 -1 s2 -1 tableau 0 : equations 24, inconnues 24, v 4, d13 4, coherent false, resolu true, 0 s

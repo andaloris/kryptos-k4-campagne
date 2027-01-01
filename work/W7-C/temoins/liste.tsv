@@ -1,0 +1,16 @@
+T1a	T1	pt:K2cor@50 X>V KA Beau std Vig p=9 base	delta=0	faute=-1
+T1b	T1	ct:K3|rev@20 V>X std Var KA Beau p=11 retrait 16	delta=0	faute=66
+T1c	T1	tab:rows_full@400 X>V std Vig KA Vig p=7 delta:+1	delta=1	faute=-1
+T3a	T3	tab:rows_full@300 M>X KA Var base	delta=0	faute=-1
+T3b	T3	pt:K3@100 X>M std Vig retrait 1	delta=0	faute=22
+T5a	T5	GR31415 X>V std Vig KA Vig p=7 base	delta=0	faute=-1
+T5b	T5	GR271 V>X KA Var std Beau p=12 retrait 9	delta=0	faute=30
+T2a	T2	V>AC beta=KA Beau alpha=std Vig L=13 p=8 base	delta=0	faute=-1
+T2b	T2	AC>V KA Var Vig L=5 p=6 progressive d=3 retrait 20	delta=0	faute=70
+T4a	T4	AP>V std Vig Beau L=4 p=5 base	delta=0	faute=-1
+T4b	T4	V>AP KA Var Beau L=7 p=6 retrait 9	delta=0	faute=30
+T6a	T6	M>GRID std w=9 o=4 base	delta=0	faute=-1
+T6b	T6	GRID>M KA w=17 o=0 retrait 14	delta=0	faute=64
+T6c	T6	M>GRID KA w=6 o=2 delta:-1	delta=-1	faute=-1
+T7a	T7	std Vig 3 KA Beau 11 base	delta=0	faute=-1
+T7b	T7	KA Var 20 std Vig 7 retrait 22	delta=0	faute=72

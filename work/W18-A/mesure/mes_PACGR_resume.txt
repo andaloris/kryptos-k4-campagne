@@ -1,0 +1,10 @@
+lot mes_PACGR (P) AC,GR jeu base
+flux : 96 x 221082 ; cellules 169790976 ; testables 121638738 ; mortes 121478823 ; duree 93.1 s
+K4 coherent 47318439 (dont testables 159915, v>=6 testables 0) ; melanges coherents min-moy-max 47060124-47262610.5-47370042 ; rang K4 6/21
+rang equitable leave-one-out : K4 159915, melanges 85682-139614.4-185706 ; rang 5/21
+histogramme v (K4 coherent TESTABLE) : 1:139990 2:19923 3:2
+histogramme v (K4 coherent, toutes) : 0:47158524 1:139990 2:19923 3:2
+histogramme v (melanges coherents testables LOO, somme) : 1:2261428 2:391097 3:145 4:4
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 159915 ; meilleur score K4 aucun
+coherentes par texte : 47318439 47261507 47228393 47307321 47326632 47203962 47370042 47280822 47302777 47197027 47060124 47282534 47330223 47115771 47315247 47347422 47202970 47198323 47345626 47312877

@@ -1,0 +1,11 @@
+texte	nom	structure	famille	statut
+Q3B-1	SCHEIDT|KA|f0|avantF	20|11|enc	bif5	coherent
+Q3B-1	SCHEIDT|KA|f0|avantF	20|11|enc	bif6	coherent
+Q3B-1	SCHEIDT|KA|f0|avantF	20|11|enc	bif7	coherent
+Q3B-2	WELTZEITUHR|STD|f1|avantF	97|0|dec	bif6	coherent
+Q3B-2	WELTZEITUHR|STD|f1|avantF	97|0|dec	bif7	coherent
+Q3B-3	LAYER|KA|f1|avantF	10|2|enc	trif	coherent
+Q3B-4	BERLIN|STD|f0|avantF	16|9|dec	trif	coherent
+Q3B-5	ILLUSION|KA|f0|avantF	6|1|dec	bif5	coherent
+Q3B-5	ILLUSION|KA|f0|avantF	6|1|dec	bif6	coherent
+Q3B-5	ILLUSION|KA|f0|avantF	6|1|dec	bif7	coherent

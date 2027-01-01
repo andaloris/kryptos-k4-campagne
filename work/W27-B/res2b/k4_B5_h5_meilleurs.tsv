@@ -1,0 +1,22 @@
+texte	meilleure_lecture(>=30 fenetres)	systeme
+K4	-7.352	KKS cle@1 A=V B=V ek+ RK13355/AP5 p9 v5
+M01	-8.021	SKS cle@2 A=W B=W ek+ AP4/RK1585 p11 v5
+M02	-7.894	KSK cle@1 A=W B=V ek- RK2192/AP5 p9 v5
+M03	-8.509	KSK cle@2 A=B B=B ek- AP8/RK9249 p3 v5
+M04	-8.326	KKS cle@1 A=V B=B ek- AP6/RK2672 p7 v5
+M05	-8.147	KSK cle@1 A=V B=W ek- AP1/RK7945 p17 v5
+M06	-7.411	SSK cle@1 A=W B=V ek+ RK7888/AP8 p3 v5
+M07	-7.968	KSS cle@2 A=V B=W ek- RK10052/AP8 p3 v5
+M08	-7.600	SSK cle@1 A=W B=B ek+ RK2322/AP8 p3 v5
+M09	-7.752	KSK cle@3 A=B B=W ek+ AP8/RK3009 p3 v5
+M10	-7.803	KSS cle@2 A=B B=V ek- RK11847/AP1 p17 v5
+M11	-7.877	SSK cle@1 A=V B=V ek- RK16240/AP1 p17 v5
+M12	-7.295	KKS cle@3 A=B B=W ek+ AP1/RK4779 p17 v5
+M13	-7.761	KSK cle@1 A=B B=B ek+ RK5487/AP4 p11 v5
+M14		
+M15	-7.730	SKS cle@3 A=W B=V ek+ RK10032/AP5 p9 v5
+M16	-7.724	SKS cle@2 A=B B=B ek+ RK1152/AP4 p11 v5
+M17	-7.910	SKS cle@2 A=V B=W ek- AP1/RK429 p17 v5
+M18	-8.280	KSS cle@2 A=V B=W ek- AP8/RK6612 p3 v5
+M19	-7.874	SKS cle@1 A=W B=V ek+ RK5136/AP1 p17 v5
+M20	-7.516	SSK cle@1 A=V B=B ek+ AP5/RK6981 p9 v5

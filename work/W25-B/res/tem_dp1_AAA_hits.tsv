@@ -1,0 +1,10 @@
+texte	flux	c	v	systeme	fen	note	fen_strict	note_strict	connues	[DEG]	lecture (hits non listes au-dela de 300000 : 0)
+AAA_1_dp1	a0c-p	c=3	v=21	AC5+|AC9-|AC15+@g55	29		23		connues_ok	...............ISCITYEASTNORTHEAST..............................ERLIN.LOCKAREHEARDACROSSTHESQUARE
+AAA_3_dp1	a0c+p	c=25	v=8	AC30+|AC45+|AC66-@g34	19		16		connues_ok	.................................................................RLINCLOCKTHEB.LLSRANGOUTOVERTOWN
+AAA_3_dp1	a0c+p	c=25	v=7	AC30+|AC45+|AC66-@g36	19		16		connues_ok	..................................................................LINCLOCKTHEBRX.SRANGOUTOVERTOWN
+AAA_3_dp1	a0c+p	c=25	v=7	AC31+|AC45+|AC66-@g43	16		16		connues_ok	.................................................................RLINCLOC.AJNMSVUOVZYDI.MZTLWNEQX
+AAA_3_dp1	a0c+p	c=25	v=8	AC31+|AC45+|AC66-@g44	15		15		connues_ok	.................................................................RLINCLOCK.JNMSVUOVZYDII.ZTLWNEQX
+AAA_2_dp1	a1c+p	c=0	v=20	AC1-|AC2-|AC3-@g63	41	-4.03	35	-4.00	connues_ok	...MESSAGEWASHIDDENINEASTNORTHEAST................................LINCLOCKANDTHEWINDCARRIEDITAWAY
+AAA_4_dp1	a1c-p	c=9	v=7	AC10+|AC50-|AC67+@g34	19		16		connues_ok	..................................................................LINCLOCKWHILETHES.FQMNCVJIWNTKK
+AAA_4_dp1	a1c-p	c=9	v=6	AC10+|AC50-|AC67+@g57	23		20		connues_ok	...................................................................INCLOCKWHILETHESTARSTURNEDOVER
+AAA_4_dp1	a1c-p	c=9	v=6	AC11+|AC50-|AC67+@g63	20		20		connues_ok	..................................................................LINCLOC.DEFHXNOVLYBCBLRVPHVAEOJ

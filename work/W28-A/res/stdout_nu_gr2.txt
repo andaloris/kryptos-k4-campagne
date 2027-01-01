@@ -1,0 +1,8 @@
+acfirst:GR fini ou temps ecoule ; tranches restantes 15 ; duree 790 s
+acfirst:GR fini ou temps ecoule ; tranches restantes 0 ; duree 513 s
+acfirst:GR resume Sat Dec 26 2026 19:24:28 GMT+0100 (heure normale d’Europe centrale)
+cellules par texte 169790976 ; cellules a v structurel >= vmin : K4 28811822, melanges min-moy-max 26222020-27284005-28694654 ; v structurel max K4 16, melanges max 16
+coherentes (v >= vmin) : K4 1 (non resolues 1), melanges min-moy-max 0-0.5-2 ; rang K4 2/21
+histogramme v K4 : 4:1 ; melanges (somme) : 4:7 5:3
+K4 v>=6 : 0 ; melanges v>=6 (somme) 0 ; verdict : K4 v max 4 < 6 : NON DISCRIMINANT
+

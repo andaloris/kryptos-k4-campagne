@@ -1,0 +1,9 @@
+resume TU2 (Sat Dec 19 2026 05:52:54 GMT+0100 (heure normale d’Europe centrale))
+flux 650 (pg), jeu 0, textes ../W24-V/w24b1_tem_U2.txt
+cellules par texte 124800 ; testables 115772 ; mortes 115102 ; K4 coherent 1858 (testables 670, v>=6 : 0)
+cellules coherentes : K4 1858, melanges min-moy-max 578-1950.3-4034 ; rang K4 13/21 (1 + nb de melanges strictement plus coherents)
+histogramme v, K4 : v0:1758 v1:98 v5:2
+histogramme v, melanges (somme) : v0:37592 v1:1328 v2:86
+ALERTES (K4 coherent v>=6, aucun melange) : 0
+lecture directe (>=30 fenetres) : K4 58 lectures, meilleure -7.12 (35 fenetres) ; meilleur melange -6.53 ; tranches ou le plafond de lectures a ete atteint : 0
+

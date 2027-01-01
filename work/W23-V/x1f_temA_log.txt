@@ -1,0 +1,6 @@
+verif_x1f.js lot A textes 0-3 de work/W23-V/x1f_tem_A.txt -- 19/12/2026 04:30:04
+XA1 (1 s) : cellules avec arete 25072, coherentes 12748 [0:11980 1:731 2:36 9:1]
+XA2 (2 s) : cellules avec arete 25072, coherentes 12756 [0:12000 1:699 2:56 7:1]
+XA3 (2 s) : cellules avec arete 25072, coherentes 12695 [0:11909 1:722 2:63 11:1]
+XA4 (3 s) : cellules avec arete 25072, coherentes 12707 [0:11952 1:703 2:51 4:1]
+non resolues (plafond du retour arriere) : 0 ; duree 3 s

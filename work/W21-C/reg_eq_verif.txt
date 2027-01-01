@@ -1,0 +1,1 @@
+lignes E53 (jeu 0) : 132 ; comparaisons (couple x texte) : 2772 dont E53 non nul : 1053 ; somme E53 2830108 ; somme moi 2830108 ; ECARTS : 0

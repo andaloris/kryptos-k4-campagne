@@ -1,0 +1,17 @@
+verif_d1_a.js delta=0 -- 19/12/2026 02:39:34
+    temoin D1M01 : 1:212
+    temoin D1M02 : 1:242
+    temoin D1M03 : 1:321 2:3 8:2
+A3 : systemes essayes par texte 26200, dont testables (6 verifications ou plus) 11000
+    K4 par nombre de verifications : 1:212
+    niveau maximal : K4 1, melanges 1,8
+    coherents a 6 verifications ou plus : K4 0 ; melanges 0,2
+A4 : flux Gromark engendres 222200, distincts sur 97 termes 221082 (attendu 222200 et 221082)
+    temoin D1M01 : 1:1828552 2:15984 3:2116 4:24
+    temoin D1M02 : 1:1600345 2:17184 3:1528 4:43 5:4
+    temoin D1M03 : 1:1642567 2:15346 3:1731 4:21 5:1
+A4 : systemes essayes par texte 233462592, dont testables (6 verifications ou plus) 97276080
+    K4 par nombre de verifications : 1:1828552 2:15984 3:2116 4:24
+    niveau maximal : K4 4, melanges 5,5
+    coherents a 6 verifications ou plus : K4 0 ; melanges 0,0
+Duree : 8 s

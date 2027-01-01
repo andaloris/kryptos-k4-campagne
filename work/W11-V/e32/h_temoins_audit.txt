@@ -1,0 +1,38 @@
+E32-T1	B1	a	(aucun)
+E32-T1	B1	b	(aucun)
+E32-T1	B1	c	(aucun)
+E32-T1	B1	d	d1|KS+|p6|ph0|d8	nc=7	n=1	
+E32-T1	B1	d	d1|KS+|p6|ph1|d8	nc=7	n=1	
+E32-T1	B1	d	d1|KS+|p6|ph2|d8	nc=7	n=1	
+E32-T1	B1	d	d1|KS+|p6|ph3|d8	nc=7	n=1	
+E32-T1	B1	d	d1|KS+|p6|ph4|d8	nc=7	n=1	
+E32-T1	B1	d	d1|KS+|p6|ph5|d8	nc=7	n=1	
+E32-T1	B1	d	d2|KS+|p6|d10	nc=7	n=1	
+E32-T1	B1	d	d2|KS+|p6|d23	nc=7	n=1	
+E32-T1	B1	e	(aucun)
+E32-T1	B1	f	(aucun)
+E32-T1	B1	g	(aucun)
+E32-T1	B2	a	a|SS-|p9	nc=2	n=1	
+E32-T1	B2	a	a|SK-|p9	nc=2	n=1	
+E32-T1	B2	b	b|p5	nc=99	n=1	
+E32-T1	B2	b	b|p6	nc=99	n=1	
+E32-T1	B2	c	(aucun)
+E32-T1	B2	d	(aucun)
+E32-T1	B2	e	(aucun)
+E32-T1	B2	f	(aucun)
+E32-T1	B2	g	(aucun)
+E32-T2	B1	a	(aucun)
+E32-T2	B1	b	b|p5	nc=99	n=1	
+E32-T2	B1	b	b|p6	nc=99	n=1	
+E32-T2	B1	c	(aucun)
+E32-T2	B1	d	(aucun)
+E32-T2	B1	e	(aucun)
+E32-T2	B1	f	(aucun)
+E32-T2	B1	g	g|M1|-|p5	nc=8	n=1	ERRONEOUSLY
+E32-T2	B2	a	(aucun)
+E32-T2	B2	b	b|p6	nc=99	n=1	
+E32-T2	B2	c	c-ct|KK+|L70|c0	nc=4	n=1	
+E32-T2	B2	d	(aucun)
+E32-T2	B2	e	(aucun)
+E32-T2	B2	f	(aucun)
+E32-T2	B2	g	(aucun)

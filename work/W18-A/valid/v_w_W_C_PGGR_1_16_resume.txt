@@ -1,0 +1,12 @@
+lot v_w_W_C_PGGR_1_16 (C) PG,GR jeu base
+flux : 30 x 80 ; cellules 19200 ; testables 19200 ; mortes 19199 ; duree 0.0 s
+K4 coherent 1 (dont testables 1, v>=6 testables 0) ; melanges coherents min-moy-max 0-0.0-0 ; rang K4 1/21
+rang equitable leave-one-out : K4 1, melanges 0-0.0-0 ; rang 1/21
+histogramme v (K4 coherent TESTABLE) : 4:1
+histogramme v (K4 coherent, toutes) : 4:1
+histogramme v (melanges coherents testables LOO, somme) : 
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 1 ; meilleur score K4 aucun
+v par texte (arêtes d'egalite) : 4 3 3 3 2 2 4 3 2 3 7 4 6 2 3 6 4 5 3 3 6
+ATTENTION : au moins un texte a moins de 4 aretes : non traite
+coherentes par texte : 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

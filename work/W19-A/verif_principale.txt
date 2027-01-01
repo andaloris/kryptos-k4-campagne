@@ -1,0 +1,41 @@
+Recomptage W19-A par la session principale -- 18/12/2026 23:20:09
+
+Validation 1, recherche exacte contre la force brute (carres 3x3) : 400 verdicts identiques, 0 ecart(s) ; coherentes 334 sur 400
+Validation 2, temoins plantes (150 par famille, structure et sens au hasard) : 300 coherents sur 300 ; egalites fausses sur le vrai carre : 0 ; 1 s
+
+L0, F seul (1 680 cellules par texte) : cellules coherentes par texte (K4 puis M01-M20) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; inconnus 0 ; lignes du sous-agent dans res_L0.tsv (hors en-tete) : 0 ; 2 s
+
+A1, autocle : 306153 lignes du sous-agent (cellules ou au moins un texte est coherent) ; 11 s
+  K4 : cellules avec egalites 515564 (sans egalite 129556) ; coherentes ici 155905 ; verdicts identiques 515473, ecarts 3, inconnus ici 88
+     ECART A1|trif|9|4|dec|L41|s+|STD : ici 0, sous-agent 1
+     ECART A1|trif|12|4|dec|L63|s-|KA : ici 0, sous-agent 1
+     ECART A1|trif|18|9|enc|L41|s-|STD : ici 0, sous-agent 1
+  M01 : cellules avec egalites 515564 (sans egalite 129556) ; coherentes ici 160781 ; verdicts identiques 515459, ecarts 1, inconnus ici 104
+     ECART A1|trif|18|10|dec|L49|s+|KA : ici 0, sous-agent 1
+  M02 : cellules avec egalites 515564 (sans egalite 129556) ; coherentes ici 157257 ; verdicts identiques 515476, ecarts 3, inconnus ici 85
+     ECART A1|trif|12|4|dec|L43|s-|KA : ici 0, sous-agent 1
+     ECART A1|trif|12|5|dec|L48|s-|KA : ici 0, sous-agent 1
+     ECART A1|trif|12|11|dec|L54|s-|STD : ici 0, sous-agent 1
+  nombre d'egalites E des lignes du sous-agent (verifie sur K4) : 306153 identiques, 0 ecart(s)
+
+A2 et A3, periodes 1 et 2, K4 et les 20 melanges :
+  A2 : 49533120 cles essayees ; (cellule, texte) coherents ici 0, chez le sous-agent 0 ; identiques 0, ecarts 0 ; cellules coherentes pour K4 ici : 0 ; inconnus ici 0 ; 40 s
+  A3 : 49533120 cles essayees ; (cellule, texte) coherents ici 2, chez le sous-agent 2 ; identiques 2, ecarts 0 ; cellules coherentes pour K4 ici : 0 ; inconnus ici 0 ; 67 s
+     A3|bif6|11|2|dec|KA|f0|p2 M18 : 1 cle(s)
+     A3|bif7|11|2|dec|KA|f0|p2 M18 : 1 cle(s)
+
+A2 et A3, periode 3, K4 seul :
+  A2 : 59055360 cles essayees ; (cellule, texte) coherents ici 0, chez le sous-agent 0 ; identiques 0, ecarts 0 ; cellules coherentes pour K4 ici : 0 ; inconnus ici 0 ; 99 s
+  A3 : 59055360 cles essayees ; (cellule, texte) coherents ici 0, chez le sous-agent 0 ; identiques 0, ecarts 0 ; cellules coherentes pour K4 ici : 0 ; inconnus ici 0 ; 132 s
+
+Periode 3, cellules ou le sous-agent trouve un melange coherent, rejouees ici pour ce melange :
+  A2|trif|11|7|enc|KA|f1|p3 M13 : cles coherentes ici 1, sous-agent 1 (identique)
+  A2|trif|16|4|dec|KA|f0|p3 M15 : cles coherentes ici 1, sous-agent 1 (identique)
+  A3|bif6|17|0|enc|KA|f1|p3 M12 : cles coherentes ici 1, sous-agent 1 (identique)
+  A3|bif7|6|5|enc|STD|f1|p3 M08 : cles coherentes ici 1, sous-agent 1 (identique)
+  A3|bif7|17|0|enc|KA|f1|p3 M12 : cles coherentes ici 1, sous-agent 1 (identique)
+  A3|bif7|17|3|dec|STD|f0|p3 M08 : cles coherentes ici 1, sous-agent 1 (identique)
+  A3|trif|15|5|enc|KA|f1|p3 M05 : cles coherentes ici 1, sous-agent 1 (identique)
+  A3|trif|17|8|dec|KA|f0|p3 M10 : cles coherentes ici 1, sous-agent 1 (identique)
+
+Duree : 133 s

@@ -1,0 +1,2 @@
+T lues/generees 54552, groupes 50898, ecartes (deja W5-C) 1231
+fini 9 blocs en 9.3 s

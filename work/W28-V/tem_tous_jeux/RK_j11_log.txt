@@ -1,0 +1,6 @@
+verif_mv_j.js RK jeu=11 (23 lettres) delta=0 textes 0-3 de work/W28-V/mvj_temoins_RK.txt ; flux 17430 ; cellules par texte 1952160 -- 26/12/2026 18:32:20
+J1 : 200 cellules coherentes ; v0:176 v1:17 v2:7 (0 s)
+J2 : 290 cellules coherentes ; v0:254 v1:29 v2:7 (1 s)
+J3 : 441 cellules coherentes ; v0:419 v1:22 (1 s)
+J4 : 216 cellules coherentes ; v0:179 v1:33 v2:4 (1 s)
+non resolus (plafond de recherche atteint, comptes coherents) : 0 ; duree 1 s

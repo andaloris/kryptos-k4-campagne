@@ -1,0 +1,11 @@
+RETROUVE C3-L3-wrong13 : jeux ou le vrai systeme est coherent : 14 ; jeu 14 v 11 attendu 11 (positions utilisees 24) ; production (sliceC3, 6 fenetres) : cellule dans la liste K4 v>=4 : 0 3 1 1 1 -1 14:11 0
+RETROUVE C5-S-wrong0 : jeux ou le vrai systeme est coherent : 1 ; jeu 1 v 10 attendu 10 (positions utilisees 24) ; production (sliceC5, 10 fenetres) : cellule dans la liste K4 v>=4 : 8	9	0	-1	1	-1	1:10	0
+RETROUVE C5-K-wrong13 : jeux ou le vrai systeme est coherent : 14 ; jeu 14 v 11 attendu 11 (positions utilisees 24) ; production (sliceC5, 10 fenetres) : cellule dans la liste K4 v>=4 : 8	9	1	1	1	-1	14:11	0
+RETROUVE C5-S-wrong23 : jeux ou le vrai systeme est coherent : 24 ; jeu 24 v 11 attendu 11 (positions utilisees 24) ; production (sliceC5, 10 fenetres) : cellule dans la liste K4 v>=4 : 2	8	0	-1	-1	-1	24:11	0
+RETROUVE C4O1-p1-wrong0 : jeu 1 coherent true v 8 attendu 8 ; jeux ou le vrai systeme est coherent : 1 ; production (c4_28 run1, vmin 4) : cellule trouvee v 8
+RETROUVE C4O1-p2-wrong12 : jeu 13 coherent true v 5 attendu 5 ; jeux ou le vrai systeme est coherent : 13 ; production (c4_28 run1, vmin 4) : cellule trouvee v 5
+RETROUVE C4O1-p1-wrong23 : jeu 24 coherent true v 3 attendu 3 ; jeux ou le vrai systeme est coherent : 24
+RETROUVE C4O3-p1-wrong0 : jeu 1 coherent true v 9 attendu 9 ; jeux ou le vrai systeme est coherent : 1 ; production (c4_28 run1, vmin 4) : cellule trouvee v 9
+RETROUVE C4O3-p2-wrong12 : jeu 13 coherent true v 5 attendu 5 ; jeux ou le vrai systeme est coherent : 13 ; production (c4_28 run1, vmin 4) : cellule trouvee v 5
+RETROUVE C4O3-p3-wrong13 : jeu 14 coherent true v 7 attendu 7 ; jeux ou le vrai systeme est coherent : 14 ; production (c4_28 run1, vmin 4) : cellule trouvee v 7
+TEMOINS : 10 retrouves sur 10

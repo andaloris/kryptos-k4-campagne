@@ -1,0 +1,9 @@
+Cases « VIDE ET TESTABLE » rattachées à un test :
+  E34, W7-C : 13
+  E40, W9-B : 25
+  E37, W9-A : 26
+  E38, W9-C : 17
+  E36, W8-A : 14
+  non testable (mesuré) : 1
+  total : 96
+Cases restées « VIDE ET TESTABLE » : 0

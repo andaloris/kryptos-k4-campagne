@@ -1,0 +1,10 @@
+@res/A3_avance.txt 21 A3 {GR,AC} K4 + 20 melanges
+@res/A4_avance.txt 21 A4 {AP,AC} K4 + 20 melanges
+@res/A2_avance.txt 21 A2 {RK,AC} K4 + 20 melanges
+@res/A7GR_avance.txt 21 A7 {GR,N} K4 + 20 melanges
+@res/A1_avance.txt 21 A1 {N,AC} K4 + 20 melanges
+@res/A5_avance.txt 21 A5 {RK,RK} K4 + 20 melanges
+@res/A6_avance.txt 21 A6 {GR,RK} K4 + 20 melanges
+@res/A7RK_avance.txt 21 A7 {RK,N} K4 + 20 melanges
+@res/A3s_avance.txt 21 A3 passe de notation n_eq>=3
+@res/A2s_avance.txt 21 A2 passe de notation n_eq>=3

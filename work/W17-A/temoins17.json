@@ -1,0 +1,618 @@
+[
+ {
+  "k1": [
+   5,
+   25
+  ],
+  "k2": [
+   19,
+   16,
+   12,
+   6,
+   25,
+   4,
+   19,
+   18,
+   20,
+   9,
+   4,
+   25,
+   16
+  ],
+  "id": "A1-t1",
+  "lot": "A1",
+  "ct": "KVCKNGKXNJXLKHULVEONHVPKKVIPJAKVHRHUZOZFPPBOAUTJCSRYEBHGOAKZQHFYFPAPUDYIPVPOXZFQDOYVNOXKOIZEFYSPR",
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "alph": "KRY",
+  "sg": 1,
+  "p1": 2,
+  "p2": 13,
+  "flux": {
+   "type": "AC",
+   "L": 1,
+   "sig": 1
+  },
+  "verifs": 10
+ },
+ {
+  "k1": [
+   6,
+   3,
+   7,
+   12
+  ],
+  "k2": [
+   3,
+   6,
+   17,
+   10,
+   6,
+   1,
+   9
+  ],
+  "id": "A1-t2",
+  "lot": "A1",
+  "ct": "RTZLOOYDQERFKMFTYYEOUFPJYJMWDZJXTJQWCLRPNFQGSCTFBXTKOPQNJKLRITUAUJRJFBQQTFLHNYXOCDGIYAFCDAADFAEBW",
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "alph": "std",
+  "sg": -1,
+  "p1": 4,
+  "p2": 7,
+  "flux": {
+   "type": "AC",
+   "L": 29,
+   "sig": -1
+  },
+  "verifs": 6
+ },
+ {
+  "k1": [
+   7,
+   5
+  ],
+  "k2": [
+   6,
+   9,
+   20,
+   21,
+   0,
+   12,
+   2,
+   7,
+   18,
+   17,
+   21,
+   18,
+   16
+  ],
+  "id": "A1-t3",
+  "lot": "A1",
+  "ct": "OQGTANZWTDUEJNCJIQMFSJKFJDEVSLHHQOHIWUNENYANIDITQLTFRTUSQLBYAMGPRNMTSDJUNERDIWTHDTRSIVPXHXGFRBHLE",
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "alph": "KRY",
+  "sg": -1,
+  "p1": 2,
+  "p2": 13,
+  "flux": {
+   "type": "AC",
+   "L": 22,
+   "sig": -1
+  },
+  "verifs": 9
+ },
+ {
+  "k1": [
+   8,
+   8,
+   5,
+   8
+  ],
+  "k2": [
+   8,
+   17,
+   11,
+   22,
+   19,
+   14,
+   24
+  ],
+  "id": "A1-t4",
+  "lot": "A1",
+  "ct": "UCNVZBNIEUAIQVRKXRWVHUZDMRSWSLUTTXRSRNUXARAZITZWDJKPOXUYPYZQQVWJOVNKBVPFOUTPXNLZTAKXFWVFFUOLMVBTO",
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "alph": "std",
+  "sg": 1,
+  "p1": 4,
+  "p2": 7,
+  "flux": {
+   "type": "AC",
+   "L": 33,
+   "sig": 1
+  },
+  "verifs": 2
+ },
+ {
+  "k1": [
+   10,
+   12,
+   13,
+   3
+  ],
+  "k2": [
+   13,
+   19,
+   15,
+   7,
+   14,
+   18,
+   9
+  ],
+  "id": "A2-t1",
+  "lot": "A2",
+  "ct": "AENGJRTBPIQRNLMLGZCKZHKKCGGRHFNOQPPDTQGIDJHSZEWABMDPRHYQMMYRFEHVIWWKXKNVPFZUHJNJJPKZAQXFJPSTSUCSX",
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "alph": "std",
+  "sg": -1,
+  "p1": 4,
+  "p2": 7,
+  "flux": {
+   "type": "AP",
+   "L": 1,
+   "sig": 1
+  },
+  "verifs": 12
+ },
+ {
+  "k1": [
+   11,
+   15
+  ],
+  "k2": [
+   17,
+   9,
+   23,
+   19,
+   7,
+   24,
+   24,
+   11,
+   7,
+   5,
+   19,
+   0,
+   11,
+   15,
+   0,
+   9,
+   14,
+   11,
+   11,
+   16,
+   15
+  ],
+  "id": "A2-t2",
+  "lot": "A2",
+  "ct": "XCQAKIOPKXQZLVFBHOPGCITLVRNOFTFVTMKPBOLCVHTVVKNKGGOMBYOIEBYWFOHNLAZVBNTKMIUBDMCIQOSDQMMUOXNHMUCPO",
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "alph": "KRY",
+  "sg": 1,
+  "p1": 2,
+  "p2": 21,
+  "flux": {
+   "type": "AP",
+   "L": 5,
+   "sig": -1
+  },
+  "verifs": 6
+ },
+ {
+  "k1": [
+   12,
+   17
+  ],
+  "k2": [
+   16,
+   0,
+   10,
+   25,
+   19,
+   2,
+   12,
+   11,
+   24,
+   18,
+   12,
+   15,
+   10,
+   8,
+   19,
+   24,
+   0,
+   6,
+   9,
+   23,
+   24
+  ],
+  "id": "A2-t3",
+  "lot": "A2",
+  "ct": "JHWXIFSGWXCMIOXEQBLJBQUWWXSFRWRWQMGXKYTFFQYJLVULLVVNCNBCNCEPGSBZQXBGSMUOEEPQBRQQPZAIIEIBXGMCVMKZY",
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "alph": "std",
+  "sg": 1,
+  "p1": 2,
+  "p2": 21,
+  "flux": {
+   "type": "AP",
+   "L": 3,
+   "sig": 1
+  },
+  "verifs": 8
+ },
+ {
+  "k1": [
+   13,
+   20
+  ],
+  "k2": [
+   15,
+   3,
+   16,
+   14,
+   4,
+   20,
+   9,
+   13,
+   9,
+   17,
+   19,
+   1,
+   4,
+   20,
+   8,
+   23,
+   25,
+   15,
+   24,
+   7,
+   16
+  ],
+  "id": "A2-t4",
+  "lot": "A2",
+  "ct": "VPHPMNBXVHTLPUTLKCBWWWFZHGAZNDCJRWEDKVSSEQRWEFHDHCPWNBHMCUKMBQVJFIAFNBCWFVPNCNJRNQASGZLFIMEZDDJHO",
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "alph": "KRY",
+  "sg": -1,
+  "p1": 2,
+  "p2": 21,
+  "flux": {
+   "type": "AP",
+   "L": 7,
+   "sig": -1
+  },
+  "verifs": 4
+ },
+ {
+  "k1": [
+   14,
+   22
+  ],
+  "k2": [
+   19,
+   9,
+   25,
+   15,
+   22,
+   12,
+   22,
+   21,
+   9,
+   16,
+   5,
+   13,
+   23
+  ],
+  "id": "A3-t1",
+  "lot": "A3",
+  "ct": "ENOIOKHKLUUXMJWVIXILFBDSEMZNENVJXPLMZLPNMCBJYXCECXTNXVXSCIQZGMBKFSEAKOYBDWKHVJOVUJLGZKMODSAPLDJQZ",
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "alph": "KRY",
+  "sg": -1,
+  "p1": 2,
+  "p2": 13,
+  "flux": {
+   "type": "G",
+   "q": 2,
+   "dd": 7
+  },
+  "verifs": 10
+ },
+ {
+  "k1": [
+   15,
+   0
+  ],
+  "k2": [
+   1,
+   1,
+   7,
+   17,
+   25,
+   2,
+   6,
+   20,
+   1,
+   7,
+   0,
+   9,
+   15,
+   22,
+   21,
+   23,
+   22
+  ],
+  "id": "A3-t2",
+  "lot": "A3",
+  "ct": "YUSZVISMMEWCAKKITMCEBUQNPNHIEHGUTCOMRDMJJOLMGDLGOCFFGEKLKANKAQRLEBYLZVHZIODFJWLOZEPXASUYUQUQAHYNG",
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "alph": "std",
+  "sg": 1,
+  "p1": 2,
+  "p2": 17,
+  "flux": {
+   "type": "G",
+   "q": 17,
+   "dd": 25
+  },
+  "verifs": 6
+ },
+ {
+  "k1": [
+   17,
+   3,
+   6,
+   7
+  ],
+  "k2": [
+   17,
+   18,
+   17,
+   20,
+   2,
+   9,
+   12
+  ],
+  "id": "A3-t3",
+  "lot": "A3",
+  "ct": "NYNGCTBSAERSLHFGSMWJSHVWGMJXEHNRUJHOGEBGSHRBFTOQQKRVCKLKDBSWTGVOHCZDXWWELINAEZSDTIYTYEFJEQPHFVJOG",
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "alph": "KRY",
+  "sg": 1,
+  "p1": 4,
+  "p2": 7,
+  "flux": {
+   "type": "G",
+   "q": 4,
+   "dd": 1
+  },
+  "verifs": 14
+ },
+ {
+  "k1": [
+   18,
+   6
+  ],
+  "k2": [
+   25,
+   20,
+   6,
+   0,
+   17,
+   17,
+   23,
+   17,
+   1,
+   18,
+   13,
+   24,
+   24,
+   20,
+   9,
+   1,
+   3,
+   11,
+   25,
+   16,
+   3,
+   20,
+   19,
+   11,
+   0
+  ],
+  "id": "A3-t4",
+  "lot": "A3",
+  "ct": "KHCSNPHXZCBEIHJKYVEEIELJLFNQYRAQONLLWYDQRZILJJDIQECWFKABLBFCYMDBFYGZEYGONBSFCSMOSYJXZGUIHGJEJSRWX",
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "alph": "std",
+  "sg": -1,
+  "p1": 2,
+  "p2": 25,
+  "flux": {
+   "type": "G",
+   "q": 25,
+   "dd": 13
+  },
+  "verifs": 3
+ },
+ {
+  "k1": [
+   19,
+   10
+  ],
+  "k2": [
+   7,
+   18,
+   23,
+   18,
+   16,
+   23,
+   7,
+   14,
+   10,
+   2,
+   18,
+   2,
+   24
+  ],
+  "id": "A4-t1",
+  "lot": "A4",
+  "ct": "ZHEQSHYKNKFMUAPUXRMMVFEUVCUCQNQMYSYZFADMOXUWPGVNCJZKDDYHGSEEBVGOEOXSYHIJMJQKGRLQJZFHOHRLFEPAIFGEE",
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "alph": "std",
+  "sg": -1,
+  "p1": 2,
+  "p2": 13,
+  "flux": {
+   "type": "GR",
+   "rule": 1,
+   "primer": [
+    3,
+    1,
+    4,
+    1,
+    5
+   ],
+   "sig": 1
+  },
+  "verifs": 10
+ },
+ {
+  "k1": [
+   20,
+   12
+  ],
+  "k2": [
+   11,
+   24,
+   7,
+   16,
+   19,
+   12,
+   11,
+   2,
+   11,
+   10,
+   18,
+   20,
+   9,
+   9,
+   14,
+   13,
+   15
+  ],
+  "id": "A4-t2",
+  "lot": "A4",
+  "ct": "MGBXRMILADMQOAOMXIOKUEVIGWWQCALMZQUEHIQMESHBBLRJHCNIQQRHGPXDALKSGWCPSVCLWUBWGZMWERZNWIDSHTFEDIPED",
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "alph": "KRY",
+  "sg": 1,
+  "p1": 2,
+  "p2": 17,
+  "flux": {
+   "type": "GR",
+   "rule": 2,
+   "primer": [
+    9,
+    9
+   ],
+   "sig": -1
+  },
+  "verifs": 6
+ },
+ {
+  "k1": [
+   21,
+   15,
+   16,
+   4
+  ],
+  "k2": [
+   16,
+   12,
+   8,
+   0,
+   9,
+   5,
+   7
+  ],
+  "id": "A4-t3",
+  "lot": "A4",
+  "ct": "TNNIKVOLWMSDOJXBCSEATZVLWGGOLRUBJVOCACNULLBOVLHUGJTLLXYVYUCJLGMPCBZEGMQZTECYQPUOPIXGYSGUQNFGACOAJ",
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "alph": "std",
+  "sg": 1,
+  "p1": 4,
+  "p2": 7,
+  "flux": {
+   "type": "GR",
+   "rule": 1,
+   "primer": [
+    0,
+    7
+   ],
+   "sig": -1
+  },
+  "verifs": 14
+ },
+ {
+  "k1": [
+   23,
+   17
+  ],
+  "k2": [
+   20,
+   11,
+   0,
+   12,
+   20,
+   10,
+   21,
+   12,
+   25,
+   16,
+   3,
+   23,
+   14,
+   11,
+   22,
+   7,
+   20,
+   16,
+   21,
+   12,
+   10,
+   18,
+   22,
+   20,
+   18
+  ],
+  "id": "A4-t4",
+  "lot": "A4",
+  "ct": "DWYVCMSVBNYYWAAGXLBCFXSKVGUNGARYVKTWAKHUHWWGLDBKGUYNUVSDBFYTASOFDTIZNLSQPQRMXOKNCPXBQPPQIAQZEJWPK",
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "alph": "KRY",
+  "sg": -1,
+  "p1": 2,
+  "p2": 25,
+  "flux": {
+   "type": "GR",
+   "rule": 2,
+   "primer": [
+    4,
+    2,
+    1
+   ],
+   "sig": 1
+  },
+  "verifs": 3
+ }
+]

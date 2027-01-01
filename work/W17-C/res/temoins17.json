@@ -1,0 +1,192 @@
+[
+ {
+  "lot": "C1",
+  "nom": "T1 (5,7) std cote clair",
+  "ct": "SFFZYCETEZEOWOKQZLEWEWSWNKZTGIATKARTDQHHXEBULOAOFIGBVAJRQJMYMLQDNDYTYPHDKJKNEDRLEEOTSXZMPEYPOHMCQ",
+  "cell": "couple (5,7) std cote clair",
+  "v": 1,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C1",
+  "nom": "T2 (4,7) KRYPTOS cote clair",
+  "ct": "KVEFPVLJLLXZDXXGZZUMISEONRMLKVECEQNPAKNOJCBZIECZAQUYVITUZGMOCFUERGANHLHPAHGSWFJWMGQIVLARRHPDAUXZZ",
+  "cell": "couple (4,7) KRYPTOS cote clair",
+  "v": 2,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C1",
+  "nom": "T3 (5,6) std cote chiffre",
+  "ct": "LVGTISTWYIMDPCQAUDHNAYXRJOYOKJOPTBPJTWYFBLTLHOUDKTRELJHTHTDDJPLIINGRZLMYPGNNGORAVRWXZVYCKXTVUBPSW",
+  "cell": "couple (5,6) std cote chiffre",
+  "v": 1,
+  "ns": 5,
+  "testable": false,
+  "ok": true
+ },
+ {
+  "lot": "C1",
+  "nom": "T4 (3,8) KRYPTOS cote clair",
+  "ct": "ZXYBLMEJSNSMYUTXZJKOPMQPZFXPTAMHTSGYZFKHJQIPIRMYYWFKONTJRCEUJACUJDRXMEBVSECYFNMRYQQRHWCXGDPTGHEKI",
+  "cell": "couple (3,8) KRYPTOS cote clair",
+  "v": 2,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C1",
+  "nom": "T5 (3,5) std cote chiffre",
+  "ct": "CZUMOSYYFVWTVXVJKWXVVBPESLQWNLPUOVDAYAZFHAMNLPXWNOVKHZSYAMNFTZUJEWWYPMYQDGFHBBLIPSFBHDRVIHCFUROHI",
+  "cell": "couple (3,5) std cote chiffre",
+  "v": 2,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C1",
+  "nom": "T6 (2,9) KRYPTOS cote chiffre",
+  "ct": "LKGUDMHAOHNVJGYSUBLMUNQQMATQUPKYNBKUEYXMLSSOCMWZIAUDRMJSWTOUMXSFJIOTWTLAYTYTDZHDRNPHZPNWHTJSDJQRH",
+  "cell": "couple (2,9) KRYPTOS cote chiffre",
+  "v": 0,
+  "ns": 2,
+  "testable": false,
+  "ok": true
+ },
+ {
+  "lot": "C1",
+  "nom": "T7 lettre connue fausse (pos 28), (4,5) KRYPTOS cote clair [jeux 27: meilleur jeu 8]",
+  "ct": "RZVTQHTYBDOPEEZGSQLYZUZNTILVBHCPELSDIXCCOVPVHIWUQXWVBACFRQRIRBTXQTEFZUWQICIQSTGIGBTGODQVTDDGHDBIH",
+  "cell": "couple (4,5) KRYPTOS cote clair",
+  "v": -1,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T1 mode 0 L=(3,69) bord, std",
+  "ct": "DUAAELKYLUDAMDXPYISYHCACCURHUORWJROOGBTVBDQGFQDHOYSLBFVWXALKAIUWSZEVTSXIDSVSADWFIUKQOXTBVXNQDNMZE",
+  "cell": "mode 0 L1=3 L2=69 D-signes (-1,-1) std",
+  "v": 1,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T2 mode 0 L=(20,68) bord, KRYPTOS",
+  "ct": "TJSBSIIAQSVAIJFDDSHFMVGWDPDFXVYHTQABHVQAESYROLJBOIUDQKFHDYYGIMJHEVCQIJBWOFTUKKVFVHMHMWKGCKOFZJJJY",
+  "cell": "mode 0 L1=20 L2=68 D-signes (-1,1) ka",
+  "v": 1,
+  "ns": 3,
+  "testable": false,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T3 mode 0 L=(7,41) std",
+  "ct": "VITPIVEVAHRFBEAIZPZKHIFGPQBLWLCYPDANTOKXEWDESZEGMLLJIBOWPPXZBGQAZKXBUCROKLGWTMIGSDSXHYETHFFMDITCG",
+  "cell": "mode 0 L1=7 L2=41 D-signes (1,-1) std",
+  "v": 2,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T4 mode 0 L=(2,3) tres court KRYPTOS",
+  "ct": "UWFKJAIQDJBFLEZWKJMGZVNADTSXORQGAYCYCPQVHEASGPSKGWELRUGNZDRCBOPPZJUXIMSVWARRLUCARAQPBAWDLLOZQNTTA",
+  "cell": "mode 0 L1=2 L2=3 D-signes (-1,-1) ka",
+  "v": 11,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T5 mode 1 composition L=(5,64) bord, std",
+  "ct": "FJKOHZMTGISCMGXHEHQJUZPEYLLRRNBZLQRLLLHWENIPOLZKYUTCVNJZEKXJZVTQTZZXPOJWQFVGJMPBKSNFKVRRQRUAUREIS",
+  "cell": "mode 1 L1=5 L2=64 D-signes (1,1) std",
+  "v": 1,
+  "ns": 2,
+  "testable": false,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T6 mode 1 composition L=(11,30) KRYPTOS",
+  "ct": "LWZQDTEQOBOFWBHNWLDRRPGITNMZFAEUXLAHGKMXLMEDJJDHAKLHMHYPHGNWSYGABLRISWZRDOZJAWMENXBUBXKYTCUFZQKFS",
+  "cell": "mode 1 L1=11 L2=30 D-signes (-1,1) ka",
+  "v": 2,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C2",
+  "nom": "T7 mode 1 composition L=(1,2) std",
+  "ct": "EFNZMCRYQEGPPESIZEENEQWMPQNPBXGHAIPTVPIOWVPZFMBOWKDJODBHDSJPHPOWSNSLXIXMBFNAXTUTMBZPVCZVMLZOJRQFY",
+  "cell": "mode 1 L1=1 L2=2 D-signes (1,-1) std",
+  "v": 11,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C3",
+  "nom": "T1 bord L=68 std",
+  "ct": "NSVKMLVUNDTVANVNOOGHYYKNMWAHZOFJAOQERYKANXUFNDZTGYYBNOYCBMMEIODHHJIORSMXCZUYWUVZUEITFKYIUOYFIHNWK",
+  "cell": "fenetre 1234 L=68 D-signes (-1,1) std",
+  "v": 1,
+  "ns": 1,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C3",
+  "nom": "T2 bord L=68 KRYPTOS",
+  "ct": "LNIAYRIAWDWLFIAITIHCXFITYYYPNSIJOBFIIBGZXKRHTKEBJEOVUOQZJHDLZTAQGAUZVNWDYGTFBAWQLSGKOOUJIIKUZMANO",
+  "cell": "fenetre 15021 L=68 D-signes (-1,-1) ka",
+  "v": 1,
+  "ns": 1,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C3",
+  "nom": "T3 L=9 std",
+  "ct": "CAOEQOFXSQKGLKSNEGTPHGXQKQBXZMHCDRTBHWGHMHAXYWZMAQKNGTODRCNHMSPGNZBLJGKFGAFUTBVMBDFHWMJFPWOMIGLFP",
+  "cell": "fenetre 777 L=9 D-signes (1,-1) std",
+  "v": 11,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C3",
+  "nom": "T4 L=40 KRYPTOS",
+  "ct": "RVYIOIHYGWOAAVCYIHAXQJDDBKYJLBPLMMBKEQTPQASUJGOIBJRPMANOABAQWKZHZEFIDJGQKJPRCPQEUWYEKVKVUZMMEIJNI",
+  "cell": "fenetre 9000 L=40 D-signes (-1,-1) ka",
+  "v": 2,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ },
+ {
+  "lot": "C3",
+  "nom": "T5 L=1 std",
+  "ct": "FVSUVRPTQOPFCOIZBIVBYVPRLRRPJSIVQKXDUZMKOEVPYOMMBVERTZMBKUHANPYKTKZPOGVOGDWLEPEEZBBKVNNFQIFDVHDCK",
+  "cell": "fenetre 15021 L=1 D-signes (-1,1) std",
+  "v": 11,
+  "ns": 0,
+  "testable": true,
+  "ok": true
+ }
+]

@@ -1,0 +1,9 @@
+Controle independant de W13-S, jeu de base -- 18/12/2026 17:28:45
+3 cles : {"equivalents":768,"force>=4":122,"0<force<4":94,"force 0":1316,"total":2300}
+4 cles : {"equivalents":940,"force>=4":19,"0<force<4":33,"force 0":373,"total":1365}
+K4, systemes coherents par tranche de force : {"0<f<1":10,"1<=f<2":8,"2<=f<4":0,"f>=4":0} ; faux positifs attendus a force >= 4 : 8.149e-3
+Fiche du sous-agent : 3 cles 768 / 122 / 94 / 1316 ; 4 cles 940 / 19 / 33 / 373 ; K4 10 (0-1), 8 (1-2), 0 (2-4), 0 (>=4) ; FP 8.149e-3
+temoin T01 periodes 3,5,7 : coherent sur son flux OUI ; autres flux std C+P:non KRY C-P:non KRY C+P:non ; K4 aux memes periodes : std C-P:non std C+P:non KRY C-P:non KRY C+P:non
+temoin T02 periodes 4,7,9 : coherent sur son flux OUI ; autres flux std C-P:non std C+P:non KRY C-P:non ; K4 aux memes periodes : std C-P:non std C+P:non KRY C-P:non KRY C+P:non
+temoin T03 periodes 2,3,5,7 : coherent sur son flux OUI ; autres flux std C-P:non KRY C-P:non KRY C+P:non ; K4 aux memes periodes : std C-P:non std C+P:non KRY C-P:non KRY C+P:non
+temoin T04 periodes 3,5,7,8 : coherent sur son flux OUI ; autres flux std C-P:non std C+P:non KRY C+P:non ; K4 aux memes periodes : std C-P:non std C+P:non KRY C-P:non KRY C+P:non

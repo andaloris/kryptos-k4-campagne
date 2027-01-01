@@ -1,0 +1,8 @@
+W17-A TABLEAU SANS TEXTE (jeu de base, 24 lettres connues, positions 0-indexees 21-33 et 63-73)
+Couples : 250 (p1<=p2, 2..26, ppcm>24). Flux : 4 (alphabet x signe c-p/c+p). Signe sigma : 2 (A1, A2, A4). TESTABLE = >= 6 verifications.
+A1 : cellules (couple, L) a >= 1 verification 3619 (systemes 28952) ; a >= 6 verifications 1367 (systemes 10936) ; decalages L (sur 96) avec au moins un couple >= 1 verification : 63, avec au moins un couple >= 6 : 29
+A2 : cellules (couple, L) a >= 1 verification 486 (systemes 3888) ; a >= 6 verifications 116 (systemes 928) ; decalages L (sur 96) avec au moins un couple >= 1 verification : 13, avec au moins un couple >= 6 : 5
+A3 : couples a >= 1 verification 132 (systemes (couple, attache q, d 1-25, flux) : 26200) ; a >= 6 verifications 55 (systemes 11000)
+A4 : flux Gromark distincts sur 97 termes : 221082 (avant fusion 222200) ; systemes (couple, flux Gromark, sigma, f) a >= 1 verification : 233462592 ; a >= 6 : 97276080
+A0 (regression s = 0) : couples a >= 1 verification 132, a >= 6 : 55 (W15-V : 55 testables, 195 non testables dont 118 sans verification)
+Histogramme verifications (24 lettres) sur les 250 couples : 0:118 1:25 2:6 3:19 4:7 5:20 6:7 7:13 8:7 9:7 10:5 11:9 12:4 13:1 14:2

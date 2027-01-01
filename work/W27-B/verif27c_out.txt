@@ -1,0 +1,58 @@
+2026-12-19T11:34:44.447Z
+XA01 T1 delta -1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 14 : MANQUE (lignes 0, lectures justes 0)
+XA02 T1 delta -1 g 62 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 8 : MANQUE (lignes 0, lectures justes 0)
+XA03 T1 delta -1 g 48 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 7 : MANQUE (lignes 0, lectures justes 0)
+XA04 T1 delta -1 g 40 KSK flux@1 B ea+ eb- pa,pb 11,4 effB 10 : MANQUE (lignes 0, lectures justes 0)
+XB01 T1 delta 1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 14 : MANQUE (lignes 0, lectures justes 0)
+XB02 T1 delta 1 g 63 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 8 : MANQUE (lignes 0, lectures justes 0)
+XB03 T1 delta 1 g 50 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 7 : MANQUE (lignes 0, lectures justes 0)
+XB04 T1 delta 1 g 41 SSK flux@1 W ea- eb- pa,pb 6,9 effB 12 : MANQUE (lignes 0, lectures justes 0)
+T1 : 0/8 retrouves
+2026-12-19T11:34:57.469Z
+YA01 T3a delta -1 g 34 SKS cle@2 A=V B=B ek+ p 17 v 7 : RETROUVE (lignes 1, lectures justes 1)
+YA02 T3a delta -1 g 62 KKS cle@2 A=W B=V ek- p 5 v 19 : RETROUVE (lignes 1, lectures justes 1)
+YA03 T3a delta -1 g 45 SKK cle@2 A=B B=W ek+ p 18 v 8 : RETROUVE (lignes 1, lectures justes 1)
+YB01 T3a delta 1 g 34 SKS cle@2 A=V B=B ek+ p 17 v 7 : RETROUVE (lignes 1, lectures justes 1)
+YB02 T3a delta 1 g 63 KKS cle@2 A=W B=V ek- p 5 v 19 : RETROUVE (lignes 1, lectures justes 1)
+YB03 T3a delta 1 g 52 KSK cle@2 A=V B=V ek- p 18 v 6 : RETROUVE (lignes 1, lectures justes 1)
+YB04 T3a delta 1 g 40 SKK cle@2 A=B B=W ek+ p 20 v 10 : RETROUVE (lignes 1, lectures justes 1)
+T3a : 7/7 retrouves
+2026-12-19T11:35:17.404Z
+XA01 T1 delta -1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 13 : RETROUVE (lignes 1, lectures justes 1)
+XA02 T1 delta -1 g 62 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+XA03 T1 delta -1 g 48 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 6 : RETROUVE (lignes 1, lectures justes 1)
+XA04 T1 delta -1 g 40 KSK flux@1 B ea+ eb- pa,pb 11,4 effB 9 : RETROUVE (lignes 1, lectures justes 1)
+XB01 T1 delta 1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 13 : RETROUVE (lignes 1, lectures justes 1)
+XB02 T1 delta 1 g 63 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+XB03 T1 delta 1 g 50 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 6 : RETROUVE (lignes 1, lectures justes 1)
+XB04 T1 delta 1 g 41 SSK flux@1 W ea- eb- pa,pb 6,9 effB 11 : MANQUE (lignes 0, lectures justes 0)
+T1 : 7/8 retrouves
+2026-12-19T11:35:44.520Z
+XA01 T1 delta -1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 13 : RETROUVE (lignes 1, lectures justes 1)
+XA02 T1 delta -1 g 62 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+XA03 T1 delta -1 g 48 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 6 : RETROUVE (lignes 1, lectures justes 1)
+XA04 T1 delta -1 g 40 KSK flux@1 B ea+ eb- pa,pb 11,4 effB 9 : RETROUVE (lignes 1, lectures justes 1)
+XB01 T1 delta 1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 13 : RETROUVE (lignes 1, lectures justes 1)
+XB02 T1 delta 1 g 63 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+XB03 T1 delta 1 g 50 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 6 : RETROUVE (lignes 1, lectures justes 1)
+XB04 T1 delta 1 g 41 SSK flux@1 W ea- eb- pa,pb 6,11 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+T1 : 8/8 retrouves
+2026-12-19T12:04:15.346Z
+XA01 T1 delta -1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 13 : RETROUVE (lignes 1, lectures justes 1)
+XA02 T1 delta -1 g 62 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+XA03 T1 delta -1 g 48 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 6 : RETROUVE (lignes 1, lectures justes 1)
+XA04 T1 delta -1 g 40 KSK flux@1 B ea+ eb- pa,pb 11,4 effB 9 : RETROUVE (lignes 1, lectures justes 1)
+XB01 T1 delta 1 g 34 SKS flux@1 V ea+ eb+ pa,pb 5,6 effB 13 : RETROUVE (lignes 1, lectures justes 1)
+XB02 T1 delta 1 g 63 KKS flux@2 B ea- eb+ pa,pb 7,10 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+XB03 T1 delta 1 g 50 SKS flux@3 W ea+ eb- pa,pb 13,5 effB 6 : RETROUVE (lignes 1, lectures justes 1)
+XB04 T1 delta 1 g 41 SSK flux@1 W ea- eb- pa,pb 6,11 effB 7 : RETROUVE (lignes 1, lectures justes 1)
+T1 : 8/8 retrouves
+2026-12-19T12:04:28.136Z
+YA01 T3a delta -1 g 34 SKS cle@2 A=V B=B ek+ p 17 v 7 : RETROUVE (lignes 1, lectures justes 1)
+YA02 T3a delta -1 g 62 KKS cle@2 A=W B=V ek- p 5 v 19 : RETROUVE (lignes 1, lectures justes 1)
+YA03 T3a delta -1 g 45 SKK cle@2 A=B B=W ek+ p 18 v 8 : RETROUVE (lignes 1, lectures justes 1)
+YB01 T3a delta 1 g 34 SKS cle@2 A=V B=B ek+ p 17 v 7 : RETROUVE (lignes 1, lectures justes 1)
+YB02 T3a delta 1 g 63 KKS cle@2 A=W B=V ek- p 5 v 19 : RETROUVE (lignes 1, lectures justes 1)
+YB03 T3a delta 1 g 52 KSK cle@2 A=V B=V ek- p 18 v 6 : RETROUVE (lignes 1, lectures justes 1)
+YB04 T3a delta 1 g 40 SKK cle@2 A=B B=W ek+ p 20 v 10 : RETROUVE (lignes 1, lectures justes 1)
+T3a : 7/7 retrouves

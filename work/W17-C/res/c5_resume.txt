@@ -1,0 +1,5 @@
+c5 resume Fri Dec 18 2026 20:40:10 GMT+0100 (heure normale d’Europe centrale)
+fenetres 2070, paires 2141415, cellules 17131320 ; testables 17131320 ; mortes 17131320 ; K4 coherent 0 (testables 0)
+cellules coherentes : K4 0, melanges min-moy-max 0-0.0-0 ; rang K4 1/21 ; dans les cellules testables K4 0, melanges 0-0.0-0 ; rang equitable leave-one-out 1/21 (K4 0, melanges 0-0.0-0)
+histogramme v (K4 coherent testable)  ; (melanges coherents, somme) 
+ALERTES (K4 coherent testable, v>=8, aucun melange) : 0

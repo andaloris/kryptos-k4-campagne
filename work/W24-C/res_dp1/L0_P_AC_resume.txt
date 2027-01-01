@@ -1,0 +1,14 @@
+lot L0_P_AC (P) AC delta 1 jeu base
+flux : AC(96 lags, 444 configurations) ; cellules 1776 ; testables 1671 ; mortes 1669 ; duree 0.4 s
+K4 coherent 105 (dont testables 2, v>=6 testables 0) ; melanges coherents min-moy-max 101-102.9-105 ; rang K4 1/21
+rang equitable leave-one-out : K4 2, melanges 0-0.7-3 ; rang 2/21
+histogramme v (K4 coherent TESTABLE) : 1:1 2:1
+histogramme v (K4 coherent, toutes) : 0:103 1:1 2:1
+histogramme v (melanges coherents testables LOO, somme) : 1:12 2:2
+histogramme v (melanges coherents, toutes, somme des 20) : 0:2044 1:12 2:2 ; v max K4 2 ; v max melanges 2
+K4 coherent a v>=4 : 0 ; v>=6 : 0
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 2 ; meilleur score K4 aucun
+par texte (K4 puis M01-M20), cellules coherentes LOO-testables a v>=3 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+par texte, a v>=4 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+coherentes par texte : 105 101 103 102 104 102 103 102 102 103 104 102 105 102 102 105 101 102 105 104 104

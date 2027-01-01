@@ -1,0 +1,28 @@
+chiffre | H2 distinctes (dont base, dont jeux 25/26 seuls) | H3 distinctes (dont base, dont sous-ens. sculpture, dont D<=7 val., D & sculpture)
+K4 | 0 (0, 0) | 650 (11, 2, 609, 2)
+mel_a#1 | 0 (0, 0) | 753 (38, 3, 753, 3)
+mel_a#2 | 0 (0, 0) | 464 (11, 1, 462, 1)
+mel_a#3 | 0 (0, 0) | 378 (8, 1, 378, 1)
+mel_b#1 | 0 (0, 0) | 370 (5, 0, 370, 0)
+mel_b#2 | 0 (0, 0) | 249 (3, 0, 248, 0)
+mel_b#3 | 0 (0, 0) | 483 (10, 1, 475, 1)
+mel_b#4 | 0 (0, 0) | 236 (2, 0, 236, 0)
+mel_b#5 | 0 (0, 0) | 591 (7, 1, 589, 1)
+mel_b#6 | 0 (0, 0) | 894 (15, 2, 880, 2)
+mel_b#7 | 0 (0, 0) | 1970 (27, 1, 1967, 1)
+mel_b#8 | 0 (0, 0) | 304 (4, 0, 217, 0)
+mel_b#9 | 0 (0, 0) | 7799 (223, 13, 7705, 13)
+mel_b#10 | 0 (0, 0) | 377 (5, 1, 288, 1)
+mel_b#11 | 0 (0, 0) | 1900 (37, 2, 1718, 2)
+mel_b#12 | 0 (0, 0) | 968 (19, 2, 650, 2)
+mel_b#13 | 0 (0, 0) | 173 (5, 0, 172, 0)
+mel_b#14 | 0 (0, 0) | 96 (0, 0, 74, 0)
+mel_b#15 | 0 (0, 0) | 87 (2, 0, 87, 0)
+mel_b#16 | 0 (0, 0) | 234 (2, 0, 219, 0)
+mel_b#17 | 0 (0, 0) | 1248 (27, 3, 1087, 1)
+H2 : K4 = 0 ; melanges (20) min 0 median 0 moyenne 0.0 max 0 ; rang de K4 parmi melanges+K4 : 21/21
+H3 total : K4 = 650 ; melanges (20) min 87 median 464 moyenne 978.7 max 7799 ; rang de K4 parmi melanges+K4 : 8/21
+H3 sculpture : K4 = 2 ; melanges (20) min 0 median 1 moyenne 1.6 max 13 ; rang de K4 parmi melanges+K4 : 7/21
+H3 D : K4 = 609 ; melanges (20) min 74 median 462 moyenne 928.8 max 7705 ; rang de K4 parmi melanges+K4 : 8/21
+H3 fenetre : K4 = 43 ; melanges (20) min 0 median 9 moyenne 50.9 max 324 ; rang de K4 parmi melanges+K4 : 7/21
+H3 base 24/24 : K4 = 11 ; melanges (20) min 0 median 8 moyenne 22.5 max 223 ; rang de K4 parmi melanges+K4 : 9/21

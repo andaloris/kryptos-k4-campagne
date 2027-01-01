@@ -1,0 +1,8 @@
+W23-C regression R0 (2026-12-19T03:59:59.428Z)
+(a) C1 d=0 vs E57 A1 : 25 jeu(x), 15225 comptes compares, 96322 systemes coherents au total, ecarts 0 -> IDENTIQUE (13 s)
+(b) C2 d=0 vs E57 A2 : 25 jeu(x), 15225 comptes compares, 19589 systemes coherents au total, ecarts 0 -> IDENTIQUE (3 s)
+(c) C0 (sans flux t, d 1..25) vs E57 A3 : 25 jeu(x), 15225 comptes compares, 82075 systemes coherents au total, ecarts 0 -> IDENTIQUE (1 s)
+(d) C5 d=0 vs E57 A4 (jeu de base) : 1 jeu(x), 609 comptes compares, 36770857 systemes coherents au total, ecarts 0 -> IDENTIQUE (13 s)
+(e) C3 un pas nul vs lib17 A3 (couples p1<p2, jeux 0-3) : 12975 coherents, ecarts 0 -> IDENTIQUE
+(f) C4 d=0 vs lib15.runCell (balayage naif E53), jeu de base : 107 cellules >= 2 verifications, 31204 coherents, ecarts 0 -> IDENTIQUE (3 s)
+REGRESSION R0 : IDENTIQUE a E57 / E53 pour tous les controles lances.

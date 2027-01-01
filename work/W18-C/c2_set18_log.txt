@@ -1,0 +1,6 @@
+c2.exe run c2_set18 textes_nul.txt perm=../W15-R/route.txt,../W15-R/rail.txt,../W15-R/rot.txt pmin=1 pmax=10 jeux=jeu_18.json  2026-12-18T21:33:54
+fichier ../W15-R/route.txt : lignes retenues 14760, groupes nouveaux sur les 24 positions 12604
+fichier ../W15-R/rail.txt : lignes retenues 4506, groupes nouveaux sur les 24 positions 4202
+fichier ../W15-R/rot.txt : lignes retenues 34002, groupes nouveaux sur les 24 positions 33652
+groupes distincts : 50458
+cellules K4 coherentes : 12368 ; duree 9.1 s

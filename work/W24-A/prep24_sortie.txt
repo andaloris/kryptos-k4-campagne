@@ -1,0 +1,5 @@
+fenetres 21216 distinctes 17430
+gromark engendres 222200 distincts 221082
+connues 24 : 21:E,22:A,23:S,24:T,25:N,26:O,27:R,28:T,29:H,30:E,31:A,32:S,33:T,63:B,64:E,65:R,66:L,67:I,68:N,69:C,70:L,71:O,72:C,73:K
+fenetres.txt md5 a3885da4179a5e59c1d12c266482df7a ; W18-B a3885da4179a5e59c1d12c266482df7a ; identique true
+gr_flux.txt md5 60b94715ec19e36db0720dd309d42706 ; W18-B 60b94715ec19e36db0720dd309d42706 ; identique true

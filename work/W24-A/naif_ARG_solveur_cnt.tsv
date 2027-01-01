@@ -1,0 +1,9 @@
+texte	v	systemes_coherents
+K4	4	3
+M02	4	2
+N_ARG	4	2
+N_ARG	8	1
+K4	total_v>=4	3
+M01	total_v>=4	0
+M02	total_v>=4	2
+N_ARG	total_v>=4	3

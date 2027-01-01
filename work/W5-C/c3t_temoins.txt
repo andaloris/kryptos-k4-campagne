@@ -1,0 +1,41 @@
+niveau	no	transposition plantee	coincidences plantees	S1 trouve	en tete	max de ses 20 melanges	verdict
+fort	0	colonnes w=7 ordre=3016254 sens=1 direct	95	95	oui	46	DETECTE
+fort	1	decimation a=31 b=75	27	36	non	43	MANQUE
+fort	2	decimation a=20 b=84	55	55	oui	58	MANQUE
+fort	3	colonnes w=7 ordre=1462305 sens=0 inverse	45	45	oui	50	MANQUE
+fort	4	colonnes w=6 ordre=432051 sens=1 inverse	34	40	non	47	MANQUE
+fort	5	decimation a=91 b=75	38	40	non	53	MANQUE
+fort	6	colonnes w=5 ordre=13240 sens=0 direct	57	57	oui	47	DETECTE
+fort	7	decimation a=6 b=78	58	58	oui	50	DETECTE
+fort	8	decimation a=23 b=83	73	73	oui	44	DETECTE
+fort	9	colonnes w=7 ordre=1036524 sens=1 inverse	72	72	oui	62	DETECTE
+moyen	0	colonnes w=6 ordre=410523 sens=1 inverse	71	71	oui	51	DETECTE
+moyen	1	colonnes w=5 ordre=40321 sens=1 inverse	27	36	non	58	MANQUE
+moyen	2	colonnes w=7 ordre=4561302 sens=1 direct	39	39	oui	48	MANQUE
+moyen	3	colonnes w=8 ordre=65430172 sens=1 inverse	42	42	oui	45	MANQUE
+moyen	4	colonnes w=8 ordre=45076312 sens=0 inverse	43	46	non	46	MANQUE
+moyen	5	colonnes w=7 ordre=5243106 sens=0 inverse	40	40	oui	51	MANQUE
+moyen	6	colonnes w=5 ordre=02134 sens=1 inverse	22	41	non	43	MANQUE
+moyen	7	decimation a=73 b=68	47	47	oui	48	MANQUE
+moyen	8	colonnes w=6 ordre=041325 sens=0 inverse	18	37	non	43	MANQUE
+moyen	9	colonnes w=8 ordre=70134265 sens=1 inverse	41	43	non	43	MANQUE
+faible	0	colonnes w=8 ordre=13426750 sens=0 direct	13	39	non	48	MANQUE
+faible	1	colonnes w=7 ordre=5630421 sens=0 inverse	20	36	non	52	MANQUE
+faible	2	decimation a=47 b=37	23	42	non	46	MANQUE
+faible	3	colonnes w=8 ordre=36570241 sens=1 inverse	24	47	non	50	MANQUE
+faible	4	decimation a=74 b=87	20	34	non	49	MANQUE
+faible	5	colonnes w=8 ordre=32401765 sens=1 inverse	24	41	non	50	MANQUE
+faible	6	decimation a=46 b=29	15	41	non	46	MANQUE
+faible	7	colonnes w=8 ordre=64370521 sens=1 direct	33	54	non	47	MANQUE
+faible	8	colonnes w=6 ordre=352140 sens=1 direct	25	37	non	46	MANQUE
+faible	9	decimation a=28 b=7	33	46	non	46	MANQUE
+cinq	0	colonnes w=7 ordre=4063512 sens=0 direct	48	48	oui	49	MANQUE
+cinq	1	colonnes w=6 ordre=135204 sens=1 inverse	49	53	non	45	MANQUE
+cinq	2	decimation a=46 b=62	67	67	oui	44	DETECTE
+cinq	3	colonnes w=5 ordre=10243 sens=0 direct	62	62	oui	49	DETECTE
+cinq	4	colonnes w=5 ordre=20143 sens=0 inverse	53	53	oui	49	DETECTE
+cinq	5	colonnes w=5 ordre=03142 sens=1 inverse	51	51	oui	51	MANQUE
+cinq	6	decimation a=85 b=54	54	54	oui	50	DETECTE
+cinq	7	colonnes w=6 ordre=413502 sens=0 direct	48	48	oui	46	DETECTE
+cinq	8	colonnes w=7 ordre=2510463 sens=0 inverse	54	54	oui	45	DETECTE
+cinq	9	colonnes w=5 ordre=34012 sens=0 direct	59	59	oui	50	DETECTE

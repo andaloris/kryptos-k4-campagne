@@ -1,0 +1,8 @@
+12:34:44 debut diff 1 textes 1 variantes 1 structures
+12:34:44 texte XB03 fini t=0 s
+12:35:17 debut diff 1 textes 1 variantes 1 structures
+12:35:17 texte XB03 fini t=0 s
+12:35:44 debut diff 1 textes 1 variantes 1 structures
+12:35:44 texte XB03 fini t=0 s
+13:04:15 debut diff 1 textes 1 variantes 1 structures
+13:04:15 texte XB03 fini t=0 s

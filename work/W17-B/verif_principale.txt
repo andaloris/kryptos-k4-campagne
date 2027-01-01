@@ -1,0 +1,17 @@
+Recomptage W17-B par la session principale -- 18/12/2026 20:42:50
+Fenetres distinctes de la sculpture : 17430 (attendu 17430)
+
+B1 : systemes par texte a 1 verification ou plus 443232, a 6 ou plus 257408 (colonne du sous-agent : 443232) ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:1521 2:53 3:4 ; coherents a 6 ou plus : K4 0, melanges 0 a 0 (somme 0)
+B3 : systemes par texte a 1 verification ou plus 243648, a 6 ou plus 82704 (colonne du sous-agent : 243648) ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:1679 2:52 ; coherents a 6 ou plus : K4 0, melanges 0 a 0 (somme 0)
+B4 : systemes par texte a 1 verification ou plus 30096, a 6 ou plus 6000 (colonne du sous-agent : 30096) ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:267 2:12 ; coherents a 6 ou plus : K4 0, melanges 0 a 0 (somme 0)
+B2 : systemes par texte a 1 verification ou plus 279716640, a 6 ou plus 207207840 (colonne du sous-agent : 279716640) ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:612760 2:28431 3:383 4:14 5:1 ; coherents a 6 ou plus : K4 0, melanges 0 a 0 (somme 0)
+B5 : systemes par texte a 1 verification ou plus 80875200, a 6 ou plus 34302240 (colonne du sous-agent : 80875200) ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:435531 2:51843 3:258 4:8 5:1 ; coherents a 6 ou plus : K4 0, melanges 0 a 0 (somme 0)
+B6 : systemes par texte a 1 verification ou plus 48605995200, a 6 ou plus 48605995200 (colonne du sous-agent : 4183200) ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : aucun systeme coherent ; coherents a 6 ou plus : K4 0, melanges 0 a 2 (somme 5)
+
+Duree : 5 s

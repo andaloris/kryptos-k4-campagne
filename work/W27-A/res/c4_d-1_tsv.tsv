@@ -1,0 +1,111 @@
+texte	ordre	verifications	coherents
+K4	O1	0	11059
+K4	O1	1	69
+K4	O3(v max sur les cles)	0	984
+K4	O3(v max sur les cles)	1	337
+K4	O3(v max sur les cles)	2	19
+M01	O1	0	11439
+M01	O1	1	23
+M01	O3(v max sur les cles)	0	814
+M01	O3(v max sur les cles)	1	359
+M01	O3(v max sur les cles)	2	15
+M01	O3(v max sur les cles)	3	1
+M02	O1	0	11135
+M02	O1	1	12
+M02	O3(v max sur les cles)	0	762
+M02	O3(v max sur les cles)	1	285
+M02	O3(v max sur les cles)	2	17
+M03	O1	0	10877
+M03	O1	1	53
+M03	O3(v max sur les cles)	0	795
+M03	O3(v max sur les cles)	1	330
+M03	O3(v max sur les cles)	2	23
+M04	O1	0	11209
+M04	O1	1	14
+M04	O3(v max sur les cles)	0	882
+M04	O3(v max sur les cles)	1	341
+M04	O3(v max sur les cles)	2	16
+M04	O3(v max sur les cles)	3	1
+M05	O1	0	12130
+M05	O1	1	13
+M05	O3(v max sur les cles)	0	1011
+M05	O3(v max sur les cles)	1	335
+M05	O3(v max sur les cles)	2	22
+M06	O1	0	10494
+M06	O1	1	8
+M06	O3(v max sur les cles)	0	840
+M06	O3(v max sur les cles)	1	349
+M06	O3(v max sur les cles)	2	11
+M07	O1	0	11737
+M07	O1	1	8
+M07	O3(v max sur les cles)	0	1012
+M07	O3(v max sur les cles)	1	371
+M07	O3(v max sur les cles)	2	19
+M08	O1	0	12446
+M08	O3(v max sur les cles)	0	1164
+M08	O3(v max sur les cles)	1	337
+M08	O3(v max sur les cles)	2	16
+M09	O1	0	10760
+M09	O1	1	102
+M09	O3(v max sur les cles)	0	857
+M09	O3(v max sur les cles)	1	362
+M09	O3(v max sur les cles)	2	14
+M10	O1	0	10424
+M10	O1	1	37
+M10	O3(v max sur les cles)	0	901
+M10	O3(v max sur les cles)	1	315
+M10	O3(v max sur les cles)	2	14
+M11	O1	0	12038
+M11	O1	1	11
+M11	O3(v max sur les cles)	0	809
+M11	O3(v max sur les cles)	1	365
+M11	O3(v max sur les cles)	2	24
+M11	O3(v max sur les cles)	3	1
+M12	O1	0	10030
+M12	O1	1	130
+M12	O1	2	1
+M12	O3(v max sur les cles)	0	721
+M12	O3(v max sur les cles)	1	343
+M12	O3(v max sur les cles)	2	22
+M13	O1	0	11164
+M13	O1	1	2
+M13	O3(v max sur les cles)	0	956
+M13	O3(v max sur les cles)	1	462
+M13	O3(v max sur les cles)	2	7
+M14	O1	0	11824
+M14	O1	1	7
+M14	O3(v max sur les cles)	0	877
+M14	O3(v max sur les cles)	1	320
+M14	O3(v max sur les cles)	2	19
+M15	O1	0	11409
+M15	O1	1	81
+M15	O3(v max sur les cles)	0	810
+M15	O3(v max sur les cles)	1	346
+M15	O3(v max sur les cles)	2	13
+M16	O1	0	10503
+M16	O1	1	22
+M16	O3(v max sur les cles)	0	948
+M16	O3(v max sur les cles)	1	309
+M16	O3(v max sur les cles)	2	28
+M17	O1	0	11426
+M17	O1	1	43
+M17	O3(v max sur les cles)	0	968
+M17	O3(v max sur les cles)	1	410
+M17	O3(v max sur les cles)	2	13
+M17	O3(v max sur les cles)	3	1
+M18	O1	0	11179
+M18	O1	1	8
+M18	O3(v max sur les cles)	0	789
+M18	O3(v max sur les cles)	1	324
+M18	O3(v max sur les cles)	2	16
+M19	O1	0	10955
+M19	O1	1	24
+M19	O3(v max sur les cles)	0	899
+M19	O3(v max sur les cles)	1	385
+M19	O3(v max sur les cles)	2	8
+M19	O3(v max sur les cles)	3	5
+M20	O1	0	10792
+M20	O1	1	25
+M20	O3(v max sur les cles)	0	863
+M20	O3(v max sur les cles)	1	331
+M20	O3(v max sur les cles)	2	14

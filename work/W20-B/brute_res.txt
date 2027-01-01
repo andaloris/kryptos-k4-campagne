@@ -1,0 +1,5 @@
+R=3 D=2 instances=20000 coherentes(brute)=9659 mortes(brute)=10341 non_resolus=0 DESACCORDS=0
+R=2 D=3 instances=20000 coherentes(brute)=16731 mortes(brute)=3269 non_resolus=0 DESACCORDS=0
+R=3 D=3 instances=5000 coherentes(brute)=4402 mortes(brute)=598 non_resolus=0 DESACCORDS=0
+R=2 D=2 instances=20000 coherentes(brute)=9380 mortes(brute)=10620 non_resolus=0 DESACCORDS=0
+cas du defaut de w19a (4 lettres dans (v,v,*) d'un trifide 3x3x3, 3 cellules) : statut 0 (0 attendu)

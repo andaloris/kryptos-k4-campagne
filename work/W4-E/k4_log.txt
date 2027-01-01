@@ -1,0 +1,4 @@
+entrees : 316 ; T deja dans E6/E23 : 24 (dont 12 avec la meme indexation de cle) ; textes cle courante : 20
+A (cle inconnue periodique / par ligne) : compatibles 0 ; meilleure note -99,000 ; 0 s
+  bruit (20 melanges) : compatibles min 0 mediane 0 max 0 ; meilleures notes max -99,000
+B/C (cles connues, cle courante) : 1,383E+010 configurations, passages 24/24 : 0 (attendu par hasard 1,5E-024) ; 217 s

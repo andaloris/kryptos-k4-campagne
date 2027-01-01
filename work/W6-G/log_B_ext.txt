@@ -1,0 +1,15 @@
+04:19:54 K4 base0 noeuds=1170277956 101 s
+04:21:43 K4 p1 noeuds=1437757850 108 s
+04:23:10 K4 m1 noeuds=1155241140 87 s
+FINI
+K4_W13_FINI
+04:24:34 melange01 base0 noeuds=1088239126 84 s
+04:25:53 melange02 base0 noeuds=887938152 78 s
+04:27:15 melange03 base0 noeuds=974786024 82 s
+04:28:36 melange04 base0 noeuds=938718600 80 s
+04:29:50 melange05 base0 noeuds=799039970 74 s
+FINI
+MEL_W13_FINI
+04:30:01 K4 base0 noeuds=90959992 10 s
+FINI
+EXT_FINI

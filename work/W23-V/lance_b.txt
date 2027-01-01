@@ -1,0 +1,22 @@
+04:36:46
+verif_x1f.js lot Ba textes 0-1 de work/W23-V/x1f_tem_Ba.txt -- 19/12/2026 04:29:44
+XB1 (174 s) : cellules avec arete 6832560, coherentes 2750487 [0:2563299 1:170009 2:17177 5:1 8:1]
+XB2 (347 s) : cellules avec arete 6832560, coherentes 2774033 [0:2586197 1:177343 2:10493]
+non resolues (plafond du retour arriere) : 0 ; duree 347 s
+verif_x1f.js lot Bb textes 0-1 de work/W23-V/x1f_tem_Bb.txt -- 19/12/2026 04:29:44
+XB3 (174 s) : cellules avec arete 6832560, coherentes 2710204 [0:2538887 1:155593 2:15723 10:1]
+XB4 (345 s) : cellules avec arete 6832560, coherentes 2732361 [0:2548053 1:173436 2:10871 5:1]
+non resolues (plafond du retour arriere) : 0 ; duree 345 s
+verif_x1f.js lot Bc textes 0-1 de work/W23-V/x1f_tem_Bc.txt -- 19/12/2026 04:29:44
+XB5 (213 s) : cellules avec arete 6832560, coherentes 2316811 [0:2142321 1:165457 2:8640 3:386 4:6 8:1]
+XB6 (420 s) : cellules avec arete 6832560, coherentes 2689208 [0:2468436 1:205629 2:14184 3:950 4:8 5:1]
+non resolues (plafond du retour arriere) : 0 ; duree 420 s
+x1f_tem_verdict.js lots Ba,Bb,Bc -- 19/12/2026 04:36:46
+XB1 lot Ba tableau 0 L=4 s=1 flux pt:K2eng@30 e=1 : RETROUVE a 8 verifications ; cellules listees pour ce temoin : 2
+XB2 lot Ba tableau 1 L=11 s=-1 flux ct:K3@120 e=-1 : ABSENT de la liste a 3 verifications ou plus ; cellules listees pour ce temoin : 0
+XB3 lot Bb tableau 1 L=2 s=-1 flux pt:K3@77 e=1 : RETROUVE a 10 verifications ; cellules listees pour ce temoin : 1
+XB4 lot Bb tableau 0 L=9 s=1 flux ct:K2@5 e=-1 : RETROUVE a 5 verifications ; cellules listees pour ce temoin : 1
+XB5 lot Bc tableau 0 L=1 s=1 flux ct:K2@200 e=-1 : RETROUVE a 8 verifications ; cellules listees pour ce temoin : 393
+XB6 lot Bc tableau 1 L=5 s=-1 flux tab:rows_full@0 e=1 : RETROUVE a 3 verifications ; cellules listees pour ce temoin : 959
+MANQUE 1 temoin(s)
+ARRET : temoin manquant, K4 non lance

@@ -1,0 +1,1 @@
+@res/d2b_base_prog.txt 1309 D2b autocle chiffre

@@ -1,0 +1,30 @@
+jeu 1 : cellules K4 coherentes 14898 (testables 7480), max verifications K4 3
+jeu 2 : cellules K4 coherentes 14024 (testables 7113), max verifications K4 3
+jeu 3 : cellules K4 coherentes 15688 (testables 7214), max verifications K4 3
+jeu 4 : cellules K4 coherentes 12369 (testables 7781), max verifications K4 3
+jeu 5 : cellules K4 coherentes 12540 (testables 7379), max verifications K4 2
+jeu 6 : cellules K4 coherentes 12300 (testables 7340), max verifications K4 2
+jeu 7 : cellules K4 coherentes 12583 (testables 6939), max verifications K4 2
+jeu 8 : cellules K4 coherentes 12341 (testables 7559), max verifications K4 3
+jeu 9 : cellules K4 coherentes 11896 (testables 7222), max verifications K4 3
+jeu 10 : cellules K4 coherentes 12674 (testables 7696), max verifications K4 3
+jeu 11 : cellules K4 coherentes 14592 (testables 7438), max verifications K4 2
+jeu 12 : cellules K4 coherentes 13631 (testables 7217), max verifications K4 3
+jeu 13 : cellules K4 coherentes 15625 (testables 7635), max verifications K4 3
+jeu 14 : cellules K4 coherentes 15050 (testables 6963), max verifications K4 3
+jeu 15 : cellules K4 coherentes 12532 (testables 7866), max verifications K4 3
+jeu 16 : cellules K4 coherentes 12814 (testables 7638), max verifications K4 2
+jeu 17 : cellules K4 coherentes 12184 (testables 7270), max verifications K4 3
+jeu 18 : cellules K4 coherentes 12368 (testables 6805), max verifications K4 3
+jeu 19 : cellules K4 coherentes 11929 (testables 7258), max verifications K4 2
+jeu 20 : cellules K4 coherentes 11764 (testables 7111), max verifications K4 3
+jeu 21 : cellules K4 coherentes 12283 (testables 7363), max verifications K4 3
+jeu 22 : cellules K4 coherentes 14692 (testables 7480), max verifications K4 3
+jeu 23 : cellules K4 coherentes 13965 (testables 7558), max verifications K4 3
+jeu 24 : cellules K4 coherentes 15130 (testables 6877), max verifications K4 3
+total cellules K4 coherentes sur les 24 jeux : 319872 ; max verifications 3
+cas ou K4 depasse tous les melanges (>= 3 cellules) : 
+jeu 4 rot chiffre p=9 K4 611 > max melanges 593
+jeu 10 rot chiffre p=9 K4 587 > max melanges 585
+jeu 22 rot clair p=10 K4 94 > max melanges 92
+jeu 23 rot chiffre p=9 K4 563 > max melanges 559

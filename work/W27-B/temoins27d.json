@@ -1,0 +1,837 @@
+[
+ {
+  "lot": "B1",
+  "id": "WB101",
+  "tabs": "SSK",
+  "kp": 0,
+  "fA": "V",
+  "fB": "B",
+  "ek": 1,
+  "p": 1,
+  "A": {
+   "type": "AC",
+   "L": 1
+  },
+  "B": {
+   "type": "AC",
+   "L": 2
+  },
+  "v": 23,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "SSK cle@1 A=V B=B ek+",
+  "key": [
+   19
+  ]
+ },
+ {
+  "lot": "B1",
+  "id": "WB102",
+  "tabs": "KKS",
+  "kp": 2,
+  "fA": "W",
+  "fB": "W",
+  "ek": -1,
+  "p": 20,
+  "A": {
+   "type": "AC",
+   "L": 5
+  },
+  "B": {
+   "type": "AC",
+   "L": 7
+  },
+  "v": 11,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "KKS cle@3 A=W B=W ek-",
+  "key": [
+   1,
+   19,
+   2,
+   10,
+   0,
+   16,
+   1,
+   0,
+   25,
+   0,
+   10,
+   6,
+   22,
+   21,
+   5,
+   3,
+   4,
+   6,
+   25,
+   7
+  ]
+ },
+ {
+  "lot": "B1",
+  "id": "WB103",
+  "tabs": "SKK",
+  "kp": 1,
+  "fA": "B",
+  "fB": "V",
+  "ek": -1,
+  "p": 7,
+  "A": {
+   "type": "AC",
+   "L": 20
+  },
+  "B": {
+   "type": "AC",
+   "L": 20
+  },
+  "v": 17,
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "name": "SKK cle@2 A=B B=V ek-",
+  "key": [
+   9,
+   12,
+   17,
+   19,
+   1,
+   18,
+   7
+  ]
+ },
+ {
+  "lot": "B1",
+  "id": "WB104",
+  "tabs": "KSK",
+  "kp": 1,
+  "fA": "V",
+  "fB": "W",
+  "ek": 1,
+  "p": 3,
+  "A": {
+   "type": "AC",
+   "L": 30
+  },
+  "B": {
+   "type": "AC",
+   "L": 4
+  },
+  "v": 12,
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "name": "KSK cle@2 A=V B=W ek+",
+  "key": [
+   18,
+   4,
+   3
+  ]
+ },
+ {
+  "lot": "B3",
+  "id": "WB301",
+  "tabs": "SKS",
+  "kp": 0,
+  "fA": "V",
+  "fB": "V",
+  "ek": 1,
+  "p": 4,
+  "A": {
+   "type": "AC",
+   "L": 1
+  },
+  "B": {
+   "type": "AP",
+   "L": 1
+  },
+  "v": 18,
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "name": "SKS cle@1 A=V B=V ek+",
+  "key": [
+   0,
+   21,
+   25,
+   22
+  ]
+ },
+ {
+  "lot": "B3",
+  "id": "WB302",
+  "tabs": "KKS",
+  "kp": 1,
+  "fA": "B",
+  "fB": "W",
+  "ek": -1,
+  "p": 13,
+  "A": {
+   "type": "AP",
+   "L": 2
+  },
+  "B": {
+   "type": "AC",
+   "L": 30
+  },
+  "v": 4,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "KKS cle@2 A=B B=W ek-",
+  "key": [
+   8,
+   14,
+   12,
+   20,
+   22,
+   24,
+   19,
+   12,
+   5,
+   0,
+   9,
+   0,
+   22
+  ]
+ },
+ {
+  "lot": "B3",
+  "id": "WB303",
+  "tabs": "SSK",
+  "kp": 2,
+  "fA": "W",
+  "fB": "B",
+  "ek": 1,
+  "p": 2,
+  "A": {
+   "type": "AC",
+   "L": 12
+  },
+  "B": {
+   "type": "AP",
+   "L": 5
+  },
+  "v": 12,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "SSK cle@3 A=W B=B ek+",
+  "key": [
+   16,
+   6
+  ]
+ },
+ {
+  "lot": "B3",
+  "id": "WB304",
+  "tabs": "KSK",
+  "kp": 0,
+  "fA": "B",
+  "fB": "B",
+  "ek": -1,
+  "p": 9,
+  "A": {
+   "type": "AP",
+   "L": 1
+  },
+  "B": {
+   "type": "AC",
+   "L": 3
+  },
+  "v": 13,
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "name": "KSK cle@1 A=B B=B ek-",
+  "key": [
+   24,
+   23,
+   22,
+   1,
+   22,
+   19,
+   16,
+   25,
+   18
+  ]
+ },
+ {
+  "lot": "B4",
+  "id": "WB401",
+  "tabs": "SKS",
+  "kp": 1,
+  "fA": "V",
+  "fB": "W",
+  "ek": 1,
+  "p": 5,
+  "A": {
+   "type": "AP",
+   "L": 1
+  },
+  "B": {
+   "type": "AP",
+   "L": 2
+  },
+  "v": 15,
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "name": "SKS cle@2 A=V B=W ek+",
+  "key": [
+   7,
+   16,
+   14,
+   25,
+   22
+  ]
+ },
+ {
+  "lot": "B4",
+  "id": "WB402",
+  "tabs": "KKS",
+  "kp": 0,
+  "fA": "W",
+  "fB": "B",
+  "ek": -1,
+  "p": 11,
+  "A": {
+   "type": "AP",
+   "L": 3
+  },
+  "B": {
+   "type": "AP",
+   "L": 3
+  },
+  "v": 7,
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "name": "KKS cle@1 A=W B=B ek-",
+  "key": [
+   15,
+   8,
+   20,
+   15,
+   14,
+   11,
+   24,
+   13,
+   22,
+   9,
+   22
+  ]
+ },
+ {
+  "lot": "B4",
+  "id": "WB403",
+  "tabs": "SSK",
+  "kp": 2,
+  "fA": "B",
+  "fB": "V",
+  "ek": 1,
+  "p": 1,
+  "A": {
+   "type": "AP",
+   "L": 5
+  },
+  "B": {
+   "type": "AP",
+   "L": 4
+  },
+  "v": 13,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "SSK cle@3 A=B B=V ek+",
+  "key": [
+   23
+  ]
+ },
+ {
+  "lot": "B4",
+  "id": "WB404",
+  "tabs": "KSS",
+  "kp": 1,
+  "fA": "V",
+  "fB": "V",
+  "ek": -1,
+  "p": 8,
+  "A": {
+   "type": "AP",
+   "L": 2
+  },
+  "B": {
+   "type": "AP",
+   "L": 1
+  },
+  "v": 12,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "KSS cle@2 A=V B=V ek-",
+  "key": [
+   5,
+   19,
+   12,
+   1,
+   3,
+   11,
+   12,
+   21
+  ]
+ },
+ {
+  "lot": "B5",
+  "id": "WB501",
+  "tabs": "SKS",
+  "kp": 2,
+  "fA": "V",
+  "fB": "W",
+  "ek": 1,
+  "p": 6,
+  "A": {
+   "type": "AP",
+   "L": 1
+  },
+  "B": {
+   "type": "RK",
+   "w": 0
+  },
+  "v": 16,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "SKS cle@3 A=V B=W ek+",
+  "key": [
+   14,
+   10,
+   15,
+   17,
+   10,
+   16
+  ]
+ },
+ {
+  "lot": "B5",
+  "id": "WB502",
+  "tabs": "KKS",
+  "kp": 0,
+  "fA": "W",
+  "fB": "B",
+  "ek": -1,
+  "p": 10,
+  "A": {
+   "type": "RK",
+   "w": 17429
+  },
+  "B": {
+   "type": "AP",
+   "L": 2
+  },
+  "v": 10,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "KKS cle@1 A=W B=B ek-",
+  "key": [
+   22,
+   3,
+   1,
+   8,
+   11,
+   12,
+   10,
+   16,
+   16,
+   19
+  ]
+ },
+ {
+  "lot": "B5",
+  "id": "WB503",
+  "tabs": "SSK",
+  "kp": 1,
+  "fA": "B",
+  "fB": "V",
+  "ek": 1,
+  "p": 20,
+  "A": {
+   "type": "AP",
+   "L": 4
+  },
+  "B": {
+   "type": "RK",
+   "w": 8765
+  },
+  "v": 7,
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "name": "SSK cle@2 A=B B=V ek+",
+  "key": [
+   4,
+   21,
+   11,
+   17,
+   1,
+   25,
+   18,
+   11,
+   22,
+   17,
+   25,
+   15,
+   22,
+   25,
+   14,
+   0,
+   14,
+   17,
+   14,
+   9
+  ]
+ },
+ {
+  "lot": "B5",
+  "id": "WB504",
+  "tabs": "KSK",
+  "kp": 1,
+  "fA": "V",
+  "fB": "W",
+  "ek": -1,
+  "p": 1,
+  "A": {
+   "type": "RK",
+   "w": 1234
+  },
+  "B": {
+   "type": "AP",
+   "L": 3
+  },
+  "v": 17,
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "name": "KSK cle@2 A=V B=W ek-",
+  "key": [
+   12
+  ]
+ },
+ {
+  "lot": "G1",
+  "id": "WG101",
+  "tabs": "SKS",
+  "kp": 0,
+  "fA": "V",
+  "fB": "W",
+  "ek": 1,
+  "p": 5,
+  "A": {
+   "type": "AC",
+   "L": 1
+  },
+  "B": {
+   "type": "GR",
+   "gi": 42511
+  },
+  "v": 19,
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "name": "SKS cle@1 A=V B=W ek+",
+  "key": [
+   20,
+   5,
+   23,
+   9,
+   13
+  ]
+ },
+ {
+  "lot": "G1",
+  "id": "WG102",
+  "tabs": "KKS",
+  "kp": 2,
+  "fA": "B",
+  "fB": "V",
+  "ek": -1,
+  "p": 12,
+  "A": {
+   "type": "GR",
+   "gi": 99
+  },
+  "B": {
+   "type": "AC",
+   "L": 6
+  },
+  "v": 12,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "KKS cle@3 A=B B=V ek-",
+  "key": [
+   3,
+   23,
+   9,
+   6,
+   24,
+   11,
+   8,
+   16,
+   4,
+   1,
+   13,
+   23
+  ]
+ },
+ {
+  "lot": "G1",
+  "id": "WG103",
+  "tabs": "SSK",
+  "kp": 1,
+  "fA": "W",
+  "fB": "B",
+  "ek": 1,
+  "p": 3,
+  "A": {
+   "type": "AC",
+   "L": 17
+  },
+  "B": {
+   "type": "GR",
+   "gi": 7
+  },
+  "v": 21,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "SSK cle@2 A=W B=B ek+",
+  "key": [
+   11,
+   16,
+   21
+  ]
+ },
+ {
+  "lot": "G1",
+  "id": "WG104",
+  "tabs": "KSK",
+  "kp": 1,
+  "fA": "V",
+  "fB": "V",
+  "ek": -1,
+  "p": 20,
+  "A": {
+   "type": "GR",
+   "gi": 221081
+  },
+  "B": {
+   "type": "AC",
+   "L": 2
+  },
+  "v": 11,
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "name": "KSK cle@2 A=V B=V ek-",
+  "key": [
+   19,
+   8,
+   7,
+   21,
+   17,
+   25,
+   1,
+   3,
+   0,
+   0,
+   17,
+   16,
+   12,
+   21,
+   6,
+   16,
+   23,
+   24,
+   23,
+   19
+  ]
+ },
+ {
+  "lot": "G2",
+  "id": "WG201",
+  "tabs": "SKS",
+  "kp": 2,
+  "fA": "V",
+  "fB": "V",
+  "ek": 1,
+  "p": 7,
+  "A": {
+   "type": "AP",
+   "L": 1
+  },
+  "B": {
+   "type": "GR",
+   "gi": 111511
+  },
+  "v": 15,
+  "plain": "THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER",
+  "name": "SKS cle@3 A=V B=V ek+",
+  "key": [
+   1,
+   25,
+   7,
+   22,
+   21,
+   22,
+   22
+  ]
+ },
+ {
+  "lot": "G2",
+  "id": "WG202",
+  "tabs": "KKS",
+  "kp": 0,
+  "fA": "B",
+  "fB": "W",
+  "ek": -1,
+  "p": 4,
+  "A": {
+   "type": "GR",
+   "gi": 3816
+  },
+  "B": {
+   "type": "AP",
+   "L": 3
+  },
+  "v": 14,
+  "plain": "SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN",
+  "name": "KKS cle@1 A=B B=W ek-",
+  "key": [
+   10,
+   18,
+   22,
+   17
+  ]
+ },
+ {
+  "lot": "G2",
+  "id": "WG203",
+  "tabs": "SSK",
+  "kp": 1,
+  "fA": "W",
+  "fB": "V",
+  "ek": 1,
+  "p": 16,
+  "A": {
+   "type": "AP",
+   "L": 2
+  },
+  "B": {
+   "type": "GR",
+   "gi": 0
+  },
+  "v": 4,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "SSK cle@2 A=W B=V ek+",
+  "key": [
+   18,
+   10,
+   3,
+   22,
+   9,
+   16,
+   8,
+   5,
+   3,
+   6,
+   19,
+   10,
+   15,
+   19,
+   17,
+   6
+  ]
+ },
+ {
+  "lot": "G2",
+  "id": "WG204",
+  "tabs": "KSK",
+  "kp": 2,
+  "fA": "V",
+  "fB": "B",
+  "ek": -1,
+  "p": 1,
+  "A": {
+   "type": "GR",
+   "gi": 134305
+  },
+  "B": {
+   "type": "AP",
+   "L": 5
+  },
+  "v": 13,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "KSK cle@3 A=V B=B ek-",
+  "key": [
+   0
+  ]
+ },
+ {
+  "lot": "G3",
+  "id": "WG301",
+  "tabs": "SKS",
+  "kp": 1,
+  "fA": "V",
+  "fB": "W",
+  "ek": 1,
+  "p": 9,
+  "A": {
+   "type": "GR",
+   "gi": 42511
+  },
+  "B": {
+   "type": "RK",
+   "w": 4321
+  },
+  "v": 15,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "name": "SKS cle@2 A=V B=W ek+",
+  "key": [
+   8,
+   20,
+   18,
+   7,
+   15,
+   15,
+   7,
+   20,
+   17
+  ]
+ },
+ {
+  "lot": "G3",
+  "id": "WG302",
+  "tabs": "KKS",
+  "kp": 0,
+  "fA": "B",
+  "fB": "V",
+  "ek": -1,
+  "p": 2,
+  "A": {
+   "type": "RK",
+   "w": 9999
+  },
+  "B": {
+   "type": "GR",
+   "gi": 99
+  },
+  "v": 22,
+  "plain": "THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY",
+  "name": "KKS cle@1 A=B B=V ek-",
+  "key": [
+   16,
+   12
+  ]
+ },
+ {
+  "lot": "G3",
+  "id": "WG303",
+  "tabs": "SSK",
+  "kp": 2,
+  "fA": "W",
+  "fB": "B",
+  "ek": 1,
+  "p": 14,
+  "A": {
+   "type": "GR",
+   "gi": 7
+  },
+  "B": {
+   "type": "RK",
+   "w": 17429
+  },
+  "v": 11,
+  "plain": "WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN",
+  "name": "SSK cle@3 A=W B=B ek+",
+  "key": [
+   25,
+   5,
+   10,
+   15,
+   15,
+   16,
+   9,
+   7,
+   2,
+   7,
+   12,
+   24,
+   24,
+   12
+  ]
+ }
+]

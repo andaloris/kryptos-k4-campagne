@@ -1,0 +1,15 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+TW01	0	-5.890	std-S p1=8 p2=22 h=0 colonnes w=8 ordre=25736041 sens=0 direct	-6.317	std-S p1=11 p2=15 h=1 decimation a=70 b=0
+TW02	0	-3.922	kry-S p1=24 p2=6 h=0 colonnes w=5 ordre=31420 sens=1 inverse	-3.870	kry-S p1=24 p2=6 h=0 colonnes w=5 ordre=31420 sens=1 inverse
+TW03	0	-4.202	std-S p1=3 p2=18 h=6 decimation a=38 b=11	-4.095	std-S p1=3 p2=18 h=6 decimation a=38 b=11
+TW04	0	-4.035	kry-D p1=12 p2=10 h=4 colonnes w=3 ordre=120 sens=0 direct	-3.950	kry-D p1=12 p2=10 h=4 colonnes w=3 ordre=120 sens=0 direct
+TW05	0	-3.855	std-D p1=20 p2=7 h=5 decimation a=1 b=0	-3.822	std-D p1=20 p2=7 h=5 decimation a=1 b=0
+TW06	0	-4.293	std-S p1=13 p2=4 h=8 decimation a=59 b=70	-4.212	std-S p1=13 p2=4 h=8 decimation a=59 b=70
+TW07	0	-4.180	kry-D p1=2 p2=26 h=3 colonnes w=8 ordre=52031746 sens=1 inverse	-4.165	kry-D p1=2 p2=26 h=3 colonnes w=8 ordre=52031746 sens=1 inverse
+TW08	0	-4.355	std-S p1=26 p2=2 h=0 colonnes w=6 ordre=420513 sens=0 inverse	-4.301	std-S p1=26 p2=2 h=0 colonnes w=6 ordre=420513 sens=0 inverse
+TW09	0	-6.012	kry-D p1=9 p2=23 h=0 colonnes w=7 ordre=2605341 sens=1 direct	-6.195	kry-D p1=23 p2=8 h=0 colonnes w=8 ordre=47510326 sens=0 direct
+TW10	0	-3.855	kry-S p1=20 p2=11 h=1 decimation a=95 b=3	-3.822	kry-S p1=20 p2=11 h=1 decimation a=95 b=3
+TW11	0	-5.921	std-D p1=4 p2=26 h=1 colonnes w=8 ordre=45321067 sens=0 inverse	-6.166	std-S p1=11 p2=16 h=1 colonnes w=8 ordre=41530726 sens=0 direct
+TW13	0	-5.859	std-D p1=7 p2=22 h=1 colonnes w=7 ordre=1256034 sens=0 inverse	-6.019	std-D p1=7 p2=22 h=1 colonnes w=7 ordre=1256034 sens=0 inverse
+TW14	0	-5.907	std-D p1=16 p2=10 h=0 colonnes w=8 ordre=06514273 sens=1 inverse	-6.236	kry-S p1=20 p2=11 h=1 colonnes w=8 ordre=46230157 sens=1 direct
+TW12	0	-5.924	std-S p1=16 p2=12 h=0 colonnes w=8 ordre=67430125 sens=1 inverse	-6.183	std-S p1=22 p2=10 h=0 colonnes w=8 ordre=70543621 sens=1 inverse

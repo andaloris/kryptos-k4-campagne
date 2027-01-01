@@ -1,0 +1,7 @@
+B6 8 s
+G3 136 s
+G4 119 s
+IDENTIQUE : 25 lignes (origine) = 25 (nouveau), somme des comptes 5
+IDENTIQUE : 44 lignes (origine) = 44 (nouveau), somme des comptes 195
+IDENTIQUE : 49 lignes (origine) = 49 (nouveau), somme des comptes 1255
+FINI

@@ -1,0 +1,15 @@
+temoins C5 Fri Dec 18 2026 20:41:06 GMT+0100 (heure normale d’Europe centrale) ; fenetres 2070
+T1 std (0, 2069) premiere et derniere fenetre
+  chiffre OHHDFUZOHCMXWQNWUWWCGFHLIBCULWDHYWHBFFQOOPZESKVUKADSCDNSETQXYWHJPXDHBPOURSRLJLVZCRCIVMAVNZRAJRSCG
+  fenetres 0,2069 signes de D (-1,-1) std : v=11 ; masque relu 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+T2 KRYPTOS (500, 1500)
+  chiffre UDXGOKCPHGRTGUEEPTDSWEIKCEJLHAOKZJAKKWBXPGIURTVMVJRICKJVAFNSEZUCFXEQFGISNWAIMYZVOEIPPOWWMISGEETJS
+  fenetres 500,1500 signes de D (1,-1) ka : v=11 ; masque relu 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+T3 std (1033, 1034) fenetres voisines
+  chiffre PQPQBXXGHRUVVCRVQVYNZRAPEEVAYRHQCUXIKSGRVKAWAXHVPVISGODEIAAUZTPXUOGNJWAGGWVZYIHQVYMQWFKVCOGGHSEBM
+  fenetres 1033,1034 signes de D (-1,1) std : v=11 ; masque relu 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+T4 KRYPTOS (7, 1999)
+  chiffre WEGNHQLYYRWJJYKPVXMATTVYXLNJCDELOYMGPBICQZGHKTCTSJUWPCECHOCNQTQNVZMDJKTYTOGYHUQNZLJPLBCPZNIFXWSHE
+  fenetres 7,1999 signes de D (1,1) ka : v=11 ; masque relu 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+checkInj contre comparaison naive par paires : 100000 cas, desaccords 0
+RESUME C5 : 4 temoins, trouves 4, testables 4, testables trouves 4

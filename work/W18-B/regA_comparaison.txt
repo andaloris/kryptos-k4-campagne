@@ -1,0 +1,1 @@
+textes identiques (essais + comptes v=1..24) : 21 sur 21, ecarts 0 ; K4 : 0 (tous zeros si vide) ; total des systemes coherents sur les melanges : 5

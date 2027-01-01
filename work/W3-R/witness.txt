@@ -1,0 +1,15 @@
+construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,1 s
+clair de controle (97 lettres) : INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE, cribs 24/24
+TEMOIN famille a-decimation v0 (perm n.3071/9215, T, std C-P, subst-puis-transpo, p=11) : PASS ; retrouve=True clair-exact=True note -4.271 cle=EHXZXBRWQJX inconnus=0 rang-par-note=1/1 compat-total=1
+TEMOIN famille a-decimation v1 (perm n.6582/9215, inverse, std C+P, transpo-puis-subst, p=5) : PASS ; retrouve=True clair-exact=True note -4.271 cle=NCNUA inconnus=0 rang-par-note=1/3 compat-total=3
+TEMOIN famille b-palissade v0 (perm n.752/2256, T, std C+P, subst-puis-transpo, p=11) : PASS ; retrouve=True clair-exact=True note -4.271 cle=AUCOGCHIWPH inconnus=0 rang-par-note=1/1 compat-total=1
+TEMOIN famille b-palissade v1 (perm n.1611/2256, inverse, KRYPTOS C-P, transpo-puis-subst, p=5) : PASS ; retrouve=True clair-exact=True note -4.271 cle=RZQUK inconnus=0 rang-par-note=1/3 compat-total=3
+TEMOIN famille c-routes v0 (perm n.3008/9024, T, KRYPTOS C-P, subst-puis-transpo, p=11) : PASS ; retrouve=True clair-exact=True note -4.271 cle=OQOJEHRDUOX inconnus=0 rang-par-note=1/1 compat-total=1
+TEMOIN famille c-routes v1 (perm n.6445/9024, inverse, KRYPTOS C+P, transpo-puis-subst, p=5) : PASS ; retrouve=True clair-exact=True note -4.271 cle=ZJXTX inconnus=0 rang-par-note=1/3 compat-total=3
+TEMOIN famille d-double-rotation v0 (perm n.2945/8836, T, KRYPTOS C+P, subst-puis-transpo, p=11) : PASS ; retrouve=True clair-exact=True note -4.271 cle=WDBAQZNGXCK inconnus=0 rang-par-note=1/1 compat-total=1
+TEMOIN famille d-double-rotation v1 (perm n.6311/8836, inverse, std C-P, transpo-puis-subst, p=5) : PASS ; retrouve=True clair-exact=True note -4.271 cle=KLIQS inconnus=0 rang-par-note=1/3 compat-total=3
+TEMOIN famille e-Myszkowski v0 (perm n.368140/1104422, T, std C-P, subst-puis-transpo, p=11) : PASS ; retrouve=True clair-exact=True note -4.271 cle=DTOFNLNZWLF inconnus=0 rang-par-note=1/1 compat-total=1
+TEMOIN famille e-Myszkowski v1 (perm n.788872/1104422, inverse, std C+P, transpo-puis-subst, p=5) : PASS ; retrouve=True clair-exact=True note -4.271 cle=EQTXR inconnus=0 rang-par-note=1/231 compat-total=231
+TEMOIN famille f-AMSCO v0 (perm n.61642/184928, T, std C+P, subst-puis-transpo, p=11) : PASS ; retrouve=True clair-exact=True note -4.271 cle=IFSOXLNZYIU inconnus=0 rang-par-note=1/2 compat-total=2
+TEMOIN famille f-AMSCO v1 (perm n.132091/184928, inverse, KRYPTOS C-P, transpo-puis-subst, p=5) : PASS ; retrouve=True clair-exact=True note -4.271 cle=ZOESP inconnus=0 rang-par-note=1/6 compat-total=6
+TEMOINS : 0 echecs sur 12 ; 242 s

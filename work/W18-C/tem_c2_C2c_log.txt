@@ -1,0 +1,4 @@
+c2.exe run tem_c2_C2c tem_c2_C2c_textes.txt perm=tem_c2_C2c_perm.txt pmin=1 pmax=10 read=all  2026-12-18T21:35:38
+fichier tem_c2_C2c_perm.txt : lignes retenues 1, groupes nouveaux sur les 24 positions 1
+groupes distincts : 1
+cellules K4 coherentes : 1 ; duree 1.0 s

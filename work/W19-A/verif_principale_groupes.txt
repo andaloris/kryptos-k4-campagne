@@ -1,0 +1,37 @@
+Cellules « seul coherent » (8 egalites ou plus) regroupees par reglage d'autocle (L, signe, tableau) :
+  K4 : 976 cellules dans 116 reglages ; plus gros : L30 s+ STD (80), L32 s- STD (63), L35 s+ STD (49), L34 s- KA (45) ; hors des 3 plus gros : 784
+  M01 : 707 cellules dans 110 reglages ; plus gros : L35 s- KA (40), L33 s+ STD (29), L28 s- STD (29), L31 s+ KA (26) ; hors des 3 plus gros : 609
+  M02 : 823 cellules dans 108 reglages ; plus gros : L31 s+ STD (44), L32 s+ STD (40), L37 s- KA (39), L30 s- STD (38) ; hors des 3 plus gros : 700
+  M03 : 775 cellules dans 101 reglages ; plus gros : L31 s+ STD (49), L45 s+ STD (37), L28 s+ STD (37), L34 s+ KA (35) ; hors des 3 plus gros : 652
+  M04 : 787 cellules dans 103 reglages ; plus gros : L29 s- KA (36), L27 s- KA (35), L33 s- KA (34), L31 s+ STD (33) ; hors des 3 plus gros : 682
+  M05 : 829 cellules dans 110 reglages ; plus gros : L28 s- KA (48), L30 s- STD (46), L31 s+ KA (43), L33 s- KA (39) ; hors des 3 plus gros : 692
+  M06 : 865 cellules dans 115 reglages ; plus gros : L30 s- STD (66), L34 s+ STD (57), L33 s- KA (55), L31 s+ STD (34) ; hors des 3 plus gros : 687
+  M07 : 706 cellules dans 106 reglages ; plus gros : L31 s- STD (63), L31 s+ KA (32), L56 s+ STD (32), L29 s+ STD (24) ; hors des 3 plus gros : 579
+  M08 : 780 cellules dans 114 reglages ; plus gros : L29 s+ STD (43), L28 s- STD (43), L35 s+ KA (30), L33 s+ KA (28) ; hors des 3 plus gros : 664
+  M09 : 733 cellules dans 102 reglages ; plus gros : L39 s- STD (42), L45 s+ STD (38), L33 s+ KA (25), L32 s+ STD (23) ; hors des 3 plus gros : 628
+  M10 : 816 cellules dans 106 reglages ; plus gros : L31 s+ STD (69), L32 s- KA (47), L29 s+ KA (44), L38 s+ STD (32) ; hors des 3 plus gros : 656
+  M11 : 722 cellules dans 106 reglages ; plus gros : L30 s+ KA (54), L30 s+ STD (48), L29 s+ KA (31), L36 s- STD (29) ; hors des 3 plus gros : 589
+  M12 : 855 cellules dans 103 reglages ; plus gros : L32 s+ KA (75), L30 s+ KA (66), L32 s+ STD (55), L33 s+ STD (44) ; hors des 3 plus gros : 659
+  M13 : 669 cellules dans 100 reglages ; plus gros : L32 s+ KA (41), L31 s+ STD (40), L33 s- KA (34), L33 s+ KA (29) ; hors des 3 plus gros : 554
+  M14 : 812 cellules dans 107 reglages ; plus gros : L36 s- STD (73), L32 s+ KA (67), L31 s+ KA (63), L30 s- STD (37) ; hors des 3 plus gros : 609
+  M15 : 711 cellules dans 110 reglages ; plus gros : L32 s- KA (62), L29 s+ STD (37), L32 s+ KA (35), L32 s- STD (31) ; hors des 3 plus gros : 577
+  M16 : 832 cellules dans 118 reglages ; plus gros : L34 s- KA (45), L26 s+ STD (37), L33 s- KA (34), L32 s+ KA (32) ; hors des 3 plus gros : 716
+  M17 : 721 cellules dans 113 reglages ; plus gros : L42 s- KA (45), L31 s- STD (42), L28 s+ STD (25), L28 s- STD (22) ; hors des 3 plus gros : 609
+  M18 : 934 cellules dans 105 reglages ; plus gros : L31 s- KA (145), L30 s- KA (117), L37 s- KA (54), L31 s- STD (43) ; hors des 3 plus gros : 618
+  M19 : 656 cellules dans 103 reglages ; plus gros : L31 s- STD (31), L35 s+ STD (26), L32 s- KA (25), L32 s+ STD (24) ; hors des 3 plus gros : 574
+  M20 : 754 cellules dans 104 reglages ; plus gros : L32 s- KA (45), L30 s+ STD (43), L29 s+ KA (37), L31 s- STD (33) ; hors des 3 plus gros : 629
+
+Nombre de reglages touches : K4 116 ; melanges min 100, mediane 106, max 118 ; melanges >= K4 : 1/20
+Taille du plus gros reglage : K4 80 ; melanges min 31, mediane 48, max 145 ; melanges >= K4 : 1/20
+Cellules des 3 plus gros reglages : K4 192 ; melanges min 82, mediane 125, max 316 ; melanges >= K4 : 3/20
+Cellules hors des 3 plus gros reglages : K4 784 ; melanges min 554, mediane 629, max 716 ; melanges >= K4 : 0/20
+
+Les 8 plus gros reglages de K4, avec pour chacun : cellules ou K4 est seul coherent | cellules coherentes de K4 dans ce reglage | cellules coherentes de chaque melange dans ce reglage (min, mediane, max)
+  L30 s+ STD : 80 | 328 | 8, 54, 233
+  L32 s- STD : 63 | 738 | 58, 285, 491
+  L35 s+ STD : 49 | 482 | 128, 316, 535
+  L34 s- KA : 45 | 552 | 80, 309, 718
+  L30 s+ KA : 34 | 213 | 4, 58, 291
+  L32 s+ STD : 32 | 300 | 68, 250, 540
+  L49 s- STD : 31 | 1073 | 97, 418, 818
+  L34 s+ KA : 25 | 648 | 126, 460, 612

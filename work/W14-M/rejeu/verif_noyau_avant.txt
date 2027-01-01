@@ -1,0 +1,2 @@
+dont plantees avec masque non injectif possible (images dans 8 lettres) : voir desaccords=0 ci-dessous
+instances 3000, coherentes (naif) 1221, desaccords 0

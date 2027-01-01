@@ -1,0 +1,22 @@
+JEU DE BASE G2 (jeux 1, textes 21, K4 oui)
+v	K4	melanges min/moy/max	attendu hasard par texte	rang K4
+1	5662284	4749836/5627313.00/6303610	5.42e+6	12 sur 21
+2	190218	138884/197609.45/265579	1.88e+5	11 sur 21
+3	5374	4856/6781.75/14049	6.66e+3	15 sur 21
+4	255	113/222.05/437	2.32e+2	5 sur 21
+5	3	1/8.55/23	8.33e+0	18 sur 21
+6	0	0/0.15/2	2.75e-1	3-21 (ex aequo 18) sur 21
+7	0	0/0.00/0	9.25e-3	1-21 (ex aequo 20) sur 21
+8	0	0/0.00/0	2.88e-4	1-21 (ex aequo 20) sur 21
+9	0	0/0.00/0	9.12e-6	1-21 (ex aequo 20) sur 21
+10	0	0/0.00/0	2.76e-7	1-21 (ex aequo 20) sur 21
+11	0	0/0.00/0	5.78e-9	1-21 (ex aequo 20) sur 21
+v >= 6 (testables) : K4 0 ; melanges 0/0.15/2 ; attendu hasard par texte 2.84e-1 ; rang 3-21 (ex aequo 18) sur 21
+v >= 8 : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Niveau par niveau (jeu de base) : v=6 K4 0 vs max melange 2 => pas plus que les melanges
+
+Systemes de K4 a v >= 8 : 0
+Systemes de K4 a 6-7 verifications : 0
+Lecture directe base (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange -8.01 ; systemes lus K4 0, melanges 2
+Lecture directe tous jeux (>= 30 fenetres) : meilleur K4 aucun systeme lisible ; meilleur melange -8.01 ; systemes lus K4 0, melanges 2
+Aucune alerte.

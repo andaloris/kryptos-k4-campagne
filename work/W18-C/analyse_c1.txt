@@ -1,0 +1,37 @@
+== Forme F1 : systemes coherents par niveau de verification v (K4 ; melanges min/moy/max ; attendu hasard par texte ; rang = melanges >= K4)
+v=1	K4 4028959	melanges 4006483/4034596.25/4065290	attendu 4029000	melanges >= K4 : 13/20
+v=2	K4 144407	melanges 136775/142940.25/147726	attendu 143300	melanges >= K4 : 8/20
+v=3	K4 5615	melanges 5136/6008.80/6890	attendu 6073	melanges >= K4 : 15/20
+v=4	K4 209	melanges 110/205.95/547	attendu 212	melanges >= K4 : 4/20
+v=5	K4 3	melanges 2/10.05/64	attendu 9.15	melanges >= K4 : 17/20
+cumul v>=6	K4 0	melanges 0/0.00/0	attendu 0.3378	melanges >= K4 : 20/20
+cumul v>=8	K4 0	melanges 0/0.00/0	attendu 0.0006677	melanges >= K4 : 20/20
+== Forme F2 : systemes coherents par niveau de verification v (K4 ; melanges min/moy/max ; attendu hasard par texte ; rang = melanges >= K4)
+v=1	K4 11686930	melanges 11475955/11758268.70/11934298	attendu 11780000	melanges >= K4 : 14/20
+v=2	K4 367655	melanges 360683/385423.50/418195	attendu 387400	melanges >= K4 : 16/20
+v=3	K4 13326	melanges 9855/12904.00/16307	attendu 13140	melanges >= K4 : 7/20
+v=4	K4 578	melanges 163/480.85/952	attendu 467.6	melanges >= K4 : 5/20
+v=5	K4 27	melanges 1/14.05/61	attendu 16.27	melanges >= K4 : 4/20
+v=6	K4 0	melanges 0/0.35/2	attendu 0.6101	melanges >= K4 : 20/20
+cumul v>=6	K4 0	melanges 0/0.35/2	attendu 0.6330	melanges >= K4 : 20/20
+cumul v>=8	K4 0	melanges 0/0.00/0	attendu 0.0008621	melanges >= K4 : 20/20
+== Forme F3 : systemes coherents par niveau de verification v (K4 ; melanges min/moy/max ; attendu hasard par texte ; rang = melanges >= K4)
+v=1	K4 13501690	melanges 13079484/13422780.80/13883606	attendu 13440000	melanges >= K4 : 7/20
+v=2	K4 397617	melanges 400309/430856.65/493075	attendu 433200	melanges >= K4 : 20/20
+v=3	K4 15490	melanges 10892/14544.45/17798	attendu 15190	melanges >= K4 : 5/20
+v=4	K4 348	melanges 245/630.20/1598	attendu 542.7	melanges >= K4 : 13/20
+v=5	K4 64	melanges 2/18.85/127	attendu 19.45	melanges >= K4 : 2/20
+v=6	K4 0	melanges 0/0.05/1	attendu 0.7196	melanges >= K4 : 20/20
+v=7	K4 0	melanges 0/0.10/2	attendu 0.02683	melanges >= K4 : 20/20
+cumul v>=6	K4 0	melanges 0/0.15/2	attendu 0.7473	melanges >= K4 : 20/20
+cumul v>=8	K4 0	melanges 0/0.00/0	attendu 0.0008301	melanges >= K4 : 20/20
+
+== Systemes coherents a v >= 6 (fichiers hits) : texte, forme, tableau, flux, L, s, p, v, permutation, note, fenetres
+total hits v>=6 : 10 ; par texte : {"M12":1,"M17":2,"M04":2,"M18":1,"M03":1,"M09":1,"M10":1,"M06":1}
+
+== Meilleure lecture directe hors mots connus (>= 30 fenetres) par forme : K4 contre le meilleur melange
+F1	K4 -7.587 (fenetres 47, v=4, L=39, p=7, route_w=15_mk=0_id=18_idx=0_inverse#3739)	meilleur melange -6.676 (M01)
+F2	K4 -7.340 (fenetres 30, v=4, L=21, p=17, colonnes_w=7_ordre=2163045_sens=1_inverse#19451)	meilleur melange -7.105 (M19)
+F3	K4 -7.245 (fenetres 36, v=4, L=17, p=16, colonnes_w=8_ordre=70261453_sens=0_direct#174956)	meilleur melange -6.638 (M15)
+
+Aucune alerte.

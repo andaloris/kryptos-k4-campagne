@@ -1,0 +1,4 @@
+12:35:29 debut diff 1 textes 216 variantes 0 structures
+12:35:29 texte XB04 fini t=0 s
+12:35:36 debut diff 1 textes 216 variantes 0 structures
+12:35:36 texte XB04 fini t=0 s

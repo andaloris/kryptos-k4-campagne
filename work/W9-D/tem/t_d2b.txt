@@ -1,0 +1,8 @@
+#D2 fam=b mode=base alphabets=[100000,100100)
+TEXT	Tb1	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+TEXT	Tb2	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+TEXT	Tb3	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+HIT	Tb1	famb	set0	kind0	rem-1	comb3	sgn-1	LP=7	par=9	npar=1	chk=23	alpha=CIEL:CIELABDFGHJKMNOPQRSTUVWXYZ	fixed=90	nq=87	avg=-4,07	clair=.......HMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER
+HIT	Tb2	famb	set0	kind0	rem-1	comb0	sgn1	LP=50	par=2	npar=1	chk=10	alpha=CIENCY:CIENYABDFGHJKLMOPQRSTUVWXZ	fixed=47	nq=44	avg=-4,24	clair=..................................................ETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+HIT	Tb3	famb	set0	kind1	rem20	comb2	sgn-1	LP=20	par=5	npar=1	chk=22	alpha=CIENTS:CIENTSABDFGHJKLMOPQRUVWXYZ	fixed=77	nq=74	avg=-4,61	clair=....................YEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCQOCKAREHEARDACROSSTHESQUARE
+#FIN

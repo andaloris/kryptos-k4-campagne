@@ -1,0 +1,13 @@
+id	lot	jeu	flux vrai	verifs attendues	verifs solveur	melanges coherents dans la cellule	cellules coherentes du temoin	retrouve	lecture lues/fausses
+P1a_a_p7_d25_std_plus_j26	P1a	26	q7d25	5	5	0	50	true	62/0
+P1a_b_p1_d1_kr_minus_j26	P1a	26	q1d1	11	11	0	54	true	57/0
+P1a_c_p12_d13_std_minus_j26	P1a	26	q12d13	1	1	1	62	true	55/21
+P1a_d_p9_d7_kr_plus_j26	P1a	26	q9d7	0	0	4	128	true	59/27
+P1a_a_p12_d20_kr_minus_j26	P1a	26	q12d20	0	0	1	30	true	59/0
+P1b_a_p5_q1_d25_std_plus_j26	P1b	26	q1d25	7	7	0	700	true	57/0
+P1b_b_p7_q26_d1_kr_minus_j26	P1b	26	q26d1	4	4	0	834	true	53/3
+P1b_c_p3_q13_d13_std_minus_j26	P1b	26	q13d13	9	9	0	718	true	44/0
+P1b_d_p11_q2_d24_kr_plus_j26	P1b	26	q2d24	0	0	11	1612	true	55/20
+P1b_b_p2_q26_d25_std_minus_j26	P1b	26	q26d25	7	7	0	2224	true	58/0
+P1b_a_p12_q7_d9_kr_plus_j26	P1b	26	q7d9	0	0	1	3626	true	62/0
+TOTAL temoins 11 retrouves (coherents ET verifs egales aux attendues) 11

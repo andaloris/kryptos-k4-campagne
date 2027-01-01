@@ -1,0 +1,4 @@
+verif_dlots.js C3 textes 0-1 de work/W28-V/dl_temoins_C3.txt ; fenetres 17430 -- 26/12/2026 19:35:18
+D1 : cellules 13386240 ; coherentes au jeu 0 : 3739307 ; distinctes coherentes sur un jeu au moins : 4220551 (nouvelles hors jeu 0 : 481244) (12 s)
+D2 : cellules 13386240 ; coherentes au jeu 0 : 3732214 ; distinctes coherentes sur un jeu au moins : 4220717 (nouvelles hors jeu 0 : 488503) (24 s)
+duree 24 s

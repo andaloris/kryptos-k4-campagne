@@ -1,0 +1,9 @@
+LOT C3 : lignes (jeu, texte, verifications) : moi 1704, agent 1704 ; ecarts : 0
+  K4 coherent au jeu 0 : 3725091 ; verifications maximales, tous jeux : K4 3 ; melanges 4 (-1 = aucune cellule coherente)
+  K4 : cellules 13386240 ; coherentes au jeu 0 : 3725091 ; distinctes coherentes sur un jeu au moins : 4207204 (nouvelles hors jeu 0 : 482113)
+LOT P2A : lignes (jeu, texte, verifications) : moi 1741, agent 1741 ; ecarts : 0
+  K4 coherent au jeu 0 : 3744741 ; verifications maximales, tous jeux : K4 3 ; melanges 4 (-1 = aucune cellule coherente)
+  K4 : cellules 13386240 ; coherentes au jeu 0 : 3744741 ; distinctes coherentes sur un jeu au moins : 4210277 (nouvelles hors jeu 0 : 465536)
+LOT C5 : lignes (jeu, texte, verifications) : moi 0, agent 0 ; ecarts : 0
+  K4 coherent au jeu 0 : 0 ; verifications maximales, tous jeux : K4 -1 ; melanges -1 (-1 = aucune cellule coherente)
+  K4 : cellules 17131320 ; coherentes au jeu 0 : 0 ; distinctes coherentes sur un jeu au moins : 0 (nouvelles hors jeu 0 : 0)

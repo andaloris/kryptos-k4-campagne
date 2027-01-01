@@ -1,0 +1,1 @@
+mode=p3 source=THEM mots=132 faits=132 nonfaits=0 textes=7 appels_solveur=3664 noeuds=14151732 appels_non_resolus=0 temps_s=0.7 fils=3 budget=60000000 par_longueur(faits/total)=3:1/1 4:27/27 5:21/21 6:21/21 7:26/26 8:14/14 9:7/7 10:3/3 11:8/8 12:1/1 13:1/1 14:2/2 

@@ -1,0 +1,2 @@
+RETROUVE E70-a-p2-wrong0 : jeu 1 v 9 attendu 9 ; coherent aussi aux jeux :  ; melanges coherents dans la cellule (jeu vrai) 0 (TESTABLE E50) (v>=6) ; (jeux autres que le vrai ou le systeme est aussi coherent : aucun)
+TEMOINS : 1 retrouves sur 1

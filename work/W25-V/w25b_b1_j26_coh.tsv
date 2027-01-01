@@ -1,0 +1,7 @@
+texte	place	p	tableau	signe	q	d	v
+M12	c	11	0	1	5	10	3
+M12	c	11	0	-1	5	16	3
+M17	d	11	0	-1	10	8	3
+M17	d	11	0	1	10	18	3
+M18	b	11	1	1	18	3	3
+M18	b	11	1	-1	18	23	3

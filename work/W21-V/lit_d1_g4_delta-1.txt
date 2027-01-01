@@ -1,0 +1,29 @@
+lit_d1_g4.js delta=-1 vmin=8 -- 19/12/2026 02:51:19
+systemes coherents de K4 a 8 verifications ou plus : 5
+
+p=16 verifications=8 flux=kry c-p signes=-- gromark1=3513/r1 gromark2=68419/r2 coherence relue=oui rangs de cle connus=16/16
+  A (x = i jusqu a 62)   : YBIFHOFBXJUXZSXOJDAKOEASTNORTHEASTZXHKCEPXAFSRUAIOQKAEHDMGZJEGWBERLINCLOCKAWJVTHYHTYXZVAMBPMJMBPK
+  B (x = i+delta des 34) : YBIFHOFBXJUXZSXOJDAKOEASTNORTHEASTPXLUJUUADALUKUOZYSDXIPIDPLQTCBERLINCLOCKAWJVTHYHTYXZVAMBPMJMBPK
+  mots connus relus : EASTNORTHEAST BERLINCLOCK ; hors mots connus et hors 34-62 : 38 fenetres, note -8.587
+
+p=16 verifications=8 flux=kry c-p signes=+- gromark1=42691/r2 gromark2=3513/r1 coherence relue=oui rangs de cle connus=16/16
+  A (x = i jusqu a 62)   : YBIFHOFBXJUXZSXOJDAKOEASTNORTHEASTZXHDCEPXAFSLUAIOQKAEHDMGZKEPWBERLINCLOCKAWJVQHYHTYBZSAMBPMJMXPK
+  B (x = i+delta des 34) : YBIFHOFBXJUXZSXOJDAKOEASTNORTHEASTPXLUKUUADALUJUOZYSDXIPIDPLTTZBERLINCLOCKAWJVQHYHTYBZSAMBPMJMXPK
+  mots connus relus : EASTNORTHEAST BERLINCLOCK ; hors mots connus et hors 34-62 : 38 fenetres, note -8.517
+
+p=16 verifications=8 flux=kry c+p signes=-- gromark1=4170/r2 gromark2=38976/r2 coherence relue=oui rangs de cle connus=16/16
+  A (x = i jusqu a 62)   : SBFZOAZEHSELOAQTVPEGZEASTNORTHEASTALFFOJGVCSVMZEFTBDXXUZGASNUVNBERLINCLOCKNMUSYKTXABGUUOSOEGYOCDP
+  B (x = i+delta des 34) : SBFZOAZEHSELOAQTVPEGZEASTNORTHEASTOBXOVNSCDCRANZGYAVKAQSQULHIYKBERLINCLOCKNMUSYKTXABGUUOSOEGYOCDP
+  mots connus relus : EASTNORTHEAST BERLINCLOCK ; hors mots connus et hors 34-62 : 38 fenetres, note -8.041
+
+p=16 verifications=8 flux=kry c+p signes=+- gromark1=72134/r2 gromark2=4170/r2 coherence relue=oui rangs de cle connus=16/16
+  A (x = i jusqu a 62)   : SBFZOAZEHSELOAQTVPEGZEASTNORTHEASTALFFOJGVCSVMZEFTBDXXUZGASNUVNBERLINCLOCKNMUSYKTXABGUUOSOEGYOCDP
+  B (x = i+delta des 34) : SBFZOAZEHSELOAQTVPEGZEASTNORTHEASTOBXOVNSCDCRANZGYAVKAQSQULHIYKBERLINCLOCKNMUSYKTXABGUUOSOEGYOCDP
+  mots connus relus : EASTNORTHEAST BERLINCLOCK ; hors mots connus et hors 34-62 : 38 fenetres, note -8.041
+
+p=16 verifications=8 flux=kry c+p signes=+- gromark1=96996/r2 gromark2=4170/r2 coherence relue=oui rangs de cle connus=16/16
+  A (x = i jusqu a 62)   : SBVCOLZRHSRAUWQTVPEGZEASTNORTHEASTALYFOSGVZVVBZUFTMQXBUIGAVCEFNBERLINCLOCKNMUSYKTXABGEUOVOEPMOZDG
+  B (x = i+delta des 34) : SBVCOLZRHSRAUWQTVPEGZEASTNORTHEASTOBXUVNVCDZLACZWYASDATSDULTOMJBERLINCLOCKNMUSYKTXABGEUOVOEPMOZDG
+  mots connus relus : EASTNORTHEAST BERLINCLOCK ; hors mots connus et hors 34-62 : 38 fenetres, note -8.426
+
+meilleure note (30 fenetres ou plus) : -8.041 ; anglais vers -4,2, hasard vers -8,3, alerte au-dessus de -5,2

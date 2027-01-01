@@ -1,0 +1,5 @@
+Lot B (tableaux differents), jeu de base, structures effB >= 6 : 19902182 ; systemes coherents attendus par hasard et par texte (8 variantes) : 0.0830
+K4 : 1 systeme(s) coherent(s) a effB >= 6 ; par effB : {"6":1}
+Melanges (20) : total 0 ; min..max par texte 0..0
+Rang de K4 (1 + nombre de melanges strictement au-dessus) : 1/21
+Meilleure lecture hors mots connus (solutions uniques) : K4 -8.178 [kry>std e1+ e2+ p1=11 p2=7 effB=6 colonnes w=8 ordre=23561047 sens=0 direct]

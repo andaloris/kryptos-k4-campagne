@@ -1,0 +1,15 @@
+mel5	M3	V2+GRID(w15,o7) Beau	std/std	retrait:3,19	6.0	60		
+mel5	M3	V2+GRID(w45,o22) Beau	std/std	retrait:3,19	6.0	32		
+mel19	M3	V5+GRID(w13,o1) Beau	KA/KA	retrait:7,12,17,22	4.2	52		
+mel19	M3	V5+GRID(w13,o6) Beau	KA/KA	retrait:3,8,13,18	4.2	52		
+mel19	M3	V5+GRID(w39,o6) Beau	KA/KA	retrait:3,8,13,18	4.2	28		
+mel19	M3	V5+GRID(w39,o14) Beau	KA/KA	retrait:7,12,17,22	4.2	28		
+mel13	M3	V7+GRID(w20,o16) Beau	KA/std	delta:-1	4.2	27		
+mel13	M3	V7+GRID(w40,o16) Beau	KA/std	delta:-1	4.2	27		
+mel13	M3	V7+GRID(w41,o17) Beau	KA/std	base	4.2	26		
+mel10	M3	V8+GRID(w3,o2) Beau	KA/std	retrait:22	6.0	30		
+mel12	M3	V8+GRID(w9,o4) Beau	KA/KA	retrait:6,17	4.5	45		
+mel12	M3	V8+GRID(w9,o5) Beau	KA/KA	retrait:10	4.5	45		
+mel12	M3	V9+GRID(w8,o0) Beau	KA/KA	base	4.2	48		
+mel15	M3	V16+GRID(w4,o3) Beau	KA/std	retrait:3,22	4.2	32		
+mel15	M3	V16+GRID(w8,o7) Beau	KA/std	retrait:3,22	4.2	48		

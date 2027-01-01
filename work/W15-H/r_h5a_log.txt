@@ -1,0 +1,1 @@
+fini 567 blocs en 5.9 s

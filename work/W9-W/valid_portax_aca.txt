@@ -1,0 +1,10 @@
+exemple complet : cle EASY ; clair THEEARLYBIRDGETSTHEWORMX ; attendu NIJAMPBGQCWKHQJEUIKYMPAT ; obtenu NIJAMPBGQCWKHQJEUIKYMPAT ; CONFORME
+paire in : cle U ; clair IN ; attendu JL ; obtenu JL ; CONFORME
+paire no : cle U ; clair NO ; attendu UA ; obtenu UA ; CONFORME
+paire na : cle U ; clair NA ; attendu DB ; obtenu DB ; CONFORME
+paire in : cle V ; clair IN ; attendu JL ; obtenu JL ; CONFORME
+paire no : cle V ; clair NO ; attendu UA ; obtenu UA ; CONFORME
+paire na : cle V ; clair NA ; attendu DB ; obtenu DB ; CONFORME
+paire ta : cle E ; clair TA ; attendu NM ; obtenu NM ; CONFORME
+paire bg : cle E ; clair BG ; attendu QH ; obtenu QH ; CONFORME
+Exemples ACA conformes : 9 sur 9

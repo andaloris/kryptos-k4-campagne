@@ -1,0 +1,18 @@
+W2-P3 - sources consultees le 2026-12-13 (texte relu, rien d'execute). K5 : AUCUN chiffre public trouve.
+
+Lettre Sanborn 12 nov 2025, transcription (numberworld) https://www.numberworld.blog/2025/11/jim-sanborn-open-letter.html
+  "K5 is 97 characters long, has a similar coding system to K4. has the words BERLINCLOCK in the same position as in K4,"
+  PDF original : https://www.documentcloud.org/documents/26229389-adobe-scan-nov-12-2025/ (403 ici, non verifie)
+SciAm (paraphrase du journaliste, pas de guillemets) https://www.scientificamerican.com/article/cia-kryptos-puzzle-creator-releases-final-clues/
+  "Both 97-letter messages will share some of the same coded words in the same position."
+solvekryptos.com/about (secondaire, sans source) : "K5 shares some coded words in the same positions as K4"
+AFP (W1-A) : systeme "similar but not identical".
+Paradigm https://paradigm.xyz/2026/06/kryptos (12 juin 2026) : "Sanborn also provided the ciphertext for another 97-character
+  puzzle, known as K5" ; "We plan to release K5 in the future."
+Wired 12 juin 2026 (miroir wirednews.pages.dev) : Robinson (Paradigm), rapporte : publiera le K5 chiffre "when the time comes".
+AAA Jim Sanborn papers (pages SI en 403 ; extraits de recherche) : Series 3, Box 6 Folder 17 "Correspondence, Attempts at
+  Deciphering Codes" c.1988-c.2015 ; Box 6 Folder 18 "Cracked Codes and Charts" 1990-c.2013 ;
+  https://www.aaa.si.edu/collections/jim-sanborn-papers-22298/series-3/box-6-folder-18 . Rapporte (presse) : 4 dossiers
+  Kryptos scelles 50 ans (jusqu'en 2075) a la demande de Sanborn. Rien de numerise trouve.
+Non atteints : PDF DocumentCloud, finding aid PDF (sirismm), WaPo 1 nov 2025, Spektrum, NYT 16 oct 2025 (403/paywall).
+elonka.com : rien apres aout 2025. kryptos.today : rien sur K5.

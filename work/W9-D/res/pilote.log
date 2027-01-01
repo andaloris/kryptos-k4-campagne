@@ -1,0 +1,80 @@
+23:53:36 charge 100 % > 88 : attente 5 min (cumul 0 min)
+23:58:50 charge 100 % > 88 : attente 5 min (cumul 0 min)
+00:03:51 charge 100 % > 88 : attente 5 min (cumul 5 min)
+00:08:52 charge 100 % > 88 : attente 5 min (cumul 10 min)
+00:13:53 charge 100 % > 88 : attente 5 min (cumul 15 min)
+00:18:54 charge 100 % > 88 : attente 5 min (cumul 20 min)
+00:23:56 charge 100 % > 88 : attente 5 min (cumul 25 min)
+00:28:57 charge 100 % apres 30 min d'attente : passage a 2 fils
+00:28:57 debut d1_base_0 (2 fils)
+00:37:48 fin d1_base_0 code 
+11:56:45 saute d1_base_0
+11:56:47 debut d1_base_1 (3 fils)
+12:15:52 fin d1_base_1 (sortie verifiee par #FIN)
+12:15:53 charge 100 % > 88 : attente 5 min (cumul 0 min)
+12:20:54 charge 100 % > 88 : attente 5 min (cumul 5 min)
+12:25:55 debut d1_base_2 (3 fils)
+12:27:48 fin d1_base_2 (sortie verifiee par #FIN)
+12:27:49 debut d1_base_3 (3 fils)
+12:29:29 fin d1_base_3 (sortie verifiee par #FIN)
+12:29:30 debut d1_base_4 (3 fils)
+12:31:48 fin d1_base_4 (sortie verifiee par #FIN)
+12:31:49 debut d1_base_5 (3 fils)
+12:33:32 fin d1_base_5 (sortie verifiee par #FIN)
+12:33:34 debut d1_base_6 (3 fils)
+12:36:08 fin d1_base_6 (sortie verifiee par #FIN)
+12:36:09 debut d1_base_7 (3 fils)
+12:38:06 fin d1_base_7 (sortie verifiee par #FIN)
+12:38:08 debut d2a_base_0 (3 fils)
+12:39:17 fin d2a_base_0 (sortie verifiee par #FIN)
+12:39:19 debut d2a_base_1 (3 fils)
+12:40:38 fin d2a_base_1 (sortie verifiee par #FIN)
+12:40:39 debut d2b_base_0 (3 fils)
+12:42:40 fin d2b_base_0 (sortie verifiee par #FIN)
+12:42:41 debut d2b_base_1 (3 fils)
+12:44:41 fin d2b_base_1 (sortie verifiee par #FIN)
+12:44:42 debut d2b_base_2 (3 fils)
+12:46:38 fin d2b_base_2 (sortie verifiee par #FIN)
+12:46:39 debut d2b_base_3 (3 fils)
+12:48:46 fin d2b_base_3 (sortie verifiee par #FIN)
+12:48:47 debut d2b_base_4 (3 fils)
+12:50:36 fin d2b_base_4 (sortie verifiee par #FIN)
+12:50:37 debut d2b_base_5 (3 fils)
+12:52:31 fin d2b_base_5 (sortie verifiee par #FIN)
+12:52:32 debut d2c_base_0 (3 fils)
+12:53:41 fin d2c_base_0 (sortie verifiee par #FIN)
+12:53:42 debut d2c_base_1 (3 fils)
+12:54:57 fin d2c_base_1 (sortie verifiee par #FIN)
+12:54:58 debut d1_delta_0 (3 fils)
+12:55:02 fin d1_delta_0 (sortie verifiee par #FIN)
+12:55:40 saute d1_base_0
+12:55:40 saute d1_base_1
+12:55:40 saute d1_base_2
+12:55:40 saute d1_base_3
+12:55:40 saute d1_base_4
+12:55:40 saute d1_base_5
+12:55:40 saute d1_base_6
+12:55:40 saute d1_base_7
+12:55:40 saute d2a_base_0
+12:55:40 saute d2a_base_1
+12:55:40 saute d2b_base_0
+12:55:40 saute d2b_base_1
+12:55:40 saute d2b_base_2
+12:55:40 saute d2b_base_3
+12:55:40 saute d2b_base_4
+12:55:40 saute d2b_base_5
+12:55:40 saute d2c_base_0
+12:55:40 saute d2c_base_1
+12:55:41 debut d1_delta_0 (3 fils)
+12:56:36 fin d1_delta_0 (sortie verifiee par #FIN)
+12:56:38 debut d1_delta_1 (3 fils)
+12:57:51 fin d1_delta_1 (sortie verifiee par #FIN)
+12:57:52 debut d1_delta_2 (3 fils)
+12:59:48 fin d1_delta_2 (sortie verifiee par #FIN)
+12:59:49 debut d1_delta_3 (3 fils)
+13:01:28 fin d1_delta_3 (sortie verifiee par #FIN)
+13:01:29 debut d2c_delta_0 (3 fils)
+13:01:40 fin d2c_delta_0 (sortie verifiee par #FIN)
+13:01:41 debut d2c_delta_1 (3 fils)
+13:02:18 fin d2c_delta_1 (sortie verifiee par #FIN)
+13:02:18 TOUT FINI

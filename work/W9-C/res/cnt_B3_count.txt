@@ -1,0 +1,1 @@
+B3 | {AP,GR} | parametres 1728 | systemes_uniques 1026 | testables(lfp>=4 base ou delta) 616 | non_testables 410 | parametres_testables 792 | histogramme_lfp_max(0..11+) 340,42,28,0,42,28,0,42,28,70,0,406 | duree_s 0

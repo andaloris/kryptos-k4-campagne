@@ -1,0 +1,1 @@
+mode=p3 source=ALL3 mots=18278 faits=18278 nonfaits=0 textes=21 appels_solveur=1271385 noeuds=1169975139 appels_non_resolus=1 temps_s=203.6 fils=3 budget=60000000 par_longueur(faits/total)=1:26/26 2:676/676 3:17576/17576 

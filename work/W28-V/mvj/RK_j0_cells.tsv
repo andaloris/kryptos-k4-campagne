@@ -1,0 +1,17 @@
+texte	flux	type	p	tableau	signe	verifs
+K4	W681=pt:K3@117	b	7	0	0	1
+K4	W1228=pt:K123eng|rev@265	b	6	0	0	0
+K4	W2175=ct:K3@75	b	7	0	0	0
+K4	W3883=tab:rows_full|rev@214	b	7	0	0	1
+K4	W6033=tab:diag_full@85	b	7	0	0	0
+K4	W6821=tab:diag_full|rev@102	b	7	0	0	0
+K4	W13965=tab:diag_body@667	b	7	0	0	0
+K4	W1067=pt:K123eng@23	b	7	0	1	1
+K4	W8260=tab:anti_full@770	b	7	0	1	1
+K4	W13870=tab:diag_body@572	b	7	0	1	0
+K4	W13935=tab:diag_body@637	b	7	0	1	0
+K4	W14790=tab:anti_body@122	b	7	0	1	1
+K4	W375=pt:K2eng|rev@102	b	7	1	0	1
+K4	W1030=pt:K3|rev@226	b	7	1	1	0
+K4	W2003=ct:K2|rev@176	b	7	1	1	0
+K4	W6947=tab:diag_full|rev@228	b	7	1	1	0

@@ -1,0 +1,26 @@
+verif_d1_c.js delta=0 textes=work/W21-V/d1c_tem_p1.txt -- 19/12/2026 03:10:17
+Catalogues : fenetres 17430 (attendu 17430), dont textes K1-K3 2070 (attendu 2070) ; Gromark 222200 engendres, 221082 distincts (attendu 222200 et 221082) ; progressives 575
+
+L0 (un flux) : fait ; 3 s
+(P) : 11 egalites par cellule ; candidats passes au test complet : 0 ; 6 s
+(C) : egalites par texte : 8 8 10 8 8 ; candidats passes au test complet : 37 ; 9 s
+(M) : jointures faites ; 13 s
+
+Cellules coherentes par temoin (DC01 DC02 DC03 DC04 DC10) :
+  L0_P_RK : 0 0 0 0 0
+  L0_P_GR : 0 0 0 0 0
+  L0_P_PG : 0 0 0 0 0
+  L0_C_RK : 0 0 0 0 0
+  L0_C_GR : 0 0 0 0 0
+  L0_C_PG : 0 0 0 0 0
+  L0_P_RKRK2070 : 0 0 0 0 0
+  L1_P_RKRK : 0 0 0 0 0
+  L2_P_GRRK : 0 0 0 0 0
+  L2_P_GRGR : 0 0 0 0 0
+  L3_C_RKRK : 0 0 0 0 0
+  L3_C_GRRK : 0 0 0 0 0
+  L3_C_GRGR : 0 0 0 0 0
+  L5_M_RKRK : 0 0 0 0 0
+  L5_M_RKGR : 0 0 0 0 0
+  L5_M_GRRK : 0 0 0 0 0
+  L5_M_GRGR : 0 0 0 2 2

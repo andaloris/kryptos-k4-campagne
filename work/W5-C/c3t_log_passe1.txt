@@ -1,0 +1,7 @@
+W5-C : C3 apres transposition, 14/12/2026 02:34:45
+Famille : 194240 transpositions engendrees, 112592 distinctes sur les 24 positions connues ; 4 flux ; 450368 couples par chiffre.
+Controle : sans transposition, C+P standard = JLJODEGKUKKKL | OCGGBGOKTRU  (conforme au brief)
+Temoins fort : 5/10 detectes
+Temoins moyen : 1/10 detectes
+Temoins faible : 0/10 detectes
+ARRET : temoins forts insuffisants, K4 non lance.

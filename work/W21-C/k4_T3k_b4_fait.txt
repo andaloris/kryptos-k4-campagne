@@ -1,0 +1,1 @@
+NON FAIT (decision : si K4 n'a aucun systeme coherent testable dans la tranche b1, les 16 autres melanges ne sont pas necessaires ; ce fichier fait sauter l'etape de run_lots.sh)

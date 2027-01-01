@@ -1,0 +1,11 @@
+05:25:47 debut temoins
+XD1:Dc L=9 XD2:Dc L=4 XD3:Da L=6 XD4:Db L=3
+05:26:39 fin temoins
+x1f_tem_d_verdict.js -- 19/12/2026 05:26:39
+XD1 lot Dc tableau 0 L=9 s=1 e=1 flux regle 2 amorce 31415 : RETROUVE a 2 verifications ; cellules listees 17170
+XD2 lot Dc tableau 1 L=4 s=-1 e=-1 flux regle 1 amorce 27 : RETROUVE a 6 verifications ; cellules listees 2
+XD3 lot Da tableau 0 L=6 s=1 e=1 flux regle 1 amorce 808 : RETROUVE a 6 verifications ; cellules listees 1
+XD4 lot Db tableau 1 L=3 s=-1 e=1 flux regle 2 amorce 5091 : RETROUVE a 9 verifications ; cellules listees 1
+TOUS RETROUVES
+05:26:40 debut K4 Dc
+05:30:56 fin K4 Dc

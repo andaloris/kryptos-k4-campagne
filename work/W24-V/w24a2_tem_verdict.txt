@@ -1,0 +1,7 @@
+temoin	lot	verdict	ligne
+V1	AAA	RETROUVE a 23 verifications	V1 AAA std c-p 5 23 24 AC3+|AC7-|AC20+
+V2	AAR	RETROUVE a 7 verifications	V2 AAR kry c+p 17 7 8 AC2+|AC66-|RK5000-
+V3	AAG	RETROUVE a 10 verifications	V3 AAG std c+p 0 10 11 AC1-|AC40+|GR727[314/2]+
+V4	ARR	RETROUVE a 9 verifications	V4 ARR kry c-p 9 9 10 AC64-|RK100+|RK15000-
+V5	ARG	RETROUVE a 5 verifications	V5 ARG std c-p 25 5 6 AC68+|RK42-|GR76183[27182/1]+
+V6	AGG	RETROUVE a 8 verifications	V6 AGG kry c+p 1 8 9 AC65-|GR12[12/1]-|GR22095[9999/2]+

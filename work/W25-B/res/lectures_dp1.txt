@@ -1,0 +1,9 @@
+# lectures25 dp1 : lot, nb hits lus K4, meilleure note K4 (fen), meilleure note melange (texte), ecart, ALERTE ?
+AAA	0	-	-	-	non
+AAR	0	-	-	-	non
+AAG	0	-	-	-	non
+ARR	0	-	-	-	non
+ARG	0	-	-	-	non
+AGG	0	-	-	-	non
+RRR	0	-	-	-	non
+RRG	0	-	-	-	non

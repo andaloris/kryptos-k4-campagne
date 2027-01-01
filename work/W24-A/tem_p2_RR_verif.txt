@@ -1,0 +1,3 @@
+RR_1	RR a0c-p c=5 RK10+|RK2440-	v_attendu=23 (n=24)	RETROUVE : c 5/5 v 23/23 ; 1 coherents de ce flux pour ce texte
+RR_2	RR a1c+p c=0 RK1094-|RK3298-	v_attendu=23 (n=24)	RETROUVE : c 0/0 v 23/23 ; 1 coherents de ce flux pour ce texte
+RR_3	RR a0c+p c=18 RK120+|RK2600+	v_attendu=23 (n=24)	RETROUVE : c 18/18 v 23/23 ; 1 coherents de ce flux pour ce texte

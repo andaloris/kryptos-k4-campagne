@@ -1,0 +1,10 @@
+﻿trifid REEL {'UNSAT': 420} variantes 420 t=0.4
+  survivants: []
+  raisons: {'noeuds=1': 420}
+trifid TEMOINS vrai variant SAT 12/12, decodage des 24 cribs OK 12 ; autres variantes SAT 0/5028 (UNKNOWN 0)
+trifid HASARD (chiffre melange): SAT 0/21000 (UNKNOWN 0), t=14.3
+bifid6 REEL {'UNSAT': 420} variantes 420 t=0.2
+  survivants: []
+  raisons: {'noeuds=1': 420}
+bifid6 TEMOINS vrai variant SAT 12/12, decodage des 24 cribs OK 12 ; autres variantes SAT 2/5028 (UNKNOWN 0)
+bifid6 HASARD (chiffre melange): SAT 0/21000 (UNKNOWN 0), t=17.2

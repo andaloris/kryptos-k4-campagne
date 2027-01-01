@@ -1,0 +1,8 @@
+resume P1b_j6 (Sat Dec 19 2026 05:46:49 GMT+0100 (heure normale d’Europe centrale))
+flux 650 (pg), jeu 6, textes ../W13-K/textes_nul.txt
+cellules par texte 124800 ; testables 113928 ; mortes 113622 ; K4 coherent 1542 (testables 306, v>=6 : 0)
+cellules coherentes : K4 1542, melanges min-moy-max 758-2409.3-4838 ; rang K4 15/21 (1 + nb de melanges strictement plus coherents)
+histogramme v, K4 : v0:1346 v1:194 v2:2
+histogramme v, melanges (somme) : v0:46316 v1:1798 v2:72
+ALERTES (K4 coherent v>=6, aucun melange) : 0
+lecture directe (>=30 fenetres) : K4 4 lectures, meilleure -7.78 (31 fenetres) ; meilleur melange -7.03 ; tranches ou le plafond de lectures a ete atteint : 0

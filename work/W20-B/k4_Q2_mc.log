@@ -1,0 +1,3 @@
+ensemble mc : lignes lues 528, permutations distinctes gardees 468
+lot Q2 set=mc textes=K4 permutations=468 structures=420 tests par texte et par permutation=840 (bifide 6x6/7x7 partagent une union-find ; trifide)
+secondes=0 ; unions-find=393120 mortes avant recherche=393119 recherches=1 passes au 2e niveau (limite 20 000 puis 3 000 000 noeuds)=0 NON RESOLUS finaux=0

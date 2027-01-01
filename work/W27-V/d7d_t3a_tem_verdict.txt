@@ -1,0 +1,8 @@
+temoins T3a lettre perdue -- 19/12/2026 13:14:48
+U1 ; delta 1 ; g 34 ; SKK cle@2 A=W B=B ek- ; p 7 ; fenetres 100/17000 ; RETROUVE (v 17) ; coherents au bon decalage 114 ; au decalage 0 5
+U2 ; delta 1 ; g 63 ; KSK cle@2 A=V B=V ek+ ; p 18 ; fenetres 9000/9000 ; RETROUVE (v 6) ; coherents au bon decalage 209 ; au decalage 0 8
+U3 ; delta 1 ; g 48 ; KKS cle@2 A=B B=W ek- ; p 13 ; fenetres 4321/1234 ; RETROUVE (v 11) ; coherents au bon decalage 160 ; au decalage 0 2
+U4 ; delta -1 ; g 34 ; SSK cle@2 A=B B=B ek+ ; p 6 ; fenetres 17429/0 ; RETROUVE (v 18) ; coherents au bon decalage 9 ; au decalage 0 2
+U5 ; delta -1 ; g 62 ; SKS cle@2 A=W B=V ek- ; p 17 ; fenetres 555/16161 ; RETROUVE (v 7) ; coherents au bon decalage 5 ; au decalage 0 18
+U6 ; delta -1 ; g 49 ; KSS cle@2 A=V B=W ek+ ; p 11 ; fenetres 12000/3000 ; RETROUVE (v 13) ; coherents au bon decalage 12 ; au decalage 0 1
+retrouves : 6 sur 6

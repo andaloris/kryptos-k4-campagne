@@ -1,0 +1,78 @@
+Verification des lignes CANDIDAT de runK4\double_results_a.txt -- 18/12/2026 22:17:05
+Lignes de resultats : 4596 ; a zero incoherence : 14 ; marquees CANDIDAT : 3
+
+Les lignes a zero incoherence, note separee (calculee sur le clair du journal) :
+configuration	fenetres fixees	moyenne programme	dans les mots connus	hors mots connus	lettres non fixees
+t11_13_d00_i00_c0_m0_p16	94	-6.380	18 : -4.181	76 : -6.901	0
+t12_13_d00_i00_c2_m0_p16	94	-6.178	18 : -4.181	76 : -6.651	0
+t12_13_d00_i00_c3_m1_p15	34	-5.568	18 : -4.181	16 : -7.128	25
+t12_14_d00_i00_c1_m1_p15	26	-5.122	18 : -4.181	8 : -7.238	32
+t12_14_d00_i00_c2_m0_p14	66	-6.285	18 : -4.181	48 : -7.074	7
+t12_14_d00_i00_c3_m1_p15	31	-5.426	18 : -4.181	13 : -7.148	26
+t13_12_d00_i00_c1_m0_p16	94	-6.215	18 : -4.181	76 : -6.697	0
+t13_12_d00_i00_c1_m1_p16	32	-5.440	18 : -4.181	14 : -7.057	24
+t13_14_d00_i00_c3_m0_p16	94	-6.062	18 : -4.181	76 : -6.508	0
+t14_9_d00_i00_c3_m0_p16	94	-6.205	18 : -4.181	76 : -6.685	0
+t14_11_d00_i00_c2_m1_p16	29	-5.224	18 : -4.181	11 : -6.931	24
+t14_12_d00_i00_c1_m1_p16	35	-5.005	18 : -4.181	17 : -5.877	25
+t14_14_d00_i00_c1_m0_p14	66	-5.889	18 : -4.181	48 : -6.529	7
+t14_14_d00_i00_c3_m1_p15	29	-5.123	18 : -4.181	11 : -6.664	26
+
+================ t12_14_d00_i00_c1_m1_p15 ================
+journal : note=-459.6 incoherents=0 quad=-5.122 cle=KU?BJH?P?ABR?J?
+ordres  : 3,11,9,10,4,1,5,2,7,0,8,6 | 4,6,10,3,9,13,5,12,0,1,7,2,8,11
+TEMOIN  : chiffre plante PBKSAXQPRBYAKWLFQCCYFSCINJVNMISQVLYCZNBMIZLMOSGKQXDZOKQTYQRJWUGLREZODCYHCMJSDKCKCYTURSTRCKWUVLLXC
+          incoherents=0 rangs non fixes=5 essais=11881376 meilleure=-4.271 -> CLAIR RETROUVE
+K4      : incoherents=0 cle=KU?BJH?P?ABR?J? (10 rangs fixes sur 15)
+          clair refait   ?O?Y?H??H?Z?BW??R?R??EASTNORTHEASTJ?VSL?MK?HP??K?MPWV?VF???F?FABERLINCLOCKGBM??X?SCJJ?ZO??GW???OI
+          clair journal  ?O?Y?H??H?Z?BW??R?R??EASTNORTHEASTJ?VSL?MK?HP??K?MPWV?VF???F?FABERLINCLOCKGBM??X?SCJJ?ZO??GW???OI
+          identiques : OUI
+          fenetres fixees 26, moyenne -5.122 ; dont dans les mots connus 18 a -4.181 ; hors mots connus 8 a -7.238
+          completion des 5 rangs non fixes : toutes les completions, 11881376 essais
+            -6.831  AOZYIHTTHIZUBWORRYRAMEASTNORTHEASTJTVSLEMKNHPVNKMMPWVNVFERNFLFABERLINCLOCKGBMASXYSCJJDZOOHGWMUGOI  cle KUSBJHJPXABRNJH
+            -6.839  WOSYCHNOHCZUBWKLRTRUMEASTNORTHEASTJMVSLAMKGHPQJKHMPWVHVFERIFEFABERLINCLOCKGBMWOXTSCJJWZOIHGWINGOI  cle KUMBJHFPXABRIJA
+            -6.855  AOWYIHTTHIZABWORRYRASEASTNORTHEASTJQVSLEMKKHPVNKMMPWVNVFKXNFIFABERLINCLOCKGBMASXYSCJJAZOONGWMRMOI  cle KUSBJHJPDABRNJE
+            -6.856  WOSYCHNOHCZBBWKLRTRUTEASTNORTHEASTJMVSLAMKGHPQJKHMPWVHVFLYIFEFABERLINCLOCKGBMWOXTSCJJWZOIOGWINNOI  cle KUMBJHFPEABRIJA
+            -6.857  AOZYIHTTHIZABWORRYRASEASTNORTHEASTJTVSLEMKNHPVNKMMPWVNVFKXNFLFABERLINCLOCKGBMASXYSCJJDZOONGWMUMOI  cle KUSBJHJPDABRNJH
+          hasard (40 melanges des 73 autres lettres) : meilleure completion de -6.901 a -6.231, mediane -6.638 ; K4 = -6.831, rang 33 sur 41
+          VERDICT : 24/24 oui ; meilleure completion -6.831 (anglais vers -4,2 ; hasard vers -8,3) -> PAS DE L'ANGLAIS : curiosite
+
+================ t14_12_d00_i00_c1_m1_p16 ================
+journal : note=-458.4 incoherents=0 quad=-5.005 cle=?R?UWZDJ?UAZVG?C
+ordres  : 3,13,8,11,0,1,5,7,12,10,2,6,4,9 | 6,9,7,1,10,0,8,4,11,5,3,2
+TEMOIN  : chiffre plante EQWJKFBCEHJTLLYJDEJJXZMOGBXJAAOYEGBLYYCPBSSTRECICDARCCGCWIYTQDLMWSCUVDCCIKWHCXUSDBAUOYNOPUAJNNLOP
+          incoherents=0 rangs non fixes=4 essais=456976 meilleure=-4.271 -> CLAIR RETROUVE
+K4      : incoherents=0 cle=?R?UWZDJ?UAZVG?C (12 rangs fixes sur 16)
+          clair refait   R?O?ESPREV??A?RBG?DDFEASTNORTHEASTGW???ZU??K?I?MSTER??A??R?U?OGBERLINCLOCK?B?WQ?UKWEGIP??DNCM?JFT
+          clair journal  R?O?ESPREV??A?RBG?DDFEASTNORTHEASTGW???ZU??K?I?MSTER??A??R?U?OGBERLINCLOCK?B?WQ?UKWEGIP??DNCM?JFT
+          identiques : OUI
+          fenetres fixees 35, moyenne -5.005 ; dont dans les mots connus 18 a -4.181 ; hors mots connus 17 a -5.877
+          completion des 4 rangs non fixes : toutes les completions, 456976 essais
+            -6.348  RSORESPREVENABRBGFDDFEASTNORTHEASTGWESFZUUWKHISMSTERHLARFRAUTOGBERLINCLOCKLBSWQLUKWEGIPVQDNCMNJFT  cle JRGUWZDJAUAZVGGC
+            -6.354  RSONESPREVENABRBGBDDFEASTNORTHEASTGWEOFZUQWKHISMSTERHLARFRAUPOGBERLINCLOCKLBSWQHUKWEGIPVQDNCMNJFT  cle JRGUWZDJWUAZVGGC
+            -6.360  RSOBESPREVENABRBGPDDFEASTNORTHEASTGWECFZUEWKHISMSTERHLARFRAUDOGBERLINCLOCKLBSWQVUKWEGIPVQDNCMNJFT  cle JRGUWZDJKUAZVGGC
+            -6.363  RSOMESPREVENABRBGADDFEASTNORTHEASTGWENFZUPWKHISMSTERHLARFRAUOOGBERLINCLOCKLBSWQGUKWEGIPVQDNCMNJFT  cle JRGUWZDJVUAZVGGC
+            -6.368  RLORESPREVEGABRBGFDDFEASTNORTHEASTGWXSFZUUPKHISMSTERHEARYRAUTOGBERLINCLOCKLBSWQLUKWEGIPVQDNCMNJFT  cle JRZUWZDJAUAZVGGC
+          hasard (40 melanges des 73 autres lettres) : meilleure completion de -7.111 a -6.137, mediane -6.810 ; K4 = -6.348, rang 2 sur 41
+          VERDICT : 24/24 oui ; meilleure completion -6.348 (anglais vers -4,2 ; hasard vers -8,3) -> PAS DE L'ANGLAIS : curiosite
+
+================ t14_14_d00_i00_c3_m1_p15 ================
+journal : note=-460.6 incoherents=0 quad=-5.123 cle=QZLHC??CUS?OD?B
+ordres  : 10,2,0,5,4,11,1,8,13,12,6,9,7,3 | 13,6,7,0,3,1,9,4,10,12,8,11,5,2
+TEMOIN  : chiffre plante JSGBLWZOTIHIJKNLJCVNILUIJXIIXHUHPQXYLLABZIKZWESDEJFOWWSNNFUCUYORMOUEYHVAWKDIIKGLCZSAPNUUNVUJBHLUK
+          incoherents=0 rangs non fixes=4 essais=456976 meilleure=-4.271 -> CLAIR RETROUVE
+K4      : incoherents=0 cle=QZLHC??CUS?OD?B (11 rangs fixes sur 15)
+          clair refait   ?Q?YMPH?DH?P?D?OHR???EASTNORTHEASTK?WEG??K?A?MIJ???KAPQZY?IG?LEBERLINCLOCK?UTE??EA?ITMILBL?GGO?L?
+          clair journal  ?Q?YMPH?DH?P?D?OHR???EASTNORTHEASTK?WEG??K?A?MIJ???KAPQZY?IG?LEBERLINCLOCK?UTE??EA?ITMILBL?GGO?L?
+          identiques : OUI
+          fenetres fixees 29, moyenne -5.123 ; dont dans les mots connus 18 a -4.181 ; hors mots connus 11 a -6.664
+          completion des 4 rangs non fixes : toutes les completions, 456976 essais
+            -6.214  IQRYMPHADHIPSDBOHRTYAEASTNORTHEASTKEWEGRAKSALMIJOKDKAPQZYEIGBLEBERLINCLOCKHUTECEEABITMILBLNGGOPLO  cle QZLHCFRCUSRODAB
+            -6.221  OQRYMPHADHIPSDBOHRQYAEASTNORTHEASTKEWEGRAKSALMIJOJDKAPQZYRIGBLEBERLINCLOCKHUTECREABITMILBLNGGONLU  cle QZLHCFLCUSRODAB
+            -6.224  UQRYMPHADHIPSDBOHRDYAEASTNORTHEASTKEWEGRAKSALMIJOSDKAPQZYLIGBLEBERLINCLOCKHUTECLEABITMILBLNGGOCLE  cle QZLHCFACUSRODAB
+            -6.224  JQRYMPHADHIPSDBOHROYAEASTNORTHEASTKEWEGRAKSALMIJORDKAPQZYFIGBLEBERLINCLOCKHUTECFEABITMILBLNGGOTLS  cle QZLHCFYCUSRODAB
+            -6.230  MQRYMPHADHIPUDBOHRALVEASTNORTHEASTKKWEGRAKSASMIJOPDKAPQZYHIGBLEBERLINCLOCKPUTECHEABITMILBLNGGOSLB  cle QZLHCFTCUSJODAB
+          hasard (40 melanges des 73 autres lettres) : meilleure completion de -7.103 a -6.330, mediane -6.757 ; K4 = -6.214, rang 1 sur 41
+          VERDICT : 24/24 oui ; meilleure completion -6.214 (anglais vers -4,2 ; hasard vers -8,3) -> PAS DE L'ANGLAIS : curiosite
+
+Lignes a regarder de pres : 0

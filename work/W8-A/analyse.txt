@@ -1,0 +1,158 @@
+== A1
+  A1 N>AC stricte : systemes balayes par chiffre 3.46e+3
+    coherents distincts : K4 925 ; melanges moy 907.9 min 902 max 917 ; rang K4 1 (ex aequo 0)
+    dont base : K4 852 ; melanges moy 851.4 min 846 max 856 ; rang K4 6 (ex aequo 4)
+    testables lfp>=4 : K4 1 ; melanges moy 0.3 min 0 max 2 ; rang K4 2 (ex aequo 3)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A1 N>AC arc10 : systemes balayes par chiffre 2.30e+3
+    coherents distincts : K4 681 ; melanges moy 678.2 min 666 max 690 ; rang K4 6 (ex aequo 1)
+    dont base : K4 612 ; melanges moy 612.0 min 606 max 619 ; rang K4 11 (ex aequo 2)
+    testables lfp>=4 : K4 0 ; melanges moy 0.1 min 0 max 2 ; rang K4 2 (ex aequo 19)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A1 AC>N stricte : systemes balayes par chiffre 3.46e+3
+    coherents distincts : K4 2141 ; melanges moy 2126.5 min 2088 max 2157 ; rang K4 4 (ex aequo 1)
+    dont base : K4 1715 ; melanges moy 1690.3 min 1633 max 1742 ; rang K4 2 (ex aequo 0)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A1 AC>N arc10 : systemes balayes par chiffre 2.30e+3
+    coherents distincts : K4 1615 ; melanges moy 1606.1 min 1572 max 1632 ; rang K4 6 (ex aequo 0)
+    dont base : K4 1359 ; melanges moy 1335.4 min 1305 max 1373 ; rang K4 3 (ex aequo 0)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  TOTAL A1 : systemes par chiffre 1.15e+4
+    coherents distincts : K4 5362 ; melanges moy 5318.7 min 5256 max 5359 ; rang K4 1 (ex aequo 0)
+    dont base : K4 4538 ; melanges moy 4489.1 min 4436 max 4541 ; rang K4 2 (ex aequo 0)
+    testables lfp>=4 : K4 1 ; melanges moy 0.3 min 0 max 3 ; rang K4 3 (ex aequo 2)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  ALERTES (note >= -5,2) : 0
+== A2
+  A2 RK>AC : systemes balayes par chiffre 4.27e+7
+    coherents distincts : K4 0 ; melanges moy 0.3 min 0 max 2 ; rang K4 5 (ex aequo 16)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.3 min 0 max 2 ; rang K4 5 (ex aequo 16)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    meilleure note (clair fixe, systemes coherents n_eq>=3) : K4 aucun systeme ; melanges (4 avec un systeme) de -8.43 a -7.26
+  A2 AC>RK : systemes balayes par chiffre 4.27e+7
+    coherents distincts : K4 0 ; melanges moy 0.3 min 0 max 2 ; rang K4 6 (ex aequo 15)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.3 min 0 max 2 ; rang K4 6 (ex aequo 15)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    meilleure note (clair fixe, systemes coherents n_eq>=3) : K4 aucun systeme ; melanges (5 avec un systeme) de -8.28 a -7.93
+  TOTAL A2 : systemes par chiffre 8.53e+7
+    coherents distincts : K4 0 ; melanges moy 0.6 min 0 max 3 ; rang K4 8 (ex aequo 13)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.6 min 0 max 3 ; rang K4 8 (ex aequo 13)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  ALERTES (note >= -5,2) : 0
+== A3
+  A3 GR>AC : systemes balayes par chiffre 2.72e+8
+    coherents distincts : K4 0 ; melanges moy 3.5 min 0 max 31 ; rang K4 17 (ex aequo 4)
+    dont base : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 2 (ex aequo 19)
+    testables lfp>=4 : K4 0 ; melanges moy 3.5 min 0 max 31 ; rang K4 17 (ex aequo 4)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    meilleure note (clair fixe, systemes coherents n_eq>=3) : K4 aucun systeme ; melanges (16 avec un systeme) de -8.28 a -6.99
+  A3 AC>GR : systemes balayes par chiffre 2.72e+8
+    coherents distincts : K4 2 ; melanges moy 1.6 min 0 max 5 ; rang K4 6 (ex aequo 1)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 2 ; melanges moy 1.6 min 0 max 5 ; rang K4 6 (ex aequo 1)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    meilleure note (clair fixe, systemes coherents n_eq>=3) : K4 -7.807 [AC>GR aK=std Vig aA=KA Var L=68 GR57429 neff=neff=5] ; melanges (17 avec un systeme) de -8.36 a -7.27
+  TOTAL A3 : systemes par chiffre 5.44e+8
+    coherents distincts : K4 2 ; melanges moy 5.0 min 0 max 32 ; rang K4 13 (ex aequo 4)
+    dont base : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 2 (ex aequo 19)
+    testables lfp>=4 : K4 2 ; melanges moy 5.0 min 0 max 32 ; rang K4 13 (ex aequo 4)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  ALERTES (note >= -5,2) : 0
+== A4
+  A4 AP>AC : systemes balayes par chiffre 9.59e+4
+    coherents distincts : K4 1 ; melanges moy 2.0 min 0 max 8 ; rang K4 12 (ex aequo 5)
+    dont base : K4 0 ; melanges moy 0.4 min 0 max 2 ; rang K4 8 (ex aequo 13)
+    testables lfp>=4 : K4 1 ; melanges moy 2.0 min 0 max 8 ; rang K4 12 (ex aequo 5)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A4 AC>AP : systemes balayes par chiffre 3.60e+4
+    coherents distincts : K4 0 ; melanges moy 1.1 min 0 max 2 ; rang K4 18 (ex aequo 3)
+    dont base : K4 0 ; melanges moy 0.1 min 0 max 2 ; rang K4 3 (ex aequo 18)
+    testables lfp>=4 : K4 0 ; melanges moy 1.1 min 0 max 2 ; rang K4 18 (ex aequo 3)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  TOTAL A4 : systemes par chiffre 1.32e+5
+    coherents distincts : K4 1 ; melanges moy 3.2 min 0 max 9 ; rang K4 16 (ex aequo 4)
+    dont base : K4 0 ; melanges moy 0.6 min 0 max 3 ; rang K4 8 (ex aequo 13)
+    testables lfp>=4 : K4 1 ; melanges moy 3.2 min 0 max 9 ; rang K4 16 (ex aequo 4)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  ALERTES (note >= -5,2) : 0
+== A5
+  A5 RK+RK : systemes balayes par chiffre 1.09e+10
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  TOTAL A5 : systemes par chiffre 1.09e+10
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  ALERTES (note >= -5,2) : 0
+== A6
+  A6 GR>RK : systemes balayes par chiffre 6.97e+10
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A6 RK>GR : systemes balayes par chiffre 6.97e+10
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  TOTAL A6 : systemes par chiffre 1.39e+11
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  ALERTES (note >= -5,2) : 0
+== A7
+  A7 RK KN stricte : systemes balayes par chiffre 6.27e+5
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A7 RK KN arc10 : systemes balayes par chiffre 4.18e+5
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A7 RK NK stricte : systemes balayes par chiffre 6.27e+5
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A7 RK NK arc10 : systemes balayes par chiffre 4.18e+5
+    coherents distincts : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A7 GR KN stricte : systemes balayes par chiffre 4.00e+6
+    coherents distincts : K4 0 ; melanges moy 0.1 min 0 max 2 ; rang K4 2 (ex aequo 19)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.1 min 0 max 2 ; rang K4 2 (ex aequo 19)
+    testables lfp>=9 : K4 0 ; melanges moy 0.1 min 0 max 2 ; rang K4 2 (ex aequo 19)
+  A7 GR KN arc10 : systemes balayes par chiffre 2.67e+6
+    coherents distincts : K4 0 ; melanges moy 0.8 min 0 max 9 ; rang K4 9 (ex aequo 12)
+    dont base : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 3 (ex aequo 18)
+    testables lfp>=4 : K4 0 ; melanges moy 0.8 min 0 max 9 ; rang K4 9 (ex aequo 12)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  A7 GR NK stricte : systemes balayes par chiffre 4.00e+6
+    coherents distincts : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 2 (ex aequo 19)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 2 (ex aequo 19)
+    testables lfp>=9 : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 2 (ex aequo 19)
+  A7 GR NK arc10 : systemes balayes par chiffre 2.67e+6
+    coherents distincts : K4 0 ; melanges moy 0.4 min 0 max 7 ; rang K4 3 (ex aequo 18)
+    dont base : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+    testables lfp>=4 : K4 0 ; melanges moy 0.4 min 0 max 7 ; rang K4 3 (ex aequo 18)
+    testables lfp>=9 : K4 0 ; melanges moy 0.0 min 0 max 0 ; rang K4 1 (ex aequo 20)
+  TOTAL A7 : systemes par chiffre 1.54e+7
+    coherents distincts : K4 0 ; melanges moy 1.4 min 0 max 18 ; rang K4 9 (ex aequo 12)
+    dont base : K4 0 ; melanges moy 0.1 min 0 max 1 ; rang K4 3 (ex aequo 18)
+    testables lfp>=4 : K4 0 ; melanges moy 1.4 min 0 max 18 ; rang K4 9 (ex aequo 12)
+    testables lfp>=9 : K4 0 ; melanges moy 0.1 min 0 max 2 ; rang K4 3 (ex aequo 18)
+  ALERTES (note >= -5,2) : 0

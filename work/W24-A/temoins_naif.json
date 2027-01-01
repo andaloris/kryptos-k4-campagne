@@ -1,0 +1,342 @@
+[
+ {
+  "id": "N_AA",
+  "partie": 2,
+  "lot": "AA",
+  "clair": 1,
+  "a": 1,
+  "f": 0,
+  "c": 4,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 7,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 66,
+    "sg": -1
+   }
+  ],
+  "chiffre": "BMIVIDDNCTWKQYFWMFWGZRBYQQVTCKLOTTGZBCQGZRCJMLYKFTENCLOROKIXZXXLIQEKSIWHWVYZSOFDEXTBUDJICLYQVWAQS"
+ },
+ {
+  "id": "N_AAA",
+  "partie": 2,
+  "lot": "AAA",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 20,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 3,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 12,
+    "sg": -1
+   },
+   {
+    "type": "AC",
+    "L": 65,
+    "sg": 1
+   }
+  ],
+  "chiffre": "YQKFGIGTYLCSFCGQFHLSPQKZMPZZLFENSPJIEHZJWGVKNSKOIRFSRAKXQEMSZPOAOPPNLJSFVLDKFMNHALZAPRTPMZQUBRGDW"
+ },
+ {
+  "id": "N_AR",
+  "partie": 2,
+  "lot": "AR",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 7,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 4,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 12,
+    "sg": -1,
+    "win": "INVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUN"
+   }
+  ],
+  "chiffre": "HHFGAIPPWMZOQTGDWNHLJQNZFRBTHLUWDSZQULGSNETQORDEHOHKSWPMLNGXYWDOXUCVDQYQUBFVYLZYTVTEYZSQGBVWKYZAI"
+ },
+ {
+  "id": "N_RR",
+  "partie": 2,
+  "lot": "RR",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 3,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 5,
+    "sg": 1,
+    "win": "TOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSM"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 40,
+    "sg": -1,
+    "win": "YUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLOCATION"
+   }
+  ],
+  "chiffre": "RZJAZDEKXAQXXLGWQTVJZWLFLXQDDCXMBRTMYHZNEHEPZXIJHNMBXVGWEPNDDSNUYYLFPIYIHSJQNFMNFYNHOTBIYQXCNZDWK"
+ },
+ {
+  "id": "N_AG",
+  "partie": 2,
+  "lot": "AG",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 9,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 66,
+    "sg": -1
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "73",
+    "sg": 1,
+    "digits": "7303369549325729101123583145943707741561785381909987527965167303369549325729101123583145943707741"
+   }
+  ],
+  "chiffre": "UIZZITZHJDBLMMPOZYRWXIOZTXZXZGIQRXCIRHLUWJKTWCHYSMNPQSJOYGPLZMQLIYNYBRTENZJIFXUNLGYTIICMLAYPTADLP"
+ },
+ {
+  "id": "N_AAR",
+  "partie": 2,
+  "lot": "AAR",
+  "clair": 3,
+  "a": 1,
+  "f": 0,
+  "c": 11,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 3,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 67,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 30,
+    "sg": 1,
+    "win": "OSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNO"
+   }
+  ],
+  "chiffre": "QOYLOBVBZZHEAUCKYAKBTKHRAZTFZAWKDRRPSVASPEXAOMOXKJXEIASRDHINHIQHTJQEVOYZSUPLSFUXRCYIICLDNQQREZVRC"
+ },
+ {
+  "id": "N_ARR",
+  "partie": 2,
+  "lot": "ARR",
+  "clair": 4,
+  "a": 0,
+  "f": 0,
+  "c": 0,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 8,
+    "sg": -1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 20,
+    "sg": 1,
+    "win": "EHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUN"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 50,
+    "sg": 1,
+    "win": "RTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLOCATIONXDOESLANGL"
+   }
+  ],
+  "chiffre": "NHZGXNQVOEQVEPPQLAXSCRQLZXKDOYTVWOUQVUSTNWRLDYVJARJCZAFXTGQXMLBVXLIHBJBKCMDUJLMFFQWOZLVQSFEGWVFST"
+ },
+ {
+  "id": "N_RRR",
+  "partie": 2,
+  "lot": "RRR",
+  "clair": 0,
+  "a": 1,
+  "f": 1,
+  "c": 25,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 1,
+    "sg": 1,
+    "win": "TWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTR"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 17,
+    "sg": -1,
+    "win": "IBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGR"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 55,
+    "sg": -1,
+    "win": "AGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLOCATIONXDOESLANGLEYKNO"
+   }
+  ],
+  "chiffre": "MBMUKRFUNSYUOBSZTWXJSGWNICWUGVVSWHIQANUJGOZFQLIPJSEEAUVYNLVCYKTNATSGHQKQQDLROIITEFBSHRGFHCLNLDRVC"
+ },
+ {
+  "id": "N_AAG",
+  "partie": 2,
+  "lot": "AAG",
+  "clair": 1,
+  "a": 0,
+  "f": 1,
+  "c": 6,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 2,
+    "sg": 1
+   },
+   {
+    "type": "AC",
+    "L": 60,
+    "sg": 1
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "41",
+    "sg": -1,
+    "digits": "4156178538190998752796516730336954932572910112358314594370774156178538190998752796516730336954932"
+   }
+  ],
+  "chiffre": "JYGMHTNUKOTLHBWWSTJKTGUTBFQUAQWNFWOUZOUEGGUSLJKOIGCMWFHEKGXBPWJHRIRVRFEZPNIUWVCAWYETDXFGAVTXGVVSA"
+ },
+ {
+  "id": "N_ARG",
+  "partie": 2,
+  "lot": "ARG",
+  "clair": 2,
+  "a": 1,
+  "f": 0,
+  "c": 19,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 65,
+    "sg": 1
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 33,
+    "sg": -1,
+    "win": "IBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNL"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "05",
+    "sg": 1,
+    "digits": "0550550550550550550550550550550550550550550550550550550550550550550550550550550550550550550550550"
+   }
+  ],
+  "chiffre": "RRAROAFDHJTUXUDNBHNIWFXLTSZONKIQGGOSCRQQABPDGTKDAHYUGUPUHACZGFMWBNMHKMMERYWMQNXFAFMOLTDOKFYBEESLI"
+ },
+ {
+  "id": "N_RRG",
+  "partie": 2,
+  "lot": "RRG",
+  "clair": 3,
+  "a": 0,
+  "f": 0,
+  "c": 14,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 9,
+    "sg": -1,
+    "win": "LLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTE"
+   },
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 25,
+    "sg": 1,
+    "win": "THATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOAN"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "99",
+    "sg": 1,
+    "digits": "9987527965167303369549325729101123583145943707741561785381909987527965167303369549325729101123583"
+   }
+  ],
+  "chiffre": "YACCVCHEGTCMSOLQTDUKAUDUEYMRHAPXBWWMDSEKMXCHWOXQUHVTEVMICVITDMZQWKTWHPVNBFXYFNBYZNZTWDWDJZJOKQJHR"
+ },
+ {
+  "id": "N_AGG",
+  "partie": 2,
+  "lot": "AGG",
+  "clair": 4,
+  "a": 1,
+  "f": 1,
+  "c": 2,
+  "streams": [
+   {
+    "type": "AC",
+    "L": 10,
+    "sg": -1
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "73",
+    "sg": 1,
+    "digits": "7303369549325729101123583145943707741561785381909987527965167303369549325729101123583145943707741"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "41",
+    "sg": 1,
+    "digits": "4156178538190998752796516730336954932572910112358314594370774156178538190998752796516730336954932"
+   }
+  ],
+  "chiffre": "AMVOYQCWXCUAKUTVUOHMANODPUCRVPNMVZBUFNFRZBRPIZRCFCRRWPQXPHQRBLZKRJZCVCALZMAFRDYKXIFVJGAFXXAFDHXAO"
+ }
+]

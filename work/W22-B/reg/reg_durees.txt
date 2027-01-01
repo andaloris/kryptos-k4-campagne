@@ -1,0 +1,8 @@
+B1 0 s
+B3 0 s
+B4 0 s
+B2 13 s
+B5 5 s
+G2 53 s
+G1 211 s
+FINI

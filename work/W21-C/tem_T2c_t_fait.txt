@@ -1,0 +1,1 @@
+gr flux 0-20000 textes 1 variantes 216 structures 70 t=35 s

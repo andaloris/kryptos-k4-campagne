@@ -1,0 +1,61 @@
+ESSAIS (jeu de periodes testable x jeu de lettres x texte x flux) : 4742796 ; systemes coherents (tous textes) : 206731 ; lectures scorees : 17829
+jeux de periodes non equivalents : 1957 ; (jeu de periodes, jeu de lettres) de force 0 (non testables, non calcules) : 46940
+
+JEU DE BASE (0) : jeux de periodes de force >= 4 : 141 ; testables de force < 4 : 127 ; faux positifs attendus (somme 4 x 10^-force, force >= 4) = 8.149e-3
+
+JEU DE BASE, systemes coherents par tranche de force : K4 | melanges moyenne, max | rang de K4 (1 = le plus haut ou ex aequo, sur 201) | nb de (jeu,flux) testables
+  force [0,1) : K4 10 | 25.96, 50 | rang 194 | jeux testables 13
+  force [1,2) : K4 8 | 12.57, 31 | rang 158 | jeux testables 85
+  force [2,3) : K4 0 | 0.23, 3 | rang 201 | jeux testables 29
+  force [3,4) : K4 0 | 0.00, 0 | rang 201 | jeux testables 0
+  force [4,6) : K4 0 | 0.00, 0 | rang 201 | jeux testables 55
+  force [6,8) : K4 0 | 0.00, 0 | rang 201 | jeux testables 26
+  force [8,12) : K4 0 | 0.00, 0 | rang 201 | jeux testables 37
+  force >=12 : K4 0 | 0.00, 0 | rang 201 | jeux testables 23
+  force < 4 (total) : K4 18 | 38.77, 68 | rang 195
+  force >= 4 (total) : K4 0 | 0.0000, 0 | rang 201
+
+TOUS LES JEUX DE LETTRES : force >= 4, systemes coherents pour K4 | melanges moy, max | rang ; force <4 K4 | moy | rang ; faux positifs attendus (force>=4)
+  jeu 0 (base) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 18 | 38.8 | rang 195 ; jeux ge4 141 ; FP 8.15e-3
+  jeu 1 (sans couple 0 (E@21)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 6 | 19.9 | rang 197 ; jeux ge4 126 ; FP 9.07e-3
+  jeu 2 (sans couple 1 (A@22)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 25 | 39.9 | rang 186 ; jeux ge4 126 ; FP 8.19e-3
+  jeu 3 (sans couple 2 (S@23)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 29 | 56.2 | rang 193 ; jeux ge4 120 ; FP 7.06e-3
+  jeu 4 (sans couple 3 (T@24)) : ge4 K4 0 | 0.010, 1 | rang 201 ; lt4 K4 20 | 48.9 | rang 199 ; jeux ge4 116 ; FP 6.82e-3
+  jeu 5 (sans couple 4 (N@25)) : ge4 K4 0 | 0.010, 1 | rang 201 ; lt4 K4 27 | 48.4 | rang 197 ; jeux ge4 112 ; FP 5.93e-3
+  jeu 6 (sans couple 5 (O@26)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 28 | 42.7 | rang 180 ; jeux ge4 113 ; FP 5.93e-3
+  jeu 7 (sans couple 6 (R@27)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 25 | 50.4 | rang 200 ; jeux ge4 106 ; FP 4.57e-3
+  jeu 8 (sans couple 7 (T@28)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 25 | 58.0 | rang 200 ; jeux ge4 108 ; FP 5.01e-3
+  jeu 9 (sans couple 8 (H@29)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 17 | 34.1 | rang 189 ; jeux ge4 110 ; FP 5.45e-3
+  jeu 10 (sans couple 9 (E@30)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 31 | 28.3 | rang 74 ; jeux ge4 117 ; FP 6.81e-3
+  jeu 11 (sans couple 10 (A@31)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 25 | 22.2 | rang 74 ; jeux ge4 113 ; FP 6.12e-3
+  jeu 12 (sans couple 11 (S@32)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 25 | 36.5 | rang 167 ; jeux ge4 120 ; FP 7.60e-3
+  jeu 13 (sans couple 12 (T@33)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 19 | 31.8 | rang 171 ; jeux ge4 120 ; FP 7.82e-3
+  jeu 14 (sans couple 13 (B@63)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 7 | 9.8 | rang 158 ; jeux ge4 113 ; FP 6.34e-3
+  jeu 15 (sans couple 14 (E@64)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 21 | 19.8 | rang 80 ; jeux ge4 113 ; FP 6.12e-3
+  jeu 16 (sans couple 15 (R@65)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 27 | 37.6 | rang 170 ; jeux ge4 110 ; FP 5.45e-3
+  jeu 17 (sans couple 16 (L@66)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 34 | 56.2 | rang 192 ; jeux ge4 112 ; FP 5.92e-3
+  jeu 18 (sans couple 17 (I@67)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 18 | 46.1 | rang 199 ; jeux ge4 106 ; FP 4.78e-3
+  jeu 19 (sans couple 18 (N@68)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 26 | 50.0 | rang 195 ; jeux ge4 106 ; FP 4.56e-3
+  jeu 20 (sans couple 19 (C@69)) : ge4 K4 0 | 0.015, 1 | rang 201 ; lt4 K4 33 | 55.8 | rang 196 ; jeux ge4 107 ; FP 4.79e-3
+  jeu 21 (sans couple 20 (L@70)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 30 | 47.9 | rang 190 ; jeux ge4 114 ; FP 6.39e-3
+  jeu 22 (sans couple 21 (O@71)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 39 | 58.9 | rang 181 ; jeux ge4 111 ; FP 5.70e-3
+  jeu 23 (sans couple 22 (C@72)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 28 | 42.5 | rang 185 ; jeux ge4 115 ; FP 6.82e-3
+  jeu 24 (sans couple 23 (K@73)) : ge4 K4 0 | 0.005, 1 | rang 201 ; lt4 K4 13 | 12.4 | rang 91 ; jeux ge4 120 ; FP 7.72e-3
+  jeu 25 (bloc 2 indice -1 (lettre en trop dans la gravure)) : ge4 K4 0 | 0.010, 2 | rang 201 ; lt4 K4 10 | 13.1 | rang 151 ; jeux ge4 127 ; FP 2.04e-3
+  jeu 26 (bloc 2 indice +1 (lettre omise dans la gravure)) : ge4 K4 0 | 0.000, 0 | rang 201 ; lt4 K4 17 | 24.3 | rang 158 ; jeux ge4 122 ; FP 2.56e-3
+K4 : systemes coherents de force >= 4, tous jeux de lettres : 0 ; FP attendus sur les 27 jeux : 1.637e-1
+
+LECTURE DIRECTE (fenetres >= 30 fixees, >= 10 hors mots connus ; jeux 0-24, force > 0) : textes ayant au moins une lecture : 201 sur 201 ; melanges avec lecture : 200
+  K4 meilleure moyenne hors mots connus : -7.947
+  melanges : meilleure -6.349, mediane -7.671, 5 meilleures -6.35 -6.41 -6.71 -6.75 -6.92
+  K4 meilleure lecture : jeu 15 periodes 2,5,7,11 flux std C-P force 1.41 fenetres 94 (hors 64) moyenne toutes -7.122
+  texte : KHAVSUWCMMQKZNOVTSEACEASTNORTHEASTVOFGOWLBJCJVRGIADWDXRPQOADEJZBVRLINCLOCKGRMHSBHYDVECARTGFLJOXTB
+  K4 : lectures scorees 57 ; au-dessus de -5,2 : 0
+  K4 5 meilleures (jeu, periodes, flux, force, fenetres, hors, moy hors, moy toutes) :
+    15 2,5,7,11 std C-P 1.415 94 64 -7.947 -7.122
+    24 5,8,11 std C-P 1.415 94 64 -7.979 -7.15
+    11 7,8,12 KRY C-P 1.415 94 64 -7.981 -7.128
+    18 5,8,11 std C-P 1.415 94 64 -8.015 -7.368
+    14 2,5,7,11 std C-P 1.415 94 64 -8.016 -7.209
+  rang de K4 parmi les textes lus : 196 ; ecart K4 - meilleur melange : -1.598
+ALERTE (a) force>=4 coherent pour K4 (base) : non ; (b) lecture hors > -5,2 et >= +0,3 sur tous les melanges : non ; (c) K4 plus de coherents ge4 que le max des melanges sur un jeu 1-26 : non

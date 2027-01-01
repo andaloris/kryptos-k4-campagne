@@ -1,0 +1,3 @@
+verif_p2.js lot B3 ; textes 1-1 de work/W27-V/p2_temoins.txt ; v >= 4 ; liste v >= 4 ; decalages 40,17 -- 19/12/2026 13:22:03
+P2 : systemes evalues 9072 ; coherents {"5":3,"8":3} (2 s)
+duree 2 s

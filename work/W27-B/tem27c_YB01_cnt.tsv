@@ -1,0 +1,5 @@
+texte	variante	effB	nb_coherents
+YB01	SKS cle@2 A=V B=V ek+	7	1
+YB01	SKS cle@2 A=V B=B ek+	7	1
+YB01	SKS cle@2 A=B B=B ek-	7	1
+YB01	KSK cle@2 A=W B=W ek-	7	2

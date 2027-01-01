@@ -1,0 +1,49 @@
+E85 (W27-B, 19/12) SCOPE CLOSURES a3 and a4 of E84. No readable system.
+    (1) LOST OR ADDED LETTER (class D1, sets 25 and 26: delta -1 and +1; key ranks, progressive step, windows and
+    Gromark streams read at the TRUE index; place g enumerated for the ciphertext autokey of C1) on E75 (two free
+    keys + progressive step + one stream, lots C1-C5) and on E71 (different tableaux per stage: T1 two free keys
+    + one window, T3a window + free key p 1-20 + window). Systems per text: C5 1.0e10 and 1.1e10; T1 2.5e8 and
+    2.7e8 (66 and 72 testable period pairs); T3a 6.6e11.
+    C1-C4: K4 has nothing at 6 checks or more (maximum 4, 2, 2, 4). C5: K4 none (delta -1), 3 systems at 6 checks
+    (delta +1); shuffles 0-13 and 0-18. T3a: K4 1 system (delta -1), 38 (delta +1); shuffles 0-21 and 37-747 (K4
+    is the lowest text at delta +1). NOT DISCRIMINATING.
+    T1, delta -1: K4 none; one shuffle has 4. T1, delta +1: K4 has ONE system at 6 checks (window 5078, taken
+    from the tableau read by columns; periods 19 and 2; std-std-KRYPTOS; written three times by equivalent
+    variants) and no shuffle has one: a formal count alert. It is a chance hit. Count: 0.2 writings expected per
+    text, about 4 over the 21 texts, 3 seen. Reading: the 24 known letters fix 16 of the 19 ranks of one key and
+    both ranks of the other; 56 letters are read; the 32 outside the cribs are HMBQFSTAUAFOMVFP and
+    ZFCJOHRDQBTMJIVE (-8.47; with the zone 34-62 read for each of the 30 places of the lost letter, best -8.18).
+    DEAD by reading. (The E71 T1 system of wave 21, window 4786, came from the same tableau-by-columns text.)
+    (2) DIFFERENT TABLEAUX PER STAGE (class D7, definition of E71) for ONE free key (period 1-20) + TWO streams,
+    base set, with the ciphertext autokey (AC) or plaintext autokey (AP) at ANY stage (E71 had the autokey at the
+    last stage only): B1 {AC,AC}, B3 {AC,AP}, B4 {AP,AP}, B5 {AP, window}, G1 {AC, Gromark}, G2 {AP, Gromark};
+    lags 1-96, all ordered pairs; 324 variants per arrangement (6 tableau triples x key place x form of each
+    stream x key sign). Systems per text at 4 checks or more: 1.4e7, 5.5e6, 5.6e5, 2.0e9, 1.2e11, 2.6e10.
+    K4 at 6 checks or more: B1, B3, B4 none (K4 maximum 4 checks). B5: 3 (shuffles 0-3). G1: 30 at 6 checks and 1
+    at 7 (shuffles 13-38 and 0-14). G2: 25 at 6 checks and 1 at 7 (shuffles 6-16 and 0-3): K4 is above the 20
+    shuffles at 6 checks. These 26 systems are 11 distinct (lag, stream) cells; one reads 76 letters and is noise
+    (-8.44); the 10 others read 2 to 10 letters outside the cribs (a plaintext autokey with a long lag reads
+    almost nothing): undecidable. B5 at 5 checks: K4 110 against 3-40; 96 of them are ONE cell (plaintext autokey
+    lag 5, period 9) repeated over 32 windows, in 6 runs of consecutive windows of the tableau read diagonally (a
+    regular text: shifting the window keeps the 5 checks); best reading -7.35. Noise.
+    How to read "K4 above the 20 shuffles": by chance it happens once in 21 per (lot, level) cell; this entry
+    looked at 68 such cells, about 3 expected, 4 seen (T1 delta +1 at 6 checks; G2 at 6; B5 at 5; B4 at 4: one
+    cell written 4 times). No best reading of K4 exceeds -6.4 anywhere (English is about -4.2).
+    Verdicts: B1, B3, B4 DEAD at 6 checks or more, not discriminating below; B5, G1, G2 NOT DISCRIMINATING.
+    Not done: G3 {Gromark, window} (about 5 h, estimated from a partial measure), G4 {Gromark, Gromark} (7.8e12
+    pairs); stream form (-1,-1); the lost letter on the other lots of E71 (T2, T3a', T3b) and on part (2); the
+    letter-removed sets.
+    Controls (sub-agent): witnesses planted by separate encryptors and replayed with the final programs: 32/32
+    (E75), 15/15 (E71), 24/24 (part 2, exact readings); regressions identical (E75 set 0 against W23-C; E71
+    delta 0 against W21-C; part 2 with equal tableaux against W17-B and W18-B); plan dated before any computation,
+    4 amendments appended.
+    Main session, separate programs (work/W27-V/), each validated on its own planted witnesses before K4:
+    text-free counts identical (70, 72, 66 testable structures at delta 0, +1, -1). T1: verif_d7_d.js (my wave-21
+    recount read at the true index; 8 lost-letter witnesses found, none found without the shift; delta 0 gives
+    the wave-21 system back): delta +1 on the 21 texts, delta -1 on K4 and 6 shuffles: identical, same three
+    writings for K4. T3a: verif_d7_t3a_d.js (6 witnesses): 21 texts, both deltas: 681 values identical. E75 C3,
+    C4, C5: verif_w23c_d.js (6 witnesses): 21 texts, both deltas: 424 values identical. Part 2: verif_p2.js,
+    written from the plan (8 witnesses, readings exact): B1, B3, B4, B5 on the 21 texts: 85 values identical,
+    K4 systems and readings identical; @@G2@@ Reading of the alert: lit_d7_d.js, written apart (gives the -8.17
+    of E71 back; 8 witnesses read without a wrong letter): same reading as the sub-agent.
+    Not recounted: C1, C2, G1@@G2B@@.

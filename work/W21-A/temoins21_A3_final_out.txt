@@ -1,0 +1,6 @@
+TA3_1 | delta 1 | g 34 | couple (2,17) | v attendu 6 | KRY | c+p | {"kind":"PG","q":17,"d":25} | coherent au bon systeme : oui, v 6 | lecture exacte : oui (67 lettres fixees) | autres coherents (>= 6) : 2 | 0.1 s | RETROUVE
+TA3_2 | delta -1 | g 62 | couple (3,10) | v attendu 12 | std | c-p | {"kind":"PG","q":3,"d":1} | coherent au bon systeme : oui, v 12 | lecture exacte : oui (68 lettres fixees) | autres coherents (>= 6) : 15 | 0.1 s | RETROUVE
+TA3_3 | delta 1 | g 62 | couple (2,13) | v attendu 10 | KRY | c-p | {"kind":"PG","q":2,"d":13} | coherent au bon systeme : oui, v 10 | lecture exacte : oui (67 lettres fixees) | autres coherents (>= 6) : 38 | 0.1 s | RETROUVE
+TA3_4 | delta -1 | g 34 | couple (2,17) | v attendu 6 | std | c+p | {"kind":"PG","q":17,"d":7} | coherent au bon systeme : oui, v 6 | lecture exacte : oui (68 lettres fixees) | autres coherents (>= 6) : 2 | 0.1 s | RETROUVE
+TA3_5 | delta 1 | g 48 | couple (4,7) | v attendu 14 | std | c-p | {"kind":"PG","q":7,"d":3} | coherent au bon systeme : oui, v 14 | lecture exacte : oui (67 lettres fixees) | autres coherents (>= 6) : 14 | 0.1 s | RETROUVE
+BILAN : retrouves 5 sur 5 (tous testables)

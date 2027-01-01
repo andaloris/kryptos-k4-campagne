@@ -1,0 +1,13 @@
+construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,1 s
+K4 : balayage termine en 0 s, mysz. motifs=0
+  a-decimation       brut      9215  distinctes(avec inverses)      9215  dont E6     9215  nouvelles         0  compat nouvelles 0  compat E6 0
+  b-palissade        brut      2256  distinctes(avec inverses)      4508  dont E6     4508  nouvelles         0  compat nouvelles 0  compat E6 0
+  c-routes           brut      9024  distinctes(avec inverses)     15049  dont E6      862  nouvelles     14187  compat nouvelles 0  compat E6 0
+  d-double-rotation  brut         0  distinctes(avec inverses)         0  dont E6        0  nouvelles         0  compat nouvelles 0  compat E6 0
+  e-Myszkowski       brut         0  distinctes(avec inverses)         0  dont E6        0  nouvelles         0  compat nouvelles 0  compat E6 0
+  f-AMSCO            brut         0  distinctes(avec inverses)         0  dont E6        0  nouvelles         0  compat nouvelles 0  compat E6 0
+  TOTAL              brut     20495  distinctes     28772  dont E6    14585  nouvelles     14187  compat nouvelles 0  compat E6 0
+  configurations testees (nouvelles) = 14187 x 128 = 1815936
+  compat par p : 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0 15:0 16:0 
+  compatibles decodes : 0 ; meilleure note nouvelles = -99,000 ; meilleure note E6 = -99,000 ; CANDIDATS (24/24 et > -5.2) = 0
+  -- meilleures parmi les nouvelles :

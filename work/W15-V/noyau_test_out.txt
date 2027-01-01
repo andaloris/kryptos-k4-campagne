@@ -1,0 +1,7 @@
+couple (2,3) naif A : 40 cas, 7 coherents, desaccords 0
+couple (3,3) naif B : 150 cas, 50 coherents, desaccords 0
+couple (2,4) naif B : 150 cas, 62 coherents, desaccords 0
+couple (3,4) naif B : 150 cas, 50 coherents, desaccords 0
+couple (4,5) naif B : 60 cas, 35 coherents, desaccords 0
+couple (2,7) naif B : 60 cas, 27 coherents, desaccords 0
+TOTAL 610 cas, 231 coherents, desaccords 0 : NOYAU VALIDE

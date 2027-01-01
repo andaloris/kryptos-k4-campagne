@@ -1,0 +1,3 @@
+fini NJ 80,0 s
+fini NC 7,3 s
+fini NU 78,0 s

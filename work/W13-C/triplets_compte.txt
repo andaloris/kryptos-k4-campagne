@@ -1,0 +1,343 @@
+W13-C : décompte des triplets ordonnés d'étages alignés (1728 triplets, 12 étages de W7-C)
+Paramètres : base log10(27 jeux x 8 flux) = 2.33 ; testable = au moins 4 vérifications ET faux positifs attendus <= 0,1.
+
+== Triplets par état ==
+ÉQUIVALENTE       277
+NON TESTABLE      815
+VIDE ET TESTABLE  635
+ATTRIBUÉE W13-S   1
+
+== Classes par état (ÉQUIVALENTE : par cible ; autres : par multiensemble) ==
+ÉQUIVALENTE       80
+NON TESTABLE      199
+VIDE ET TESTABLE  151
+ATTRIBUÉE W13-S   1
+
+== Triplets ÉQUIVALENTS, selon l'état de la cible dans W7-C ==
+un étage                52
+COUVERTE                9
+TESTÉE                  93
+NON TESTABLE            123
+
+== Triplets NON TESTABLES, par motif ==
+contient M (10 inconnues) + autre   18
+contient GRID ou N                  549
+contient Q non fusionné             229
+AC final, paire non testable        19
+
+== VIDE ET TESTABLE : 635 triplets en 151 multiensembles ; plausibilité 2 : 310 triplets en 70 multiensembles ==
+(u = inconnues au plus petit paramètre ; c = vérifications ; lfp = log10 faux positifs, pire ordre ; marge = rangs de clé ajoutables)
+[pl 2] {AC,AC,M}  u=14 c=10 lfp=-7.8 marge=4 log10(systèmes)=6.3  ordres (3) : M→AC→AC AC→M→AC AC→AC→M
+        rejouer le test de M→AC (COUVERTE) sur D_L, L = 1..96
+        rejouer le test de AC→M (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,AC,QG}  u=7 c=17 lfp=-11.9 marge=7 log10(systèmes)=12.1  ordres (3) : AC→AC→QG AC→QG→AC QG→AC→AC
+        rejouer le test de AC→QG (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de QG→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,AC,V}  u=3 c=21 lfp=-22 marge=14 log10(systèmes)=7.7  ordres (3) : V→AC→AC AC→V→AC AC→AC→V
+        rejouer le test de V→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de AC→V (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,AP,M}  u=14 c=10 lfp=-7.8 marge=4 log10(systèmes)=6.3  ordres (6) : M→AP→AC M→AC→AP AP→M→AC AP→AC→M AC→M→AP AC→AP→M
+        rejouer le test de M→AP (COUVERTE) sur D_L, L = 1..96
+        rejouer le test de AP→M (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,AP,QG}  u=7 c=17 lfp=-11.9 marge=7 log10(systèmes)=12.1  ordres (5) : AP→AC→QG AP→QG→AC AC→AP→QG AC→QG→AP QG→AC→AP
+        rejouer le test de AP→QG (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,AP,V}  u=5 c=19 lfp=-19.2 marge=12 log10(systèmes)=7.7  ordres (6) : V→AP→AC V→AC→AP AP→V→AC AP→AC→V AC→V→AP AC→AP→V
+        rejouer le test de V→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de AP→V (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,G,M}  u=16 c=8 lfp=-4.2 marge=2 log10(systèmes)=7.1  ordres (6) : M→G→AC M→AC→G G→M→AC G→AC→M AC→M→G AC→G→M
+        rejouer le test de M→G (COUVERTE) sur D_L, L = 1..96
+        rejouer le test de G→M (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,G,QG}  u=9 c=15 lfp=-8.3 marge=5 log10(systèmes)=12.9  ordres (6) : G→AC→QG G→QG→AC AC→G→QG AC→QG→G QG→G→AC QG→AC→G
+        rejouer le test de G→QG (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de QG→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,G,V}  u=7 c=17 lfp=-15.5 marge=10 log10(systèmes)=8.5  ordres (6) : V→G→AC V→AC→G G→V→AC G→AC→V AC→V→G AC→G→V
+        rejouer le test de V→G (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de G→V (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,GR,M}  u=12 c=12 lfp=-7.3 marge=4 log10(systèmes)=9.6  ordres (6) : M→AC→GR M→GR→AC AC→M→GR AC→GR→M GR→M→AC GR→AC→M
+        rejouer le test de M→GR (COUVERTE) sur D_L, L = 1..96
+        rejouer le test de GR→M (COUVERTE) sur D_L, L = 1..96
+[pl 2] {AC,GR,QG}  u=5 c=19 lfp=-11.5 marge=7 log10(systèmes)=15.4  ordres (6) : AC→GR→QG AC→QG→GR GR→AC→QG GR→QG→AC QG→AC→GR QG→GR→AC
+        rejouer le test de GR→QG (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de QG→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,GR,V}  u=3 c=21 lfp=-18.7 marge=12 log10(systèmes)=11  ordres (6) : V→AC→GR V→GR→AC AC→V→GR AC→GR→V GR→V→AC GR→AC→V
+        rejouer le test de V→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de GR→V (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,M,QG}  u=15 c=9 lfp=-2.6 marge=1 log10(systèmes)=10.1  ordres (6) : M→AC→QG M→QG→AC AC→M→QG AC→QG→M QG→M→AC QG→AC→M
+        rejouer le test de M→QG (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de QG→M (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,M,RK}  u=12 c=12 lfp=-8.4 marge=5 log10(systèmes)=8.5  ordres (6) : M→AC→RK M→RK→AC AC→M→RK AC→RK→M RK→M→AC RK→AC→M
+        rejouer le test de M→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de RK→M (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,M,V}  u=15 c=9 lfp=-7 marge=4 log10(systèmes)=5.7  ordres (6) : M→V→AC M→AC→V V→M→AC V→AC→M AC→M→V AC→V→M
+        rejouer le test de M→V (COUVERTE) sur D_L, L = 1..96
+        rejouer le test de V→M (COUVERTE) sur D_L, L = 1..96
+[pl 2] {AC,QG,QG}  u=8 c=16 lfp=-6.7 marge=4 log10(systèmes)=15.9  ordres (1) : QG→AC→QG
+[pl 2] {AC,QG,RK}  u=5 c=19 lfp=-12.6 marge=8 log10(systèmes)=14.3  ordres (6) : AC→RK→QG AC→QG→RK RK→AC→QG RK→QG→AC QG→AC→RK QG→RK→AC
+        rejouer le test de RK→QG (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de QG→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,QG,V}  u=8 c=16 lfp=-11.1 marge=7 log10(systèmes)=11.5  ordres (2) : V→AC→QG QG→AC→V
+[pl 2] {AC,RK,V}  u=3 c=21 lfp=-19.8 marge=13 log10(systèmes)=9.9  ordres (6) : V→AC→RK V→RK→AC AC→V→RK AC→RK→V RK→V→AC RK→AC→V
+        rejouer le test de V→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de RK→V (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 2] {AC,V,V}  u=6 c=18 lfp=-18.3 marge=12 log10(systèmes)=7.1  ordres (3) : V→V→AC V→AC→V AC→V→V
+        rejouer le test de V→V (COUVERTE) sur D_L, L = 1..96
+[pl 2] {AP,AP,M}  u=14 c=10 lfp=-7.8 marge=4 log10(systèmes)=6.3  ordres (3) : M→AP→AP AP→M→AP AP→AP→M
+[pl 2] {AP,AP,QG}  u=7 c=17 lfp=-11.9 marge=7 log10(systèmes)=12.1  ordres (3) : AP→AP→QG AP→QG→AP QG→AP→AP
+[pl 2] {AP,AP,V}  u=7 c=17 lfp=-16.3 marge=10 log10(systèmes)=7.7  ordres (3) : V→AP→AP AP→V→AP AP→AP→V
+[pl 2] {AP,G,M}  u=16 c=8 lfp=-4.2 marge=2 log10(systèmes)=7.1  ordres (6) : M→G→AP M→AP→G G→M→AP G→AP→M AP→M→G AP→G→M
+[pl 2] {AP,G,QG}  u=9 c=15 lfp=-8.3 marge=5 log10(systèmes)=12.9  ordres (6) : G→AP→QG G→QG→AP AP→G→QG AP→QG→G QG→G→AP QG→AP→G
+[pl 2] {AP,G,V}  u=9 c=15 lfp=-12.7 marge=8 log10(systèmes)=8.5  ordres (6) : V→G→AP V→AP→G G→V→AP G→AP→V AP→V→G AP→G→V
+[pl 2] {AP,GR,M}  u=12 c=12 lfp=-7.3 marge=4 log10(systèmes)=9.6  ordres (6) : M→AP→GR M→GR→AP AP→M→GR AP→GR→M GR→M→AP GR→AP→M
+[pl 2] {AP,GR,QG}  u=5 c=19 lfp=-11.5 marge=7 log10(systèmes)=15.4  ordres (6) : AP→GR→QG AP→QG→GR GR→AP→QG GR→QG→AP QG→AP→GR QG→GR→AP
+[pl 2] {AP,GR,V}  u=5 c=19 lfp=-15.9 marge=10 log10(systèmes)=11  ordres (6) : V→AP→GR V→GR→AP AP→V→GR AP→GR→V GR→V→AP GR→AP→V
+[pl 2] {AP,M,QG}  u=15 c=9 lfp=-2.6 marge=1 log10(systèmes)=10.1  ordres (6) : M→AP→QG M→QG→AP AP→M→QG AP→QG→M QG→M→AP QG→AP→M
+[pl 2] {AP,M,RK}  u=12 c=12 lfp=-8.4 marge=5 log10(systèmes)=8.5  ordres (6) : M→AP→RK M→RK→AP AP→M→RK AP→RK→M RK→M→AP RK→AP→M
+[pl 2] {AP,M,V}  u=15 c=9 lfp=-7 marge=4 log10(systèmes)=5.7  ordres (6) : M→V→AP M→AP→V V→M→AP V→AP→M AP→M→V AP→V→M
+[pl 2] {AP,QG,QG}  u=8 c=16 lfp=-6.7 marge=4 log10(systèmes)=15.9  ordres (1) : QG→AP→QG
+[pl 2] {AP,QG,RK}  u=5 c=19 lfp=-12.6 marge=8 log10(systèmes)=14.3  ordres (6) : AP→RK→QG AP→QG→RK RK→AP→QG RK→QG→AP QG→AP→RK QG→RK→AP
+[pl 2] {AP,QG,V}  u=8 c=16 lfp=-11.1 marge=7 log10(systèmes)=11.5  ordres (2) : V→AP→QG QG→AP→V
+[pl 2] {AP,RK,V}  u=5 c=19 lfp=-17 marge=11 log10(systèmes)=9.9  ordres (6) : V→AP→RK V→RK→AP AP→V→RK AP→RK→V RK→V→AP RK→AP→V
+[pl 2] {AP,V,V}  u=8 c=16 lfp=-15.5 marge=10 log10(systèmes)=7.1  ordres (3) : V→V→AP V→AP→V AP→V→V
+[pl 2] {G,G,QG}  u=11 c=13 lfp=-4.7 marge=2 log10(systèmes)=13.7  ordres (3) : G→G→QG G→QG→G QG→G→G
+[pl 2] {G,G,V}  u=11 c=13 lfp=-9.1 marge=5 log10(systèmes)=9.3  ordres (3) : V→G→G G→V→G G→G→V
+[pl 2] {G,GR,M}  u=14 c=10 lfp=-3.7 marge=1 log10(systèmes)=10.4  ordres (6) : M→G→GR M→GR→G G→M→GR G→GR→M GR→M→G GR→G→M
+[pl 2] {G,GR,QG}  u=7 c=17 lfp=-7.8 marge=4 log10(systèmes)=16.2  ordres (6) : G→GR→QG G→QG→GR GR→G→QG GR→QG→G QG→G→GR QG→GR→G
+[pl 2] {G,GR,V}  u=7 c=17 lfp=-12.2 marge=7 log10(systèmes)=11.8  ordres (6) : V→G→GR V→GR→G G→V→GR G→GR→V GR→V→G GR→G→V
+[pl 2] {G,M,RK}  u=14 c=10 lfp=-4.8 marge=2 log10(systèmes)=9.3  ordres (6) : M→G→RK M→RK→G G→M→RK G→RK→M RK→M→G RK→G→M
+[pl 2] {G,M,V}  u=17 c=7 lfp=-3.4 marge=1 log10(systèmes)=6.5  ordres (6) : M→V→G M→G→V V→M→G V→G→M G→M→V G→V→M
+[pl 2] {G,QG,QG}  u=10 c=14 lfp=-3.1 marge=1 log10(systèmes)=16.7  ordres (1) : QG→G→QG
+[pl 2] {G,QG,RK}  u=7 c=17 lfp=-8.9 marge=5 log10(systèmes)=15.1  ordres (6) : G→RK→QG G→QG→RK RK→G→QG RK→QG→G QG→G→RK QG→RK→G
+[pl 2] {G,QG,V}  u=10 c=14 lfp=-7.5 marge=4 log10(systèmes)=12.3  ordres (2) : V→G→QG QG→G→V
+[pl 2] {G,RK,V}  u=7 c=17 lfp=-13.3 marge=8 log10(systèmes)=10.7  ordres (6) : V→G→RK V→RK→G G→V→RK G→RK→V RK→V→G RK→G→V
+[pl 2] {G,V,V}  u=10 c=14 lfp=-11.9 marge=7 log10(systèmes)=7.9  ordres (3) : V→V→G V→G→V G→V→V
+[pl 2] {GR,GR,M}  u=10 c=14 lfp=-6.9 marge=4 log10(systèmes)=12.9  ordres (3) : M→GR→GR GR→M→GR GR→GR→M
+[pl 2] {GR,GR,QG}  u=3 c=21 lfp=-11 marge=7 log10(systèmes)=18.7  ordres (3) : GR→GR→QG GR→QG→GR QG→GR→GR
+[pl 2] {GR,GR,V}  u=3 c=21 lfp=-15.4 marge=10 log10(systèmes)=14.3  ordres (3) : V→GR→GR GR→V→GR GR→GR→V
+[pl 2] {GR,M,QG}  u=13 c=11 lfp=-2.1 marge=0 log10(systèmes)=13.4  ordres (6) : M→GR→QG M→QG→GR GR→M→QG GR→QG→M QG→M→GR QG→GR→M
+[pl 2] {GR,M,RK}  u=10 c=14 lfp=-8 marge=4 log10(systèmes)=11.8  ordres (6) : M→GR→RK M→RK→GR GR→M→RK GR→RK→M RK→M→GR RK→GR→M
+[pl 2] {GR,M,V}  u=13 c=11 lfp=-6.5 marge=3 log10(systèmes)=9  ordres (6) : M→V→GR M→GR→V V→M→GR V→GR→M GR→M→V GR→V→M
+[pl 2] {GR,QG,QG}  u=6 c=18 lfp=-6.2 marge=3 log10(systèmes)=19.2  ordres (1) : QG→GR→QG
+[pl 2] {GR,QG,RK}  u=3 c=21 lfp=-12.1 marge=7 log10(systèmes)=17.6  ordres (6) : GR→RK→QG GR→QG→RK RK→GR→QG RK→QG→GR QG→GR→RK QG→RK→GR
+[pl 2] {GR,QG,V}  u=6 c=18 lfp=-10.6 marge=6 log10(systèmes)=14.8  ordres (2) : V→GR→QG QG→GR→V
+[pl 2] {GR,RK,V}  u=3 c=21 lfp=-16.5 marge=10 log10(systèmes)=13.2  ordres (6) : V→GR→RK V→RK→GR GR→V→RK GR→RK→V RK→V→GR RK→GR→V
+[pl 2] {GR,V,V}  u=6 c=18 lfp=-15 marge=9 log10(systèmes)=10.4  ordres (3) : V→V→GR V→GR→V GR→V→V
+[pl 2] {M,QG,RK}  u=13 c=11 lfp=-3.2 marge=1 log10(systèmes)=12.3  ordres (6) : M→RK→QG M→QG→RK RK→M→QG RK→QG→M QG→M→RK QG→RK→M
+[pl 2] {M,QG,V}  u=16 c=8 lfp=-1.8 marge=0 log10(systèmes)=9.5  ordres (2) : V→M→QG QG→M→V
+[pl 2] {M,RK,RK}  u=10 c=14 lfp=-9.1 marge=5 log10(systèmes)=10.7  ordres (3) : M→RK→RK RK→M→RK RK→RK→M
+[pl 2] {M,RK,V}  u=13 c=11 lfp=-7.6 marge=4 log10(systèmes)=7.9  ordres (6) : M→V→RK M→RK→V V→M→RK V→RK→M RK→M→V RK→V→M
+[pl 2] {M,V,V}  u=16 c=8 lfp=-6.2 marge=3 log10(systèmes)=5.1  ordres (3) : M→V→V V→M→V V→V→M
+[pl 2] {QG,QG,RK}  u=6 c=18 lfp=-7.3 marge=4 log10(systèmes)=18.1  ordres (1) : QG→RK→QG
+[pl 2] {QG,RK,RK}  u=3 c=21 lfp=-13.2 marge=8 log10(systèmes)=16.5  ordres (3) : RK→RK→QG RK→QG→RK QG→RK→RK
+[pl 2] {QG,RK,V}  u=6 c=18 lfp=-11.7 marge=7 log10(systèmes)=13.7  ordres (2) : V→RK→QG QG→RK→V
+[pl 2] {RK,RK,V}  u=3 c=21 lfp=-17.6 marge=11 log10(systèmes)=12.1  ordres (3) : V→RK→RK RK→V→RK RK→RK→V
+[pl 2] {RK,V,V}  u=6 c=18 lfp=-16.1 marge=10 log10(systèmes)=9.3  ordres (3) : V→V→RK V→RK→V RK→V→V
+[pl 1] {AC,AC,AC}  u=0 c=24 lfp=-25.6 marge=17 log10(systèmes)=8.3  ordres (1) : AC→AC→AC
+        rejouer le test de AC→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,AP}  u=2 c=22 lfp=-22.8 marge=15 log10(systèmes)=8.3  ordres (3) : AP→AC→AC AC→AP→AC AC→AC→AP
+        rejouer le test de AP→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de AC→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,G}  u=4 c=20 lfp=-19.2 marge=12 log10(systèmes)=9.1  ordres (3) : G→AC→AC AC→G→AC AC→AC→G
+        rejouer le test de G→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de AC→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,GR}  u=0 c=24 lfp=-22.3 marge=15 log10(systèmes)=11.6  ordres (3) : AC→AC→GR AC→GR→AC GR→AC→AC
+        rejouer le test de AC→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de GR→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,GRID}  u=15 c=9 lfp=-2.4 marge=0 log10(systèmes)=10.3  ordres (3) : AC→AC→GRID AC→GRID→AC GRID→AC→AC
+        rejouer le test de AC→GRID (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de GRID→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,N}  u=17 c=7 lfp=-3.6 marge=1 log10(systèmes)=6.3  ordres (2) : AC→AC→N N→AC→AC
+        rejouer le test de N→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,RK}  u=0 c=24 lfp=-23.4 marge=15 log10(systèmes)=10.5  ordres (3) : AC→AC→RK AC→RK→AC RK→AC→AC
+        rejouer le test de AC→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de RK→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AC,W}  u=3 c=21 lfp=-21.4 marge=14 log10(systèmes)=8.3  ordres (3) : AC→AC→W AC→W→AC W→AC→AC
+        rejouer le test de AC→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→AC (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AP,AP}  u=4 c=20 lfp=-20 marge=13 log10(systèmes)=8.3  ordres (3) : AP→AP→AC AP→AC→AP AC→AP→AP
+        rejouer le test de AP→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AP,G}  u=6 c=18 lfp=-16.3 marge=10 log10(systèmes)=9.1  ordres (6) : G→AP→AC G→AC→AP AP→G→AC AP→AC→G AC→G→AP AC→AP→G
+        rejouer le test de G→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de AP→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AP,GR}  u=2 c=22 lfp=-19.5 marge=13 log10(systèmes)=11.6  ordres (6) : AP→AC→GR AP→GR→AC AC→AP→GR AC→GR→AP GR→AP→AC GR→AC→AP
+        rejouer le test de AP→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de GR→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AP,RK}  u=2 c=22 lfp=-20.6 marge=13 log10(systèmes)=10.5  ordres (6) : AP→AC→RK AP→RK→AC AC→AP→RK AC→RK→AP RK→AP→AC RK→AC→AP
+        rejouer le test de AP→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de RK→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,AP,W}  u=5 c=19 lfp=-18.6 marge=12 log10(systèmes)=8.3  ordres (6) : AP→AC→W AP→W→AC AC→AP→W AC→W→AP W→AP→AC W→AC→AP
+        rejouer le test de AP→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→AP (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,G,G}  u=8 c=16 lfp=-12.7 marge=8 log10(systèmes)=9.9  ordres (3) : G→G→AC G→AC→G AC→G→G
+        rejouer le test de G→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,G,GR}  u=4 c=20 lfp=-15.9 marge=10 log10(systèmes)=12.4  ordres (6) : G→AC→GR G→GR→AC AC→G→GR AC→GR→G GR→G→AC GR→AC→G
+        rejouer le test de G→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de GR→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,G,RK}  u=4 c=20 lfp=-17 marge=11 log10(systèmes)=11.3  ordres (6) : G→AC→RK G→RK→AC AC→G→RK AC→RK→G RK→G→AC RK→AC→G
+        rejouer le test de G→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de RK→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,G,W}  u=7 c=17 lfp=-14.9 marge=9 log10(systèmes)=9.1  ordres (6) : G→AC→W G→W→AC AC→G→W AC→W→G W→G→AC W→AC→G
+        rejouer le test de G→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→G (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,GR,GR}  u=0 c=24 lfp=-19 marge=12 log10(systèmes)=14.9  ordres (3) : AC→GR→GR GR→AC→GR GR→GR→AC
+        rejouer le test de GR→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,GR,RK}  u=0 c=24 lfp=-20.1 marge=13 log10(systèmes)=13.8  ordres (6) : AC→GR→RK AC→RK→GR GR→AC→RK GR→RK→AC RK→AC→GR RK→GR→AC
+        rejouer le test de GR→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de RK→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,GR,W}  u=3 c=21 lfp=-18.1 marge=12 log10(systèmes)=11.6  ordres (6) : AC→GR→W AC→W→GR GR→AC→W GR→W→AC W→AC→GR W→GR→AC
+        rejouer le test de GR→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→GR (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,M,W}  u=15 c=9 lfp=-6.4 marge=3 log10(systèmes)=6.3  ordres (6) : M→AC→W M→W→AC AC→M→W AC→W→M W→M→AC W→AC→M
+        rejouer le test de M→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→M (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,N,RK}  u=17 c=7 lfp=-1.4 marge=0 log10(systèmes)=8.5  ordres (6) : AC→RK→N AC→N→RK RK→AC→N RK→N→AC N→AC→RK N→RK→AC
+        rejouer le test de RK→N (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de N→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,QG,W}  u=8 c=16 lfp=-10.5 marge=6 log10(systèmes)=12.1  ordres (4) : AC→W→QG AC→QG→W W→AC→QG QG→AC→W
+[pl 1] {AC,RK,RK}  u=0 c=24 lfp=-21.2 marge=14 log10(systèmes)=12.7  ordres (3) : AC→RK→RK RK→AC→RK RK→RK→AC
+        rejouer le test de RK→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,RK,W}  u=3 c=21 lfp=-19.2 marge=12 log10(systèmes)=10.5  ordres (6) : AC→RK→W AC→W→RK RK→AC→W RK→W→AC W→AC→RK W→RK→AC
+        rejouer le test de RK→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→RK (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,V,W}  u=6 c=18 lfp=-17.7 marge=11 log10(systèmes)=7.7  ordres (6) : V→AC→W V→W→AC AC→V→W AC→W→V W→V→AC W→AC→V
+        rejouer le test de V→W (TESTÉE, RIEN) sur D_L, L = 1..96
+        rejouer le test de W→V (TESTÉE, RIEN) sur D_L, L = 1..96
+[pl 1] {AC,W,W}  u=6 c=18 lfp=-17.1 marge=11 log10(systèmes)=8.3  ordres (1) : W→AC→W
+[pl 1] {AP,AP,AP}  u=6 c=18 lfp=-17.1 marge=11 log10(systèmes)=8.3  ordres (1) : AP→AP→AP
+[pl 1] {AP,AP,G}  u=8 c=16 lfp=-13.5 marge=8 log10(systèmes)=9.1  ordres (3) : G→AP→AP AP→G→AP AP→AP→G
+[pl 1] {AP,AP,GR}  u=4 c=20 lfp=-16.7 marge=11 log10(systèmes)=11.6  ordres (3) : AP→AP→GR AP→GR→AP GR→AP→AP
+[pl 1] {AP,AP,RK}  u=4 c=20 lfp=-17.8 marge=11 log10(systèmes)=10.5  ordres (3) : AP→AP→RK AP→RK→AP RK→AP→AP
+[pl 1] {AP,AP,W}  u=7 c=17 lfp=-15.7 marge=10 log10(systèmes)=8.3  ordres (3) : AP→AP→W AP→W→AP W→AP→AP
+[pl 1] {AP,G,G}  u=10 c=14 lfp=-9.9 marge=6 log10(systèmes)=9.9  ordres (3) : G→G→AP G→AP→G AP→G→G
+[pl 1] {AP,G,GR}  u=6 c=18 lfp=-13 marge=8 log10(systèmes)=12.4  ordres (6) : G→AP→GR G→GR→AP AP→G→GR AP→GR→G GR→G→AP GR→AP→G
+[pl 1] {AP,G,RK}  u=6 c=18 lfp=-14.1 marge=9 log10(systèmes)=11.3  ordres (6) : G→AP→RK G→RK→AP AP→G→RK AP→RK→G RK→G→AP RK→AP→G
+[pl 1] {AP,G,W}  u=9 c=15 lfp=-12.1 marge=7 log10(systèmes)=9.1  ordres (6) : G→AP→W G→W→AP AP→G→W AP→W→G W→G→AP W→AP→G
+[pl 1] {AP,GR,GR}  u=2 c=22 lfp=-16.2 marge=10 log10(systèmes)=14.9  ordres (3) : AP→GR→GR GR→AP→GR GR→GR→AP
+[pl 1] {AP,GR,RK}  u=2 c=22 lfp=-17.3 marge=11 log10(systèmes)=13.8  ordres (6) : AP→GR→RK AP→RK→GR GR→AP→RK GR→RK→AP RK→AP→GR RK→GR→AP
+[pl 1] {AP,GR,W}  u=5 c=19 lfp=-15.3 marge=10 log10(systèmes)=11.6  ordres (6) : AP→GR→W AP→W→GR GR→AP→W GR→W→AP W→AP→GR W→GR→AP
+[pl 1] {AP,M,W}  u=15 c=9 lfp=-6.4 marge=3 log10(systèmes)=6.3  ordres (6) : M→AP→W M→W→AP AP→M→W AP→W→M W→M→AP W→AP→M
+[pl 1] {AP,QG,W}  u=8 c=16 lfp=-10.5 marge=6 log10(systèmes)=12.1  ordres (6) : AP→W→QG AP→QG→W W→AP→QG W→QG→AP QG→AP→W QG→W→AP
+[pl 1] {AP,RK,RK}  u=2 c=22 lfp=-18.4 marge=12 log10(systèmes)=12.7  ordres (3) : AP→RK→RK RK→AP→RK RK→RK→AP
+[pl 1] {AP,RK,W}  u=5 c=19 lfp=-16.4 marge=10 log10(systèmes)=10.5  ordres (6) : AP→RK→W AP→W→RK RK→AP→W RK→W→AP W→AP→RK W→RK→AP
+[pl 1] {AP,V,W}  u=8 c=16 lfp=-14.9 marge=9 log10(systèmes)=7.7  ordres (6) : V→AP→W V→W→AP AP→V→W AP→W→V W→V→AP W→AP→V
+[pl 1] {AP,W,W}  u=8 c=16 lfp=-14.3 marge=9 log10(systèmes)=8.3  ordres (1) : W→AP→W
+[pl 1] {G,G,G}  u=12 c=12 lfp=-6.2 marge=3 log10(systèmes)=10.7  ordres (1) : G→G→G
+[pl 1] {G,G,GR}  u=8 c=16 lfp=-9.4 marge=5 log10(systèmes)=13.2  ordres (3) : G→G→GR G→GR→G GR→G→G
+[pl 1] {G,G,RK}  u=8 c=16 lfp=-10.5 marge=6 log10(systèmes)=12.1  ordres (3) : G→G→RK G→RK→G RK→G→G
+[pl 1] {G,G,W}  u=11 c=13 lfp=-8.5 marge=5 log10(systèmes)=9.9  ordres (3) : G→G→W G→W→G W→G→G
+[pl 1] {G,GR,GR}  u=4 c=20 lfp=-12.6 marge=8 log10(systèmes)=15.7  ordres (3) : G→GR→GR GR→G→GR GR→GR→G
+[pl 1] {G,GR,RK}  u=4 c=20 lfp=-13.7 marge=8 log10(systèmes)=14.6  ordres (6) : G→GR→RK G→RK→GR GR→G→RK GR→RK→G RK→G→GR RK→GR→G
+[pl 1] {G,GR,W}  u=7 c=17 lfp=-11.6 marge=7 log10(systèmes)=12.4  ordres (6) : G→GR→W G→W→GR GR→G→W GR→W→G W→G→GR W→GR→G
+[pl 1] {G,M,W}  u=17 c=7 lfp=-2.8 marge=1 log10(systèmes)=7.1  ordres (6) : M→G→W M→W→G G→M→W G→W→M W→M→G W→G→M
+[pl 1] {G,QG,W}  u=10 c=14 lfp=-6.9 marge=4 log10(systèmes)=12.9  ordres (6) : G→W→QG G→QG→W W→G→QG W→QG→G QG→G→W QG→W→G
+[pl 1] {G,RK,RK}  u=4 c=20 lfp=-14.8 marge=9 log10(systèmes)=13.5  ordres (3) : G→RK→RK RK→G→RK RK→RK→G
+[pl 1] {G,RK,W}  u=7 c=17 lfp=-12.7 marge=8 log10(systèmes)=11.3  ordres (6) : G→RK→W G→W→RK RK→G→W RK→W→G W→G→RK W→RK→G
+[pl 1] {G,V,W}  u=10 c=14 lfp=-11.3 marge=7 log10(systèmes)=8.5  ordres (6) : V→G→W V→W→G G→V→W G→W→V W→V→G W→G→V
+[pl 1] {G,W,W}  u=10 c=14 lfp=-10.7 marge=6 log10(systèmes)=9.1  ordres (1) : W→G→W
+[pl 1] {GR,GR,GR}  u=0 c=24 lfp=-15.7 marge=10 log10(systèmes)=18.2  ordres (1) : GR→GR→GR
+[pl 1] {GR,GR,RK}  u=0 c=24 lfp=-16.8 marge=11 log10(systèmes)=17.1  ordres (3) : GR→GR→RK GR→RK→GR RK→GR→GR
+[pl 1] {GR,GR,W}  u=3 c=21 lfp=-14.8 marge=9 log10(systèmes)=14.9  ordres (3) : GR→GR→W GR→W→GR W→GR→GR
+[pl 1] {GR,M,W}  u=13 c=11 lfp=-5.9 marge=3 log10(systèmes)=9.6  ordres (6) : M→GR→W M→W→GR GR→M→W GR→W→M W→M→GR W→GR→M
+[pl 1] {GR,QG,W}  u=6 c=18 lfp=-10 marge=6 log10(systèmes)=15.4  ordres (6) : GR→W→QG GR→QG→W W→GR→QG W→QG→GR QG→GR→W QG→W→GR
+[pl 1] {GR,RK,RK}  u=0 c=24 lfp=-17.9 marge=11 log10(systèmes)=16  ordres (3) : GR→RK→RK RK→GR→RK RK→RK→GR
+[pl 1] {GR,RK,W}  u=3 c=21 lfp=-15.9 marge=10 log10(systèmes)=13.8  ordres (6) : GR→RK→W GR→W→RK RK→GR→W RK→W→GR W→GR→RK W→RK→GR
+[pl 1] {GR,V,W}  u=6 c=18 lfp=-14.4 marge=9 log10(systèmes)=11  ordres (6) : V→GR→W V→W→GR GR→V→W GR→W→V W→V→GR W→GR→V
+[pl 1] {GR,W,W}  u=6 c=18 lfp=-13.8 marge=9 log10(systèmes)=11.6  ordres (1) : W→GR→W
+[pl 1] {M,QG,W}  u=16 c=8 lfp=-1.2 marge=0 log10(systèmes)=10.1  ordres (6) : M→W→QG M→QG→W W→M→QG W→QG→M QG→M→W QG→W→M
+[pl 1] {M,RK,W}  u=13 c=11 lfp=-7 marge=4 log10(systèmes)=8.5  ordres (6) : M→RK→W M→W→RK RK→M→W RK→W→M W→M→RK W→RK→M
+[pl 1] {M,V,W}  u=16 c=8 lfp=-5.6 marge=3 log10(systèmes)=5.7  ordres (6) : M→V→W M→W→V V→M→W V→W→M W→M→V W→V→M
+[pl 1] {M,W,W}  u=16 c=8 lfp=-5 marge=2 log10(systèmes)=6.3  ordres (1) : W→M→W
+[pl 1] {QG,QG,W}  u=9 c=15 lfp=-5.3 marge=3 log10(systèmes)=15.9  ordres (1) : QG→W→QG
+[pl 1] {QG,RK,W}  u=6 c=18 lfp=-11.1 marge=7 log10(systèmes)=14.3  ordres (6) : RK→W→QG RK→QG→W W→RK→QG W→QG→RK QG→RK→W QG→W→RK
+[pl 1] {QG,V,W}  u=9 c=15 lfp=-9.7 marge=6 log10(systèmes)=11.5  ordres (2) : V→W→QG QG→W→V
+[pl 1] {QG,W,W}  u=9 c=15 lfp=-9.1 marge=5 log10(systèmes)=12.1  ordres (1) : W→QG→W
+[pl 1] {RK,RK,RK}  u=0 c=24 lfp=-19 marge=12 log10(systèmes)=14.9  ordres (1) : RK→RK→RK
+[pl 1] {RK,RK,W}  u=3 c=21 lfp=-17 marge=11 log10(systèmes)=12.7  ordres (3) : RK→RK→W RK→W→RK W→RK→RK
+[pl 1] {RK,V,W}  u=6 c=18 lfp=-15.5 marge=10 log10(systèmes)=9.9  ordres (6) : V→RK→W V→W→RK RK→V→W RK→W→V W→V→RK W→RK→V
+[pl 1] {RK,W,W}  u=6 c=18 lfp=-14.9 marge=9 log10(systèmes)=10.5  ordres (1) : W→RK→W
+[pl 1] {V,V,W}  u=9 c=15 lfp=-14.1 marge=9 log10(systèmes)=7.1  ordres (3) : V→V→W V→W→V W→V→V
+[pl 1] {V,W,W}  u=9 c=15 lfp=-13.5 marge=8 log10(systèmes)=7.7  ordres (1) : W→V→W
+
+== ATTRIBUÉE ==
+somme {V,V,V} : V→V→V
+
+== ÉQUIVALENTES (cible : triplets) ==
+un étage M : 1
+paire M→V [COUVERTE] : 1
+un étage Q : 50
+paire M→G [COUVERTE] : 1
+paire M→AP [COUVERTE] : 1
+paire M→AC [COUVERTE] : 1
+paire M→GR [COUVERTE] : 1
+paire M→RK [TESTÉE, RIEN] : 1
+paire M→W [TESTÉE, RIEN] : 2
+paire M→GRID [NON TESTABLE] : 1
+paire M→QG [TESTÉE, RIEN] : 1
+paire M→N [COUVERTE] : 1
+paire Q→G [TESTÉE, RIEN] : 10
+paire Q→AP [NON TESTABLE] : 10
+paire Q→AC [TESTÉE, RIEN] : 10
+paire Q→GR [TESTÉE, RIEN] : 10
+paire Q→RK [TESTÉE, RIEN] : 10
+paire Q→W [NON TESTABLE] : 11
+paire Q→GRID [NON TESTABLE] : 10
+paire Q→N [NON TESTABLE] : 10
+paire M→N2 [NON TESTABLE] : 1
+paire V→M [COUVERTE] : 1
+paire V→W [TESTÉE, RIEN] : 1
+paire V→N2 [NON TESTABLE] : 1
+paire Q→N2 [NON TESTABLE] : 1
+paire G→M [TESTÉE, RIEN] : 1
+paire G→Q [TESTÉE, RIEN] : 10
+paire G→W [TESTÉE, RIEN] : 1
+paire G→N2 [NON TESTABLE] : 1
+paire AP→M [TESTÉE, RIEN] : 1
+paire AP→Q [NON TESTABLE] : 10
+paire AP→W [TESTÉE, RIEN] : 1
+paire AP→N2 [NON TESTABLE] : 1
+paire AC→M [TESTÉE, RIEN] : 1
+paire AC→Q [NON TESTABLE] : 10
+paire AC→W [TESTÉE, RIEN] : 1
+paire AC→N2 [NON TESTABLE] : 1
+paire GR→M [COUVERTE] : 1
+paire GR→Q [TESTÉE, RIEN] : 10
+paire GR→W [TESTÉE, RIEN] : 1
+paire GR→N2 [NON TESTABLE] : 1
+paire RK→M [TESTÉE, RIEN] : 1
+paire RK→Q [TESTÉE, RIEN] : 10
+paire RK→W [TESTÉE, RIEN] : 1
+paire RK→N2 [NON TESTABLE] : 1
+paire W→M [TESTÉE, RIEN] : 2
+paire W→Q [NON TESTABLE] : 11
+paire W→V [TESTÉE, RIEN] : 1
+paire W→G [TESTÉE, RIEN] : 1
+paire W→AP [TESTÉE, RIEN] : 1
+paire W→AC [TESTÉE, RIEN] : 1
+paire W→GR [TESTÉE, RIEN] : 1
+paire W→RK [TESTÉE, RIEN] : 1
+un étage W : 1
+paire W→GRID [NON TESTABLE] : 1
+paire W→QG [NON TESTABLE] : 1
+paire W→N [NON TESTABLE] : 1
+paire W→N2 [NON TESTABLE] : 1
+paire GRID→M [NON TESTABLE] : 1
+paire GRID→Q [NON TESTABLE] : 10
+paire GRID→W [NON TESTABLE] : 1
+paire GRID→N2 [NON TESTABLE] : 1
+paire QG→M [TESTÉE, RIEN] : 1
+paire QG→W [NON TESTABLE] : 1
+paire QG→N2 [NON TESTABLE] : 1
+paire N→M [COUVERTE] : 1
+paire N→Q [NON TESTABLE] : 10
+paire N→W [NON TESTABLE] : 1
+paire N2→M [NON TESTABLE] : 1
+paire N2→V [NON TESTABLE] : 1
+paire N2→Q [NON TESTABLE] : 1
+paire N2→G [NON TESTABLE] : 1
+paire N2→AP [NON TESTABLE] : 1
+paire N2→AC [NON TESTABLE] : 1
+paire N2→GR [NON TESTABLE] : 1
+paire N2→RK [NON TESTABLE] : 1
+paire N2→W [NON TESTABLE] : 1
+paire N2→GRID [NON TESTABLE] : 1
+paire N2→QG [NON TESTABLE] : 1
+paire N2→N [NON TESTABLE] : 1

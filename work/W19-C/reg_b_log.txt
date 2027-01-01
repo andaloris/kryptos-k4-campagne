@@ -1,0 +1,12 @@
+ensemble ../W15-R/route.txt : lues 14760, distinctes 14760
+ensemble ../W15-R/rail.txt : lues 4506, distinctes 4506
+ensemble ../W15-R/rot.txt : lues 34002, distinctes 34002
+ensemble ../W15-R/rot.txt [rot1_] : lues 280, distinctes 280
+ensemble ../W15-R/rot.txt [rot2_] : lues 33722, distinctes 33722
+rall (route, rail, rot dedoublonnes sur la permutation entiere, ordre de lecture des fichiers) : 52988
+ensemble ../W15-R/w5c.txt : lues 194240, distinctes 194100
+mots distincts 132 (>= 9 lettres : 22) ; permutations MC distinctes 468 (grandes 88, petites 380)
+lot A=w5c,B=ident textes 21 fils 3 job -1 from 0 to 2147483647 bfrom 0 bto 2147483647
+debut job 0 X:w5c x ident t=3.2s
+fin job 0 t=5.2s
+systemes coherents au total (tous textes) : 0 ; duree 5.2s

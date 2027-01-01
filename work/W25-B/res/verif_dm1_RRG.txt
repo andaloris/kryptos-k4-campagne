@@ -1,0 +1,4 @@
+RRG_1_dm1	RRG a0c-p c=15 g=34 GR1_4107+|RK10+|RK2440-	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 15/15 v 23/23 ; 1 coherents de ce flux pour ce texte
+RRG_2_dm1	RRG a1c+p c=0 g=62 GR1_73-|RK1094-|RK2600-	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 0/0 v 23/23 ; 1 coherents de ce flux pour ce texte
+RRG_3_dm1	RRG a0c+p c=25 g=48 GR1_90851+|RK1804+|RK270+	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 25/25 v 23/23 ; 2 coherents de ce flux pour ce texte
+TOTAL lot RRG dm1 : retrouves a v attendu 3 ; temoins a v attendu >= 6 : 3

@@ -1,0 +1,35 @@
+E86 (W27-A, 19/12) SCOPE CLOSURES a1 and a2 of E84. No readable system.
+    FREE mask (26!) + free periodic key + ciphertext autokey (the models of E50 lot 1 and E59 C4) under a LOST OR
+    ADDED LETTER (class D1) with the place g enumerated and the autokey source read on the TRUE ciphertext: delta
+    +1 (letter omitted at true index g, 34-63), delta -1 (extra letter at engraved index g, 34-62); key rank at
+    the true index. Places g that give the same 24 sources form one class: 444 classes (L, g) at delta +1, 404 at
+    delta -1 (96 at delta 0). The old crib sets 25 and 26 (E50) read the source at the engraved index: they
+    equal the true calculation for 51 classes only (102,816 cells compared, 0 discrepancy) and did not cover
+    88.5 % and 87.4 % of the classes.
+    Lot A (E50 lot 1: orders mask, key, autokey; key, mask, autokey; mask, autokey, key; period 1-12, lag 1-96,
+    two tableaux, two signs, mask on the plaintext or the ciphertext side): 42,624 and 38,784 cells per text. K4:
+    at most 2 cycle checks, no consistent system at 6 checks or more (no shuffle either; shuffles at most 1-2).
+    The 5,084 and 5,448 plaintext-side cells that carry 6 checks or more by structure are DEAD (K4 consistent in
+    none; 3.6e-6 expected by chance); elsewhere NOT DISCRIMINATING.
+    Lot B (E59 C4: orders key, autokey, mask and autokey, key, mask [necessary test], period 1-12: 21,312 and
+    19,392 cells; order autokey, mask, key, period 1-3: 5,328 and 4,848 cells): K4 at most 1 and 2 checks,
+    shuffles up to 2 and 4; nothing at 6 or more. NOT DISCRIMINATING. Cells counted consistent without being
+    resolved (injectivity of the mask not decided within the budget): 218,332 and 176,503 over the 21 texts.
+    Reading (closure a1): the cells where K4 is consistent and at most 1 shuffle of 20 is, read by annealing
+    inside the exact solution space (24 known letters right, quadgrams, 200,000 steps; reader validated on planted
+    witnesses and on false systems). E50 lot 1 base set (27 cells), E59 C2 (63), lot A delta +1 (208) and delta
+    -1 (128): 426 cells: 286 UNREADABLE, 137 UNDECIDABLE (too few letters fixed), 3 "readable" by their note but
+    on 2 to 6 windows of 4 letters only (5 to 9 letters outside the cribs: SOFTH, CTEDANDUB, NTOFTHERB; 30 windows
+    were required): chance. C4: 97 cells: 2 unreadable, 95 undecidable.
+    Verdict: no candidate. A free mask leaves 0 to 2 checks: the count test has no power here, at any delta; the
+    reading kills 288 cells and leaves 232 undecidable (nothing more can be decided from 24 known letters).
+    Controls (sub-agent): 42 planted witnesses found of 42 (separate encryptor, replayed with the final
+    programs; 23 of them testable); regression at delta 0 identical to the tables of E50 lot 1 and E59 C4; plan
+    dated before any computation, 4 amendments appended.
+    Main session (work/W27-V/verif_w27a_naif.js, separate program: own class table, naive enumeration of every
+    key, period 1-3; 6 planted lost-letter witnesses found at the right delta, 5 inconsistent without the shift,
+    the 6th has period 1 and its place before every source, where the shift is invisible by construction):
+    lot A, period 1-3, K4 and the 20 shuffles, cell by cell against the sub-agent's file: @@LOTA@@
+    Lot A period 4-12, lot B and the reading: read, not recounted.
+    Not done: the letter-removed sets; the order autokey, key, mask otherwise than as a necessary test; the
+    reading at another place than the smallest g of each class.

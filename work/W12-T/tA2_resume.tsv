@@ -1,0 +1,12 @@
+texte	coh3_jeu0	coh3_tous_jeux	coh1_2_jeu0	meilleure_note_jeu0	meilleure_note_tous_jeux	description_meilleure_jeu0	description_meilleure_tous
+A1	205	6221	143103	-4.216	-4.144	ST V-std L=19 colonnes w=7 ordre=3051624 sens=0 direct	jeu9 ST V-std L=19 colonnes w=7 ordre=3051624 sens=0 direct
+A2	165	4834	128794	-7.606	-7.008	TS B-kry L=27 colonnes w=8 ordre=27651430 sens=1 direct	jeu10 ST V-std L=33 colonnes w=8 ordre=01452367 sens=1 direct
+A3	266	7143	171175	-7.354	-6.929	TS V-std L=23 colonnes w=8 ordre=36524701 sens=0 direct	jeu17 ST B-std L=33 colonnes w=8 ordre=17542603 sens=0 direct
+A4	234	6263	150397	-7.280	-6.923	ST V-kry L=32 decimation a=72 b=59	jeu10 ST B-kry L=33 colonnes w=8 ordre=73260145 sens=0 direct
+A5	554	13101	162803	-6.801	-6.642	ST V-kry L=32 colonnes w=8 ordre=41726053 sens=0 direct	jeu23 ST V-kry L=32 colonnes w=8 ordre=21743056 sens=0 direct
+A6	239	6778	137724	-7.495	-4.725	ST B-std L=25 colonnes w=8 ordre=42673051 sens=0 inverse	jeu6 ST B-std L=21 decimation a=59 b=5
+A7	186	5442	158143	-7.658	-7.041	ST V-kry L=32 decimation a=33 b=29	jeu8 TS B-kry L=30 colonnes w=8 ordre=54062137 sens=0 inverse
+A8	221	6099	163908	-4.352	-4.244	ST V-kry L=20 colonnes w=7 ordre=1630425 sens=1 inverse	jeu9 ST V-kry L=20 colonnes w=7 ordre=1630425 sens=1 inverse
+A9	115	3719	130066	-3.875	-3.807	ST V-kry L=25 colonnes w=4 ordre=3102 sens=0 inverse	jeu16 ST V-kry L=25 colonnes w=4 ordre=3102 sens=0 inverse
+A10	255	7368	129010	-7.105	-6.506	TS V-std L=32 colonnes w=7 ordre=4532610 sens=1 direct	jeu10 ST B-std L=33 colonnes w=7 ordre=1524063 sens=1 direct
+A11	244	6790	167658	-6.827	-6.214	ST V-std L=25 colonnes w=8 ordre=56203147 sens=0 direct	jeu17 ST V-std L=25 colonnes w=8 ordre=56203147 sens=0 direct

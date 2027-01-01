@@ -1,0 +1,40 @@
+
+== route : couples NOUVEAUX, jeu de base, tous flux ==
+h	K4	melanges min..max (moyenne)	rang K4 (1 = plus haut)	cumul h>=k : K4	melanges min..max	nb melanges >= K4	rang cumul
+1	418456	416256..425772 (420616.3)	17/21	427240	424598..434533	16	17/21
+2	8521	8123..8896 (8588.5)	13/21	8784	8342..9142	11	12/21
+3	254	183..356 (223.2)	4/21	263	190..362	3	4/21
+4	8	0..7 (4.1)	1/21	9	0..7	0	1/21
+5	1	0..1 (0.1)	1/21	1	0..1	3	1/21
+
+== rail : couples NOUVEAUX, jeu de base, tous flux ==
+h	K4	melanges min..max (moyenne)	rang K4 (1 = plus haut)	cumul h>=k : K4	melanges min..max	nb melanges >= K4	rang cumul
+1	178564	175922..180116 (177631.6)	3/21	181695	178890..183131	2	3/21
+2	3065	2815..3139 (2970.5)	4/21	3131	2882..3205	3	4/21
+3	65	36..109 (67.2)	10/21	66	39..112	13	12/21
+4	1	0..7 (2.3)	14/21	1	0..7	18	14/21
+
+== rot : couples NOUVEAUX, jeu de base, tous flux ==
+h	K4	melanges min..max (moyenne)	rang K4 (1 = plus haut)	cumul h>=k : K4	melanges min..max	nb melanges >= K4	rang cumul
+1	1259227	1255009..1264725 (1259818.6)	12/21	1282400	1278610..1288264	13	14/21
+2	22603	22645..23417 (23023.7)	21/21	23173	23249..23979	20	21/21
+3	551	491..608 (549.2)	10/21	570	509..621	6	7/21
+4	17	6..27 (13.2)	4/21	19	6..27	2	3/21
+5	2	0..2 (0.5)	1/21	2	0..2	3	1/21
+
+== tout : couples NOUVEAUX, jeu de base, tous flux ==
+h	K4	melanges min..max (moyenne)	rang K4 (1 = plus haut)	cumul h>=k : K4	melanges min..max	nb melanges >= K4	rang cumul
+1	1856247	1851529..1864238 (1858066.6)	14/21	1891335	1886823..1899989	14	15/21
+2	34189	34099..34945 (34582.7)	18/21	35088	34909..35876	17	18/21
+3	870	767..951 (839.5)	5/21	899	793..970	4	4/21
+4	26	10..34 (19.6)	2/21	29	10..34	1	2/21
+5	3	0..3 (0.7)	1/21	3	0..3	1	1/21
+
+== lectures directes hors mots connus, couples NOUVEAUX (lignes ecrites : h>=4 ou note >= -5.8 ; note -99 = < 30 fenetres) ==
+K4 meilleure note ecrite : -99.000 [route std-S p1=38 p2=10 h=4 route_w=7_mk=0_id=21_idx=0_inverse#1453] ; meilleur melange : -99.000 ; (seuil alerte -5,2 et +0,3 sur le meilleur melange)
+Aucune alerte.
+
+== systemes de K4 a h >= 5 (couples nouveaux ET anciens, marques) ==
+NOUVEAU	route	std-S	p1=2 p2=50	h=5	fixees=36	fenetres=1	note=-99.000	route_w=7_mk=0_id=21_idx=0_inverse#1453	.................OD..EASTNORTHEAST...U................V....S..OBERLINCLOCK.....C..A..K......A..BM
+NOUVEAU	rot	std-S	p1=41 p2=15	h=5	fixees=24	fenetres=0	note=-99.000	rot2_w1=20_s1=0_w2=48_s2=1_mk=0_inverse#6668	.....................EASTNORTHEAST.............................BERLINCLOCK.......................
+NOUVEAU	rot	kry-D	p1=5 p2=43	h=5	fixees=30	fenetres=1	note=-99.000	rot2_w1=34_s1=0_w2=3_s2=1_mk=1_inverse#28453	KTV..................EASTNORTHEAST.L..........................TBERLINCLOCK.X.....................

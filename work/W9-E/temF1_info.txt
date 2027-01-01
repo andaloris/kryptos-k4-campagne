@@ -1,0 +1,1 @@
+permutations 23880 ; systemes testes 193428000

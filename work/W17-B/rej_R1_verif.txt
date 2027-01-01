@@ -1,0 +1,3 @@
+TR1_1	RETROUVE	v attendu 12 v solveur 12 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+TR1_2	NON TESTABLE (v attendu 5)	absent des hits (normal)
+BILAN R1 : testables 1, retrouves 1, non testables 1

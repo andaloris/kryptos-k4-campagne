@@ -1,0 +1,36 @@
+QIII_D_x_p3_0	flux 0	verifs 21	RETROUVE	EARTHSMAN/1	coherents 1
+QIII_D_x_p8_0	flux 0	verifs 16	RETROUVE	CHAPEL/1	coherents 1
+QIII_D_x_p13_0	flux 0	verifs 11	RETROUVE	NOAKES/1	coherents 1
+QIII_D_x_p19_0	flux 0	verifs 9	RETROUVE	PSHERON/1	coherents 1
+QIII_D_x_p26_0	flux 0	verifs 1	RETROUVE	ABLE/1	coherents 2233
+QIII_S_x_p3_0	flux 1	verifs 21	RETROUVE	EASING/1	coherents 1
+QIII_S_x_p8_0	flux 1	verifs 16	RETROUVE	TOWARDS/1	coherents 1
+QIII_S_x_p13_0	flux 1	verifs 11	RETROUVE	AUDITORY/1	coherents 1
+QIII_S_x_p19_0	flux 1	verifs 9	RETROUVE	EFFACING/1	coherents 1
+QIII_S_x_p26_0	flux 1	verifs 1	RETROUVE	TAPPED/1	coherents 3896
+QI_D_std_p3_0	flux 2	verifs 21	RETROUVE	EATER/1	coherents 1
+QI_D_std_p8_0	flux 2	verifs 16	RETROUVE	PECK/1	coherents 1
+QI_D_std_p13_0	flux 2	verifs 11	RETROUVE	LOLLING/1	coherents 1
+QI_D_std_p19_0	flux 2	verifs 9	RETROUVE	TEMPORARY/1	coherents 1
+QI_D_std_p26_0	flux 2	verifs 1	RETROUVE	REHARNESSED/1	coherents 3021
+QI_S_KRY_p3_0	flux 5	verifs 21	RETROUVE	EBBS/1	coherents 2
+QI_S_KRY_p8_0	flux 5	verifs 16	RETROUVE	GRACIOUSLY/1	coherents 1
+QI_S_KRY_p13_0	flux 5	verifs 11	RETROUVE	WONDERMENT/1	coherents 1
+QI_S_KRY_p19_0	flux 5	verifs 9	RETROUVE	INDIVISIBLE/1	coherents 1
+QI_S_KRY_p26_0	flux 5	verifs 1	RETROUVE	NARRATED/1	coherents 3836
+QII_D_KRY_p3_0	flux 8	verifs 21	RETROUVE	ECCLESIASTES/1	coherents 1
+QII_D_KRY_p8_0	flux 8	verifs 16	RETROUVE	CARVING/1	coherents 1
+QII_D_KRY_p13_0	flux 8	verifs 11	RETROUVE	INEFFABLE/1	coherents 2
+QII_D_KRY_p19_0	flux 8	verifs 9	RETROUVE	APTITUDES/1	coherents 1
+QII_D_KRY_p26_0	flux 8	verifs 1	RETROUVE	IMPERFECTLY/1	coherents 2260
+QII_S_std_p3_0	flux 7	verifs 21	RETROUVE	ECLIPTICS/1	coherents 1
+QII_S_std_p8_0	flux 7	verifs 16	RETROUVE	TIERS/1	coherents 1
+QII_S_std_p13_0	flux 7	verifs 11	RETROUVE	UNFORESEEN/1	coherents 1
+QII_S_std_p19_0	flux 7	verifs 9	RETROUVE	PAROXYSM/1	coherents 1
+QII_S_std_p26_0	flux 7	verifs 1	RETROUVE	ESCAPE/1	coherents 1110
+QIV_D_x_p4_0	RETROUVE	EDDIED/1|WINDPIPES/1
+QIV_D_x_p7_0	RETROUVE	INSTANCE/1|POT/1
+QIV_D_x_p10_0	RETROUVE	GRAZES/1|BNOE/1
+QIV_S_x_p5_0	RETROUVE	EDGING/1|BEAVER/1
+QIV_S_x_p9_0	RETROUVE	NEEDFUL/1|INCOMPARABLY/1
+retrouves 35/35

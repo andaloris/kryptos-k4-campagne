@@ -1,0 +1,11 @@
+verif_w23c_d.js delta 1 lots C3,C4,C5 -- 19/12/2026 13:28:58
+C3 : systemes par texte 307500, testables (6 verifications ou plus) 157500 (0 s)
+    K4 par nombre de verifications : 1:388 2:48 ; niveau maximal K4 2, melanges 2 ; coherents a 6 ou plus : K4 0, melanges 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    comparaison a work/W27-B/res/k4_C3_j26_comptes.tsv (jeu 0) : lignes identiques 40, ecarts 0
+C4 : systemes par texte 864528000, testables (6 verifications ou plus) 439236000 (3 s)
+    K4 par nombre de verifications : 1:1572608 2:249978 3:1318 4:141 ; niveau maximal K4 4, melanges 6 ; coherents a 6 ou plus : K4 0, melanges 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3
+    comparaison a work/W27-B/res/k4_C4_j26_comptes.tsv (jeu 0) : lignes identiques 77, ecarts 0
+C5 : systemes par texte 10965667200, testables (6 verifications ou plus) 5571266400 (22 s)
+    K4 par nombre de verifications : 1:20472980 2:3428030 3:37564 4:2862 5:68 6:3 ; niveau maximal K4 6, melanges 7 ; coherents a 6 ou plus : K4 3, melanges 2 4 0 0 0 0 4 10 2 0 3 6 17 18 0 2 0 3 0 14
+    comparaison a work/W27-B/res/k4_C5_j26_comptes.tsv (jeu 0) : lignes identiques 97, ecarts 0
+duree 22 s

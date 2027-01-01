@@ -1,0 +1,23 @@
+J1 RK type a p 3 tableau 1 signe -1 flux W17012 lettre fausse en 21 (jeu 1) : RETROUVE au jeu 1 (coherent v=8) ; autres jeux : j0 incoherent, j13 incoherent, j14 incoherent, j24 incoherent
+J2 RK type b p 7 tableau 0 signe 1 flux W9000 lettre fausse en 33 (jeu 13) : RETROUVE au jeu 13 (coherent v=1) ; autres jeux : j0 incoherent, j1 incoherent, j14 incoherent, j24 incoherent
+J3 RK type c p 1 tableau 1 signe 1 flux W15 lettre fausse en 63 (jeu 14) : RETROUVE au jeu 14 (coherent v=8) ; autres jeux : j0 incoherent, j1 incoherent, j13 incoherent, j24 incoherent
+J4 RK type d p 5 tableau 0 signe -1 flux W17429 lettre fausse en 73 (jeu 24) : RETROUVE au jeu 24 (coherent v=3) ; autres jeux : j0 incoherent, j1 incoherent, j13 coherent v=3, j14 incoherent
+J5 GR type a p 2 tableau 0 signe 1 flux 5:90817:R2 lettre fausse en 26 (jeu 6) : RETROUVE au jeu 6 (coherent v=9) ; autres jeux : j0 incoherent, j19 incoherent, j14 incoherent, j1 incoherent
+J6 GR type b p 6 tableau 1 signe -1 flux 3:407:R1 lettre fausse en 68 (jeu 19) : RETROUVE au jeu 19 (coherent v=0) ; autres jeux : j0 incoherent, j6 incoherent, j14 incoherent, j1 incoherent
+J7 GR type d p 7 tableau 1 signe 1 flux 5:99998:R1 lettre fausse en 63 (jeu 14) : RETROUVE au jeu 14 (coherent v=5) ; autres jeux : j0 incoherent, j6 incoherent, j19 incoherent, j1 incoherent
+J8 GR type c p 4 tableau 0 signe -1 flux 2:73:R2 lettre fausse en 21 (jeu 1) : MANQUE au jeu 1 (incoherent) ; autres jeux : j0 incoherent, j6 incoherent, j19 incoherent, j14 incoherent
+temoins retrouves au jeu qui retire la lettre fausse : 7/8 ; incoherents a tous les autres jeux essayes (dont le jeu de base) : 7/8
+NOTES de la session principale (26/12) :
+- J8 : le flux Gromark « 2:73:R2 » est un doublon de « 2:73:R1 » (a 2 chiffres les deux regles donnent le meme flux) ;
+  le recomptage ne garde que la premiere apparition. Sous cet identifiant, J8 est RETROUVE au jeu 1 (v = 6) et
+  incoherent aux jeux 0, 6, 14, 19. Bilan : 8 temoins retrouves sur 8 au jeu qui retire la lettre fausse.
+- J4 : le vrai systeme est coherent aux jeux 5, 10, 13, 23 et 24 (v = 3 a chaque fois ; passe des 25 jeux dans
+  work/W28-V/tem_tous_jeux/), incoherent au jeu de base. Ce n'est pas un defaut du recomptage. La lettre supposee K en 73
+  donne un noeud du masque (9) qui n'apparait dans aucune autre equation : elle ne casse aucun cycle. La lettre
+  plantee (B) donne le noeud 0, qui est celui de la position 30 : des que les autres equations fixent l'ecart entre
+  les rangs de cle 0 et 3, les noeuds 9 et 0 prennent la meme valeur et le masque n'est plus injectif. Retirer la
+  position 73, la position 30, ou un maillon de la chaine qui relie ces deux rangs (positions 25, 33, 72) leve la
+  contradiction. Consequence pour la lecture des resultats : un jeu retire ne designe pas toujours la lettre fausse ;
+  un meme systeme peut etre porte par plusieurs jeux (c'est pourquoi on compte les systemes DISTINCTS).
+  (Une premiere version de cette note donnait une explication fausse, « meme lettre chiffree en 33 et 73 » :
+  verifie, les lettres different ; corrige ici.)

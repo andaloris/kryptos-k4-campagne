@@ -1,0 +1,23 @@
+temoins lot 2 (W14-M) Fri Dec 18 2026 17:48:39 GMT+0100 (heure normale d’Europe centrale)
+fenetres : 17430
+W1 M,V,RK std p3 s=+1 (kind a) fenetre 300
+  chiffre ZPOHHTOJDNQDGDYYIMYOOKLUWVOQPPKIXXAXCGMCZOOCTZDUFEOCQKOJAHPHRDYEREMTUTUDFMTHEAKTCSWOHUJBTBZOGSQBY
+  cellule {"kind":0,"p":3,"A":0,"si":0} checks(bloc) 9 checks(isolee) 9 ; melanges coherents 0/20 -> TESTABLE ; cellules coherentes du temoin sur cette fenetre 2/112 ; TROUVE
+W2 V,M,RK KRYPTOS p5 s=-1 (kind b) fenetre 5000
+  chiffre HHTPKIRKYUMAXQLHJIOFZYEYCCCFFZCHOAEMYQSSQMUWRRTNBMDXOJIEQPYZBYJPQJNYCBLNROHXDQCOYAUHQCUSEVQZSLJZR
+  cellule {"kind":1,"p":5,"A":1,"si":1} checks(bloc) 7 checks(isolee) 7 ; melanges coherents 0/20 -> TESTABLE ; cellules coherentes du temoin sur cette fenetre 1/112 ; TROUVE
+W3 V,RK,M std p2 s=+1 (kind c) fenetre 9000
+  chiffre EIAAZFFZMFAEICHCAGSAKCQEQPMMDWWHRVMCDABADWIKSWPOYCBWUMNYKIDYKFYIQBTCPUTTYAHXXSXWOBJQVLCNOYGKSREIH
+  cellule {"kind":2,"p":2,"A":0,"si":0} checks(bloc) 7 checks(isolee) 7 ; melanges coherents 0/20 -> TESTABLE ; cellules coherentes du temoin sur cette fenetre 3/112 ; TROUVE
+W4 RK,M,V KRYPTOS p7 s=+1 (kind d) fenetre 12000
+  chiffre ERKNUWPOPVKKJXYGJPZQENZNKWGFKOVVJKYDNJQECWUBLQFPMXFFPOXIYPLOSAAOBVTLLSWPPGZSTZKFPKFVHEDMYAQDXLLNU
+  cellule {"kind":3,"p":7,"A":1,"si":0} checks(bloc) 3 checks(isolee) 3 ; melanges coherents 0/20 -> TESTABLE ; cellules coherentes du temoin sur cette fenetre 1/112 ; TROUVE
+W5 M,RK,V std p7, RK s=-1 puis V Beaufort : C = k - rho(P) + t, donc la cellule attendue est s=+1 (V Beaufort inverse le signe de t par rapport au masque ; premiere version du test attendait s=-1 par erreur de ma part, solveur inchange) (kind a) fenetre 17000
+  chiffre YPSUYZDOXIWAWLMSZLAPTPYMHVMSPFKKOGCDGJHOYHJBZHFGBHNVWYQQLOPVAVIQWBXNSOPRCTLHBYBYYYRESMWOVZMZZDVXE
+  cellule {"kind":0,"p":7,"A":0,"si":0} checks(bloc) 5 checks(isolee) 5 ; melanges coherents 0/20 -> TESTABLE ; cellules coherentes du temoin sur cette fenetre 1/112 ; TROUVE
+W6 M,V,RK KRYPTOS p1 s=-1 (kind a, petite periode) fenetre 40
+  chiffre DVGJABMKSRRMLEQDICUCXBDMUDPZYWSAHQBIHTGOCJQZTVUXBAJIOZMANBPXLTLVGFMHBULFMMEJXJGWUHYPRZBLGVOBJYXAB
+  cellule {"kind":0,"p":1,"A":1,"si":1} checks(bloc) 11 checks(isolee) 11 ; melanges coherents 0/20 -> TESTABLE ; cellules coherentes du temoin sur cette fenetre 14/112 ; TROUVE
+RESUME : trouves 6/6 ; testables 6 dont trouves 6
+Lettre connue fausse : sans objet au lot 2 (jeu de base seul).
+

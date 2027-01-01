@@ -1,0 +1,14 @@
+lot L2_P_ACGR (P) AC,GR delta 1 jeu base
+flux : AC(96 lags, 444 configurations) x 221082 ; cellules 785283264 ; testables 738559907 ; mortes 738085038 ; duree 220.1 s
+K4 coherent 45845708 (dont testables 474869, v>=6 testables 0) ; melanges coherents min-moy-max 45585097-45772142.9-45884182 ; rang K4 5/21
+rang equitable leave-one-out : K4 474869, melanges 346076-413934.3-497081 ; rang 3/21
+histogramme v (K4 coherent TESTABLE) : 1:423098 2:51674 3:96 4:1
+histogramme v (K4 coherent, toutes) : 0:45341549 1:452388 2:51674 3:96 4:1
+histogramme v (melanges coherents testables LOO, somme) : 1:7507550 2:769249 3:1846 4:40 5:1
+histogramme v (melanges coherents, toutes, somme des 20) : 0:906834055 1:7837666 2:769249 3:1846 4:40 5:1 ; v max K4 4 ; v max melanges 5
+K4 coherent a v>=4 : 1 ; v>=6 : 0
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 474869 ; meilleur score K4 aucun
+par texte (K4 puis M01-M20), cellules coherentes LOO-testables a v>=3 : 97 107 118 85 69 47 206 81 71 96 50 109 83 194 154 60 75 56 77 61 88
+par texte, a v>=4 : 1 0 8 1 2 0 0 1 2 2 2 0 1 5 0 0 6 5 0 0 6
+coherentes par texte : 45845708 45773365 45775195 45751494 45820498 45872137 45693128 45880017 45785261 45758437 45719238 45585097 45849825 45836859 45620020 45788747 45884182 45679920 45751721 45831874 45785842

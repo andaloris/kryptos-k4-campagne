@@ -1,0 +1,26 @@
+E84 (W26-C, 19/12) MAP v3 of the stackings: work/W26-C/carte_v3.md (reading only, no computation on K4). It
+    replaces work/W20-C/carte_v2.md: state of every cell after E69-E83, the 84 "not done" lines of E50-E83, what
+    is left. Class A1 (three aligned stages): 195 covered where testable, 27 partial, 414 empty (115 of
+    plausibility 2, ALL with a keyword tableau; 299 of plausibility 1). The seven "testable in minutes" lines of
+    map v2 have all been launched: what is left in minutes is scope closures only, NO new family; 11 hour-scale
+    tracks untouched (the user's agreement required); the untestable part is unchanged.
+    CORRECTIONS to earlier entries (T1 and T3 checked in the sources by the main session; no verdict is reversed):
+    (1) LABELS. E50 lot 1, E59 C2 and C3, E61 C2 and E62 with autokey say DEAD where K4 is consistent in cells at
+    0-4 checks, like the shuffles (27 cells; 63; 12,182; 6,598; 4 checks at most). Read them as "nothing at 6
+    checks or more, NOT DISCRIMINATING below", as E70, E72, E79, E80 say for the same situation.
+    (2) HOLE. Lost or added letter + ciphertext autokey in the old "27 crib sets" (E50 lot 1; E55 H3 presumed, code
+    not read): work/W14-M/cells14.js shifts the key rank but reads the autokey source at the ENGRAVED index
+    i - L. That is right only when the lost letter lies before every source read from the second crib; the cases
+    where it falls among or after those sources are NOT covered (E74 enumerates g for key + streams, nothing
+    does it for mask + key + autokey). (3) E59 C4 under a lost letter is in no entry.
+    (4) CRITERIA differ between entries: alert threshold at 6 checks (E75, E80) or 8 (E59, E74); three
+    definitions of "testable" (at most 1 consistent shuffle; 6 structural checks or more; others in E64, E66,
+    E80 P1). The first one counts cells at 0 checks as testable: it must not be read as "dead".
+    (5) The "25 crib sets" of E75 and E76 are the base set + 24 letter-removed sets, not the shifted sets 25-26.
+    (6) Verified without text (work/W26-C/paires_tat.txt): E65 + E82 cover the 25 ordered pairs of families
+    (keyword columns, routes, rail, simple and double rotations; simple rotations = 280).
+    (7) E83 adds to E80 only 12 K4 systems at 6 checks or more, all read, unreadable.
+    Closures proposed (minutes each, expected: nothing): a1 reading of the 92 mask + key + autokey cells called
+    dead; a2 the same model under a lost letter with g enumerated; a3 E75 and E71 on the shifted sets; a4
+    different tableaux per stage for E58 B1, B3-B5 and E60 G1-G4; a5 letter-removed sets for the masked lots;
+    a6 missing orders of mask + autokey.

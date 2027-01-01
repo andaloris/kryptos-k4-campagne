@@ -1,0 +1,8 @@
+verif_w24a.js F1 -- 19/12/2026 05:34:12
+K4 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 20, coherentes a 6 ou plus 0 (non triviales 0) (0 s)
+Y1 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 25, coherentes a 6 ou plus 2 (non triviales 2) (0 s)
+Y2 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 19, coherentes a 6 ou plus 1 (non triviales 1) (0 s)
+Y3 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 32, coherentes a 6 ou plus 2 (non triviales 2) (0 s)
+Y4 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 27, coherentes a 6 ou plus 0 (non triviales 0) (0 s)
+Y5 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 23, coherentes a 6 ou plus 0 (non triviales 0) (0 s)
+Y6 : cellules 412, a 6 verifications possibles ou plus 312, coherentes 18, coherentes a 6 ou plus 0 (non triviales 0) (0 s)

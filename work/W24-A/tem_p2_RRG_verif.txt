@@ -1,0 +1,3 @@
+RRG_1	RRG a0c-p c=15 GR1_4107+|RK10+|RK2440-	v_attendu=23 (n=24)	RETROUVE : c 15/15 v 23/23 ; 1 coherents de ce flux pour ce texte
+RRG_2	RRG a1c+p c=0 GR1_73-|RK1094-|RK2600-	v_attendu=23 (n=24)	RETROUVE : c 0/0 v 23/23 ; 1 coherents de ce flux pour ce texte
+RRG_3	RRG a0c+p c=25 GR1_90851+|RK1804+|RK270+	v_attendu=23 (n=24)	RETROUVE : c 25/25 v 23/23 ; 2 coherents de ce flux pour ce texte

@@ -1,0 +1,8 @@
+chiffre=K4 cribs=24 fils=7
+  reprise w17_d0_m0 : 410/4080 taches deja faites
+  w17_d0_m0 : 500/4080 taches, 2,73E+010 noeuds, 738 compatibles, 60 s
+  w17_d0_m0 : 593/4080 taches, 3,20E+010 noeuds, 1548 compatibles, 120 s
+  w17_d0_m0 : 693/4080 taches, 3,72E+010 noeuds, 1642 compatibles, 180 s
+  w17_d0_m0 : 817/4080 taches, 4,24E+010 noeuds, 2050 compatibles, 241 s
+  w17_d0_m0 : 906/4080 taches, 4,72E+010 noeuds, 2302 compatibles, 301 s
+  w17_d0_m0 : 1174/4080 taches, 5,24E+010 noeuds, 3546 compatibles, 361 s

@@ -1,0 +1,12 @@
+DEBUT 11:27:42
+R fini 11:28:04
+A delta -1 petits lots finis 11:28:37
+G delta -1 fini 11:28:50
+A delta 1 petits lots finis 11:28:57
+A delta -1 fini 11:29:24
+A delta 1 fini 11:30:30
+H delta -1 fini 11:30:46
+G delta 1 fini 11:31:02
+H delta 1 fini 11:38:00
+NOTE 11:38:00 : chaine H delta 1 (AGG, K4) ARRETEE par la session principale apres 10 minutes ; relancee avec l'index de secours (verif_w25b_p2.js modifie a 11:38).
+FINI 11:38:00

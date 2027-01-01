@@ -1,0 +1,4 @@
+texte	cellules	cellules_v>=4	v_max	coherentes_v>=4	non_resolues	histogramme_v_des_coherentes
+N1	73728	1795	12	1	0	10:1
+N2	73728	1632	12	1	0	9:1
+N3	73728	1838	12	1	0	6:1

@@ -1,0 +1,1 @@
+ALERTES lot 2 (K4 coherent, 0 melange coherent, checks >= 6) : 0

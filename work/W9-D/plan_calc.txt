@@ -1,0 +1,107 @@
+D1 : p2 -> verifications (24 - rangs distincts) ; systemes ; E[coincidences testables >=4]
+  p2=1 verif=23 systemes=2.49e+8 lfp=32.5 E=7.10e-25
+  p2=2 verif=22 systemes=2.49e+8 lfp=31.1 E=1.85e-23
+  p2=3 verif=21 systemes=2.49e+8 lfp=29.7 E=4.80e-22
+  p2=4 verif=20 systemes=2.49e+8 lfp=28.3 E=1.25e-20
+  p2=5 verif=19 systemes=2.49e+8 lfp=26.9 E=3.24e-19
+  p2=6 verif=18 systemes=2.49e+8 lfp=25.5 E=8.44e-18
+  p2=7 verif=17 systemes=2.49e+8 lfp=24.1 E=2.19e-16
+  p2=8 verif=16 systemes=2.49e+8 lfp=22.6 E=5.70e-15
+  p2=9 verif=15 systemes=2.49e+8 lfp=21.2 E=1.48e-13
+  p2=10 verif=14 systemes=2.49e+8 lfp=19.8 E=3.86e-12
+  p2=11 verif=13 systemes=2.49e+8 lfp=18.4 E=1.00e-10
+  p2=12 verif=12 systemes=2.49e+8 lfp=17.0 E=2.61e-9
+  p2=13 verif=11 systemes=2.49e+8 lfp=15.6 E=6.78e-8
+  p2=14 verif=11 systemes=2.49e+8 lfp=15.6 E=6.78e-8
+  p2=15 verif=9 systemes=2.49e+8 lfp=12.7 E=4.58e-5
+  p2=16 verif=8 systemes=2.49e+8 lfp=11.3 E=1.19e-3
+  p2=17 verif=7 systemes=2.49e+8 lfp=9.9 E=3.10e-2
+  p2=18 verif=7 systemes=2.49e+8 lfp=9.9 E=3.10e-2
+  p2=19 verif=9 systemes=2.49e+8 lfp=12.7 E=4.58e-5
+  p2=20 verif=11 systemes=2.49e+8 lfp=15.6 E=6.78e-8
+  p2=21 verif=11 systemes=2.49e+8 lfp=15.6 E=6.78e-8
+  p2=22 verif=9 systemes=2.49e+8 lfp=12.7 E=4.58e-5
+  p2=23 verif=7 systemes=2.49e+8 lfp=9.9 E=3.10e-2
+  p2=24 verif=5 systemes=2.49e+8 lfp=7.1 E=2.09e+1
+  p2=25 verif=3 systemes=2.49e+8 lfp=4.2 E=0.00e+0 (non testable)
+  p2=26 verif=1 systemes=2.49e+8 lfp=1.4 E=0.00e+0 (non testable)
+D1 total E (jeu de base, un texte) = 2.10e+1
+D2a : L -> paires, verifications
+  L=1 paires=22 verif=21 E=1.26e-23
+  L=2 paires=20 verif=19 E=8.54e-21
+  L=3 paires=18 verif=17 E=5.77e-18
+  L=4 paires=16 verif=15 E=3.90e-15
+  L=5 paires=14 verif=13 E=2.64e-12
+  L=6 paires=12 verif=11 E=1.78e-9
+  L=7 paires=10 verif=9 E=1.21e-6
+  L=8 paires=8 verif=7 E=8.15e-4
+  L=9 paires=6 verif=5 E=5.51e-1
+  L=10 paires=4 verif=3 (non testable)
+  L=11 paires=2 verif=1 (non testable)
+  L=12 paires=1 verif=0 (non testable)
+  L=30 paires=1 verif=0 (non testable)
+  L=31 paires=2 verif=1 (non testable)
+  L=32 paires=3 verif=2 (non testable)
+  L=33 paires=4 verif=3 (non testable)
+  L=34 paires=5 verif=4 E=1.43e+1
+  L=35 paires=6 verif=5 E=5.51e-1
+  L=36 paires=7 verif=6 E=2.12e-2
+  L=37 paires=8 verif=7 E=8.15e-4
+  L=38 paires=9 verif=8 E=3.13e-5
+  L=39 paires=10 verif=9 E=1.21e-6
+  L=40 paires=11 verif=10 E=4.63e-8
+  L=41 paires=11 verif=10 E=4.63e-8
+  L=42 paires=11 verif=10 E=4.63e-8
+  L=43 paires=10 verif=9 E=1.21e-6
+  L=44 paires=9 verif=8 E=3.13e-5
+  L=45 paires=8 verif=7 E=8.15e-4
+  L=46 paires=7 verif=6 E=2.12e-2
+  L=47 paires=6 verif=5 E=5.51e-1
+  L=48 paires=5 verif=4 E=1.43e+1
+  L=49 paires=4 verif=3 (non testable)
+  L=50 paires=3 verif=2 (non testable)
+  L=51 paires=2 verif=1 (non testable)
+  L=52 paires=1 verif=0 (non testable)
+D2a total E = 3.03e+1
+D2b : L -> positions connues avec i >= L (tout le chiffre est connu), verifications = n-1
+  L=1 n=24 verif=23 E=1.87e-26
+  L=2 n=24 verif=23 E=1.87e-26
+  L=3 n=24 verif=23 E=1.87e-26
+  L=10 n=24 verif=23 E=1.87e-26
+  L=20 n=24 verif=23 E=1.87e-26
+  L=30 n=15 verif=14 E=1.01e-13
+  L=40 n=11 verif=10 E=4.63e-8
+  L=50 n=11 verif=10 E=4.63e-8
+  L=60 n=11 verif=10 E=4.63e-8
+  L=68 n=6 verif=5 E=5.51e-1
+  L=69 n=5 verif=4 E=1.43e+1
+  L=70 n=4 verif=3 (non testable)
+  L=80 n=0 verif=-1 (non testable)
+  L=90 n=0 verif=-1 (non testable)
+D2b total E = 1.49e+1
+D2c : p -> verifications (24 - classes distinctes), d 1..25 libre, deux signes de P
+  p=1 verif=23 E=4.67e-25
+  p=2 verif=22 E=1.21e-23
+  p=3 verif=21 E=3.16e-22
+  p=4 verif=20 E=8.21e-21
+  p=5 verif=19 E=2.13e-19
+  p=6 verif=18 E=5.55e-18
+  p=7 verif=17 E=1.44e-16
+  p=8 verif=16 E=3.75e-15
+  p=9 verif=15 E=9.75e-14
+  p=10 verif=14 E=2.54e-12
+  p=11 verif=13 E=6.59e-11
+  p=12 verif=12 E=1.71e-9
+  p=13 verif=11 E=4.46e-8
+  p=14 verif=11 E=4.46e-8
+  p=15 verif=9 E=3.01e-5
+  p=16 verif=8 E=7.83e-4
+  p=17 verif=7 E=2.04e-2
+  p=18 verif=7 E=2.04e-2
+  p=19 verif=9 E=3.01e-5
+  p=20 verif=11 E=4.46e-8
+  p=21 verif=11 E=4.46e-8
+  p=22 verif=9 E=3.01e-5
+  p=23 verif=7 E=2.04e-2
+  p=24 verif=5 E=1.38e+1
+D2c total E = 1.38e+1

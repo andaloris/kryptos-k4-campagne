@@ -1,0 +1,3 @@
+verif_mv.js RK delta=1 textes 0-0 de work/W21-V/mv_tem_RK_1.txt ; flux 17430 ; cellules par texte 1952160 -- 19/12/2026 03:03:46
+MV07 : 7 cellules coherentes ; v1:5 v2:1 v5:1 (0 s)
+non resolus (plafond de recherche atteint, comptes coherents) : 0 ; duree 0 s

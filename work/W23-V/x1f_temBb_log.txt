@@ -1,0 +1,4 @@
+verif_x1f.js lot Bb textes 0-1 de work/W23-V/x1f_tem_Bb.txt -- 19/12/2026 04:29:44
+XB3 (174 s) : cellules avec arete 6832560, coherentes 2710204 [0:2538887 1:155593 2:15723 10:1]
+XB4 (345 s) : cellules avec arete 6832560, coherentes 2732361 [0:2548053 1:173436 2:10871 5:1]
+non resolues (plafond du retour arriere) : 0 ; duree 345 s

@@ -1,0 +1,5 @@
+texte	verifications	cellules_coherentes
+W_X2_AP_L3_7_8	0	8074
+W_X2_AP_L3_7_8	1	490
+W_X2_AP_L3_7_8	2	59
+W_X2_AP_L3_7_8	4	14

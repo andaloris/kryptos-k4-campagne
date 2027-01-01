@@ -1,0 +1,25 @@
+lot D flux 0-221082 L 1-12 (decalages avec arete : 12) ; duree 119.5 s ; 04:45:26
+place a : cellules testees 21223872
+  cellules coherentes : K4 8811 ; melanges min 6203 max 16105 (M20)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=2 : 8797 / 8797 / 8175 / 16103
+   v=4 : 0 / 0 / 0 / 3
+   v=5 : 14 / 14 / 14 / 33
+  liste K4 (v >= 3) : 14 cellules
+place b : cellules testees 21223872
+  cellules coherentes : K4 6726 ; melanges min 4199 max 22350 (M20)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=2 : 6716 / 6716 / 6166 / 22349
+   v=4 : 1 / 1 / 1 / 3
+   v=5 : 9 / 9 / 9 / 58
+  liste K4 (v >= 3) : 10 cellules
+place c : cellules testees 21223872
+  cellules coherentes : K4 772076 ; melanges min 320618 max 922360 (M08)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 627634 / 20822 / 6918 / 766714
+   v=1 : 130170 / 39663 / 21848 / 144915
+   v=2 : 12943 / 8904 / 5845 / 14901
+   v=3 : 1191 / 1034 / 814 / 773
+   v=4 : 130 / 127 / 110 / 42
+   v=5 : 8 / 8 / 8 / 4
+  liste K4 (v >= 3) : 1329 cellules

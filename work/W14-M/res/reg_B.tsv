@@ -1,0 +1,13 @@
+p	cellules	testables	mortes	K4_coherentes	K4_coh_testables	K4_checks>=6	alertes	rang_K4_toutes	rang_K4_testables	melanges_min	melanges_moy	melanges_max	melanges_testables_min	melanges_testables_max
+1	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+2	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+3	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+4	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+5	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+6	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+7	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+8	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+9	4	4	4	0	0	0	0	1/21	1/21	0	0.0	0	0	0
+10	4	4	4	0	0	0	0	2/21	2/21	0	0.1	1	0	1
+11	4	3	3	0	0	0	0	7/21	2/21	0	0.3	1	0	1
+12	4	2	2	0	0	0	0	9/21	1/21	0	0.5	2	0	0

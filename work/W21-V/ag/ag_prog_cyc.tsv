@@ -1,0 +1,7 @@
+texte	variante	cycles	nb_coherents
+D7P1	KSS flux@1 V ea+ eb-	10	2
+D7P1	KSS flux@1 V ea+ eb-	14	2
+D7P1	KSS flux@1 V ea- eb+	10	2
+D7P1	KSS flux@1 V ea- eb+	14	2
+D7P2	SKS flux@3 B ea- eb-	10	1
+D7P2	SKS flux@3 B ea- eb-	14	1

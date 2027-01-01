@@ -1,0 +1,24 @@
+12:24:02 debut delta 1 O1 textes 0-10
+fini
+12:30:13 fin delta 1 O1 textes 0-10 en 371 s
+12:30:13 debut delta 1 O1 textes 11-20
+fini
+12:36:31 fin delta 1 O1 textes 11-20 en 378 s
+12:36:31 debut delta 1 O3 textes 0-10
+fini
+12:42:51 fin delta 1 O3 textes 0-10 en 380 s
+12:42:51 debut delta 1 O3 textes 11-20
+fini
+12:49:10 fin delta 1 O3 textes 11-20 en 379 s
+12:49:10 debut delta -1 O1 textes 0-10
+fini
+12:55:43 fin delta -1 O1 textes 0-10 en 393 s
+12:55:43 debut delta -1 O1 textes 11-20
+fini
+13:02:04 fin delta -1 O1 textes 11-20 en 381 s
+13:02:04 debut delta -1 O3 textes 0-10
+fini
+13:07:40 fin delta -1 O3 textes 0-10 en 336 s
+13:07:40 debut delta -1 O3 textes 11-20
+fini
+13:13:21 fin delta -1 O3 textes 11-20 en 341 s

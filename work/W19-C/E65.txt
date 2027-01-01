@@ -1,0 +1,13 @@
+E65 (W19-C, 18/12) KEY BETWEEN TWO TRANSPOSITIONS (T, key, T), outside the columnar case of E16: Q[T1[i]] = P[i], a FREE
+    periodic key of period 1-16 on the intermediate text, C[T2[j]] = S(Q[j]); 2 tableaux x 2 signs. T1 and T2 among:
+    columnar orders of the 132 thematic keywords (468 permutations), routes (14,760), rail fence (4,506), rotations
+    (34,002). Lots: keyword x keyword with at least one word of 9 letters or more (74,624 pairs); keyword x
+    structured and back (5.0e7); rail and routes among themselves (3.7e8); simple rotations x everything and back
+    (3.0e7); rail x double rotations and back (3.0e8). 7.5e8 pairs, 4.8e10 systems per text, every one with 8 checks
+    or more; expected by chance 3.7e-3 per text. K4 and each of the 20 shuffles: NO consistent system in any lot.
+    Witnesses 17/17 (+ 6 regression); fast test against a naive one on a test crib set; regression identity x W5-C
+    columns: nothing (E6, E48). Main session, separate code: families and table without text rebuilt (0
+    discrepancy); the agent's test set recounted on the keyword lot (126 systems, identical); the five lots
+    recounted ENTIRELY for the 21 texts (0 everywhere); 20 own planted witnesses found 20/20 by both programs.
+    DEAD in scope. Not covered: routes x rotations, double rotations among themselves; period above 16;
+    letter-removed sets.

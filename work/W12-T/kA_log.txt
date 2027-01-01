@@ -1,0 +1,22 @@
+A : 194240 transpositions engendrees, 112624 groupes (lignes restreintes x classe)
+A K4 fait ; coh3 jeu0=169 tous=5089 best0=-7,43 bestAll=-6,89
+A M01 fait ; coh3 jeu0=232 tous=6752 best0=-7,34 bestAll=-6,92
+A M02 fait ; coh3 jeu0=337 tous=8436 best0=-7,39 bestAll=-7,03
+A M03 fait ; coh3 jeu0=222 tous=6267 best0=-7,58 bestAll=-6,78
+A M04 fait ; coh3 jeu0=295 tous=7558 best0=-7,53 bestAll=-6,47
+A M05 fait ; coh3 jeu0=242 tous=6913 best0=-7,51 bestAll=-6,59
+A M06 fait ; coh3 jeu0=311 tous=8405 best0=-7,00 bestAll=-6,53
+A M07 fait ; coh3 jeu0=270 tous=7727 best0=-7,30 bestAll=-6,63
+A M08 fait ; coh3 jeu0=200 tous=5940 best0=-7,62 bestAll=-6,87
+A M09 fait ; coh3 jeu0=188 tous=5534 best0=-7,47 bestAll=-7,04
+A M10 fait ; coh3 jeu0=294 tous=7619 best0=-7,38 bestAll=-7,01
+A M11 fait ; coh3 jeu0=489 tous=11970 best0=-6,90 bestAll=-6,64
+A M12 fait ; coh3 jeu0=382 tous=10004 best0=-7,53 bestAll=-6,76
+A M13 fait ; coh3 jeu0=118 tous=4055 best0=-7,70 bestAll=-7,10
+A M14 fait ; coh3 jeu0=206 tous=5642 best0=-7,18 bestAll=-6,95
+A M15 fait ; coh3 jeu0=258 tous=6783 best0=-7,28 bestAll=-6,94
+A M16 fait ; coh3 jeu0=173 tous=5291 best0=-6,85 bestAll=-6,66
+A M17 fait ; coh3 jeu0=198 tous=6203 best0=-6,74 bestAll=-6,57
+A M18 fait ; coh3 jeu0=437 tous=10687 best0=-7,09 bestAll=-6,72
+A M19 fait ; coh3 jeu0=158 tous=5000 best0=-7,47 bestAll=-6,82
+A M20 fait ; coh3 jeu0=348 tous=8811 best0=-7,02 bestAll=-6,59

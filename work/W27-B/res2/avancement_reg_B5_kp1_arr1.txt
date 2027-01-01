@@ -1,0 +1,6 @@
+12:23:16 debut B5 21 textes 16 variantes
+12:23:16 taches 800/1920 t=0 s
+12:23:16 taches 850/1920 t=0 s
+12:23:17 taches 950/1920 t=0 s
+12:23:17 taches 1000/1920 t=0 s
+12:23:17 taches 1050/1920 t=0 s

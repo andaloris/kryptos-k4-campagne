@@ -1,0 +1,16 @@
+lot_Q1_rall : tests/texte=44509920 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q1_mc : tests/texte=393120 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q1_w5clo : tests/texte=27595680 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q1_w5c8 : tests/texte=135448320 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q2_rall : tests/texte=44509920 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q2_mc : tests/texte=393120 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q2_w5clo : tests/texte=27595680 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non
+lot_Q2_w5c8 : tests/texte=135448320 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,0,0 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non

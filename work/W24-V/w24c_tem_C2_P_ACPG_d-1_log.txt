@@ -1,0 +1,2 @@
+verif_w24c.js P_ACPG delta -1 -- 19/12/2026 06:10:57 ; configurations 404, flux 600
+C2 : cellules 1939200, coherentes 133110 [0:132692 1:382 2:34 11:2] (0 s)

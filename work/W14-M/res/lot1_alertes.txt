@@ -1,0 +1,3 @@
+ALERTES lot 1 (K4 coherent, 0 melange coherent, checks >= 6)
+analyse B : 0 ; analyse S : 0
+--- S ---

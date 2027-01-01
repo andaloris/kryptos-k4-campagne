@@ -1,0 +1,12 @@
+A1	RETROUVE	jeu 0	ST	V-std	L=19	colonnes w=7 ordre=3051624 sens=0 direct	verifs=9 note=-4.216 nq=42 fixees=75
+A2	RETROUVE	jeu 0	TS	B-kry	L=21	colonnes w=7 ordre=6240153 sens=1 direct	verifs=15 note=-99.000 nq=18 fixees=42
+A3	RETROUVE	jeu 0	ST	W-std	L=38	decimation a=38 b=11	verifs=9 note=-99.000 nq=6 fixees=30
+A4	RETROUVE	jeu 0	TS	V-kry	L=20	colonnes w=5 ordre=24031 sens=0 direct	verifs=13 note=-99.000 nq=13 fixees=55
+A5	NON RETROUVE	jeu 0	TS	W-kry	L=52	colonnes w=6 ordre=415032 sens=1 inverse	
+A6	RETROUVE	jeu 6	ST	B-std	L=21	decimation a=59 b=5	verifs=10 note=-4.725 nq=36 fixees=65
+A7	RETROUVE	jeu 0	TS	V-std	L=38	decimation a=78 b=40	verifs=12 note=-99.000 nq=3 fixees=31
+A8	RETROUVE	jeu 0	ST	W-kry	L=20	colonnes w=7 ordre=1630425 sens=1 inverse	verifs=11 note=-4.352 nq=32 fixees=65
+A9	RETROUVE	jeu 0	ST	V-kry	L=25	colonnes w=4 ordre=3102 sens=0 inverse	verifs=3 note=-3.875 nq=48 fixees=81
+A10	RETROUVE	jeu 0	TS	B-std	L=17	colonnes w=3 ordre=201 sens=0 direct	verifs=14 note=-99.000 nq=24 fixees=60
+A11	COHERENT mais 7 rivaux	jeu 0	TS	W-kry	L=52	colonnes w=3 ordre=102 sens=1 inverse	verifs=5 note=-99.000 nq=10 fixees=38
+Retrouves : 9 / 11

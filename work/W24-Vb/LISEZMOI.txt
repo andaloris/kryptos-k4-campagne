@@ -1,0 +1,5 @@
+work/W24-Vb/ : session principale, vague 24. COPIE des programmes du sous-agent W24-B (lot24.js, lib21.js, cells21.js,
+cells24.js, non modifies) pour les faire tourner sur MES temoins (work/W24-V/w24b1_tem_U*.txt) sans rien ecrire dans son
+dossier : lot24.js ecrit ses sorties a cote de lui (res/), et lib21.js cherche la racine deux niveaux au-dessus.
+Lancement : work/W24-V/lance_agent_b1.sh. Sorties : work/W24-Vb/res/TU*_k4cells.tsv, verdict work/W24-V/w24b1_agent_verdict.txt.
+Retouche de la copie : lib21.js sans le garde-fou « premier texte != K4 » (work/W24-V/patch_copie_lib21.js) ; original garde dans lib21_original.js.

@@ -1,0 +1,122 @@
+Textes : 21 (K4 + 20 melanges). Comptes de systemes coherents (tous flux, tous couples de periodes, toutes transpositions).
+
+== jeu 0 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1333099	1273808..1409191 (1362596.9)	19/21	1372628	1312629..1448937	18/21
+2	38262	35068..44003 (39086.7)	15/21	39529	36472..45842	16/21
+3	1236	905..1789 (1231.4)	10/21	1267	935..1839	9/21
+4	31	20..63 (42.3)	18/21	31	21..64	19/21
+5	0	0..6 (1.5)	15/21	0	0..6	15/21
+h=0 (toujours coherent, non informatif) : 66738888
+
+== jeu 1 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1364560	1325230..1439245 (1391434.1)	18/21	1408119	1365411..1481721	18/21
+2	42189	36140..48163 (40145.4)	5/21	43559	37240..50015	5/21
+3	1325	871..1820 (1177.7)	4/21	1370	901..1852	4/21
+4	45	24..64 (42.1)	8/21	45	25..68	8/21
+5	0	0..4 (1.1)	11/21	0	0..6	11/21
+6	0	0..2 (0.1)	2/21	0	0..2	2/21
+h=0 (toujours coherent, non informatif) : 75972456
+
+== jeu 2 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1415130	1368552..1500205 (1444745.3)	18/21	1457194	1406621..1544093	17/21
+2	41021	34649..47145 (39422.1)	7/21	42064	35845..48423	7/21
+3	1008	887..1364 (1142.3)	18/21	1043	921..1417	17/21
+4	34	19..61 (40.3)	15/21	35	20..64	15/21
+5	1	0..4 (1.4)	10/21	1	0..4	11/21
+6	0	0..1 (0.1)	2/21	0	0..1	2/21
+h=0 (toujours coherent, non informatif) : 74089040
+
+== jeu 3 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1406628	1399021..1543626 (1480260.9)	20/21	1446582	1439154..1583541	20/21
+2	38914	35277..43423 (39632.9)	13/21	39954	36179..44646	13/21
+3	1019	858..1633 (1187.8)	19/21	1040	902..1701	19/21
+4	21	24..185 (48.0)	21/21	21	25..189	21/21
+5	0	0..6 (1.6)	17/21	0	0..6	17/21
+h=0 (toujours coherent, non informatif) : 73336440
+
+== jeu 4 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1456580	1363181..1519456 (1459579.9)	13/21	1495840	1405531..1562474	14/21
+2	38050	37790..45193 (41390.5)	20/21	39260	38849..46372	20/21
+3	1179	1019..1575 (1207.2)	10/21	1210	1059..1632	11/21
+4	31	23..83 (44.4)	18/21	31	24..85	18/21
+5	0	0..8 (1.9)	16/21	0	0..8	16/21
+h=0 (toujours coherent, non informatif) : 72971480
+
+== jeu 5 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1426696	1380542..1513921 (1444492.6)	15/21	1467624	1424588..1560330	16/21
+2	39635	38774..45723 (41677.3)	17/21	40928	39781..47674	17/21
+3	1256	971..1893 (1282.8)	11/21	1293	1007..1951	11/21
+4	36	25..62 (44.0)	16/21	37	25..67	17/21
+5	1	0..8 (1.6)	7/21	1	0..8	7/21
+h=0 (toujours coherent, non informatif) : 73010208
+
+== jeu 6 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1422035	1380323..1497000 (1449528.0)	18/21	1464999	1422149..1541878	18/21
+2	41552	38238..47875 (41945.5)	12/21	42964	39307..49800	11/21
+3	1368	984..1876 (1290.0)	5/21	1412	1011..1925	6/21
+4	44	25..159 (53.4)	13/21	44	27..161	13/21
+5	0	0..5 (1.4)	14/21	0	0..5	14/21
+6	0	0..2 (0.1)	3/21	0	0..2	3/21
+h=0 (toujours coherent, non informatif) : 71016856
+
+== jeu 7 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1426067	1367279..1495601 (1446191.8)	19/21	1469816	1409990..1541682	19/21
+2	42407	37876..48750 (42788.7)	12/21	43749	39068..50635	12/21
+3	1307	1046..1844 (1287.0)	6/21	1342	1081..1885	7/21
+4	33	27..155 (49.0)	18/21	35	30..157	16/21
+5	2	0..8 (1.5)	6/21	2	0..8	6/21
+h=0 (toujours coherent, non informatif) : 72155256
+
+== jeu 8 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1412728	1361460..1498499 (1447740.9)	20/21	1454901	1403384..1543723	20/21
+2	40862	37657..47338 (42015.3)	14/21	42173	39108..49353	14/21
+3	1265	928..1958 (1280.3)	11/21	1311	978..2015	11/21
+4	45	25..178 (49.6)	9/21	46	28..181	10/21
+5	1	0..4 (1.4)	9/21	1	0..5	9/21
+6	0	0..2 (0.1)	2/21	0	0..2	2/21
+h=0 (toujours coherent, non informatif) : 71506872
+
+== jeu 9 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1416019	1358055..1507514 (1451628.1)	18/21	1459145	1399430..1551655	18/21
+2	41768	37156..46491 (41961.7)	12/21	43126	38200..48388	12/21
+3	1327	1003..1853 (1272.2)	7/21	1358	1044..1897	7/21
+4	31	25..172 (51.9)	20/21	31	25..173	20/21
+5	0	0..5 (1.3)	16/21	0	0..5	16/21
+6	0	0..2 (0.1)	2/21	0	0..3	2/21
+7	0	0..1 (0.1)	2/21	0	0..1	2/21
+h=0 (toujours coherent, non informatif) : 71343432
+
+== RESUME par jeu : K4 / melanges (min..max) ; cumul h>=6 et h>=5 ; rang cumul h>=3 ==
+jeu 0 : h>=6 0 / 0..0 ; h>=5 0 / 0..6 ; h>=4 31 / 21..64 ; h>=3 1267 / 935..1839 (rang 9/21)
+jeu 1 : h>=6 0 / 0..2 ; h>=5 0 / 0..6 ; h>=4 45 / 25..68 ; h>=3 1370 / 901..1852 (rang 4/21)
+jeu 2 : h>=6 0 / 0..1 ; h>=5 1 / 0..4 ; h>=4 35 / 20..64 ; h>=3 1043 / 921..1417 (rang 17/21)
+jeu 3 : h>=6 0 / 0..0 ; h>=5 0 / 0..6 ; h>=4 21 / 25..189 ; h>=3 1040 / 902..1701 (rang 19/21)
+jeu 4 : h>=6 0 / 0..0 ; h>=5 0 / 0..8 ; h>=4 31 / 24..85 ; h>=3 1210 / 1059..1632 (rang 11/21)
+jeu 5 : h>=6 0 / 0..0 ; h>=5 1 / 0..8 ; h>=4 37 / 25..67 ; h>=3 1293 / 1007..1951 (rang 11/21)
+jeu 6 : h>=6 0 / 0..2 ; h>=5 0 / 0..5 ; h>=4 44 / 27..161 ; h>=3 1412 / 1011..1925 (rang 6/21)
+jeu 7 : h>=6 0 / 0..0 ; h>=5 2 / 0..8 ; h>=4 35 / 30..157 ; h>=3 1342 / 1081..1885 (rang 7/21)
+jeu 8 : h>=6 0 / 0..2 ; h>=5 1 / 0..5 ; h>=4 46 / 28..181 ; h>=3 1311 / 978..2015 (rang 11/21)
+jeu 9 : h>=6 0 / 0..3 ; h>=5 0 / 0..5 ; h>=4 31 / 25..173 ; h>=3 1358 / 1044..1897 (rang 7/21)
+
+== lectures directes hors mots connus (note moyenne des fenetres avec au moins une lettre non connue ; -99 = aucun systeme avec >= 30 fenetres) ==
+jeu 0 : K4 meilleure -6.064 [kry-D p1=22 p2=10 h=0 decimation a=96 b=31] ; stricte -6.144 ; melanges : meilleure -5.603 (stricte -5.635) ; K4 - meilleur melange = -0.461 ; systemes lus K4 1443351 dont >= -5.2 : 0 ; melanges lus (min..max) 1444181..1453223
+jeu 1 : K4 meilleure -7.032 [std-S p1=17 p2=6 h=3 colonnes w=8 ordre=32415706 sens=0 direct] ; stricte -7.398 ; melanges : meilleure -6.574 (stricte -6.905) ; K4 - meilleur melange = -0.458 ; systemes lus K4 273 dont >= -5.2 : 0 ; melanges lus (min..max) 226..376
+jeu 2 : K4 meilleure -6.905 [kry-D p1=5 p2=23 h=3 decimation a=44 b=32] ; stricte -7.432 ; melanges : meilleure -6.379 (stricte -6.682) ; K4 - meilleur melange = -0.526 ; systemes lus K4 291 dont >= -5.2 : 0 ; melanges lus (min..max) 221..398
+jeu 3 : K4 meilleure -6.739 [kry-D p1=24 p2=3 h=3 colonnes w=6 ordre=130524 sens=0 inverse] ; stricte -7.269 ; melanges : meilleure -6.460 (stricte -6.831) ; K4 - meilleur melange = -0.279 ; systemes lus K4 260 dont >= -5.2 : 0 ; melanges lus (min..max) 255..415
+jeu 4 : K4 meilleure -6.838 [kry-S p1=12 p2=10 h=3 colonnes w=8 ordre=24605173 sens=1 direct] ; stricte -7.288 ; melanges : meilleure -6.349 (stricte -6.734) ; K4 - meilleur melange = -0.489 ; systemes lus K4 311 dont >= -5.2 : 0 ; melanges lus (min..max) 249..335
+jeu 5 : K4 meilleure -6.943 [std-S p1=4 p2=25 h=3 colonnes w=7 ordre=1063425 sens=1 inverse] ; stricte -7.159 ; melanges : meilleure -6.439 (stricte -6.763) ; K4 - meilleur melange = -0.504 ; systemes lus K4 289 dont >= -5.2 : 0 ; melanges lus (min..max) 253..466
+jeu 6 : K4 meilleure -7.038 [kry-S p1=7 p2=20 h=3 colonnes w=8 ordre=45360217 sens=1 inverse] ; stricte -7.274 ; melanges : meilleure -6.563 (stricte -7.033) ; K4 - meilleur melange = -0.475 ; systemes lus K4 313 dont >= -5.2 : 0 ; melanges lus (min..max) 255..497
+jeu 7 : K4 meilleure -7.144 [std-S p1=7 p2=17 h=3 colonnes w=8 ordre=06217543 sens=0 direct] ; stricte -7.331 ; melanges : meilleure -6.277 (stricte -6.563) ; K4 - meilleur melange = -0.867 ; systemes lus K4 264 dont >= -5.2 : 0 ; melanges lus (min..max) 211..539
+jeu 8 : K4 meilleure -6.870 [kry-D p1=8 p2=16 h=3 colonnes w=8 ordre=51264037 sens=1 direct] ; stricte -7.306 ; melanges : meilleure -6.565 (stricte -6.964) ; K4 - meilleur melange = -0.305 ; systemes lus K4 245 dont >= -5.2 : 0 ; melanges lus (min..max) 222..502
+jeu 9 : K4 meilleure -6.612 [std-D p1=9 p2=21 h=3 colonnes w=7 ordre=5246301 sens=0 direct] ; stricte -7.390 ; melanges : meilleure -6.320 (stricte -6.805) ; K4 - meilleur melange = -0.292 ; systemes lus K4 257 dont >= -5.2 : 0 ; melanges lus (min..max) 237..509
+Aucune alerte (critere : K4 > -5,2 ET K4 > meilleur melange + 0,3).

@@ -1,0 +1,13 @@
+02:12:05 debut Q1 mc textes 0
+02:12:06 fin Q1 mc (code 0)
+02:12:06 debut Q1 rall textes 1,2
+02:12:55 fin Q1 rall (code 0)
+02:12:55 debut Q1 w5c8 textes 3
+02:14:08 fin Q1 w5c8 (code 0)
+02:14:08 debut Q2 mc textes 0
+02:14:08 fin Q2 mc (code 0)
+02:14:08 debut Q2 rall textes 1,2
+02:14:57 fin Q2 rall (code 0)
+02:14:57 debut Q2 w5c8 textes 3
+02:16:19 fin Q2 w5c8 (code 0)
+02:16:19 FINI

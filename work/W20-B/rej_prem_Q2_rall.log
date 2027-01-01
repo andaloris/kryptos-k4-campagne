@@ -1,0 +1,3 @@
+ensemble rall : lignes lues 53268, permutations distinctes gardees 52988
+lot Q2 set=rall textes=Q2-1,Q2-2,Q2-3 permutations=52988 structures=420 tests par texte et par permutation=840 (bifide 6x6/7x7 partagent une union-find ; trifide)
+secondes=65 ; unions-find=133529760 mortes avant recherche=133529657 recherches=105 passes au 2e niveau (limite 20 000 puis 3 000 000 noeuds)=0 NON RESOLUS finaux=0

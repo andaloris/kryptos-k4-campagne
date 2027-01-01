@@ -1,0 +1,21 @@
+04:57:16 debut t2a
+T lues/generees 54552, groupes 50682, ecartes (deja W5-C) 1257
+fini 525 blocs en 219.0 s
+05:00:55 fin t2a
+05:00:55 debut t2b
+T lues/generees 53268, groupes 50462, ecartes (deja W5-C) 0
+fini 525 blocs en 226.3 s
+05:04:41 fin t2b
+05:04:41 debut t3a
+T lues/generees 54552, groupes 50898, ecartes (deja W5-C) 1231
+fini 25 blocs en 26.2 s
+T lues/generees 54552, groupes 50898, ecartes (deja W5-C) 1231
+fini 20 blocs en 22.1 s
+05:05:30 fin t3a
+05:05:30 debut t3b
+T lues/generees 53268, groupes 50462, ecartes (deja W5-C) 0
+fini 25 blocs en 26.2 s
+T lues/generees 53268, groupes 50462, ecartes (deja W5-C) 0
+fini 20 blocs en 22.2 s
+05:06:19 fin t3b
+05:06:19 TOUT FINI

@@ -1,0 +1,9 @@
+Wikipedia: 28 rangées chiffré, 28 rangées tableau
+Elonka: 28 rangées chiffré, 28 rangées tableau
+Désaccords Wikipedia/Elonka: 0
+ct:FULL == rangées chiffré sans '?': true (long 865 vs 865)
+tab:rows_full == rangées tableau (sans espaces): true (long 867 vs 867)
+'?' dans chiffré: 4; total caractères chiffré: 869
+Longueurs chiffré: 32,31,31,30,31,32,31,31,32,31,30,31,31,31,32,30,31,30,32,30,32,31,33,29,31,31,31,31
+Longueurs tableau (avec blanc d'en-tête): 31,31,31,31,31,31,31,31,31,31,31,31,31,31,32,31,31,31,31,31,31,31,31,31,31,31,31,31
+K4 = fin des rangées 25-28 après le '?': true

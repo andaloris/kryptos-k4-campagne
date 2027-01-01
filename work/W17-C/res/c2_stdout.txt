@@ -1,0 +1,17 @@
+c2 resume Fri Dec 18 2026 20:37:44 GMT+0100 (heure normale d’Europe centrale)
+B tout : cellules 72960, testables 27808, mortes 27745, K4 coherent 44731 (testables 63, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 44680-44705-44742 ; rang K4 2/21 (testables 1/21 ; rang equitable leave-one-out 8/21 : K4 63, melanges 51-61.8-71)
+B mode0 : cellules 36480, testables 18636, mortes 18590, K4 coherent 17565 (testables 46, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 17533-17550-17568 ; rang K4 2/21 (testables 1/21 ; rang equitable leave-one-out 2/21 : K4 46, melanges 29-39.9-48)
+B mode1 : cellules 36480, testables 9172, mortes 9155, K4 coherent 27166 (testables 17, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 27143-27155-27184 ; rang K4 4/21 (testables 4/21 ; rang equitable leave-one-out 18/21 : K4 17, melanges 15-21.9-28)
+B std : cellules 36480, testables 13895, mortes 13857, K4 coherent 22368 (testables 38, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 22336-22358-22371 ; rang K4 3/21 (testables 1/21 ; rang equitable leave-one-out 2/21 : K4 38, melanges 25-31.9-41)
+B KRYPTOS : cellules 36480, testables 13913, mortes 13888, K4 coherent 22363 (testables 25, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 22318-22347-22371 ; rang K4 2/21 (testables 4/21 ; rang equitable leave-one-out 18/21 : K4 25, melanges 21-29.8-38)
+B : histogramme v des cellules K4 coherentes TESTABLES (v:nombre) 1:58 2:5
+B : alertes (K4 coherent testable, v>=8, aucun melange) : 0 ; alertes de lecture (>=30 fenetres, score > -5.2, K4 coherent testable) : aucune
+S tout : cellules 72960, testables 24030, mortes 23610, K4 coherent 47252 (testables 420, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 47205-47257-47298 ; rang K4 12/21 (testables 1/21 ; rang equitable leave-one-out 14/21 : K4 420, melanges 393-425.7-461)
+S mode0 : cellules 36480, testables 16090, mortes 15818, K4 coherent 19244 (testables 272, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 19223-19255-19289 ; rang K4 15/21 (testables 1/21 ; rang equitable leave-one-out 19/21 : K4 272, melanges 256-287.9-311)
+S mode1 : cellules 36480, testables 7940, mortes 7792, K4 coherent 28008 (testables 148, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 27971-28002-28040 ; rang K4 7/21 (testables 1/21 ; rang equitable leave-one-out 4/21 : K4 148, melanges 118-137.8-154)
+S std : cellules 36480, testables 12006, mortes 11786, K4 coherent 23629 (testables 220, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 23601-23630-23668 ; rang K4 10/21 (testables 1/21 ; rang equitable leave-one-out 6/21 : K4 220, melanges 195-213.4-239)
+S KRYPTOS : cellules 36480, testables 12024, mortes 11824, K4 coherent 23623 (testables 200, v>=6 : 0 dont testables 0) ; melanges coherents min-moy-max 23586-23627-23650 ; rang K4 14/21 (testables 1/21 ; rang equitable leave-one-out 18/21 : K4 200, melanges 183-212.3-233)
+S : histogramme v des cellules K4 coherentes TESTABLES (v:nombre) 1:405 2:15
+S : alertes (K4 coherent testable, v>=8, aucun melange) : 0 ; alertes de lecture (>=30 fenetres, score > -5.2, K4 coherent testable) : aucune
+essais 41368320 (= 72960 cellules x 27 jeux x 21 textes) ; duree 3 s
+

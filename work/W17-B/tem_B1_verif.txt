@@ -1,0 +1,5 @@
+TB1_1	RETROUVE	v attendu 11 v solveur 11 lettres fixees 55 erreurs 0 (24 connues justes : 24/24)
+TB1_2	RETROUVE	v attendu 8 v solveur 8 lettres fixees 70 erreurs 0 (24 connues justes : 11/11)
+TB1_3	RETROUVE	v attendu 6 v solveur 6 lettres fixees 76 erreurs 0 (24 connues justes : 12/12)
+TB1_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B1 : testables 3, retrouves 3, non testables 1

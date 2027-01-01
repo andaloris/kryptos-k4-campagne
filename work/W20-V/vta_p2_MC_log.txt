@@ -1,0 +1,1 @@
+mode=p2 famille=MC lues=528 distinctes=468 T_faites=468 textes=4 minm=6 debut=0 appels_solveur=263 noeuds=21756794 appels_non_resolus=0 temps_s=0.4 fils=3 budget=60000000

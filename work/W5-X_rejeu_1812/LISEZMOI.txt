@@ -1,0 +1,7 @@
+W5-X_rejeu_1812 : complement de E27 (W5-X, test 1), lance par la session principale le 18/12/2026.
+Pourquoi : le depouillement du 14/12 (work/W5-X/analyse_p1.js) lisait les comptes des familles F2 a F6 decales d'une periode.
+  Les periodes reellement testables sont 1-15, 17, 19-22 (work/W5-X/p1_resume_corrige.txt) ; la passe de lecture du 14/12
+  avait porte sur 11-16, 18, 20-23. Les periodes 10, 17 et 19 n'avaient donc jamais ete lues.
+Commande (depuis ce dossier, programme inchange du 14/12) : ../W5-X/t1.exe score 20 10,17,19 > score_out.txt
+Sorties : score_out.txt (K4 puis 20 melanges), p2_k4.txt (200 meilleures lectures de K4), p2_sh.txt (meilleure lecture de chaque
+  melange), avancement.txt. Rien n'est ecrit dans work/W5-X.

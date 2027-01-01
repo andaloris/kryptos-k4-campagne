@@ -1,0 +1,2 @@
+t1 eq : textes 21, variantes 8, structures 132, flux 17430
+fini t=53 s

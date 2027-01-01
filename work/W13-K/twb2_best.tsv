@@ -1,0 +1,12 @@
+texte	meilleure_note_hors_connus	description
+TB01	-4.211	std>kry e1+ e2+ p1=21 p2=5 effB=6 decimation a=14 b=0
+TB02	-4.011	kry>std e1- e2+ p1=4 p2=3 effB=17 decimation a=38 b=11
+TB03	-4.235	std>kry e1+ e2- p1=5 p2=6 effB=13 colonnes w=5 ordre=31420 sens=1 inverse
+TB04	-4.035	kry>std e1- e2- p1=6 p2=4 effB=14 decimation a=1 b=0
+TB05	-4.015	std>kry e1+ e2+ p1=14 p2=5 effB=6 colonnes w=3 ordre=120 sens=0 direct
+TB06	-4.293	kry>std e1+ e2+ p1=2 p2=9 effB=13 decimation a=59 b=70
+TB07	-4.011	std>kry e1- e2+ p1=8 p2=3 effB=13 colonnes w=8 ordre=52013746 sens=1 inverse
+TB08	-4.235	kry>std e1+ e2- p1=5 p2=8 effB=11 colonnes w=6 ordre=420513 sens=0 inverse
+TB09	-7.122	kry>std e1- e2- p1=8 p2=17 effB=4 decimation a=93 b=94
+TB10	-4.110	kry>std e1+ e2+ p1=9 p2=8 effB=7 colonnes w=7 ordre=3510624 sens=0 direct
+TB11	-4.228	std>kry e1- e2- p1=20 p2=7 effB=4 decimation a=19 b=40

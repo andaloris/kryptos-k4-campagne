@@ -1,0 +1,1 @@
+B8 {RK,W} | fragment 0/2 | parametres 2112 | systemes_uniques 480 | testables 480 | du_fragment 240+0 | flux 17430 (avant fusion 17430) | combinaisons_alphabets 8 | chiffres 21 | essais_testables_fragment 2108332800 | echantillon_flux 1/58 | seuil_corrige 9.14 structures_au_dessus 480 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,0,0,0,0,480 | duree_s 144

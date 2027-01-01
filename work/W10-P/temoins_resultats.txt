@@ -1,0 +1,23 @@
+T01	{"id":"T01","fam":"A","group":"std","constr":"std","form":"V","p":27}	note=-4.11	nq=38	fixes=82	justes=82	rang_parmi_cases=1/100	systemes_notes=52	jeu=j15	f=f0 k0	RETROUVE
+T02	{"id":"T02","fam":"A","group":"KRY","constr":"QIII","form":"B","p":28}	note=-3.952	nq=34	fixes=81	justes=81	rang_parmi_cases=1/95	systemes_notes=52	jeu=j21	f=f1 k0	RETROUVE
+T03	{"id":"T03","fam":"A","group":"BIG","constr":"QIII","form":"V","p":29}	note=-4.111	nq=52	fixes=82	justes=82	rang_parmi_cases=1/98	systemes_notes=2529616	jeu=j0	f=f0 k0	RETROUVE
+T04	{"id":"T04","fam":"A","group":"BIG","constr":"QI","form":"W","p":31}	note=-4.029	nq=40	fixes=70	justes=70	rang_parmi_cases=1/98	systemes_notes=5871	jeu=j0	f=f0 k0	RETROUVE
+T05	{"id":"T05","fam":"A","group":"BIG","constr":"QII","form":"B","p":51}	note=-99	nq=0	fixes=97	justes=0	rang_parmi_cases=0/95	systemes_notes=0	jeu=-	f=- -	NON RETROUVE
+T06	{"id":"T06","fam":"B","group":"BIG","constr":"QIII","form":"V","L":11,"kconv":"P"}	note=-4.033	nq=55	fixes=68	justes=68	rang_parmi_cases=1/96	systemes_notes=8837	jeu=j25	f=f0 k0	RETROUVE
+T07	{"id":"T07","fam":"B","group":"BIG","constr":"QII","form":"V","L":31,"kconv":"P"}	note=-4.016	nq=40	fixes=70	justes=70	rang_parmi_cases=1/93	systemes_notes=11135	jeu=j0	f=f0 k0	RETROUVE
+T08	{"id":"T08","fam":"A","group":"std","constr":"std","form":"V","p":27,"err":27}	note=-4.327	nq=35	fixes=82	justes=82	rang_parmi_cases=1/98	systemes_notes=52	jeu=j7	f=f0 k0	RETROUVE
+T09	{"id":"T09","fam":"A","group":"KRY","constr":"QI","form":"B","p":30}	note=-3.932	nq=35	fixes=72	justes=72	rang_parmi_cases=1/97	systemes_notes=27	jeu=j16	f=f1 k0	RETROUVE
+T10	{"id":"T10","fam":"A","group":"KRY","constr":"QII","form":"V","p":52}	note=-99	nq=0	fixes=97	justes=0	rang_parmi_cases=0/98	systemes_notes=0	jeu=-	f=- -	NON RETROUVE
+T11	{"id":"T11","fam":"A","group":"BIG","constr":"QIII","form":"V","p":26,"delta":-1}	note=-4.226	nq=34	fixes=64	justes=64	rang_parmi_cases=1/99	systemes_notes=2608568	jeu=j25	f=f0 k0	RETROUVE
+T12	{"id":"T12","fam":"A","group":"std","constr":"std","form":"B","p":28,"delta":1}	note=-5.994	nq=34	fixes=58	justes=38	rang_parmi_cases=9/97	systemes_notes=52	jeu=j20	f=f1 k0	NON RETROUVE
+T13	{"id":"T13","fam":"B","group":"std","constr":"std","form":"V","L":10,"kconv":"P"}	note=-4.192	nq=80	fixes=97	justes=97	rang_parmi_cases=1/100	systemes_notes=27	jeu=j9	f=f0 k0	RETROUVE
+T14	{"id":"T14","fam":"B","group":"KRY","constr":"QIII","form":"W","L":33,"kconv":"P"}	note=-3.907	nq=32	fixes=58	justes=58	rang_parmi_cases=1/97	systemes_notes=6	jeu=j10	f=f2 k0	RETROUVE
+T15	{"id":"T15","fam":"B","group":"BIG","constr":"QI","form":"B","L":50,"kconv":"C"}	note=-99	nq=0	fixes=97	justes=0	rang_parmi_cases=0/97	systemes_notes=0	jeu=-	f=- -	NON RETROUVE
+T16	{"id":"T16","fam":"B","group":"BIG","constr":"QIII","form":"V","L":12,"kconv":"P","delta":-1}	note=-4.856	nq=44	fixes=66	justes=66	rang_parmi_cases=1/96	systemes_notes=266730	jeu=j25	f=f0 k0	RETROUVE
+T17	{"id":"T17","fam":"B","group":"BIG","constr":"QII","form":"W","L":49,"kconv":"C"}	note=-99	nq=0	fixes=97	justes=0	rang_parmi_cases=0/98	systemes_notes=0	jeu=-	f=- -	NON RETROUVE
+T18	{"id":"T18","fam":"A","group":"std","constr":"std","form":"V","p":25}	note=-4.165	nq=37	fixes=77	justes=77	rang_parmi_cases=1/102	systemes_notes=25	jeu=j20	f=f0 k0	RETROUVE
+T19	{"id":"T19","fam":"B","group":"BIG","constr":"QIII","form":"B","L":27,"kconv":"P"}	note=-3.918	nq=44	fixes=86	justes=86	rang_parmi_cases=1/98	systemes_notes=3794424	jeu=j0	f=f1 k0	RETROUVE
+T20	{"id":"T20","fam":"B","group":"KRY","constr":"QI","form":"V","L":52,"kconv":"P","delta":1}	note=-99	nq=0	fixes=68	justes=0	rang_parmi_cases=0/97	systemes_notes=0	jeu=-	f=- -	NON RETROUVE
+T21	{"id":"T21","fam":"A","group":"std","constr":"std","form":"B","p":26,"delta":1}	note=-4.295	nq=30	fixes=60	justes=60	rang_parmi_cases=1/99	systemes_notes=7	jeu=j26	f=f1 k0	RETROUVE
+T22	{"id":"T22","fam":"A","group":"BIG","constr":"QII","form":"B","p":32}	note=-4.002	nq=34	fixes=64	justes=64	rang_parmi_cases=1/101	systemes_notes=33507	jeu=j0	f=f1 k0	RETROUVE
+retrouves : 16/22

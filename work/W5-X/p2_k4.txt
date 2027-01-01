@@ -1,0 +1,200 @@
+-4.557 nq=8 LKR.A.C.S.L.H.A...IOTEASTNORTHEASTHI.HAREL..T..R.N.A.K..LBO...NBERLINCLOCK.NIE.CRL..HH.HSK...CN.. | F2 inv a=25 b=34 Q=0 cle/cases side=0 alph=std p=12
+-4.557 nq=8 LKR.A.C.S.L.H.A...IOTEASTNORTHEASTHI.HAREL..T..R.N.A.K..LBO...NBERLINCLOCK.NIE.CRL..HH.HSK...CN.. | F2 inv a=25 b=59 Q=97 cle/cases side=0 alph=std p=12
+-4.580 nq=9 ..H.N........ROTENOREEASTNORTHEASTK.L......K..........C.....B..BERLINCLOCK....S............O....A | F5 w1=31 m1=3 w2=37 m2=3 side=0 alph=KA p=13
+-4.613 nq=9 ......R.K.OK....SBT.NEASTNORTHEASTRO.BBSTANH.K....SHT.NO..E...EBERLINCLOCKA.ABC.......A..LC.RC... | F5 w1=27 m1=3 w2=11 m2=3 inv side=1 alph=KA p=13
+-4.677 nq=9 ....KO.BI......E..L.EEASTNORTHEASTTOON.A.E..........LOBEK.....ABERLINCLOCKO..........H.......C... | F5 w1=40 m1=0 w2=26 m2=2 inv side=0 alph=std p=13
+-4.687 nq=8 ..R...CB.EB.T..H...L.EASTNORTHEASTR...R..BS..A....NSN...R.OR...BERLINCLOCKTOTCH.BK.ESALL.OCN..R.A | F5 w1=26 m1=0 w2=13 m2=1 side=1 alph=std p=13
+-4.728 nq=8 .E......A..E.H.S..N.OEASTNORTHEASTRO.SN.O..H....ALLSIR....A...SBERLINCLOCKR.....C...N.OI.B...H... | F5 w1=45 m1=3 w2=32 m2=1 inv side=1 alph=KA p=14
+-4.806 nq=9 ........RB...II....LBEASTNORTHEASTHA.S........................EBERLINCLOCKROOS.IN..I....N........ | F5 w1=33 m1=2 w2=25 m2=1 inv side=1 alph=KA p=21
+-4.820 nq=8 O...B.L.N....O..E..TEEASTNORTHEASTON.AS.E.O..R...C...AE..O.SA.KBERLINCLOCK..O.........C.H..LLSOOT | F5 w1=46 m1=0 w2=34 m2=1 inv side=1 alph=std p=14
+-4.832 nq=9 ET...B..N..K.I..S.ITREASTNORTHEAST.LKR....H.NH.A.N..TI..ST.A.ATBERLINCLOCKE..OESR.RS.B..CSHOB.A.. | F5 w1=3 m1=0 w2=24 m2=3 inv side=1 alph=KA p=12
+-4.835 nq=8 .C.LOI....SR.CONT.OTEEASTNORTHEASTORCS...OO.RK..R..A..KA.....E.BERLINCLOCK.......S...E..K.L..L.R. | F5 w1=40 m1=1 w2=38 m2=2 side=1 alph=std p=13
+-4.895 nq=9 L...N...E.K.N.KLE.SKREASTNORTHEASTSIS...HN..S..N.E......O....S.BERLINCLOCK.E.LK....T...TE.HIALLC. | F5 w1=5 m1=3 w2=42 m2=2 side=1 alph=std p=13
+-4.929 nq=8 ..R...LI.H.O.C..N..BNEASTNORTHEASTOTL.L..R..IILIN........O..I..BERLINCLOCKE..L.ON.N.....I.K.O.KRB | F5 w1=17 m1=1 w2=32 m2=1 side=1 alph=KA p=13
+-4.965 nq=13 C...........L.RRTN.RTEASTNORTHEAST..NRISOLOS..L.....K.TEC.HSCRIBERLINCLOCK..C....OT.TN..L..NN.BAE | F3 inv a=16 b=67 Q=0,98 cle/cases side=0 alph=KA p=12
+-4.965 nq=13 C...........L.RRTN.RTEASTNORTHEAST..NRISOLOS..L.....K.TEC.HSCRIBERLINCLOCK..C....OT.TN..L..NN.BAE | F3 inv a=16 b=51 Q=0,1 cle/cases side=0 alph=KA p=12
+-4.965 nq=13 C...........L.RRTN.RTEASTNORTHEAST..NRISOLOS..L.....K.TEC.HSCRIBERLINCLOCK..C....OT.TN..L..NN.BAE | F3 inv a=16 b=83 Q=97,98 cle/cases side=0 alph=KA p=12
+-4.989 nq=9 ..C.S....IKO..E.OII.IEASTNORTHEASTERCS..A.NE..BTITSH.N...SE.A.TBERLINCLOCK.C..OCI.E...I..SC.E.LE. | F2 a=17 b=88 Q=0 cle/cases side=0 alph=std p=12
+-4.989 nq=9 ..C.S....IKO..E.OII.IEASTNORTHEASTERCS..A.NE..BTITSH.N...SE.A.TBERLINCLOCK.C..OCI.E...I..SC.E.LE. | F2 a=17 b=87 Q=97 cle/cases side=0 alph=std p=12
+-5.005 nq=11 .K......TTB...C.TOORSEASTNORTHEAST.T.SHS.AIL.KK.SHA.OS..SH..S.RBERLINCLOCKHEEEE..O..E..T..E....OL | F5 w1=21 m1=0 w2=30 m2=3 side=1 alph=std p=11
+-5.008 nq=11 ......NH.....OSCOESSBEASTNORTHEASTOKN..A..E....B.....T.R.T..C..BERLINCLOCK...OA.S.CEB.O..BT...... | F5 w1=5 m1=2 w2=37 m2=3 side=1 alph=KA p=13
+-5.031 nq=9 E.L.EOR....HBI.LCC.OLEASTNORTHEASTL...O...K.BL.I.CBRO.RN...LS..BERLINCLOCKSIASO...K..AN.....K..E. | F5 w1=33 m1=2 w2=34 m2=3 inv side=1 alph=std p=12
+-5.032 nq=8 ........T......A.....EASTNORTHEASTAINEBTT.....RL.S...S.S.......BERLINCLOCKC....B..A....C......C.E | F2 inv a=13 b=84 Q=0 cle/lettres side=0 alph=KA p=16
+-5.032 nq=8 ........T......A.....EASTNORTHEASTAINEBTT.....RL.S...S.S.......BERLINCLOCKC....B..A...T.........S | F2 inv a=13 b=84 Q=0 cle/cases side=0 alph=KA p=16
+-5.032 nq=8 ........T......A.....EASTNORTHEASTAINEBTT.....RL.S...S.S.......BERLINCLOCKC....B..A...T.........S | F2 inv a=13 b=97 Q=97 cle/cases side=0 alph=KA p=16
+-5.061 nq=9 HNOTEACR.H.O....HIR.SEASTNORTHEASTT.....A.......K..EH..I.RH....BERLINCLOCKLT..NE.L.......LHO.N..R | F5 w1=15 m1=1 w2=31 m2=0 inv side=1 alph=std p=14
+-5.070 nq=8 .EKA.OSTNE.RBE.CK..N.EASTNORTHEAST...L.LI.RO......ONH.....KR.C.BERLINCLOCKALER...RTATT.BT.R.C.L.B | F5 w1=33 m1=0 w2=42 m2=0 inv side=1 alph=KA p=12
+-5.088 nq=8 ..NCI..HT.LI..A....RCEASTNORTHEASTILSI.......L........KCCL..T.ABERLINCLOCK..T.A.....A.T.L....E... | F5 w1=35 m1=1 w2=6 m2=2 inv side=0 alph=KA p=13
+-5.099 nq=8 ....T.......IA.KBB.SHEASTNORTHEAST................B........CE.ABERLINCLOCKRONH...BC.LITR.KT.A..NA | F5 w1=5 m1=0 w2=18 m2=0 side=0 alph=std p=13
+-5.104 nq=8 ..C.................BEASTNORTHEASTBOLIB.....O.N.......T..A.K..ABERLINCLOCKA.....BB......L......K. | F5 w1=44 m1=1 w2=39 m2=1 inv side=0 alph=KA p=13
+-5.139 nq=10 RECRT...C....E...A...EASTNORTHEASTE....C..RC.H...N.NTB......O.BBERLINCLOCK.K.O.C.LHENNEORA....... | F5 w1=34 m1=1 w2=2 m2=3 side=1 alph=KA p=13
+-5.149 nq=9 I..I..KI.KA.C...EN.AHEASTNORTHEASTSAIAS.AIA.....T...OH..AS...S.BERLINCLOCKNA.....L..II..H....NK.. | F5 w1=45 m1=3 w2=37 m2=2 inv side=1 alph=std p=13
+-5.157 nq=9 ......S.C..KK.O...KKHEASTNORTHEAST...R..ARRAHR.NS......E...OL..BERLINCLOCK.T..ICLEAA.TCH...N.O.A. | F2 a=3 b=14 Q=97 cle/cases side=1 alph=KA p=13
+-5.157 nq=9 ......S.C..KK.O...KKHEASTNORTHEAST...R..ARRAHR.NS......E...OL..BERLINCLOCK.T..ICLEAA.TCH...N.O.A. | F2 a=3 b=15 Q=0 cle/lettres side=1 alph=KA p=13
+-5.157 nq=9 ......S.C..KK.O...KKHEASTNORTHEAST...R..ARRAHR.NS......E...OL..BERLINCLOCK.T..ICLEAA.TCH...N.O.A. | F2 a=3 b=15 Q=0 cle/cases side=1 alph=KA p=13
+-5.186 nq=12 T.....R.N.T..R.K.S.TNEASTNORTHEASTSTO...O..LICKISKTE.C....N.K..BERLINCLOCKE......T.A..R..O...SI.E | F5 w1=46 m1=3 w2=15 m2=0 inv side=1 alph=std p=13
+-5.202 nq=8 ........K..IC.....S.KEASTNORTHEASTERST....I........HLLBT....B.LBERLINCLOCK..B......R.....H.S.I... | F5 w1=42 m1=0 w2=28 m2=0 side=0 alph=std p=13
+-5.223 nq=8 .........S.E.........EASTNORTHEAST.A...O....LL.H..ICA......TTROBERLINCLOCKSOHC....K........S.C... | F5 w1=10 m1=0 w2=23 m2=1 inv side=0 alph=KA p=13
+-5.233 nq=8 .....OARSL....NKOI..AEASTNORTHEASTCO......L.....L.RCT.N....T...BERLINCLOCKON......ES.I......SI... | F5 w1=23 m1=1 w2=5 m2=1 inv side=1 alph=KA p=13
+-5.260 nq=9 ...HOISII..L.......HHEASTNORTHEASTLR...I..I.B..ATTA..SO.B..SL.BBERLINCLOCK.OS.S...T..O....BH.A.K. | F5 w1=7 m1=0 w2=30 m2=3 side=1 alph=KA p=12
+-5.263 nq=9 KKRS..N...T......AC..EASTNORTHEASTR.ANACAN....K.........R...RLLBERLINCLOCK...H.R.HR.TASA...A.C.RN | F5 w1=5 m1=3 w2=22 m2=1 side=1 alph=std p=15
+-5.286 nq=9 .SH...E.E.H.HC..LBO..EASTNORTHEASTOI..H...BENI..ECIOI..O.L.OOKEBERLINCLOCK.L.S.IK....A..LS....BBH | F5 w1=2 m1=1 w2=5 m2=3 inv side=1 alph=KA p=12
+-5.296 nq=11 I..S...OB....O..KESOBEASTNORTHEASTC..O..E.EB..A...A...T...I.B..BERLINCLOCKLO..RLRAN.......IO.REIA | F5 w1=14 m1=2 w2=4 m2=0 side=1 alph=std p=12
+-5.313 nq=9 C.H......OH.E......O.EASTNORTHEASTNE.C...........B.........TSSABERLINCLOCKEK.E..LTSH.K....I.O.N.S | F6 w=7 dir=1 ord=3254160 side=1 alph=std p=12
+-5.322 nq=8 ..T....B....HO...HSACEASTNORTHEASTEA....L..........I...........BERLINCLOCKRR..A.I.K...C.......... | F5 w1=30 m1=1 w2=39 m2=1 side=0 alph=std p=13
+-5.339 nq=9 HH................N.SEASTNORTHEASTHIR..H...A........IKCHR.BB.LTBERLINCLOCKI..L.CTE.SB..E..K...H.I | F5 w1=6 m1=2 w2=45 m2=3 inv side=1 alph=std p=15
+-5.343 nq=14 LO.HHB.I..AELERA..ALTEASTNORTHEASTE..O..S.RRA..OCR..A.BRTK.O..RBERLINCLOCKERHOK.B.HA....LE.CHR.N. | F2 inv a=13 b=64 Q=0 cle/cases side=0 alph=std p=12
+-5.343 nq=14 LO.HHB.I..AELERA..ALTEASTNORTHEASTE..O..S.RRA..OCR..A.BRTK.O..RBERLINCLOCKERHOK.B.HA....LE.CHR.N. | F2 inv a=13 b=77 Q=97 cle/cases side=0 alph=std p=12
+-5.347 nq=10 INR.CK.BCLEO...KC....EASTNORTHEAST.B...N..BH..S.......B.B..CHI.BERLINCLOCK.STHCHTHENSL.BN..CH...N | F6 w=7 dir=1 ord=1305642 side=1 alph=KA p=12
+-5.350 nq=8 T....EOA.S.....B....CEASTNORTHEASTTC.H..OBO.A...K....L.A.....LTBERLINCLOCKE....KS.AELTS.C........ | F5 w1=32 m1=0 w2=2 m2=2 inv side=1 alph=KA p=13
+-5.356 nq=8 E..EHE..K..T.SL...BRKEASTNORTHEASTHACH..OHTR.A.H...O......R....BERLINCLOCK.....KR....L.BO........ | F1 a=26 b=22 side=1 alph=KA p=14
+-5.363 nq=8 .TL.R.S...E........NLEASTNORTHEASTA....S.........BH.........NTEBERLINCLOCKCE.CO..A..H............ | F5 w1=28 m1=3 w2=40 m2=3 side=1 alph=std p=15
+-5.382 nq=21 ATSA.AS.LHKC..AOKIRESEASTNORTHEASTRAROHH...TNB.SLOA.AL.I...IOHOBERLINCLOCK..S....O......ECTO.AKE. | F2 inv a=27 b=80 Q=97 cle/cases side=0 alph=KA p=12
+-5.382 nq=21 ATSA.AS.LHKC..AOKIRESEASTNORTHEASTRAROHH...TNB.SLOA.AL.I...IOHOBERLINCLOCK..S....O......ECTO.AKE. | F2 inv a=27 b=53 Q=0 cle/cases side=0 alph=KA p=12
+-5.386 nq=10 K....ERS.NEL...C..ETNEASTNORTHEASTE..S.T..RAI..IT..RAC.......L.BERLINCLOCKACES.KO.TRR..KNHOH...B. | F3 inv a=32 b=80 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.386 nq=10 K....ERS.NEL...C..ETNEASTNORTHEASTE..S.T..RAI..IT..RAC.......L.BERLINCLOCKACES.KO.TRR..KNHOH...B. | F3 inv a=32 b=48 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.386 nq=10 K....ERS.NEL...C..ETNEASTNORTHEASTE..S.T..RAI..IT..RAC.......L.BERLINCLOCKACES.KO.TRR..KNHOH...B. | F3 inv a=32 b=16 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.393 nq=9 .............A.H.TSSBEASTNORTHEASTHSLIN...KK..E................BERLINCLOCK...KO...C..K.S...R.EK.. | F5 w1=31 m1=1 w2=9 m2=1 side=0 alph=std p=13
+-5.398 nq=8 .........O...S.I.N...EASTNORTHEAST...T...I.LB.B.....K.BN...ITATBERLINCLOCKEAAS....HAK.B.......... | F3 inv a=17 b=90 Q=0,98 cle/cases side=1 alph=std p=13
+-5.398 nq=8 .........O...S.I.N...EASTNORTHEAST...T...I.LB.B.....K.BN...ITATBERLINCLOCKEAAS....HAK.B.......... | F3 inv a=17 b=8 Q=97,98 cle/cases side=1 alph=std p=13
+-5.398 nq=8 .........O...S.I.N...EASTNORTHEAST...T...I.LB.B.....K.BN...ITATBERLINCLOCKEAAS....HAK.B.......... | F3 inv a=17 b=90 Q=0,98 cle/lettres side=1 alph=std p=13
+-5.398 nq=8 .........O...S.I.N...EASTNORTHEAST...T...I.LB.B.....K.BN...ITATBERLINCLOCKEAAS....HAK.B.......... | F3 inv a=17 b=73 Q=0,1 cle/cases side=1 alph=std p=13
+-5.405 nq=8 .....T.I.K..I....OR..EASTNORTHEAST.IRIES..IKEA.......HH...KCK.TBERLINCLOCKT...K.LBEBTH....T.R...K | F3 inv a=32 b=47 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.405 nq=8 .....T.I.K..I....OR..EASTNORTHEAST.IRIES..IKEA.......HH...KCK.TBERLINCLOCKT...K.LBEBTH....T.R...K | F3 inv a=32 b=12 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.405 nq=8 .....T.I.K..I....OR..EASTNORTHEAST.IRIES..IKEA.......HH...KCK.TBERLINCLOCKT...K.LBEBTH....T.R...K | F3 inv a=32 b=79 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.426 nq=8 ..T.EA.H...I...TC.ORHEASTNORTHEASTK..E..A..I..I........HT...NOSBERLINCLOCKA.BT.....R.....BH...... | F5 w1=45 m1=2 w2=28 m2=2 inv side=0 alph=KA p=13
+-5.431 nq=9 ...N..........LCKIASNEASTNORTHEASTI.A.E....NRR.B....A..........BERLINCLOCKA.......NA.....B...K..A | F2 inv a=17 b=16 Q=0 cle/lettres side=0 alph=std p=13
+-5.469 nq=8 ......KAE..S.IO.....EEASTNORTHEASTOO...L....SL...........R..E..BERLINCLOCKTIN.AEKN.C...BATO..A... | F5 w1=34 m1=1 w2=7 m2=3 side=1 alph=KA p=16
+-5.477 nq=8 N.....REE...ELLTCA.SIEASTNORTHEAST.C..LISTSE.....C..IL...SKK...BERLINCLOCK..IA.H.......N...B..... | F5 w1=17 m1=2 w2=30 m2=2 inv side=1 alph=std p=13
+-5.484 nq=13 .A.KS......R.I.L.K.ABEASTNORTHEASTH.IOC.T..N..ALIS.B.N..L..R..RBERLINCLOCKK..OIOHERNBT.TL..CLEC.. | F1 a=43 b=24 inv side=1 alph=KA p=12
+-5.496 nq=8 ........S.S.S..BR....EASTNORTHEAST...E.C....R.............S.S..BERLINCLOCKSEEHCASE.....T.N......R | F5 w1=10 m1=3 w2=15 m2=0 inv side=0 alph=KA p=16
+-5.506 nq=9 ET...TINKI...S...BC.IEASTNORTHEAST..B.I..C.EE.ET.I.E..A.BLB.EROBERLINCLOCKNC.BL....A..HO.TEIS.... | F6 w=5 dir=1 ord=42301 inv side=1 alph=std p=12
+-5.509 nq=8 ...T.L..REN..HI..I.E.EASTNORTHEASTLLHE..AN.A.O.....O.BELH.SH.B.BERLINCLOCKI...N.B.S...C..CH.SETAI | F5 w1=43 m1=0 w2=20 m2=3 side=1 alph=std p=13
+-5.511 nq=9 L.......T.KN...I..OEBEASTNORTHEASTK.....BISIBI......A.IT.A..S..BERLINCLOCK..RACIK....RS...R....R. | F1 a=16 b=9 side=1 alph=KA p=14
+-5.512 nq=9 CH...R....BNINHKE.ENHEASTNORTHEASTT..N...H.T...NH.T.....OOO.S.SBERLINCLOCK.K.B..RB.NOE...TAH.N.HR | F3 a=47 b=27 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.512 nq=9 CH...R....BNINHKE.ENHEASTNORTHEASTT..N...H.T...NH.T.....OOO.S.SBERLINCLOCK.K.B..RB.NOE...TAH.N.HR | F3 a=47 b=26 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.512 nq=9 CH...R....BNINHKE.ENHEASTNORTHEASTT..N...H.T...NH.T.....OOO.S.SBERLINCLOCK.K.B..RB.NOE...TAH.N.HR | F3 a=47 b=28 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.527 nq=8 ..CARACSI............EASTNORTHEASTSOA...S...............AE.T..NBERLINCLOCK........A....T......... | F5 w1=2 m1=0 w2=4 m2=3 side=1 alph=KA p=20
+-5.531 nq=10 E..T.................EASTNORTHEASTI...R................HRNONISIBERLINCLOCK...........N..NRSL.I..T | F1 a=21 b=44 inv side=1 alph=KA p=20
+-5.544 nq=13 IORKHATAL.C.....ALB..EASTNORTHEASTC..O...T....THK.EC..KK...A..KBERLINCLOCKH.O..H.RBORN.E....KEECI | F5 w1=41 m1=2 w2=29 m2=3 inv side=1 alph=std p=12
+-5.552 nq=8 L.....LNAK.IEA......AEASTNORTHEASTIE..B.........B........T....OBERLINCLOCKBR..R.N.IT.A.......EABO | F5 w1=48 m1=3 w2=6 m2=3 inv side=1 alph=KA p=14
+-5.556 nq=8 N...C..O.T.C..RC...NEEASTNORTHEASTHN.LN.C.TI.B....H.RKKNR.ANER.BERLINCLOCK...T..BTT..HL..NTSH.... | F1 a=6 b=61 side=1 alph=std p=11
+-5.562 nq=8 .AO.BRKAS...L.E...O.KEASTNORTHEAST.OK.II.....RNO.NR..HEEKNA.R.RBERLINCLOCKI.RH..NI...T..RNS...S.. | F5 w1=9 m1=2 w2=25 m2=2 side=1 alph=std p=12
+-5.567 nq=9 HT.IKNOIK.CK...I.TR.KEASTNORTHEASTI.E......EK..SO.RC.C.KH..AB.NBERLINCLOCKBOC..THT.S.EH..E.SL.L.R | F1 a=23 b=38 side=1 alph=std p=12
+-5.571 nq=9 .....R.R.B.IHISN.....EASTNORTHEAST....K....OIN.E.LO.KC.CO..ESELBERLINCLOCK....STN.AT.O..O..BHIRSN | F5 w1=20 m1=0 w2=10 m2=1 inv side=1 alph=KA p=12
+-5.579 nq=12 ..KOLNTN...R...S....KEASTNORTHEASTC........TNC.ABATCH.EAN......BERLINCLOCKHAI..ERH..KE...IRSO...A | F5 w1=16 m1=3 w2=9 m2=3 inv side=1 alph=std p=14
+-5.580 nq=13 K....LET....CI...T.K.EASTNORTHEAST...L.NTK.ONOSATSK.R.N.....TERBERLINCLOCKH..CN....IT..OLTEKLA... | F3 inv a=53 b=6 Q=0,98 cle/cases side=1 alph=KA p=12
+-5.580 nq=13 K....LET....CI...T.K.EASTNORTHEAST...L.NTK.ONOSATSK.R.N.....TERBERLINCLOCKH..CN....IT..OLTEKLA... | F3 inv a=53 b=52 Q=0,1 cle/cases side=1 alph=KA p=12
+-5.580 nq=13 K....LET....CI...T.K.EASTNORTHEAST...L.NTK.ONOSATSK.R.N.....TERBERLINCLOCKH..CN....IT..OLTEKLA... | F3 inv a=53 b=59 Q=97,98 cle/cases side=1 alph=KA p=12
+-5.580 nq=13 K....LET....CI...T.K.EASTNORTHEAST...L.NTK.ONOSATSK.R.N.....TERBERLINCLOCKH..CN....IT..OLTEKLA... | F3 inv a=53 b=6 Q=0,98 cle/lettres side=1 alph=KA p=12
+-5.589 nq=8 .......NN....R...I...EASTNORTHEASTKR......B....I.OK..R....R..S.BERLINCLOCKRANTAL.BH.R.......L.... | F5 w1=4 m1=2 w2=27 m2=0 side=0 alph=KA p=13
+-5.608 nq=11 .HILI...C.H..S.HAILSCEASTNORTHEAST.L..R..S...BHB..OII..S.R..R..BERLINCLOCKOB.IIEH..N.OROH........ | F1 a=19 b=66 side=1 alph=std p=12
+-5.613 nq=8 BB.I...A...HACLKE.CHHEASTNORTHEASTN.....O....S.K.E..C.......A.IBERLINCLOCK..S...NCC...I.C...SC.BE | F5 w1=11 m1=1 w2=17 m2=3 side=1 alph=std p=16
+-5.631 nq=18 .T..HS.L.CET.C..T.HTTEASTNORTHEASTOL.N....T...I....COO...C...ARBERLINCLOCKEORHOIC...N.A.B.ICKOTCB | F2 inv a=1 b=31 Q=0 cle/cases side=1 alph=KA p=12
+-5.631 nq=18 .T..HS.L.CET.C..T.HTTEASTNORTHEASTOL.N....T...I....COO...C...ARBERLINCLOCKEORHOIC...N.A.B.ICKOTCB | F1 a=1 b=31 inv side=1 alph=KA p=12
+-5.631 nq=18 .T..HS.L.CET.C..T.HTTEASTNORTHEASTOL.N....T...I....COO...C...ARBERLINCLOCKEORHOIC...N.A.B.ICKOTCB | F3 inv a=1 b=32 Q=0,98 cle/cases side=1 alph=KA p=12
+-5.631 nq=18 .T..HS.L.CET.C..T.HTTEASTNORTHEASTOL.N....T...I....COO...C...ARBERLINCLOCKEORHOIC...N.A.B.ICKOTCB | F3 inv a=1 b=31 Q=0,1 cle/cases side=1 alph=KA p=12
+-5.631 nq=18 .T..HS.L.CET.C..T.HTTEASTNORTHEASTOL.N....T...I....COO...C...ARBERLINCLOCKEORHOIC...N.A.B.ICKOTCB | F2 inv a=1 b=32 Q=97 cle/cases side=1 alph=KA p=12
+-5.631 nq=18 .T..HS.L.CET.C..T.HTTEASTNORTHEASTOL.N....T...I....COO...C...ARBERLINCLOCKEORHOIC...N.A.B.ICKOTCB | F3 inv a=1 b=33 Q=97,98 cle/cases side=1 alph=KA p=12
+-5.639 nq=8 L..K...T......N..K...EASTNORTHEASTOSOSA...E....E.C......E.AANL.BERLINCLOCKKK......AN.N......O..I. | F1 a=42 b=96 inv side=1 alph=KA p=13
+-5.646 nq=15 KT.TSONLLKSO..A..N.H.EASTNORTHEASTANCREOS..AK.HCT.KK.SL....S.E.BERLINCLOCKAR...B..IH.OK..H.EB.B.N | F2 inv a=65 b=0 Q=97 cle/cases side=0 alph=KA p=12
+-5.646 nq=15 KT.TSONLLKSO..A..N.H.EASTNORTHEASTANCREOS..AK.HCT.KK.SL....S.E.BERLINCLOCKAR...B..IH.OK..H.EB.B.N | F2 inv a=65 b=33 Q=0 cle/cases side=0 alph=KA p=12
+-5.650 nq=9 ..C................O.EASTNORTHEASTBISL................S....BA.OBERLINCLOCK.............K..HKACERR | F5 w1=35 m1=3 w2=4 m2=1 side=1 alph=std p=23
+-5.660 nq=8 .R..K..N.O.NTL.E...AIEASTNORTHEAST.O.BT.R.H.........R.T.H..KIORBERLINCLOCK.O....KK......ATBOO.... | F1 a=4 b=61 side=0 alph=KA p=13
+-5.668 nq=10 .O.....IO.C.....S.N.TEASTNORTHEASTTTILAR.L..LS..A....II.....ES.BERLINCLOCKHEO.S..C......N..EIN... | F6 w=7 dir=1 ord=5346012 inv side=1 alph=KA p=13
+-5.668 nq=10 .....N..EIN.....S.N.TEASTNORTHEASTTTILAR.L..LS..A....II.....ES.BERLINCLOCKHEO.S..C..O.....IO.C... | F6 w=7 dir=1 ord=2346015 inv side=1 alph=KA p=13
+-5.677 nq=8 L......B....NSS.H....EASTNORTHEAST.S.........AN.......NCH.....ABERLINCLOCKASKTRS.....N...CHSO.... | F5 w1=34 m1=2 w2=31 m2=1 side=0 alph=KA p=13
+-5.688 nq=8 ...H...LLTINC.R..HB.NEASTNORTHEASTA..BTC.I...C..HL....TKB.E....BERLINCLOCK.AOORRT.HHH.B...NC.L... | F6 w=7 dir=1 ord=0235461 side=1 alph=KA p=12
+-5.690 nq=9 IR..SL.BH..NNT...NT.HEASTNORTHEASTRN.THKH..KH..H.NR.LTR....OO.TBERLINCLOCKSSER.B.OO...RAA....ST.. | F5 w1=5 m1=3 w2=38 m2=2 side=1 alph=std p=12
+-5.690 nq=10 ....L..RO...N...S..O.EASTNORTHEASTOTITRIIE..S......S.I..S...R..BERLINCLOCKA.RI.K.T.L..EBRR..C.R.. | F5 w1=35 m1=1 w2=17 m2=2 inv side=1 alph=std p=15
+-5.693 nq=9 ..BO.RSTE..I...RR..R.EASTNORTHEASTCINS.INB...BC.TLOTR...OO.B.C.BERLINCLOCKC.CORA.....O.B.TR.B...B | F3 a=16 b=61 Q=0,98 cle/cases side=0 alph=std p=12
+-5.693 nq=8 ..E.ILL...........LONEASTNORTHEASTHL.C..L....L.H....A.I.HS.....BERLINCLOCKRRH.........N...T..E... | F5 w1=20 m1=0 w2=26 m2=0 inv side=0 alph=KA p=13
+-5.693 nq=8 CT....S......NNBAC..CEASTNORTHEASTROC....A...S.SEO.R.B....N..NNBERLINCLOCK....K...TII.....H..RA.. | F1 a=44 b=30 inv side=1 alph=std p=13
+-5.693 nq=9 ..BO.RSTE..I...RR..R.EASTNORTHEASTCINS.INB...BC.TLOTR...OO.B.C.BERLINCLOCKC.CORA.....O.B.TR.B...B | F3 a=16 b=60 Q=97,98 cle/cases side=0 alph=std p=12
+-5.693 nq=9 ..BO.RSTE..I...RR..R.EASTNORTHEASTCINS.INB...BC.TLOTR...OO.B.C.BERLINCLOCKC.CORA.....O.B.TR.B...B | F3 a=16 b=62 Q=0,1 cle/cases side=0 alph=std p=12
+-5.694 nq=9 .......TBAAC.....N..IEASTNORTHEASTHRAN....EK......BH.O....O.N.ABERLINCLOCK..B......A.TCRO.K..B... | F5 w1=12 m1=1 w2=23 m2=0 inv side=0 alph=std p=13
+-5.698 nq=8 ..K...LI...E.....KLSNEASTNORTHEASTB......I...L..O...........T..BERLINCLOCKARI.RR.............C.B. | F5 w1=22 m1=2 w2=5 m2=2 side=0 alph=KA p=13
+-5.703 nq=8 ...IE.OLSTCHBIL.....LEASTNORTHEAST......OL.R.B........L....L..HBERLINCLOCK......RR..R.AT.T.NOE... | F3 inv a=47 b=58 Q=0,98 cle/cases side=1 alph=std p=16
+-5.703 nq=8 ...IE.OLSTCHBIL.....LEASTNORTHEAST......OL.R.B........L....L..HBERLINCLOCK......RR..R.AT.T.NOE... | F3 inv a=47 b=58 Q=0,98 cle/lettres side=1 alph=std p=16
+-5.703 nq=8 ...IE.OLSTCHBIL.....LEASTNORTHEAST......OL.R.B........L....L..HBERLINCLOCK......RR..R.AT.T.NOE... | F3 inv a=47 b=6 Q=97,98 cle/cases side=1 alph=std p=16
+-5.703 nq=8 ...IE.OLSTCHBIL.....LEASTNORTHEAST......OL.R.B........L....L..HBERLINCLOCK......RR..R.AT.T.NOE... | F3 inv a=47 b=11 Q=0,1 cle/cases side=1 alph=std p=16
+-5.715 nq=12 LSLRHO..S......CSCHEHEASTNORTHEASTA.....I..A.I.C..H.O.R.CKN....BERLINCLOCKOR.R...K........R.IIS.. | F1 a=21 b=44 inv side=1 alph=KA p=15
+-5.736 nq=9 ...........LO...H.NCLEASTNORTHEASTTNCOT..N..BA..T...L..........BERLINCLOCKA..N.S...C.N.S....E.... | F3 inv a=49 b=55 Q=0,1 cle/cases side=0 alph=std p=13
+-5.736 nq=9 ...........LO...H.NCLEASTNORTHEASTTNCOT..N..BA..T...L..........BERLINCLOCKA..N.S...C.N.S....E.... | F3 inv a=49 b=54 Q=97,98 cle/cases side=0 alph=std p=13
+-5.736 nq=9 ...........LO...H.NCLEASTNORTHEASTTNCOT..N..BA..T...L..........BERLINCLOCKA..N.S...C.N.S....E.... | F3 inv a=49 b=5 Q=0,98 cle/cases side=0 alph=std p=13
+-5.737 nq=8 .L....A..........I...EASTNORTHEASTK.............S....L.....HNOOBERLINCLOCKROT....T...K.........NA | F5 w1=15 m1=0 w2=15 m2=2 side=0 alph=std p=13
+-5.760 nq=9 ........R..OCHRO..KKEEASTNORTHEAST..O.B..R...LCNL..TLE.......OABERLINCLOCKO...T......AAB.R..O...O | F3 a=37 b=92 Q=0,1 cle/cases side=0 alph=std p=13
+-5.760 nq=9 ........R..OCHRO..KKEEASTNORTHEAST..O.B..R...LCNL..TLE.......OABERLINCLOCKO...T......AAB.R..O...O | F3 a=37 b=91 Q=0,98 cle/cases side=0 alph=std p=13
+-5.760 nq=9 ........R..OCHRO..KKEEASTNORTHEAST..O.B..R...LCNL..TLE.......OABERLINCLOCKO...T......AAB.R..O...O | F3 a=37 b=90 Q=97,98 cle/cases side=0 alph=std p=13
+-5.767 nq=8 ...H...E..LK.E.HI.RRSEASTNORTHEASTB.NBO..NORBK.B...HA.IS..NCH..BERLINCLOCKC........BOI.H.AE..TCEI | F6 w=6 dir=1 ord=521043 side=1 alph=std p=12
+-5.773 nq=10 T...BT.....TT..C..T.EEASTNORTHEASTOIKL..RKI.I...H..E.CC...KC..BBERLINCLOCKITBC.T.RO.N..A.HR...BRH | F5 w1=19 m1=3 w2=34 m2=0 side=1 alph=KA p=12
+-5.775 nq=9 ..BO.........KNBOO.ABEASTNORTHEASTS.BR.NRK...K....I.K.N.B....NKBERLINCLOCK..A.S.BEBRT.TBI.C.N...S | F3 inv a=68 b=56 Q=0,98 cle/cases side=0 alph=std p=12
+-5.775 nq=9 ..BO.........KNBOO.ABEASTNORTHEASTS.BR.NRK...K....I.K.N.B....NKBERLINCLOCK..A.S.BEBRT.TBI.C.N...S | F3 inv a=68 b=25 Q=97,98 cle/cases side=0 alph=std p=12
+-5.775 nq=9 ..BO.........KNBOO.ABEASTNORTHEASTS.BR.NRK...K....I.K.N.B....NKBERLINCLOCK..A.S.BEBRT.TBI.C.N...S | F3 inv a=68 b=87 Q=0,1 cle/cases side=0 alph=std p=12
+-5.777 nq=10 C.....HK.BAN....ATOIBEASTNORTHEAST...SC.K.E..A...SCINELN.LKK.B.BERLINCLOCKL..TC.LL..ANO....A.T.OK | F1 a=45 b=66 side=1 alph=KA p=11
+-5.777 nq=8 N..THR.C.EA..A...ENSAEASTNORTHEASTL.KC.NOL..O.....N...RISN....IBERLINCLOCKL....IN......C.H.KR.N.. | F5 w1=42 m1=3 w2=28 m2=1 side=1 alph=KA p=13
+-5.778 nq=8 .....H...SSS.L.K.C..AEASTNORTHEASTH....L.....THIANTKOE..N.OCR..BERLINCLOCK..EOH.T.C...TEH...N...R | F6 w=7 dir=0 ord=3524016 side=1 alph=KA p=13
+-5.798 nq=12 A.AI.TRACCOH.....ERCIEASTNORTHEASTA.NK....LC.K.E.N..CONKHB.....BERLINCLOCK...E.H....RB.B.C..N.... | F3 inv a=29 b=19 Q=0,1 cle/cases side=0 alph=std p=12
+-5.798 nq=12 A.AI.TRACCOH.....ERCIEASTNORTHEASTA.NK....LC.K.E.N..CONKHB.....BERLINCLOCK...E.H....RB.B.C..N.... | F3 inv a=29 b=77 Q=97,98 cle/cases side=0 alph=std p=12
+-5.798 nq=12 A.AI.TRACCOH.....ERCIEASTNORTHEASTA.NK....LC.K.E.N..CONKHB.....BERLINCLOCK...E.H....RB.B.C..N.... | F3 inv a=29 b=48 Q=0,98 cle/cases side=0 alph=std p=12
+-5.801 nq=9 ..........I.LS....ASSEASTNORTHEASTE.R..A..............H...HLCCEBERLINCLOCK....H......C..O..T..... | F5 w1=47 m1=0 w2=29 m2=1 inv side=1 alph=KA p=13
+-5.808 nq=10 H.NHOTTALA.O..H.T....EASTNORTHEAST.H.OA.....C...RC.LSCII..II...BERLINCLOCKSS..AKI.T...IIE..I.TKNH | F3 inv a=28 b=88 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.808 nq=10 H.NHOTTALA.O..H.T....EASTNORTHEAST.H.OA.....C...RC.LSCII..II...BERLINCLOCKSS..AKI.T...IIE..I.TKNH | F3 inv a=28 b=60 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.808 nq=10 H.NHOTTALA.O..H.T....EASTNORTHEAST.H.OA.....C...RC.LSCII..II...BERLINCLOCKSS..AKI.T...IIE..I.TKNH | F3 inv a=28 b=17 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.817 nq=9 R.A.O......B..AC.....EASTNORTHEASTLBES..C..R..A...EH....I.HCA.LBERLINCLOCKERBN.RH....O..TL.K...EB | F3 inv a=58 b=21 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.817 nq=9 R.A.O......B..AC.....EASTNORTHEASTLBES..C..R..A...EH....I.HCA.LBERLINCLOCKERBN.RH....O..TL.K...EB | F3 inv a=58 b=62 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.817 nq=9 R.A.O......B..AC.....EASTNORTHEASTLBES..C..R..A...EH....I.HCA.LBERLINCLOCKERBN.RH....O..TL.K...EB | F3 inv a=58 b=4 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.818 nq=11 C.TBTHASNBEK....BC.ENEASTNORTHEASTH...CHTK.LAB...K.SAA...RAS...BERLINCLOCK.....OEO..T.RR..E.HN.H. | F3 inv a=29 b=63 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.818 nq=11 C.TBTHASNBEK....BC.ENEASTNORTHEASTH...CHTK.LAB...K.SAA...RAS...BERLINCLOCK.....OEO..T.RR..E.HN.H. | F3 inv a=29 b=34 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.818 nq=11 C.TBTHASNBEK....BC.ENEASTNORTHEASTH...CHTK.LAB...K.SAA...RAS...BERLINCLOCK.....OEO..T.RR..E.HN.H. | F3 inv a=29 b=5 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.829 nq=12 S.HONELB...LBROSCSI..EASTNORTHEAST.E.N..S......ASC.IHOL....K.ERBERLINCLOCK.S.........EEI.N.TBSS.. | F5 w1=47 m1=0 w2=6 m2=3 side=1 alph=std p=12
+-5.837 nq=10 ..A..KE..ROE.S.I.....EASTNORTHEASTLICESNL...CSRO....S.........KBERLINCLOCK..........RL.T.O...ONOE | F5 w1=34 m1=3 w2=29 m2=1 inv side=1 alph=KA p=13
+-5.839 nq=10 I..C.EE.ET.I.E..A.B.IEASTNORTHEAST..B.ET...TINKI...S...BCLB.EROBERLINCLOCKNC.BL....A..HO.TEIS.... | F6 w=5 dir=1 ord=32401 inv side=1 alph=std p=12
+-5.840 nq=8 ....CSAI...C...HI....EASTNORTHEASTCR.H.SR.T....................BERLINCLOCKAAB.ALKH.O.E..ANKA..... | F6 w=7 dir=0 ord=6523104 inv side=0 alph=KA p=13
+-5.851 nq=10 TE.TCA...INL..SESC.AHEASTNORTHEASTN.NAI..IE.I.L.E..BLLEL..SI.B.BERLINCLOCKTO...N...NTT.NLHLS.S.S. | F2 inv a=9 b=52 Q=97 cle/cases side=0 alph=std p=12
+-5.851 nq=10 TE.TCA...INL..SESC.AHEASTNORTHEASTN.NAI..IE.I.L.E..BLLEL..SI.B.BERLINCLOCKTO...N...NTT.NLHLS.S.S. | F2 inv a=9 b=43 Q=0 cle/cases side=0 alph=std p=12
+-5.853 nq=10 ...N.IILK.T.R.....L..EASTNORTHEASTK..BC...S..RSR.ABS...HA.HALOTBERLINCLOCKBH....E.N.ARHO.HII.O..E | F3 inv a=53 b=10 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.853 nq=10 ...N.IILK.T.R.....L..EASTNORTHEASTK..BC...S..RSR.ABS...HA.HALOTBERLINCLOCKBH....E.N.ARHO.HII.O..E | F3 inv a=53 b=56 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.853 nq=10 ...N.IILK.T.R.....L..EASTNORTHEASTK..BC...S..RSR.ABS...HA.HALOTBERLINCLOCKBH....E.N.ARHO.HII.O..E | F3 inv a=53 b=3 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.857 nq=9 ......O.IA......A...HEASTNORTHEASTLS............OB......SBOS.NABERLINCLOCKIOH.H........H.TC.....N | F6 w=6 dir=1 ord=345210 inv side=1 alph=std p=14
+-5.864 nq=10 H..O..S.SC.AEKK.RI..KEASTNORTHEASTL.ENC..L..O.L....B.K...TK.AELBERLINCLOCKASK....RC.CICB..KTS..A. | F3 inv a=47 b=43 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.864 nq=10 H..O..S.SC.AEKK.RI..KEASTNORTHEASTL.ENC..L..O.L....B.K...TK.AELBERLINCLOCKASK....RC.CICB..KTS..A. | F3 inv a=47 b=90 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.864 nq=10 H..O..S.SC.AEKK.RI..KEASTNORTHEASTL.ENC..L..O.L....B.K...TK.AELBERLINCLOCKASK....RC.CICB..KTS..A. | F3 inv a=47 b=95 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.865 nq=14 .B..BE.N.BI.N..CB.HILEASTNORTHEASTE.I....B......L.RE..I.BAARLI.BERLINCLOCKSON.L..HRHRNTS.KR.L.NE. | F5 w1=20 m1=0 w2=5 m2=3 inv side=1 alph=KA p=12
+-5.874 nq=8 ..OTO.SN.E.I.NN.SO.S.EASTNORTHEASTL.S...S.ABOLLO...BBC...H..KNIBERLINCLOCK.S.TC.H.EOIB....N....B. | F6 w=7 dir=1 ord=1045362 side=1 alph=KA p=12
+-5.884 nq=8 .T.A....C...HNLECRI.TEASTNORTHEAST.I.N..I....A..H..RB..........BERLINCLOCKLR.NRAH........R.A.EL.. | F5 w1=11 m1=2 w2=40 m2=3 side=1 alph=KA p=14
+-5.887 nq=8 NLL..NO.C....OIII.N..EASTNORTHEASTTH......R......L.R.H..T....S.BERLINCLOCKE.BEN...ISHNTCI..C..R.. | F5 w1=5 m1=2 w2=19 m2=3 side=1 alph=std p=14
+-5.901 nq=11 ...TELRN....H.....AANEASTNORTHEASTK....R.C.E..N.O....S.T...THOABERLINCLOCKL...L................T. | F1 a=44 b=26 side=0 alph=KA p=13
+-5.910 nq=11 R.CL....A.B...I.C.T.AEASTNORTHEASTR.R...NABT.CI..O.AS.........EBERLINCLOCK.C..K...NEARECIBSC....E | F3 a=23 b=88 Q=0,98 cle/cases side=0 alph=std p=12
+-5.910 nq=11 R.CL....A.B...I.C.T.AEASTNORTHEASTR.R...NABT.CI..O.AS.........EBERLINCLOCK.C..K...NEARECIBSC....E | F3 a=23 b=87 Q=97,98 cle/cases side=0 alph=std p=12
+-5.910 nq=11 R.CL....A.B...I.C.T.AEASTNORTHEASTR.R...NABT.CI..O.AS.........EBERLINCLOCK.C..K...NEARECIBSC....E | F3 a=23 b=89 Q=0,1 cle/cases side=0 alph=std p=12
+-5.912 nq=10 ICH.....T............EASTNORTHEAST.....N.E........C.T.IHCEASSBOBERLINCLOCKC...........LB...LE.T.. | F5 w1=9 m1=0 w2=3 m2=1 inv side=1 alph=std p=18
+-5.915 nq=9 CAB..H.BH....N.A.KK.CEASTNORTHEASTE.....EO...E...BIK....R.C....BERLINCLOCKC.RNKTEEALC...BT.....HS | F5 w1=18 m1=2 w2=28 m2=3 side=1 alph=std p=12
+-5.916 nq=12 KO..E.T...RSBBS...HSEEASTNORTHEASTO...K...L.....BA.LBT..S.RCOBABERLINCLOCK.TI.SH..NE...OICI..B.HC | F5 w1=14 m1=2 w2=11 m2=2 inv side=1 alph=std p=12
+-5.921 nq=14 ENB....R....KIT.KE..REASTNORTHEASTA...T.LL.HHO..HSALBIS..SRRK..BERLINCLOCKHA...BELIRE.AHBAA.NT... | F3 inv a=68 b=90 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.921 nq=14 ENB....R....KIT.KE..REASTNORTHEASTA...T.LL.HHO..HSALBIS..SRRK..BERLINCLOCKHA...BELIRE.AHBAA.NT... | F3 inv a=68 b=28 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.921 nq=14 ENB....R....KIT.KE..REASTNORTHEASTA...T.LL.HHO..HSALBIS..SRRK..BERLINCLOCKHA...BELIRE.AHBAA.NT... | F3 inv a=68 b=59 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.929 nq=9 TE.IROKIO...NHOTK...HEASTNORTHEASTH.K.......T..N...L.A.CK....HABERLINCLOCK...S.........AEH..O...T | F5 w1=29 m1=1 w2=21 m2=2 inv side=1 alph=KA p=14
+-5.931 nq=8 ....BA.......O..H....EASTNORTHEAST.L...S.K..R..H...C..NN....N.OBERLINCLOCK.SETA.......EROTCAATI.R | F5 w1=39 m1=0 w2=19 m2=0 side=0 alph=std p=13
+-5.935 nq=8 .A.........I.L..EEAATEASTNORTHEASTTL........S......K..H.......OBERLINCLOCK......B......A..B...... | F5 w1=11 m1=0 w2=30 m2=1 inv side=0 alph=KA p=13
+-5.939 nq=10 LT..T.....TKSNELB.ECSEASTNORTHEASTSTC.C...C.H..N.LN....HTE..NO.BERLINCLOCK...S..SK...L.LN.B....A. | F5 w1=39 m1=2 w2=14 m2=2 side=1 alph=KA p=13
+-5.948 nq=9 HS......AKSCH.SR....IEASTNORTHEAST..L.T.I.CE......O.LHERERK.BT.BERLINCLOCKN.K.R..T..S.N......CBRA | F5 w1=3 m1=0 w2=42 m2=2 side=1 alph=std p=13
+-5.948 nq=11 ......NIICO.C.H.O..T.EASTNORTHEASTRSIAINT.........R....AITL...NBERLINCLOCK...L.KN..S......R..T... | F5 w1=31 m1=1 w2=46 m2=1 inv side=1 alph=KA p=13
+-5.961 nq=10 N.....HC.R.L.S..K....EASTNORTHEASTIOBET.HO.........ONNL..LA..E.BERLINCLOCKOO.CA.K.R...LIT...EHTOH | F5 w1=41 m1=0 w2=2 m2=3 side=1 alph=KA p=12
+-5.963 nq=8 ..N...............LSIEASTNORTHEAST...NB..T.H..H...KTA.......COABERLINCLOCK..BILLK..A..K.A....CT.A | F6 w=7 dir=0 ord=5634102 inv side=0 alph=std p=13
+-5.963 nq=8 ........C.R.......LSIEASTNORTHEAST...NB....H....S.K.S.B.....COABERLINCLOCK..BILLK......O...L.EI.. | F6 w=7 dir=0 ord=2635104 inv side=0 alph=std p=13
+-5.963 nq=8 ..N...............LSIEASTNORTHEAST...NB..K........I...K.....COABERLINCLOCK..BILLK......O...L.EI.. | F6 w=7 dir=0 ord=5632104 inv side=0 alph=std p=13
+-5.963 nq=8 ..N.....I....O....LSIEASTNORTHEAST...NB..K........I...K.....COABERLINCLOCK..BILLK..LL..O...R.I... | F6 w=7 dir=0 ord=4632105 inv side=0 alph=std p=13
+-5.963 nq=8 ..N.....I....O....LSIEASTNORTHEAST...NB....H....S.K.S.B.....COABERLINCLOCK..BILLK..A..K.A....CT.A | F6 w=7 dir=0 ord=4635102 inv side=0 alph=std p=13
+-5.963 nq=8 ........C.R.......LSIEASTNORTHEAST...NB..T.H..H...KTA.......COABERLINCLOCK..BILLK..LL..O...R.I... | F6 w=7 dir=0 ord=2634105 inv side=0 alph=std p=13
+-5.964 nq=12 NH.RACSH.K.RH..S...ETEASTNORTHEASTO...E.N.N..B.TSSEBRK.N..AN.T.BERLINCLOCKKA...S.NKE.C.....KAST.L | F5 w1=40 m1=1 w2=3 m2=2 side=1 alph=KA p=13
+-5.967 nq=18 .......RIIIIBO.CESAT.EASTNORTHEAST.CH.EALTO.TO...SHHH...TRALSAEBERLINCLOCKT.IT..RHTN.NTB.BE.O.RI. | F3 inv a=43 b=1 Q=0,1 cle/cases side=0 alph=KA p=12
+-5.967 nq=18 .......RIIIIBO.CESAT.EASTNORTHEAST.CH.EALTO.TO...SHHH...TRALSAEBERLINCLOCKT.IT..RHTN.NTB.BE.O.RI. | F3 inv a=43 b=44 Q=0,98 cle/cases side=0 alph=KA p=12
+-5.967 nq=18 .......RIIIIBO.CESAT.EASTNORTHEAST.CH.EALTO.TO...SHHH...TRALSAEBERLINCLOCKT.IT..RHTN.NTB.BE.O.RI. | F3 inv a=43 b=87 Q=97,98 cle/cases side=0 alph=KA p=12
+-5.987 nq=10 ......E..N.....N.L...EASTNORTHEASTC..T.........L.....NSE...BNCHBERLINCLOCKSLILT..K..SO.....I..... | F5 w1=29 m1=0 w2=24 m2=2 inv side=1 alph=KA p=14
+-6.006 nq=9 ....T........H.HET..HEASTNORTHEASTENLTC.SSE...H........E......SBERLINCLOCKCB...AK...L..O....K.L.T | F5 w1=27 m1=3 w2=28 m2=2 inv side=1 alph=KA p=14
+-6.014 nq=11 I........O......OKTKLEASTNORTHEASTREB...L........T...L.SRS.....BERLINCLOCKBAK........A.....IOB... | F5 w1=31 m1=3 w2=21 m2=0 inv side=1 alph=std p=13
+-6.024 nq=8 ...........THASE.B..HEASTNORTHEASTE.....O.K...E.....R..T...B...BERLINCLOCKLSNB..NK..R.....E...T.. | F2 a=13 b=56 Q=0 cle/lettres side=0 alph=KA p=13
+-6.031 nq=8 .ACS..I..I.AB..I.RB.LEASTNORTHEASTOBBL..N...S.RONCNI.B.S.TAH...BERLINCLOCK.IBB.LI....ER.T..I..HE. | F5 w1=44 m1=2 w2=14 m2=0 side=1 alph=KA p=12
+-6.043 nq=9 ......ONCO.NTL.E...AIEASTNORTHEASTKO....O.N.......II....H..KIORBERLINCLOCK.O....KKB...K...C...... | F3 a=4 b=64 Q=0,98 cle/lettres side=0 alph=KA p=13
+-6.047 nq=8 E.SIO.R.O..R.K..H..H.EASTNORTHEAST...KNK.KLNCE.AT...........RTOBERLINCLOCKN...SNCEA.T...HK...NES. | F5 w1=22 m1=1 w2=7 m2=1 inv side=1 alph=KA p=12

@@ -1,0 +1,25 @@
+A1a	A1	A1 N>AC stricte | a_AC=KA Beau a_N=std Vig L=9 | base	delta=0	faute=-1
+A1b	A1	A1 N>AC arc10 | a_AC=std Var a_N=KA Beau L=14 | retrait	delta=0	faute=27 rang=6
+A1c	A1	A1 AC>N stricte | a_AC=std Vig a_N=KA Var L=6 | base	delta=0	faute=-1
+A1d	A1	A1 AC>N arc10 | a_AC=KA Var a_N=std Vig L=10 | retrait	delta=0	faute=25 rang=4
+A2a	A2	A2 RK>AC | RK>AC aK=KA Beau aA=std Vig L=13 pt:K2cor@50 | base	delta=0	faute=-1
+A2b	A2	A2 AC>RK | AC>RK aK=std Vig aA=KA Var L=5 ct:K3|rev@20 | retrait	delta=0	faute=30 rang=9
+A2c	A2	A2 RK>AC | RK>AC aK=std Vig aA=KA Vig L=8 tab:rows_full@400 | delta	delta=1	faute=-1
+A3a	A3	A3 GR>AC | GR>AC aK=std Vig aA=KA Beau L=11 GR31415 | base	delta=0	faute=-1
+A3b	A3	A3 AC>GR | AC>GR aK=KA Vig aA=std Var L=7 GR271 | retrait	delta=0	faute=65 rang=15
+A4a	A4	A4 AP>AC | AP:std Vig L1=4 AC:KA Beau L2=9 | base	delta=0	faute=-1
+A4b	A4	A4 AP>AC | AP:KA Var L1=5 AC:std Vig L2=3 | retrait	delta=0	faute=69 rang=19
+A4c	A4	A4 AC>AP | AC:std Vig L2=2 AP:std Beau L1=6 | base	delta=0	faute=-1
+A4d	A4	A4 AC>AP | AC:KA Beau L2=3 AP:std Var L1=5 | retrait	delta=0	faute=25 rang=4
+A5a	A5	A5 RK+RK | A5 RK+RK a1=std Vig a2=KA Beau pt:K2eng@10 | tab:rows_full@400 | base	delta=0	faute=-1
+A5b	A5	A5 RK+RK | A5 RK+RK a1=KA Var a2=std Vig pt:K3@100 | ct:K2@30 | retrait	delta=0	faute=71 rang=21
+A5c	A5	A5 RK+RK | A5 RK+RK a1=std Beau a2=std Vig pt:K123eng@5 | tab:cols_full@200 | delta	delta=-1	faute=-1
+A6a	A6	A6 GR>RK | A6 GR>RK a1=std Vig a2=KA Beau GR1234 | pt:K2cor@40 | base	delta=0	faute=-1
+A6b	A6	A6 RK>GR | A6 RK>GR a1=std Var a2=KA Vig ct:K3@60 | GR98765 | retrait	delta=0	faute=33 rang=12
+A7a	A7	A7 RK KN stricte | RK KN aK=KA Var aN=std Vig tab:rows_full@300 | base	delta=0	faute=-1
+A7b	A7	A7 RK NK arc10 | RK NK aK=std Vig aN=KA Beau pt:K3@60 | retrait	delta=0	faute=24 rang=3
+A7c	A7	A7 GR KN stricte | GR KN aK=std Vig aN=KA Vig GR4417 | base	delta=0	faute=-1
+A7d	A7	A7 GR NK arc10 | GR NK aK=KA Var aN=std Beau GR602 | retrait	delta=0	faute=65 rang=15
+A1e	A1	A1 AC>N stricte | a_AC=std Beau a_N=KA Vig L=4 | retrait	delta=0	faute=70 rang=20
+A1f	A1	A1 AC>N arc10 | a_AC=KA Vig a_N=std Beau L=8 | retrait	delta=0	faute=64 rang=14
+A1g	A1	A1 AC>N stricte | a_AC=std Vig a_N=std Vig L=5 | retrait	delta=0	faute=28 rang=7

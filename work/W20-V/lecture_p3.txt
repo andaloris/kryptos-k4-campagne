@@ -1,0 +1,11 @@
+== DICT:8-8 P3A|T=std|form=C-k|p=8|ph=1|sq=6 mot MULTIPEL carre HIZA../Y.SGTJ/E.MQ../CXB.D./VLKNWR/U..FO. (25 lettres placees)
+  digrammes connus rechiffres avec ce carre : 11 justes, 0 faux -> coherence CONFIRMEE
+  lecture : ..ISE.SCORG.GBW.NN...EASTNORTHEASTC.F..ICV..K...W.AE.N.TK.N....BERLINCLOC.NKR..EZ..NZNJYR..DKCH..
+  lettres connues retrouvees : 23 / 24 (22 attendues : la lettre isolee d'un bord de mot connu n'est pas dans un digramme complet)
+  hors mots connus : 41 lettres lues sur 73 ; fenetres de 4 lettres completes : 7 (moins de 30 : pas de score)
+== DICT:8-8 P3A|T=std|form=k-C|p=8|ph=0|sq=6 mot SPHERIER carre ATX.RS/HV..P./E...U./YZN..I/CDWKFL/....OM (22 lettres placees)
+  digrammes connus rechiffres avec ce carre : 11 justes, 0 faux -> coherence CONFIRMEE
+  lecture : U...R.VCL.ZX........TZASTNORTHEASTSDH......OZILRF..P.AF.F.FD.CC.ERLINCLOCKCI...P.......RD..CZIFA.
+  lettres connues retrouvees : 22 / 24 (22 attendues : la lettre isolee d'un bord de mot connu n'est pas dans un digramme complet)
+  hors mots connus : 35 lettres lues sur 73 ; fenetres de 4 lettres completes : 11 (moins de 30 : pas de score)
+Cellules de K4 relues : 2

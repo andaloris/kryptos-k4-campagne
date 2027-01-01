@@ -1,0 +1,6 @@
+construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,0 s
+W5-C : 194240 engendrees, 112624 groupes (ligne x classe), 112592 lignes distinctes, 194100 permutations distinctes
+route : engendrees (avant inverses) 9024 ; distinctes (avec inverses) 15140 ; dont deja dans E6 953 ; groupes distincts sur les 24 positions 12844 ; groupes deja dans W5-C (ligne identique) 236 (380 permutations, dont 150 identiques en entier a une W5-C) ; groupes NOUVEAUX 12608 (14760 permutations ecrites)
+rail : engendrees (avant inverses) 4512 ; distinctes (avec inverses) 4512 ; dont deja dans E6 4512 ; groupes distincts sur les 24 positions 4276 ; groupes deja dans W5-C (ligne identique) 6 (6 permutations, dont 4 identiques en entier a une W5-C) ; groupes NOUVEAUX 4270 (4506 permutations ecrites)
+rot : engendrees (avant inverses) 17860 ; distinctes (avec inverses) 34900 ; dont deja dans E6 18186 ; groupes distincts sur les 24 positions 34832 ; groupes deja dans W5-C (ligne identique) 892 (898 permutations, dont 888 identiques en entier a une W5-C) ; groupes NOUVEAUX 33940 (34002 permutations ecrites)
+fini 2 s

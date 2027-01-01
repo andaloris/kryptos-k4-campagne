@@ -1,0 +1,21 @@
+E76 (W23-B, 19/12) HILL AFFINE 2x2 and 3x3 + ONE TRANSPOSITION outside W5-C: the routes, rail fences and
+    rotations of E54 (T and inverse; 54,552 permutations, 50,462 groups distinct on the 24 known positions),
+    placed AFTER Hill (lots T2a, T3a: groups formed on the positions the blocks touch, W5-C signatures set aside,
+    50,682 and 50,898 groups) or BEFORE Hill (T2b, T3b: 50,462). Std/KRYPTOS independently on each side, m block
+    phases, exact linear test in the decryption direction (18 checks in 2x2, 12 in 3x3), every cell testable.
+    K4 on 25 crib sets against 20 shuffles (3x3 shuffles: base set only). 4.8e8 cell-texts.
+    No consistent cell anywhere, K4 or shuffles. DEAD in the scope.
+    H6 (added by the agent, declared before its K4 pass): Hill 2x2 + PLAINTEXT autokey before or after Hill, lag
+    1-96, both signs: testable for lags 1-6 only (1,753 and 2,032 K4 cells over the 25 sets), none consistent, K4
+    or shuffles; beyond lag 6, 11 equations at most: WEAK.
+    Controls: regression identical to E55 H4 on the W5-C family (K4 + 20 shuffles); the generator gives the E54
+    counts (12,608 / 4,270 / 33,940) and files identical byte for byte to W15-R; the agent's 24 witnesses found,
+    6 of 6 for H6. Main session (work/W23-V/verif_w23b.js, separate code, enumeration modulo 2 and modulo 13
+    instead of Gauss): same group counts in the four lots; no consistent cell for K4 (base set, 2,025,472 cells);
+    my 8 witnesses (separate encryptor) found, each in its single true cell, by my code and by the agent's
+    program (6 re-read; 2 consistent without a unique solution, no reading); my code on the W5-C family gives
+    my E55 recount again (112,592 groups, none).
+    The agent found that E55's 3x3 lot with the transposition after Hill formed its groups two positions too
+    narrow: closed by the main session (precision added to E55).
+    Not recounted by the main session: H6, the 24 letter-removed sets, the shuffles.
+    Not covered: Hill with two transpositions, Hill + key + transposition, shifted sets 25-26, H6 beyond lag 6.

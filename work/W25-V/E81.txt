@@ -1,0 +1,44 @@
+E81 (W25-T, 19/12) Are the CURIOSITIES the traces of a solution? Open track: simulation, no attack on K4; every
+    statistic was chosen after looking at K4, none was added. Three questions that W2-P2, W3-P6, W5-C, E41 and E48
+    had not asked.
+    1. Independent facts. Elementary facts: fA (5 doublets in one class mod 7), fB (11 repeated vertical bigrams at
+       width 21), fS3 (22 equal pairs in c+p std), fS6 (K?KKK), fS4 (distance 38), fC2 (period 7 dropping by 3,
+       13/24), fPAR (even ranks of ciphertext 30-33: the lag-9 gap of E77). Under permutations of K4 (1e8 draws):
+       fA and fB are linked (lift 5.4); fS6 and fPAR belong to C3 (lifts 23.5 and 4.1: K?KKK forces an even
+       ciphertext letter facing E, A, S); every other pair is independent (lift 0.6-1.2), C2 and C4 included (1.05).
+       C5 and E52 lot B read transposed pairs (2 and 0 pairs in common with C3). Seven independent facts: C1, C3
+       (with E77), C4, C2, C5, E52-B, E75. Joint probability without correction about 2e-17, meaningless alone;
+       with the corrected p already published and M statistics looked at, the whole set has probability 0.06
+       (M = 40), 0.36 (100), 0.99 (1,000): what chance gives. Not correctable: forms tried and dropped, outside
+       lookers, dependence between looks.
+    2. What each fact would imply (table: work/W25-T/traces.md). New exact fact: three class-4 doublets sit on
+       known plaintext (NO -> QQ at 25, ST -> SS at 32, IN -> TT at 67); an aligned additive key of period 7, 14 or
+       21 would need k4 - k5 = 1, 1 and 5 at once: CONTRADICTION (checked by the main session). C1, if real, needs
+       a stage that moves the letters or non-additive alphabets. Every class that would produce C3 is dead or not
+       testable (key on exactly 12 letters; unknown book). C5 and E52-B are refuted by their own reading; C2 is
+       dissolved.
+    3. Families never simulated: 22 (bifid 5x5 + key, trifid, Hill, autokeys, feedback key, Gromark, digits,
+       progressive, omitted letter, mask + two streams, key between two transpositions), 1e6 ciphertexts each,
+       statistics of W3-P6 and of W9-E plan2. None reproduces C1 with a flat IoC: LR(S) <= 9.6. The high ratios all
+       come from C3 alone (JB): period 7 Beaufort + omitted letter 171, feedback key 102, Hill 2x2 83, plaintext
+       autokey 48 to 57: all DEAD exactly, except the untestable part of the feedback key (x = plaintext, lags
+       outside 1-12 and 30-52): LR(JB) 103 [100-107]. No family ever produces the joint event (S and JB).
+    Controls: K4 values reproduced; F7 of W3-P6 reproduced (24.3 against 27); period 7 Beaufort of E41 NOT
+    reproduced strictly (2,380 [1,880-3,000] against 3,900; the margins agree, the gap is in a ratio E41 drew from
+    about 12 events). Power 2 of 4: the method recognises families that concentrate c+p (period 7 Beaufort rank 1,
+    plaintext autokey rank 3), NOT flat-output families (bifid rank 24 of 24, Gromark rank 10).
+    Main session (work/W25-V/verif_w25t.js, separate code; compare_w25t.txt): K4 facts identical; the 7 margins
+    under permutation identical (4e7 draws); lifts 4.8, 20.4, 3.9, 1.00 against 5.4, 23.5, 4.1, 1.05; uniform null
+    and feedback family identical (LR(JB) 103.0 and 103.3). Post hoc diagnostic of the main session: 99.4% of the
+    feedback-key draws that make JB have their 24 values of c+p all of ONE parity (non-invertible coefficients);
+    K4 has 8 odd values of 24; with a parity mix like K4's or more, LR(JB) = 0.71 [0.55-0.92], and 0.92
+    [0.73-1.15] in the untestable part. The feedback key does not explain C3 for K4.
+    Verdict: NOISE for what the method can see; INCONCLUSIVE for flat-output families (bifid, trifid, Gromark,
+    masks, double transposition); no family to test. E41 stands after waves 13-24: the curiosities single out
+    nothing that is not already excluded.
+    Not done: F4 (inverse columns w 21, periods 17-26); key between two transpositions at widths 9-12 alone;
+    four-square with free squares; C5, E52, E75 not simulated (each is the maximum of a search of 1e8-1e10
+    systems). Not recounted by the main session: the 21 other families, controls (b) and (c), the null that
+    permutes the 24 crib letters.
+    If K5 comes out: three one-line tests to declare BEFORE reading it (K5 doublets in the same class mod 7; c+p
+    of K5 concentrated at the same positions; same key at distance 38).

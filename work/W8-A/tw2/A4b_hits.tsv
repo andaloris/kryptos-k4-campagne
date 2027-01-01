@@ -1,0 +1,5 @@
+A4b.txt	A4 AP>AC	AP:KA Var L1=5 AC:std Vig L2=3	retrait	retrait:19	verifs=17	24.1
+A4b.txt	A4 AP>AC	AP:KA Beau L1=18 AC:std Var L2=48	retrait	retrait:0,12,19	verifs=3	4.2
+A4b.txt	A4 AP>AC	AP:std Beau L1=33 AC:std Beau L2=55	retrait	retrait:11,15	verifs=3	4.2
+A4b.txt	A4 AP>AC	AP:std Var L1=33 AC:std Vig L2=55	retrait	retrait:11,15	verifs=3	4.2
+A4b.txt	A4 AP>AC	AP:std Beau L1=49 AC:KA Var L2=58	retrait	retrait:3,23	verifs=3	4.2

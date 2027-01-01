@@ -1,0 +1,8 @@
+c1.exe run tem_c1 temoins_c1.txt perm=../W15-R/w5c.txt,../W15-R/route.txt,../W15-R/rail.txt,../W15-R/rot.txt hitv=5  2026-12-18T21:10:50
+permutations ../W15-R/w5c.txt : lues 194240, nouvelles apres dedoublonnage entier 194100
+permutations ../W15-R/route.txt : lues 14760, nouvelles apres dedoublonnage entier 14760
+permutations ../W15-R/rail.txt : lues 4506, nouvelles apres dedoublonnage entier 4506
+permutations ../W15-R/rot.txt : lues 34002, nouvelles apres dedoublonnage entier 33722
+permutations : lues 247508, distinctes 247088
+textes 13 ; L 1-96 ; pmax 20 ; noac False ; naive False ; formes F1 F2 F3 ; tranche 0-247088
+hits (v >= 5) : 496 ; duree 382.1 s

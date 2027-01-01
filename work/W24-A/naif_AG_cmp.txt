@@ -1,0 +1,1 @@
+naif 5 systemes ; solveur 5 ; seulement naif 0 ; seulement solveur 0 : IDENTIQUES

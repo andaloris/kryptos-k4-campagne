@@ -1,0 +1,4 @@
+#D2 fam=a mode=base alphabets=[350691,352691)
+TEXT	T3sup	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+HIT	T3sup	fama	set0	kind0	rem-1	comb0	sgn1	LP=7	par=0	npar=1	chk=9	alpha=MISTUNE:MISTUNEABCDFGHJKLOPQRVWXYZ	fixed=97	nq=94	avg=-4,12	clair=SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHEROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+#FIN

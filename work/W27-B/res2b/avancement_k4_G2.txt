@@ -1,0 +1,4 @@
+12:40:24 debut G2 21 textes 324 variantes
+12:40:41 taches 800/1920 t=17 s
+12:40:58 taches 900/1920 t=34 s
+12:41:19 taches 1550/1920 t=55 s

@@ -1,0 +1,8 @@
+lot R sans flux ; duree 0.0 s ; 04:47:36
+place a : cellules testees 384
+  cellules coherentes : K4 278 ; melanges min 267 max 293 (M19)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 274 / 0 / 0 / 289
+   v=1 : 3 / 0 / 0 / 8
+   v=2 : 1 / 0 / 0 / 3
+  liste K4 (v >= 3) : 0 cellules

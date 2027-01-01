@@ -1,0 +1,10 @@
+lot v_w_W_M_GRRK_2_16 (M) GR,RK jeu base
+flux : 80 x 60 ; cellules 38400 ; testables 38400 ; mortes 38398 ; duree 0.0 s
+K4 coherent 2 (dont testables 2, v>=6 testables 0) ; melanges coherents min-moy-max 0-0.7-7 ; rang K4 2/21
+rang equitable leave-one-out : K4 2, melanges 0-0.7-7 ; rang 2/21
+histogramme v (K4 coherent TESTABLE) : 1:1 5:1
+histogramme v (K4 coherent, toutes) : 1:1 5:1
+histogramme v (melanges coherents testables LOO, somme) : 0:6 1:7 2:1
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 2 ; meilleur score K4 aucun
+coherentes par texte : 2 0 0 0 0 0 0 0 0 7 1 1 0 2 0 0 1 0 2 0 0

@@ -1,0 +1,5 @@
+acfirst:PG resume Sat Dec 26 2026 18:57:24 GMT+0100 (heure normale d’Europe centrale)
+cellules par texte 480000 ; cellules a v structurel >= vmin : K4 87920, melanges min-moy-max 59716-76471-91434 ; v structurel max K4 12, melanges max 14
+coherentes (v >= vmin) : K4 0 (non resolues 0), melanges min-moy-max 0-0.0-0 ; rang K4 1/21
+histogramme v K4 :  ; melanges (somme) : 
+K4 v>=6 : 0 ; melanges v>=6 (somme) 0 ; verdict : K4 v max -1 < 6 : NON DISCRIMINANT

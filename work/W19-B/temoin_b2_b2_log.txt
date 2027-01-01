@@ -1,0 +1,1 @@
+mode=b2 textes=4 cellules=48 jobs=192 nonfaits=0 appels_solveur=181074 noeuds=41021536 appels_non_resolus=0 temps_s=11,4 fils=3 budget=60000000

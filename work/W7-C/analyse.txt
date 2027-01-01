@@ -1,0 +1,44 @@
+== T1 {V,RK} : chiffres 1 flux 21216 configs 48 systemes 1018368 (x 26 periodes x 27 jeux)
+  coherents distincts (p <= 24 pour les flux) : K4 25 ; melanges (20) moy 14.2, min 3, max 39 ; rang K4 4 (ex aequo 0)
+  dont coherents au jeu de base : K4 0 ; melanges moy 0.0, min 0, max 0
+  testables (log10(1/FP) >= 4) : K4 25 ; melanges moy 14.2, min 3, max 39 ; rang K4 4 (ex aequo 0)
+  meilleure note (clair fixe) : K4 -99.000 ; melanges -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -7.56 -99.00 -99.00 -99.00 -99.00
+  ALERTES K4 (note >= -5,2) : 0
+  alertes sur melanges : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+== T2 {V|G,AC} : chiffres 1 systemes (tous jeux) 2156544
+  coherents distincts (p <= 24 pour les flux) : K4 50243 ; melanges (20) moy 50253.9, min 50168, max 50356 ; rang K4 11 (ex aequo 1)
+  dont coherents au jeu de base : K4 43720 ; melanges moy 43714.8, min 43656, max 43768
+  testables (log10(1/FP) >= 4) : K4 1 ; melanges moy 1.1, min 0, max 4 ; rang K4 8 (ex aequo 5)
+  meilleure note (clair fixe) : K4 -5.692 ; melanges -5.67 -5.73 -5.72 -5.53 -5.48 -5.50 -5.86 -5.68 -5.64 -5.63 -5.71 -5.57 -5.75 -5.34 -5.54 -5.61 -5.80 -5.91 -5.51 -5.59
+  ALERTES K4 (note >= -5,2) : 0
+  alertes sur melanges : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+== T3 {M,RK} : chiffres 1 flux 21216 configs 8 systemes 169728 (x 1 periodes x 27 jeux)
+  coherents distincts (p <= 24 pour les flux) : K4 0 ; melanges (20) moy 0.0, min 0, max 0 ; rang K4 1 (ex aequo 20)
+  dont coherents au jeu de base : K4 0 ; melanges moy 0.0, min 0, max 0
+  testables (log10(1/FP) >= 4) : K4 0 ; melanges moy 0.0, min 0, max 0 ; rang K4 1 (ex aequo 20)
+  meilleure note (clair fixe) : K4 -99.000 ; melanges -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00
+  ALERTES K4 (note >= -5,2) : 0
+  alertes sur melanges : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+== T4 {V,AP} : chiffres 1 systemes (tous jeux) 663552
+  coherents distincts (p <= 24 pour les flux) : K4 6545 ; melanges (20) moy 6557.1, min 6541, max 6588 ; rang K4 17 (ex aequo 0)
+  dont coherents au jeu de base : K4 4981 ; melanges moy 4998.6, min 4962, max 5033
+  testables (log10(1/FP) >= 4) : K4 0 ; melanges moy 0.2, min 0, max 1 ; rang K4 5 (ex aequo 16)
+  meilleure note (clair fixe) : K4 -6.596 ; melanges -6.56 -6.50 -6.60 -6.55 -6.42 -6.69 -6.60 -6.62 -6.64 -6.64 -6.59 -6.37 -6.55 -6.52 -6.67 -6.57 -6.67 -6.60 -6.55 -6.50
+  ALERTES K4 (note >= -5,2) : 0
+  alertes sur melanges : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+== T5 {V,GR} : chiffres 1 flux 111100 configs 48 systemes 5332800 (x 26 periodes x 27 jeux)
+  coherents distincts (p <= 24 pour les flux) : K4 36 ; melanges (20) moy 78.4, min 17, max 159 ; rang K4 18 (ex aequo 0)
+  dont coherents au jeu de base : K4 0 ; melanges moy 0.6, min 0, max 7
+  testables (log10(1/FP) >= 4) : K4 36 ; melanges moy 78.4, min 17, max 159 ; rang K4 18 (ex aequo 0)
+  meilleure note (clair fixe) : K4 -99.000 ; melanges -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -7.71 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -99.00 -7.30
+  ALERTES K4 (note >= -5,2) : 0
+  alertes sur melanges : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+== T7 {AC,AC} : chiffres 1 systemes 331776 (x 25 jeux)
+  coherents distincts (p <= 24 pour les flux) : K4 281 ; melanges (20) moy 316.4, min 263, max 381 ; rang K4 18 (ex aequo 1)
+  dont coherents au jeu de base : K4 89 ; melanges moy 105.9, min 75, max 145
+  testables (log10(1/FP) >= 4) : K4 2 ; melanges moy 0.7, min 0, max 4 ; rang K4 2 (ex aequo 2)
+  meilleure note (clair fixe) : K4 -7.016 ; melanges -7.44 -6.75 -7.08 -7.00 -6.18 -7.00 -7.17 -7.03 -7.37 -6.46 -6.85 -6.92 -7.08 -6.65 -7.02 -7.14 -6.99 -7.29 -6.88 -6.86
+  ALERTES K4 (note >= -5,2) : 0
+  alertes sur melanges : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+== T6 {M,GRID} (mesure de testabilite, melanges seulement) : 
+  K4 non lance ; melanges (20) coherents distincts moy 4594 sur 4 700 systemes ; testables max 0

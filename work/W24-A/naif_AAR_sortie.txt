@@ -1,0 +1,2 @@
+N_AAR	a0c-p	15	4	AC56+|AC69+|RK30-
+N_AAR	a1c-p	11	6	AC3+|AC67-|RK30+

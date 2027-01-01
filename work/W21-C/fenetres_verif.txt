@@ -1,0 +1,2 @@
+lib15: 17430 fenetres ; W17-B: 17430 ; identiques dans l ordre: true ; intersection 17430
+fenetres K1-K3 : 2070 (attendu 2070)

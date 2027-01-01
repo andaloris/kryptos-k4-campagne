@@ -1,0 +1,1 @@
+mode=p3 source=DICT:9-9 mots=96038 faits=96038 nonfaits=0 textes=21 appels_solveur=6362706 noeuds=3477155879 appels_non_resolus=0 temps_s=387.3 fils=3 budget=60000000 par_longueur(faits/total)=9:96038/96038 

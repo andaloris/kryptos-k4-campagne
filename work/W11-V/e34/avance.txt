@@ -1,0 +1,3 @@
+T3 E34-T2.txt fini en 0 s, systemes 169728
+T1 E34-T1.txt fini en 4 s, systemes 1018368
+T1 E34-T1s.txt fini en 4 s, systemes 1018368

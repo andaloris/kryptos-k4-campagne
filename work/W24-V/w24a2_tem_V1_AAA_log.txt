@@ -1,0 +1,2 @@
+verif_w24a2.js AAA -- 19/12/2026 06:17:01
+V1 : requetes 1676608, systemes coherents a 4 verifications ou plus 1 [23:1] (0 s)

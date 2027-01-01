@@ -1,0 +1,5 @@
+03:10:19 debut diff 4 textes 216 variantes 70 structures
+03:10:49 texte TC01 fini t=29 s
+03:11:18 texte TC02 fini t=58 s
+03:11:45 texte TC03 fini t=85 s
+03:12:10 texte TC04 fini t=111 s

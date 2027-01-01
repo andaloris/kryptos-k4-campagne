@@ -1,0 +1,2 @@
+194240 transpositions engendrees, 112624 groupes, textes 11, effB min 3
+fini, structures 70390000, evaluees 30738670, t=537 s

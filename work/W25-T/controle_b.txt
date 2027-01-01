@@ -1,0 +1,9 @@
+
+## Contrôle (b)
+F7 (W3-P6) : LR(S) = 24.3 [18.5-31.9] (n=101, N=4000000) ; publié 27 (24-30) ; REPRODUIT
+G1 p7 std Beau (E41) : LR(JA) = 13.6 [10.8-17.1], LR(JB) = 175 [170-180], produit 2.38e+3 [1.88e+3-3.00e+3] ; publié 3 900 (21 x 180) ; NON REPRODUIT
+
+## Contrôle (c) : rang de la famille plantée (score P_F(S_o) P_F(JB_o), 0,5/N si nul) parmi 2
+  famille 23 (REF G1 p7 std Beau (E41)) : rangs 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1 ; médiane 1 ; RECONNUE
+
+Temps par famille (s) : 22:25 23:13

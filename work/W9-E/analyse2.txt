@@ -1,0 +1,203 @@
+Familles simulées : 88 ; hasard uniforme N=10000000 ; mélanges de K4 N=2000000
+K4 : d=6 m7=5 S1=0.00112 S1tous=0.00112 S2=11 S3=22 S3max=22 S4=2 S4b=1 S5=2 S6=1
+P0 (uniforme) et P(mélanges) de chaque événement pour K4 :
+  S1      uniforme 1.426e-4 (1426)   melanges 1.290e-4 (258)
+  S1tous  uniforme 3.295e-3 (32945)   melanges 3.089e-3 (6177)
+  S2      uniforme 6.503e-3 (65028)   melanges 1.641e-3 (3282)
+  S3      uniforme 4.795e-3 (47954)   melanges 4.788e-3 (9575)
+  S3max   uniforme 3.606e-2 (360623)   melanges 3.594e-2 (71874)
+  S4      uniforme 4.444e-2 (444448)   melanges 4.493e-2 (89865)
+  S4b     uniforme 3.841e-2 (384065)   melanges 3.574e-2 (71479)
+  S5      uniforme 2.355e-1 (2354605)   melanges 2.715e-1 (542956)
+  S6      uniforme 5.500e-5 (550)   melanges 5.250e-5 (105)
+  JA      uniforme 2.800e-6 (28)   melanges 0.000e+0 (0)
+  JB      uniforme 5.590e-5 (559)   melanges 6.800e-5 (136)
+  J       uniforme 0.000e+0 (0)   melanges 0.000e+0 (0)
+  S1S3S4  uniforme 0.000e+0 (0)   melanges 0.000e+0 (0)
+
+K4 : sous-familles triées par LR(J) = LR(JA) x LR(JB) contre le hasard uniforme (< = compte nul, borne 3/N)
+famille	exclue ?	LR S1	LR S1tous	LR S2	LR S3	LR S3max	LR S4	LR S4b	LR S5	LR S6	LR JA	LR JB	LR J	LR S1S3S4	LR(J)	LR(J) vs melanges	J direct (compte)	seuil
+G6 cle interrompue par mot std Beau	E31 A (L<=12)	0.67	0.97	13	2.1e+2	28	3.17	26	1.07	2.91	8.93	6.2e+2	17	17	5.5e+3	8.5e+3	1	OUI
+G1 p7 std Beau	E2	3.02	1.04	4.19	2.1e+2	28	0.95	1.01	1.00	1.36	21	1.8e+2	<50	33	3.9e+3	6.0e+3	0	OUI
+G3c Beau std, cle iid sur 4 lettres	non (W2-P2 : versions exactes)	0.84	0.88	5.96	2.1e+2	28	1.60	6.46	1.05	2.8e+2	5.36	3.1e+2	<50	<50	1.7e+3	2.6e+3	0	non
+G3c Beau std, cle iid sur 6 lettres	non (W2-P2 : versions exactes)	1.09	0.90	3.25	2.1e+2	28	1.39	4.34	1.02	79	5.36	2.7e+2	<50	<50	1.4e+3	2.2e+3	0	non
+G3c Beau std, cle iid sur 12 lettres	non (W2-P2 : versions exactes)	1.09	0.96	1.57	1.2e+2	17	1.15	2.17	1.01	9.00	<5.36	1.3e+2	<50	17	7.1e+2	1.1e+3	0	non
+G6 cle interrompue par mot std Vig	E31 A (L<=12)	0.49	1.01	14	26	28	22	26	0.72	1.36	1.79	3.6e+2	<50	17	6.4e+2	9.8e+2	0	OUI
+G3c Beau std, cle iid sur 8 lettres	non (W2-P2 : versions exactes)	1.02	0.96	2.31	2.1e+2	28	1.28	3.27	1.01	39	1.79	2.5e+2	<50	33	4.4e+2	6.8e+2	0	non
+G1 p20 std Beau	E2	0.91	1.06	1.41	81	11	1.01	1.00	1.00	0.55	<5.36	81	<50	<50	4.3e+2	6.7e+2	0	non
+G3c Beau std, cle iid sur 10 lettres	non (W2-P2 : versions exactes)	0.74	0.96	1.86	1.9e+2	26	1.22	2.62	1.00	16	1.79	2.1e+2	<50	<50	3.8e+2	5.8e+2	0	non
+G1 p19 kry Var	E2	1.33	0.96	1.90	2.01	9.70	18	26	1.32	0.82	<5.36	48	<50	<50	2.6e+2	4.0e+2	0	non
+G1 p19 std Var	E2	0.74	1.04	1.91	1.67	9.49	22	26	1.33	0.91	<5.36	43	<50	<50	2.3e+2	3.5e+2	0	non
+G1 p38 std Var	E2	0.98	0.95	1.35	1.59	9.52	22	26	1.31	0.55	<5.36	42	<50	<50	2.3e+2	3.5e+2	0	non
+G3d Beau std, mot-cle anglais L20-40	E2 (sauf L 27-29)	1.12	1.03	2.17	90	13	0.95	2.71	1.51	0.45	1.79	1.2e+2	<50	<50	2.1e+2	3.2e+2	0	non
+G1 p38 kry Var	E2	1.23	0.96	1.37	2.06	9.75	18	26	1.32	1.00	3.57	51	<50	<50	1.8e+2	2.8e+2	0	non
+G1 p19 kry Vig	E2	1.12	0.95	1.98	1.94	9.71	18	26	1.33	1.27	3.57	48	<50	<50	1.7e+2	2.7e+2	0	non
+G3a Beau std, cle anglaise	brief (cle lue non anglaise)	1.16	1.02	1.72	31	5.42	1.05	1.72	1.51	<0.27	3.57	48	<50	<50	1.7e+2	2.6e+2	0	non
+G4 QIII p19	non (W9-Q bruit)	1.16	1.01	1.97	2.17	2.39	11	26	1.33	0.73	3.57	48	<50	<50	1.7e+2	2.6e+2	0	non
+G1 p38 std Vig	E2	0.98	1.02	1.33	1.56	9.50	22	26	1.33	1.09	3.57	44	<50	17	1.6e+2	2.4e+2	0	non
+G1 p21 std Beau	E2	1.02	1.01	1.90	81	12	1.01	1.00	1.00	1.55	1.79	87	<50	17	1.6e+2	2.4e+2	0	non
+G4 QIII p38	non (W9-Q bruit)	1.05	0.95	1.31	2.17	2.38	11	26	1.33	1.09	1.79	49	<50	<50	87	1.3e+2	0	non
+G1 p38 kry Vig	E2	1.23	0.95	1.32	2.09	9.74	18	26	1.33	1.00	1.79	48	<50	<50	86	1.3e+2	0	non
+G1 p7 kry Beau	E2	1.30	1.08	4.07	6.46	28	1.03	0.97	1.02	1.36	8.93	8.32	<50	<50	74	1.1e+2	0	non
+G4 QI p38	non (W9-Q bruit)	1.09	1.05	1.33	2.22	2.20	6.29	26	1.01	0.64	<5.36	14	<50	<50	73	1.1e+2	0	non
+G1 p19 std Vig	E2	0.81	0.92	1.90	1.55	9.52	22	26	1.32	0.64	1.79	40	<50	<50	71	1.1e+2	0	non
+G4 QI p19	non (W9-Q bruit)	0.81	0.99	1.92	2.33	2.20	6.30	26	1.01	1.00	<5.36	13	<50	<50	71	1.1e+2	0	non
+G4 QII p19	non (W9-Q bruit)	1.19	0.92	1.94	2.35	2.24	6.31	26	1.01	1.00	<5.36	13	<50	<50	70	1.1e+2	0	non
+G5 masque avant p38 std	non teste (E20 : p non testable)	1.05	1.10	1.29	2.31	2.23	6.20	26	1.01	1.18	<5.36	13	<50	<50	68	1.0e+2	0	non
+G5 masque apres p38 std	non	1.02	1.06	1.34	2.25	2.18	6.27	26	1.00	0.91	<5.36	12	<50	<50	66	1.0e+2	0	non
+G3b Beau std, cle anglaise substituee	non	0.91	0.95	1.30	32	5.46	1.10	1.72	1.00	0.09	1.79	33	<50	17	59	90	0	non
+G5 masque apres p19 std	non	0.91	1.00	1.96	2.26	2.20	6.30	26	1.01	0.82	<5.36	11	<50	17	58	88	0	non
+G1 p19 kry Beau	E2	0.91	0.99	1.91	4.92	9.81	4.74	26	1.02	1.27	1.79	28	<50	<50	49	75	0	non
+G1 p7 std Var	E2	2.24	0.95	4.21	1.61	28	2.00	1.02	1.02	0.91	11	4.56	<50	<50	49	75	0	non
+G1 p38 kry Beau	E2	1.19	0.99	1.31	4.85	9.75	4.74	26	1.01	0.64	1.79	27	<50	<50	48	74	0	non
+G6 progressive w7 std Vig	E5	2.84	0.96	1.21	2.57	1.62	2.00	1.00	1.01	1.45	5.36	8.77	<50	<50	47	72	0	non
+G5 masque apres p38 kry	non	0.95	0.97	1.33	2.35	2.22	6.25	26	1.00	1.64	3.57	13	<50	17	45	69	0	non
+G4 QII p38	non (W9-Q bruit)	1.05	0.96	1.36	2.20	2.21	6.30	26	1.00	1.09	3.57	12	<50	<50	44	68	0	non
+G1 p7 std Vig	E2	2.03	0.98	4.25	1.66	28	2.00	0.99	1.02	1.36	8.93	4.74	<50	<50	42	65	0	non
+G5 masque avant p19 kry	non teste (E20 : p non testable)	1.16	0.97	1.90	2.21	2.21	6.30	26	1.00	1.00	3.57	11	<50	<50	40	61	0	non
+G6 progressive w7 std Beau	E5	2.98	1.00	1.21	4.83	1.65	0.97	1.01	1.01	0.82	5.36	6.35	<50	<50	34	52	0	non
+G6 progressive w21 std Beau	E20 (avec masque)	0.88	1.04	1.20	4.94	1.59	1.01	1.00	1.00	0.82	<5.36	5.19	<50	<50	28	43	0	non
+G5 masque apres p7 std	non	2.91	1.04	4.16	1.20	1.14	1.00	0.99	1.00	0.82	11	2.24	<50	<50	24	37	0	non
+G5 masque apres p19 kry	non	1.02	1.02	1.87	2.30	2.23	6.24	26	1.00	1.18	1.79	13	<50	<50	23	35	0	non
+G5 masque avant p38 kry	non teste (E20 : p non testable)	0.67	0.98	1.34	2.28	2.19	6.24	26	1.02	1.18	1.79	12	<50	<50	21	32	0	non
+G5 masque avant p19 std	non teste (E20 : p non testable)	1.16	0.94	1.88	2.17	2.20	6.32	26	1.01	0.91	1.79	11	<50	<50	20	30	0	non
+G5 masque avant p7 std	E20	2.70	1.15	4.36	1.20	1.17	1.00	1.01	1.00	1.45	11	1.34	<50	<50	14	22	0	non
+G1 p7 kry Vig	E2	1.05	0.96	4.27	0.78	28	1.04	1.00	1.02	0.64	11	1.16	<50	<50	12	19	0	non
+G6 progressive w21 std Vig	E20 (avec masque)	1.12	1.00	1.24	1.76	1.58	1.01	1.00	1.02	1.45	<5.36	2.24	<50	<50	12	18	0	non
+G4 QI p20	non (W9-Q bruit)	1.33	1.09	1.41	1.04	1.03	1.01	1.00	1.01	1.09	<5.36	1.97	<50	<50	11	16	0	non
+G2 {7,19} std/std	E39	0.88	1.03	0.99	1.12	1.02	1.47	1.00	1.01	0.82	<5.36	1.61	<50	<50	8.63	13	0	non
+G5 masque avant p7 kry	E20	2.73	1.06	4.47	1.17	1.16	1.00	0.99	1.00	1.00	7.14	1.16	<50	<50	8.31	13	0	non
+G1 p21 std Vig	E2	1.16	1.07	1.92	0.60	12	1.01	1.01	1.49	0.91	<5.36	1.52	<50	<50	8.15	13	0	non
+G6 progressive w21 kry Vig	E20 (avec masque)	0.84	1.01	1.26	1.01	1.53	0.98	0.99	1.02	1.36	<5.36	1.34	<50	<50	7.19	11	0	non
+G1 p7 kry Var	E2	1.16	1.02	4.25	0.78	28	1.03	1.00	1.02	0.82	5.36	1.25	<50	<50	6.71	10	0	non
+G2 {7,38} kry/kry	E39	1.19	0.98	1.03	0.98	1.02	1.01	1.00	1.00	1.00	3.57	1.70	<50	<50	6.07	9.31	0	non
+G2 {7,19} std/kry	E39	0.70	0.93	0.99	0.99	0.99	0.98	0.98	1.00	0.91	<5.36	1.07	<50	<50	5.75	8.82	0	non
+G2 {7,20} kry/kry	E39	0.98	1.02	0.98	1.02	1.03	0.99	0.99	1.00	0.91	<5.36	1.07	<50	<50	5.75	8.82	0	non
+G2 {7,20} std/kry	E39	1.30	0.98	1.04	0.99	1.00	1.01	1.00	1.00	1.36	<5.36	1.07	<50	<50	5.75	8.82	0	non
+G4 QII p20	non (W9-Q bruit)	1.37	1.01	1.44	1.05	1.02	1.00	0.98	1.00	1.55	<5.36	1.07	<50	<50	5.75	8.82	0	non
+G7a masque puis cle anglaise std Vig	non	1.44	1.06	1.39	1.58	1.49	1.16	1.73	1.00	1.18	<5.36	1.07	<50	<50	5.75	8.82	0	non
+G1 p20 std Vig	E2	1.02	1.00	1.39	0.62	11	1.00	1.00	1.49	0.91	<5.36	0.89	<50	<50	4.79	7.35	0	non
+G1 p20 std Var	E2	1.19	1.00	1.47	0.66	11	0.99	1.00	1.50	0.45	<5.36	0.89	<50	<50	4.79	7.35	0	non
+G2 {19,21} std/kry	non testable (E39)	0.84	0.98	1.03	0.96	0.99	0.99	1.00	1.00	1.18	<5.36	0.89	<50	<50	4.79	7.35	0	non
+G1 p21 kry Beau	E2	1.12	0.90	2.00	3.11	12	1.00	0.99	1.01	0.91	1.79	2.68	<50	<50	4.79	7.35	0	non
+G2 {7,20} std/std	E39	1.02	0.96	1.03	1.06	1.00	1.00	1.01	1.01	1.09	3.57	1.34	<50	<50	4.79	7.35	0	non
+G2 {19,21} kry/kry	non testable (E39)	1.09	1.09	1.02	0.98	1.00	0.99	0.99	0.99	0.64	3.57	1.34	<50	<50	4.79	7.35	0	non
+G2 {7,38} std/std	E39	0.81	1.01	0.98	1.03	1.02	1.47	1.00	1.00	1.45	<5.36	0.81	<50	<50	4.31	6.62	0	non
+G6 progressive w7 kry Vig	E5	1.23	1.01	1.33	1.10	1.58	1.00	1.00	1.02	1.09	<5.36	0.81	<50	<50	4.31	6.62	0	non
+G4 QIII p20	non (W9-Q bruit)	0.95	1.02	1.46	1.02	1.18	0.98	1.00	1.49	1.45	3.57	1.07	<50	<50	3.83	5.88	0	non
+G6 progressive w21 kry Beau	E20 (avec masque)	1.16	0.98	1.21	1.04	1.54	1.00	1.01	1.01	0.64	3.57	1.07	<50	<50	3.83	5.88	0	non
+G7b masque puis Beau std cle anglaise	non	0.95	1.02	1.33	1.55	1.49	1.15	1.74	1.00	1.09	1.79	2.06	<50	<50	3.67	5.64	0	non
+G5 masque apres p7 kry	non	1.09	0.99	4.11	1.14	1.13	1.00	0.98	1.00	1.45	1.79	1.97	<50	<50	3.51	5.39	0	non
+G7c cle anglaise + periodique 7, std Vig	non	0.84	0.95	1.09	1.01	1.23	0.98	1.00	1.00	1.09	<5.36	0.63	<50	<50	3.35	5.15	0	non
+G5 masque apres p20 kry	non	1.16	1.07	1.48	1.02	1.03	1.00	1.01	1.00	1.18	3.57	0.89	<50	<50	3.19	4.90	0	non
+G1 p20 kry Var	E2	1.16	0.97	1.41	0.71	11	0.99	0.98	1.49	0.45	3.57	0.81	<50	<50	2.88	4.41	0	non
+G2 {7,19} kry/kry	E39	0.77	0.92	1.03	1.02	1.03	0.99	1.00	1.00	0.82	<5.36	0.54	<50	<50	2.88	4.41	0	non
+G1 p21 kry Vig	E2	1.02	1.00	1.96	0.84	12	1.01	1.02	1.49	1.45	3.57	0.72	<50	<50	2.56	3.92	0	non
+G1 p21 kry Var	E2	1.09	0.98	2.01	0.89	12	1.00	1.00	1.49	1.18	1.79	1.25	<50	<50	2.24	3.43	0	non
+G2 {7,38} std/kry	E39	1.19	1.07	1.01	1.00	1.01	1.02	1.01	1.00	1.18	3.57	0.63	<50	<50	2.24	3.43	0	non
+G5 masque apres p20 std	non	1.05	1.03	1.46	1.01	1.04	0.99	1.00	1.00	1.64	3.57	0.63	<50	<50	2.24	3.43	0	non
+G6 progressive w7 kry Beau	E5	1.12	1.05	1.29	1.01	1.58	1.01	1.00	1.00	1.09	1.79	1.25	<50	<50	2.24	3.43	0	non
+G1 p20 kry Beau	E2	1.05	1.02	1.44	1.56	11	1.00	0.99	0.99	0.64	1.79	1.16	<50	<50	2.08	3.19	0	non
+G2 {19,21} std/std	non testable (E39)	1.61	1.05	1.06	1.03	1.01	0.98	1.00	1.00	1.09	1.79	1.16	<50	<50	2.08	3.19	0	non
+G1 p21 std Var	E2	0.77	1.08	2.00	0.62	12	0.99	1.02	1.50	1.18	1.79	1.07	<50	<50	1.92	2.94	0	non
+G5 masque avant p20 kry	non teste (E20 : p non testable)	0.70	1.02	1.44	0.93	1.00	0.99	1.00	1.00	0.91	1.79	0.98	<50	<50	1.76	2.70	0	non
+G1 p20 kry Vig	E2	0.98	0.93	1.46	0.72	11	0.99	0.99	1.49	1.00	1.79	0.89	<50	<50	1.60	2.45	0	non
+G5 masque avant p20 std	non teste (E20 : p non testable)	0.49	0.97	1.47	1.06	1.04	0.98	1.00	1.00	1.27	3.57	0.45	<50	<50	1.60	2.45	0	non
+G1 p38 std Beau	E2	1.05	0.97	1.28	60	9.58	<0.00	26	1.00	0.82	<5.36	<0.27	<50	<50	1.44	2.21	0	non
+G1 p19 std Beau	E2	1.30	1.04	1.89	60	9.56	<0.00	26	1.00	1.09	3.57	<0.27	<50	<50	0.96	1.47	0	non
+
+P_F(S3 >= 22), P_F(S6 = motif K?KKK), P_F(S3>=22 et S6) — tirés des comptes (S6 et S3 conjoints non comptés : produit indicatif)
+  G6 cle interrompue par mot std Beau        S3 1.00e+0  S6 1.60e-4  S1S3S4 1
+  G1 p7 std Beau                             S3 1.00e+0  S6 7.50e-5  S1S3S4 2
+  G3c Beau std, cle iid sur 4 lettres        S3 1.00e+0  S6 1.52e-2  S1S3S4 0
+  G3c Beau std, cle iid sur 6 lettres        S3 1.00e+0  S6 4.33e-3  S1S3S4 0
+  G3c Beau std, cle iid sur 12 lettres       S3 5.77e-1  S6 4.95e-4  S1S3S4 1
+  G6 cle interrompue par mot std Vig         S3 1.25e-1  S6 7.50e-5  S1S3S4 1
+  G3c Beau std, cle iid sur 8 lettres        S3 1.00e+0  S6 2.12e-3  S1S3S4 2
+  G1 p20 std Beau                            S3 3.88e-1  S6 3.00e-5  S1S3S4 0
+  G3c Beau std, cle iid sur 10 lettres       S3 9.26e-1  S6 8.90e-4  S1S3S4 0
+  G1 p19 kry Var                             S3 9.65e-3  S6 4.50e-5  S1S3S4 0
+  G1 p19 std Var                             S3 8.00e-3  S6 5.00e-5  S1S3S4 0
+  G1 p38 std Var                             S3 7.64e-3  S6 3.00e-5  S1S3S4 0
+  G3d Beau std, mot-cle anglais L20-40       S3 4.31e-1  S6 2.50e-5  S1S3S4 0
+  G1 p38 kry Var                             S3 9.89e-3  S6 5.50e-5  S1S3S4 0
+  G1 p19 kry Vig                             S3 9.32e-3  S6 7.00e-5  S1S3S4 0
+  G3a Beau std, cle anglaise                 S3 1.50e-1  S6 0.00e+0  S1S3S4 0
+  G4 QIII p19                                S3 1.04e-2  S6 4.00e-5  S1S3S4 0
+  G1 p38 std Vig                             S3 7.47e-3  S6 6.00e-5  S1S3S4 1
+  G1 p21 std Beau                            S3 3.89e-1  S6 8.50e-5  S1S3S4 1
+  G4 QIII p38                                S3 1.04e-2  S6 6.00e-5  S1S3S4 0
+  G1 p38 kry Vig                             S3 1.00e-2  S6 5.50e-5  S1S3S4 0
+  G1 p7 kry Beau                             S3 3.10e-2  S6 7.50e-5  S1S3S4 0
+  G4 QI p38                                  S3 1.06e-2  S6 3.50e-5  S1S3S4 0
+  G1 p19 std Vig                             S3 7.41e-3  S6 3.50e-5  S1S3S4 0
+  G4 QI p19                                  S3 1.12e-2  S6 5.50e-5  S1S3S4 0
+  G4 QII p19                                 S3 1.13e-2  S6 5.50e-5  S1S3S4 0
+  G5 masque avant p38 std                    S3 1.11e-2  S6 6.50e-5  S1S3S4 0
+  G5 masque apres p38 std                    S3 1.08e-2  S6 5.00e-5  S1S3S4 0
+  G3b Beau std, cle anglaise substituee      S3 1.52e-1  S6 5.00e-6  S1S3S4 1
+  G5 masque apres p19 std                    S3 1.09e-2  S6 4.50e-5  S1S3S4 1
+  G1 p19 kry Beau                            S3 2.36e-2  S6 7.00e-5  S1S3S4 0
+  G1 p7 std Var                              S3 7.74e-3  S6 5.00e-5  S1S3S4 0
+  G1 p38 kry Beau                            S3 2.33e-2  S6 3.50e-5  S1S3S4 0
+  G6 progressive w7 std Vig                  S3 1.23e-2  S6 8.00e-5  S1S3S4 0
+  G5 masque apres p38 kry                    S3 1.12e-2  S6 9.00e-5  S1S3S4 1
+  G4 QII p38                                 S3 1.06e-2  S6 6.00e-5  S1S3S4 0
+  G1 p7 std Vig                              S3 7.96e-3  S6 7.50e-5  S1S3S4 0
+  G5 masque avant p19 kry                    S3 1.06e-2  S6 5.50e-5  S1S3S4 0
+  G6 progressive w7 std Beau                 S3 2.32e-2  S6 4.50e-5  S1S3S4 0
+  G6 progressive w21 std Beau                S3 2.37e-2  S6 4.50e-5  S1S3S4 0
+  G5 masque apres p7 std                     S3 5.77e-3  S6 4.50e-5  S1S3S4 0
+  G5 masque apres p19 kry                    S3 1.10e-2  S6 6.50e-5  S1S3S4 0
+  G5 masque avant p38 kry                    S3 1.09e-2  S6 6.50e-5  S1S3S4 0
+  G5 masque avant p19 std                    S3 1.04e-2  S6 5.00e-5  S1S3S4 0
+  G5 masque avant p7 std                     S3 5.76e-3  S6 8.00e-5  S1S3S4 0
+  G1 p7 kry Vig                              S3 3.72e-3  S6 3.50e-5  S1S3S4 0
+  G6 progressive w21 std Vig                 S3 8.44e-3  S6 8.00e-5  S1S3S4 0
+  G4 QI p20                                  S3 4.99e-3  S6 6.00e-5  S1S3S4 0
+  G2 {7,19} std/std                          S3 5.36e-3  S6 4.50e-5  S1S3S4 0
+  G5 masque avant p7 kry                     S3 5.63e-3  S6 5.50e-5  S1S3S4 0
+  G1 p21 std Vig                             S3 2.90e-3  S6 5.00e-5  S1S3S4 0
+  G6 progressive w21 kry Vig                 S3 4.83e-3  S6 7.50e-5  S1S3S4 0
+  G1 p7 kry Var                              S3 3.76e-3  S6 4.50e-5  S1S3S4 0
+  G2 {7,38} kry/kry                          S3 4.70e-3  S6 5.50e-5  S1S3S4 0
+  G2 {7,19} std/kry                          S3 4.73e-3  S6 5.00e-5  S1S3S4 0
+  G2 {7,20} kry/kry                          S3 4.89e-3  S6 5.00e-5  S1S3S4 0
+  G2 {7,20} std/kry                          S3 4.75e-3  S6 7.50e-5  S1S3S4 0
+  G4 QII p20                                 S3 5.02e-3  S6 8.50e-5  S1S3S4 0
+  G7a masque puis cle anglaise std Vig       S3 7.56e-3  S6 6.50e-5  S1S3S4 0
+  G1 p20 std Vig                             S3 2.98e-3  S6 5.00e-5  S1S3S4 0
+  G1 p20 std Var                             S3 3.17e-3  S6 2.50e-5  S1S3S4 0
+  G2 {19,21} std/kry                         S3 4.58e-3  S6 6.50e-5  S1S3S4 0
+  G1 p21 kry Beau                            S3 1.49e-2  S6 5.00e-5  S1S3S4 0
+  G2 {7,20} std/std                          S3 5.09e-3  S6 6.00e-5  S1S3S4 0
+  G2 {19,21} kry/kry                         S3 4.70e-3  S6 3.50e-5  S1S3S4 0
+  G2 {7,38} std/std                          S3 4.93e-3  S6 8.00e-5  S1S3S4 0
+  G6 progressive w7 kry Vig                  S3 5.30e-3  S6 6.00e-5  S1S3S4 0
+  G4 QIII p20                                S3 4.87e-3  S6 8.00e-5  S1S3S4 0
+  G6 progressive w21 kry Beau                S3 4.98e-3  S6 3.50e-5  S1S3S4 0
+  G7b masque puis Beau std cle anglaise      S3 7.43e-3  S6 6.00e-5  S1S3S4 0
+  G5 masque apres p7 kry                     S3 5.45e-3  S6 8.00e-5  S1S3S4 0
+  G7c cle anglaise + periodique 7, std Vig   S3 4.84e-3  S6 6.00e-5  S1S3S4 0
+  G5 masque apres p20 kry                    S3 4.90e-3  S6 6.50e-5  S1S3S4 0
+  G1 p20 kry Var                             S3 3.42e-3  S6 2.50e-5  S1S3S4 0
+  G2 {7,19} kry/kry                          S3 4.88e-3  S6 4.50e-5  S1S3S4 0
+  G1 p21 kry Vig                             S3 4.02e-3  S6 8.00e-5  S1S3S4 0
+  G1 p21 kry Var                             S3 4.27e-3  S6 6.50e-5  S1S3S4 0
+  G2 {7,38} std/kry                          S3 4.79e-3  S6 6.50e-5  S1S3S4 0
+  G5 masque apres p20 std                    S3 4.82e-3  S6 9.00e-5  S1S3S4 0
+  G6 progressive w7 kry Beau                 S3 4.84e-3  S6 6.00e-5  S1S3S4 0
+  G1 p20 kry Beau                            S3 7.48e-3  S6 3.50e-5  S1S3S4 0
+  G2 {19,21} std/std                         S3 4.96e-3  S6 6.00e-5  S1S3S4 0
+  G1 p21 std Var                             S3 2.95e-3  S6 6.50e-5  S1S3S4 0
+  G5 masque avant p20 kry                    S3 4.47e-3  S6 5.00e-5  S1S3S4 0
+  G1 p20 kry Vig                             S3 3.43e-3  S6 5.50e-5  S1S3S4 0
+  G5 masque avant p20 std                    S3 5.11e-3  S6 7.00e-5  S1S3S4 0
+  G1 p38 std Beau                            S3 2.87e-1  S6 4.50e-5  S1S3S4 0
+  G1 p19 std Beau                            S3 2.87e-1  S6 6.00e-5  S1S3S4 0
+
+Témoins plantés : rang de la famille plantée parmi 88 (tri sur P_F(JA)*P_F(JB))
+  G1 p7 kry Vig                            rangs 3,4,12,13,20,23,24,32,36,40,45,47,49,54,54,55,55,56,64,76 ; médiane 45 ; LR(J) médian de la famille plantée 1.42
+  G3c Beau std, cle iid sur 6 lettres      rangs 2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4 ; médiane 3 ; LR(J) médian de la famille plantée 4.3e+5
+  G4 QIII p19                              rangs 2,7,9,9,9,9,10,10,10,10,10,12,13,16,16,20,20,29,29,30 ; médiane 10 ; LR(J) médian de la famille plantée 4.85
+  G2 {7,19} std/std                        rangs 31,55,58,59,71,71,72,73,74,74,78,79,79,80,81,81,84,84,85,87 ; médiane 78 ; LR(J) médian de la famille plantée 1.00

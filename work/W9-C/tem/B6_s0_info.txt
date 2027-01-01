@@ -1,0 +1,1 @@
+B6 {GR,W} | fragment 0/3 | parametres 2112 | systemes_uniques 480 | testables 480 | du_fragment 160+0 | flux 221082 (avant fusion 222200) | combinaisons_alphabets 4 | chiffres 3 | essais_testables_fragment 1273432320 | echantillon_flux 1/736 | seuil_corrige 9.95 structures_au_dessus 480 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,0,0,0,0,480 | duree_s 125

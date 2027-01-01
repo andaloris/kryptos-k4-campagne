@@ -1,0 +1,15 @@
+texte	v	systemes_coherents
+AAR_1	4	61
+AAR_1	5	1
+AAR_1	23	1
+AAR_2	4	31
+AAR_2	7	1
+AAR_3	4	14
+AAR_3	5	11
+AAR_3	10	1
+AAR_4	4	20
+AAR_4	6	1
+AAR_1	total_v>=4	63
+AAR_2	total_v>=4	32
+AAR_3	total_v>=4	26
+AAR_4	total_v>=4	21

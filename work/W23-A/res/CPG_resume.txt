@@ -1,0 +1,8 @@
+lot CPG p 1-8 ; duree 6.8 s ; 04:40:57
+place a : cellules testees 39200
+  cellules coherentes : K4 28788 ; melanges min 28524 max 29047 (M04)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 28691 / 19 / 8 / 28985
+   v=1 : 97 / 92 / 53 / 150
+   v=2 : 0 / 0 / 0 / 1
+  liste K4 (v >= 3) : 0 cellules

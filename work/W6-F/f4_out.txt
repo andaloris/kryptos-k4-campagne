@@ -1,0 +1,33 @@
+TEMOIN F4-1 (faux, couple 0, alphabet STD cote chiffre) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-2 (faux, couple 1, alphabet KRY cote chiffre) : base 10 (<= 10 : erreur invisible), bon jeu 10 RETROUVE
+TEMOIN F4-3 (faux, couple 2, alphabet STD cote clair) : base 7 (<= 10 : erreur invisible), bon jeu 7 RETROUVE
+TEMOIN F4-4 (faux, couple 3, alphabet KRY cote clair) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-5 (faux, couple 4, alphabet STD cote chiffre) : base 10 (<= 10 : erreur invisible), bon jeu 10 RETROUVE
+TEMOIN F4-6 (faux, couple 5, alphabet KRY cote chiffre) : base 14 (> 10 : la base tue le systeme), bon jeu 9 RETROUVE
+TEMOIN F4-7 (faux, couple 6, alphabet STD cote clair) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-8 (faux, couple 7, alphabet KRY cote clair) : base 6 (<= 10 : erreur invisible), bon jeu 6 RETROUVE
+TEMOIN F4-9 (faux, couple 8, alphabet STD cote chiffre) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-10 (faux, couple 9, alphabet KRY cote chiffre) : base 12 (> 10 : la base tue le systeme), bon jeu 5 RETROUVE
+TEMOIN F4-11 (faux, couple 10, alphabet STD cote clair) : base 9 (<= 10 : erreur invisible), bon jeu 7 RETROUVE
+TEMOIN F4-12 (faux, couple 11, alphabet KRY cote clair) : base 7 (<= 10 : erreur invisible), bon jeu 7 RETROUVE
+TEMOIN F4-13 (faux, couple 12, alphabet STD cote chiffre) : base 10 (<= 10 : erreur invisible), bon jeu 5 RETROUVE
+TEMOIN F4-14 (faux, couple 13, alphabet KRY cote chiffre) : base 10 (<= 10 : erreur invisible), bon jeu 10 RETROUVE
+TEMOIN F4-15 (faux, couple 14, alphabet STD cote clair) : base 7 (<= 10 : erreur invisible), bon jeu 7 RETROUVE
+TEMOIN F4-16 (faux, couple 15, alphabet KRY cote clair) : base 5 (<= 10 : erreur invisible), bon jeu 5 RETROUVE
+TEMOIN F4-17 (faux, couple 16, alphabet STD cote chiffre) : base 12 (> 10 : la base tue le systeme), bon jeu 10 RETROUVE
+TEMOIN F4-18 (faux, couple 17, alphabet KRY cote chiffre) : base 8 (<= 10 : erreur invisible), bon jeu 8 RETROUVE
+TEMOIN F4-19 (faux, couple 18, alphabet STD cote clair) : base 10 (<= 10 : erreur invisible), bon jeu 10 RETROUVE
+TEMOIN F4-20 (faux, couple 19, alphabet KRY cote clair) : base 6 (<= 10 : erreur invisible), bon jeu 6 RETROUVE
+TEMOIN F4-21 (faux, couple 20, alphabet STD cote chiffre) : base 7 (<= 10 : erreur invisible), bon jeu 7 RETROUVE
+TEMOIN F4-22 (faux, couple 21, alphabet KRY cote chiffre) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-23 (faux, couple 22, alphabet STD cote clair) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-24 (faux, couple 23, alphabet KRY cote clair) : base 9 (<= 10 : erreur invisible), bon jeu 9 RETROUVE
+TEMOIN F4-25 (omise ; test independant de la position) : base 10 RETROUVE
+TEMOINS F4 : bon jeu retrouve 24/24 (faux) ; erreurs visibles (base > 10) : 3/24 ; omise : 1/1
+K4 base : fenetre minimale par configuration (std/clair, std/chiffre, std-inv/clair, std-inv/chiffre, KRY/clair, KRY/chiffre, KRY-inv/clair, KRY-inv/chiffre) = 12, 12, 12, 12, 14, 12, 14, 12 ; minimum 12  [brief : 12 ; 14 pour KRYPTOS cote clair]
+K4 par jeu : 0:12 1:12 2:12 3:12 4:12 5:12 6:9 7:12 8:12 9:12 10:12 11:12 12:12 13:12 14:12 15:12 16:12 17:12 18:12 19:12 20:12 21:12 22:9 23:11 24:12
+[base] fenetre minimale K4=12 ; melanges moy 11.94, min 4, max 16 ; melanges <= K4 : 121/200
+[min sur les 25 jeux (base + retraits)] fenetre minimale K4=9 ; melanges moy 9.73, min 3, max 13 ; melanges <= K4 : 81/200
+[nombre de jeux avec fenetre <= 10 (chiffres decimaux)] K4=2 ; melanges moy 4.92, min 0, max 25 ; melanges <= K4 : 141/200
+[nombre de jeux avec fenetre <= 11] K4=3 ; melanges moy 9.41, min 0, max 25 ; melanges <= K4 : 97/200
+K4, jeux ou une cle decimale (w <= 10) est encore coherente : 6, 22

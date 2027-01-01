@@ -1,0 +1,1 @@
+instances 600 (dont plantees 300) ; accords 600 ; DESACCORDS 0 ; coherentes selon le moteur 204 ; selon la force brute 204

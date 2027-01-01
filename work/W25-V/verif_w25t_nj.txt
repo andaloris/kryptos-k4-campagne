@@ -1,0 +1,29 @@
+N=40000000
+marge_fA=22642 (5.66e-4)
+marge_fB=13527 (3.38e-4)
+marge_fS3=191248 (4.78e-3)
+marge_fS4=1799084 (4.50e-2)
+marge_fS6=2278 (5.70e-5)
+marge_fC2=8729 (2.18e-4)
+marge_fPAR=3124476 (7.81e-2)
+paire_fA_fB=37 lift=4.83 [3.50-6.67]
+paire_fA_fS3=96 lift=0.89 [0.73-1.08]
+paire_fA_fS4=990 lift=0.97 [0.91-1.03]
+paire_fA_fS6=0 lift=0.00
+paire_fA_fC2=5 lift=1.01 [0.42-2.43]
+paire_fA_fPAR=2074 lift=1.17 [1.12-1.22]
+paire_fB_fS3=64 lift=0.99 [0.77-1.26]
+paire_fB_fS4=592 lift=0.97 [0.90-1.05]
+paire_fB_fS6=0 lift=0.00
+paire_fB_fC2=0 lift=0.00
+paire_fB_fPAR=1114 lift=1.05 [0.99-1.12]
+paire_fS3_fS4=9718 lift=1.13 [1.11-1.15]
+paire_fS3_fS6=222 lift=20.38 [17.87-23.25]
+paire_fS3_fC2=23 lift=0.55 [0.37-0.83]
+paire_fS3_fPAR=15311 lift=1.02 [1.01-1.04]
+paire_fS4_fS6=106 lift=1.03 [0.86-1.25]
+paire_fS4_fC2=391 lift=1.00 [0.90-1.10]
+paire_fS4_fPAR=137658 lift=0.98 [0.97-0.98]
+paire_fS6_fC2=1 lift=2.01 [0.28-14.28]
+paire_fS6_fPAR=693 lift=3.89 [3.62-4.20]
+paire_fC2_fPAR=701 lift=1.03 [0.95-1.11]

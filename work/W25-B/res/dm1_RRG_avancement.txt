@@ -1,0 +1,3 @@
+10:43:57 lot RRG a0 s0 fini (1 variantes), 52.4 s, recherches 25518147480
+10:44:45 lot RRG a1 s0 fini (1 variantes), 100.3 s, recherches 51036294960
+10:44:45 FINI lot RRG delta -1, 100.3 s, recherches 51036294960, systemes DEG 0

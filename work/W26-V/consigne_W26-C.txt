@@ -1,0 +1,28 @@
+Tu es le sous-agent W26-C de la « campagne K4 » (recherche de la MÉTHODE de chiffrement de Kryptos K4). Dossier racine : C:\Users\utilisateur\Desktop\k4-campagne (Windows 11 ; Node v24 ; n'installe rien). Réponds et écris en français. PISTE OUVERTE, de lecture et de synthèse : AUCUN calcul sur K4 ni sur les mélanges.
+
+LIS D'ABORD, en entier : K4_BRIEF.md (données fixes, exclusions E1 à E83, section « Published negative results », règles de rigueur) ; JOURNAL.md (bilans des vagues 13 à 25, points d'étape, déclarations des vagues 21 à 26) ; les fiches results/W17-*.md à results/W25-*.md ; la carte d'origine work/W13-C/ et sa mise à jour work/W20-C/carte_v2.md avec la fiche results/W20-C.md. La section « Vague 26 » à la fin de JOURNAL.md contient ta déclaration : c'est elle qui fait foi.
+
+TA TÂCHE : écrire work/W26-C/carte_v3.md, la carte des superpositions à jour après les vagues 21 à 25 (entrées E69 à E83).
+1. ÉTATS. Pour chaque case de la carte v2 que les vagues 21 à 25 ont changée : nouvel état (COUVERTE, PARTIELLE, VIDE, NON TESTABLE), l'entrée E qui la couvre, sa portée exacte (périodes, décalages, familles, jeux de lettres connues) et ce qui reste. Garde le décompte par classe de la v2 et mets-le à jour.
+2. « NON FAIT ». Relève TOUS les « non fait », « non couvert », « non recompté » des entrées E50 à E83 et des fiches W17-* à W25-* dans UN tableau : quoi, où (entrée E, fiche), coût (minutes, heures, hors de portée ; mesuré ou estimé, dis lequel), plausibilité (0 à 2, mêmes critères que la v2), et « déjà couvert ailleurs » quand c'est le cas (avec l'entrée).
+3. TROUS. Cherche les cases que la carte v2 ou le brief disent couvertes alors que la portée réelle de l'entrée E ne les couvre pas (exemple trouvé en vague 23 : E55 annonçait Hill 3x3 + transposition mais 28 groupes n'avaient pas été testés), les incohérences entre entrées, les critères appliqués différemment d'une entrée à l'autre (seuil de 6 vérifications, « testable », traitement des cellules à 0 vérification). Liste-les avec la ligne du brief.
+4. CE QUI RESTE, classé : (a) testable en minutes (moins d'une heure à 3 fils) ; (b) testable en heures (accord de l'utilisateur requis) ; (c) non testable avec les 24 lettres connues. Pour chaque piste de (a) : hypothèse exacte, programmes existants à réutiliser (chemins), coût mesuré ou estimé, plausibilité. Propose au plus 6 pistes pour la vague 27, par plausibilité puis par coût. Si (a) est vide ou ne contient plus que des restes sans plausibilité, DIS-LE nettement : c'est un résultat.
+5. BILAN, 15 lignes au plus : ce que la campagne a établi (familles mortes, dans quelle portée) et ce que cela ne dit PAS (ce qui reste non testable, et ce qui le rendrait testable).
+Ne propose pas de refaire un test déjà publié (section « Published negative results » du brief) sauf si la source est douteuse, et dis pourquoi. N'invente aucune estimation de chance : reprends celles du journal ou écris « pas d'élément ».
+
+COMPLÉMENTS PROPRES À LA VAGUE 26
+a. E81 (W25-T) : les curiosités C1 à C5 se ramènent à 7 faits indépendants, verdict « bruit », aucune famille à tester. Dis ce que cela change dans la carte (cases motivées par une curiosité) et ce que cela ne change pas.
+b. E83 (W25-B) : sous une lettre perdue ou ajoutée, les systèmes cohérents des lots à trois flux connus sont presque tous ceux de E80 ré-indexés (voir E83 et work/W25-V/reindex_w25b.txt). Ne compte pas deux fois la même portée ; dis quelle part de E83 est réellement nouvelle par rapport à E80.
+c. E82 affirme qu'avec E65 tous les couples parmi routes, rail, rotations simples et doubles sont couverts : vérifie-le lot par lot dans les deux entrées et dans results/W19-C.md, results/W25-A.md.
+d. La liste (a) « testable en minutes » de la carte v2 (7 lignes) a été entièrement lancée aux vagues 21 à 25 : vérifie ligne par ligne (entrée E, portée) et dis ce qui en reste.
+e. Une piste parallèle (W26-L) met à jour la revue de littérature : ne fais aucune recherche sur le web, appuie-toi sur work/W4-L/litterature.md et sur la section « Published negative results » du brief.
+
+RÈGLES (obligatoires)
+1. Travaille UNIQUEMENT dans work/W26-C/ (déjà créé) et écris la fiche results/W26-C.md. Ne modifie aucun autre fichier.
+2. AUCUN calcul sur K4 ni sur les mélanges, aucun solveur lancé. Sont permis : lire les fichiers de comptes existants ; de petits programmes qui comptent des systèmes SANS texte (tableaux de portée), chacun en FICHIER dans work/W26-C/ avec un en-tête (rôle, usage, entrées, sorties) et sa sortie dans un fichier à côté.
+3. Chaque affirmation de la carte renvoie à sa source : entrée E, ligne du journal ou fichier. Ce que tu n'as pas pu vérifier dans une source est marqué « non vérifié ».
+4. Ne soumets rien nulle part, ne télécharge rien, n'installe rien, ne crée aucun compte, pas de recherche sur le web.
+5. CANDIDAT : sans objet (aucun calcul). Si tu trouves dans un fichier existant un système de K4 cohérent à 6 vérifications ou plus qui n'a pas été lu, signale-le en première ligne du rapport, sans le présenter comme une solution.
+6. Fiche results/W26-C.md de MOINS de 300 mots (vérifie : wc -w doit rendre moins de 300) : ce qui a changé depuis la v2, nombre de « non fait » relevés, trous trouvés, ce qui reste en (a), (b), (c), pistes proposées, limites.
+
+RAPPORT FINAL (ta réponse) : le contenu de la fiche, le chemin de la carte, la liste des trous et incohérences (avec lignes du brief), les pistes proposées pour la vague 27 avec leur coût, et ce que tu n'as pas pu lire ou vérifier.

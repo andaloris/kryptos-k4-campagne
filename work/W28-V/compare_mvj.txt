@@ -1,0 +1,10 @@
+LOT RK : jeux compares 25/25
+  lignes (jeu, texte) comparees : 525 ; ecarts : 0
+  listes de cellules de K4 comparees : 2793 cellules sur 25 jeux ; jeux en ecart : 0
+  K4 : cellules coherentes au jeu 0 : 16 ; cellules DISTINCTES coherentes sur un jeu retire et pas au jeu 0 : 968 ; par nombre de verifications {"0":805,"1":155,"2":5,"3":3}
+  nombre maximal de verifications, tous jeux : K4 3 ; melanges 4
+LOT GR : jeux compares 25/25
+  lignes (jeu, texte) comparees : 525 ; ecarts : 0
+  listes de cellules de K4 comparees : 18728 cellules sur 25 jeux ; jeux en ecart : 0
+  K4 : cellules coherentes au jeu 0 : 126 ; cellules DISTINCTES coherentes sur un jeu retire et pas au jeu 0 : 7712 ; par nombre de verifications {"0":6213,"1":1372,"2":119,"3":8}
+  nombre maximal de verifications, tous jeux : K4 3 ; melanges 4

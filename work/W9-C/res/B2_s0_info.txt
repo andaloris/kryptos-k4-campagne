@@ -1,0 +1,1 @@
+B2 {G,RK} | fragment 0/1 | parametres 96 | systemes_uniques 96 | testables 96 | du_fragment 96+0 | flux 17430 (avant fusion 17430) | combinaisons_alphabets 8 | chiffres 21 | essais_testables_fragment 843333120 | echantillon_flux 1/58 | seuil_corrige 9.14 structures_au_dessus 88 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,4,4,4,8,76 | duree_s 72

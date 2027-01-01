@@ -1,0 +1,28 @@
+== P1 W5C
+lignes verifiees : 9 OK, 0 ECHEC
+temoins retrouves : 4 / 4
+== P2 W5C
+lignes verifiees : 8719 OK, 0 ECHEC
+temoins retrouves : 4 / 4
+== P1 RALL
+lignes verifiees : 4 OK, 0 ECHEC
+temoins retrouves : 4 / 4
+== P2 RALL
+lignes verifiees : 2924 OK, 0 ECHEC
+temoins retrouves : 4 / 4
+== P1 MC
+lignes verifiees : 3 OK, 0 ECHEC
+temoins retrouves : 3 / 3
+== P2 MC
+lignes verifiees : 42 OK, 0 ECHEC
+temoins retrouves : 3 / 3
+== P3 THEM
+lignes verifiees : 10 OK, 0 ECHEC
+temoins retrouves : 7 / 7
+== P3 DICT
+lignes verifiees : 36 OK, 0 ECHEC
+temoins retrouves : 28 / 28
+== regression ID
+1
+== regression ALL3
+cellules 72 identiques 72 ecarts 0

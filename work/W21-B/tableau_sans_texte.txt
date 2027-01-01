@@ -1,0 +1,41 @@
+TABLEAU SANS TEXTE W21-B (aucun texte lu). Jeux : 0 = base (regression), 25 = delta -1 (lettre en trop), 26 = delta +1 (lettre omise). Positions de cribs : 24 pour tous les jeux.
+
+A. Partie 1 / D1a (flux Gromark 221 082) et D1b / regression E50 lot 2 (fenetres 17 430) : cellules = flux x 4 types x 7 periodes x 2 tableaux x 2 signes (112 par flux), par texte et par jeu
+flux	cellules par texte et par jeu	x 21 textes	jeux (0 / 25 / 26)	total sur les 3 jeux
+Gromark	24761184	519984864	3	1559954592
+fenetres RK	1952160	40995360	3	122986080
+Verifications par cellule = aretes (24) - noeuds + composantes ; l injectivite du masque s ajoute sans etre comptee. Type a : noeuds = 13 lettres claires distinctes + p rangs -> au plus 12 - p (p=1 : 11, p=2 : 10, p=3 : 9, p=4 : 8, p=5 : 7, p=6 : 6, p=7 : 5) ; types b, c, d : noeuds = valeurs X / lettres chiffrees distinctes / valeurs A(P)+s t distinctes aux 24 positions + p rangs : dependent des textes et des flux (au plus 24 - noeuds), donc non donnees ici.
+
+B. D1c / D1d : lots de E62 sans autocle (mesure des tailles de catalogue : jeu 0 : PG 575 ; jeu 25 : PG 600 ; jeu 26 : PG 575 ; RK 17 430 ; GR 221 082 ; RK 2 070 pour D1d)
+lot	cellules jeu 0	cellules jeu 25	cellules jeu 26	verifications par cellule (v)
+L0 (P) RK	69720	69720	69720	11 (24 - 13 lettres claires distinctes)
+L0 (P) GR	884328	884328	884328	11 (24 - 13 lettres claires distinctes)
+L0 (P) PG	2300	2400	2300	11 (24 - 13 lettres claires distinctes)
+L0 (C) RK	69720	69720	69720	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L0 (C) GR	884328	884328	884328	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L0 (C) PG	2300	2400	2300	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+D1d = L0 (P) {RK,RK} 2070 (E59 C5)	17131320	17131320	17131320	11 (24 - 13 lettres claires distinctes)
+L1 (P) {RK,RK}	1215149880	1215149880	1215149880	11 (24 - 13 lettres claires distinctes)
+L2 (P) {GR,RK}	30827674080	30827674080	30827674080	11 (24 - 13 lettres claires distinctes)
+L2 (P) {GR,GR}	195508118568	195508118568	195508118568	11 (24 - 13 lettres claires distinctes)
+L3 (C) {RK,RK}	1215149880	1215149880	1215149880	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L3 (C) {GR,RK}	30827674080	30827674080	30827674080	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L3 (C) {GR,GR}	195508118568	195508118568	195508118568	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L4 (P) {PG,RK}	80178000	83664000	80178000	11 (24 - 13 lettres claires distinctes)
+L4 (P) {PG,GR}	1016977200	1061193600	1016977200	11 (24 - 13 lettres claires distinctes)
+L4 (P) {PG,PG}	1320200	1437600	1320200	11 (24 - 13 lettres claires distinctes)
+L4 (C) {PG,RK}	80178000	83664000	80178000	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L4 (C) {PG,GR}	1016977200	1061193600	1016977200	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L4 (C) {PG,PG}	1320200	1437600	1320200	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L5 (M) RK puis RK	2430299760	2430299760	2430299760	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) RK puis GR	30827674080	30827674080	30827674080	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) GR puis RK	30827674080	30827674080	30827674080	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) GR puis GR	391016237136	391016237136	391016237136	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) RK puis PG	80178000	83664000	80178000	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) GR puis PG	1016977200	1061193600	1016977200	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) PG puis RK	80178000	83664000	80178000	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) PG puis GR	1016977200	1061193600	1016977200	24 - valeurs distinctes de f (depend du flux), 0..11
+L5 (M) PG puis PG	2640400	2875200	2640400	24 - valeurs distinctes de f (depend du flux), 0..11
+D1c (27 lots hors D1d), cellules au total : 9.146e+11 / 9.148e+11 / 9.146e+11 par texte (21 textes)
+
+C. Essais prevus (cellules x 21 textes) : partie 1 (jeu 0) 5.200e+8 ; D1a (jeux 25, 26) 1.040e+9 ; D1b (jeux 25, 26) 8.199e+7 ; D1c (jeux 25, 26) 3.842e+13 ; D1d (jeux 25, 26) 7.195e+8

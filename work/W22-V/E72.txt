@@ -1,0 +1,19 @@
+E72 (W22-A, 19/12) THREE aligned stages: FREE mask (26!) + PLAINTEXT AUTOKEY AP(L, s), lags 1-12 and 30-52, both
+    signs, + a third stage among: none, ciphertext autokey, second plaintext autokey, progressive key (575 forms),
+    sculpture window (17,430), Gromark flux (221,082), free periodic key p 1-7 (mask on the plaintext side only).
+    Std or KRYPTOS, base crib set, exact test (the mask must be a function and injective), K4 against 20 shuffles,
+    2.7e8 cells per text. Models: X2 mask on the plaintext side, X3 on the ciphertext side, X4 between the two
+    keyed stages, X1 mask first and autokey on the MASKED text. Definitions: work/W22-A/plan.md.
+    X2, X3, X4: no K4 cell at 6 checks or more; K4 is coherent only at 0-3 checks, like the shuffles. Mask + AP
+    alone (X2, no third stage) is dead wherever it is testable (75 cells). The other lots are NOT DISCRIMINATING
+    rather than dead: only lags 1-7 and 37-48 carry any check. Count criterion "K4 above all 20 shuffles" met in
+    two lots (X2 none: 54 against 43-53; X2 progressive: 60,564 against at most 60,100); calibrated on 2,000
+    permutations of K4: 13 % and 10 % reach it. No alert.
+    Recount (main session, work/W22-V/verif_w22a.js, separate code): 14 lots identical on K4 + 20 shuffles (742
+    values), the 3 Gromark lots identical on K4 + 2 shuffles; my 14 witnesses found.
+    X1 lots (none, AC, progressive, window, Gromark): the agent's test keeps only the equations between two known
+    letters (35 lags). That is a necessary condition only, WEAKER than the chain test of E20. Its "K4 coherent at
+    lag 9, std, sign +, 4 parity checks" is dead under the chain test (see the precision in E20). X1 WITH a third
+    stage is therefore only weakly tested here (K4 at 0-4 checks, shuffles alike): to redo with the chain test.
+    Not covered: letter-removed sets and the D1 shift, free key in X3/X4, ciphertext autokey as third stage in X3,
+    lags 13-29 and above 52.

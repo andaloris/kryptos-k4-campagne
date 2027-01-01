@@ -1,0 +1,10 @@
+LOT G2 : systemes evalues par texte (v>=4) K4 = 2.593e+10 ; niveau max observe 7
+niveau	K4	melanges(min..max, moyenne)
+4	9177	8150..11459, moy 9282.3
+5	374	267..577, moy 341.1
+6	25	6..16, moy 10.0
+  ALERTE comptes au niveau 6 (K4 25 > max melanges 16)
+7	1	0..3, moy 0.6
+meilleure lecture K4 -7.153 ; meilleur melange -99.000 -> pas d'alerte lecture
+systemes K4 a 6+ : 26 ; alerte : OUI
+liste K4 a 4+ (hits.tsv) : 9577 systemes ; par niveau {"4":9177,"5":374,"6":25,"7":1}

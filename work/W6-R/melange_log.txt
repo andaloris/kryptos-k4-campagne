@@ -1,0 +1,46 @@
+transpositions distinctes : 202376 (202793 nominales)
+textes : 42 (dont 4 trop courts), fenetres de 97 lettres distinctes : 17430
+  melange1 : 40000/202376 transpositions, 2 s
+  melange1 : 80000/202376 transpositions, 5 s
+  melange1 : 120000/202376 transpositions, 8 s
+  melange1 : 160000/202376 transpositions, 10 s
+  melange1 : 200000/202376 transpositions, 13 s
+  melange1 : 202376/202376 transpositions, 13 s
+melange1 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1639753023 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:2232177(att 2315710,46) 4:92419(att 89065,79) 5:3834(att 3425,61) 6:37(att 131,75)
+  HISTOGRAMME melange1 : 0 1584806925 52617631 2232177 92419 3834 37 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  maximum : 6 lettres sur 24 ; passages 24/24 : 0
+  melange2 : 40000/202376 transpositions, 2 s
+  melange2 : 80000/202376 transpositions, 5 s
+  melange2 : 120000/202376 transpositions, 7 s
+  melange2 : 160000/202376 transpositions, 10 s
+  melange2 : 200000/202376 transpositions, 13 s
+  melange2 : 202376/202376 transpositions, 13 s
+melange2 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1637327435 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:3519716(att 2315710,46) 4:118896(att 89065,79) 5:1288(att 3425,61) 6:112(att 131,75) 7:11(att 5,07)
+  HISTOGRAMME melange2 : 0 1574746706 58940706 3519716 118896 1288 112 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  maximum : 7 lettres sur 24 ; passages 24/24 : 0
+  melange3 : 40000/202376 transpositions, 2 s
+  melange3 : 80000/202376 transpositions, 5 s
+  melange3 : 120000/202376 transpositions, 8 s
+  melange3 : 160000/202376 transpositions, 10 s
+  melange3 : 200000/202376 transpositions, 13 s
+  melange3 : 202376/202376 transpositions, 13 s
+melange3 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1656207084 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:1976316(att 2315710,46) 4:85788(att 89065,79) 5:1026(att 3425,61) 6:52(att 131,75) 7:1(att 5,07)
+  HISTOGRAMME melange3 : 0 1586900805 67243096 1976316 85788 1026 52 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  maximum : 7 lettres sur 24 ; passages 24/24 : 0
+  melange4 : 40000/202376 transpositions, 2 s
+  melange4 : 80000/202376 transpositions, 5 s
+  melange4 : 120000/202376 transpositions, 8 s
+  melange4 : 160000/202376 transpositions, 10 s
+  melange4 : 200000/202376 transpositions, 13 s
+  melange4 : 202376/202376 transpositions, 13 s
+melange4 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1630490508 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:1923565(att 2315710,46) 4:77069(att 89065,79) 5:1275(att 3425,61) 6:47(att 131,75) 7:3(att 5,07)
+  HISTOGRAMME melange4 : 0 1566530759 61957790 1923565 77069 1275 47 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  maximum : 7 lettres sur 24 ; passages 24/24 : 0

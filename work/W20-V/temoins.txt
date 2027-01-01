@@ -1,0 +1,18 @@
+Mes temoins pour W20-A et W20-B -- 18/12/2026 23:52:26 (aucun calcul sur K4)
+  VT_P1_1 : MC no 467 (mc:INTERPRETATION_sens=1_inverse) ; o=0|m=11
+  VT_P1_2 : RAIL no 1162 (rail_r=25_off=16_sens=0_direct#1162) ; o=1|m=11
+  VT_P1_3 : ROT2 no 8076 (rot2_w1=25_s1=0_w2=20_s2=1_mk=0_inverse#8356) ; o=0|m=11
+  VT_P1_4 : W5C no 83172 (colonnes_w=8_ordre=24371065_sens=0_direct#83292) ; o=1|m=11
+  VT_P2_1 : MC no 455 (mc:UNDERGROUND_sens=1_inverse) ; o=1|m=8
+  VT_P2_2 : RAIL no 890 (rail_r=22_off=14_sens=0_direct#890) ; o=0|m=9
+  VT_P2_3 : ROT2 no 4446 (rot2_w1=15_s1=0_w2=12_s2=0_mk=0_direct#4726) ; o=1|m=9
+  VT_P2_4 : W5C no 145469 (colonnes_w=8_ordre=54062173_sens=0_inverse#145597) ; o=0|m=8
+  VT_Q1_1 : MC no 332 (mc:INTERPRETATU_sens=0_direct) ; bif6|per=7|off=3|sens=0
+  VT_Q1_2 : RAIL no 1985 (rail_r=33_off=1_sens=1_inverse#1985) ; bif7|per=5|off=0|sens=1
+  VT_Q1_3 : ROT2 no 32753 (rot2_w1=46_s1=0_w2=21_s2=1_mk=1_inverse#33033) ; trif|per=20|off=11|sens=0
+  VT_Q1_4 : W5C no 109346 (colonnes_w=8_ordre=36417520_sens=1_direct#109470) ; trif|per=97|off=0|sens=1
+  VT_Q2_1 : MC no 206 (mc:ENCUMBERED_sens=1_direct) ; bif7|per=4|off=1|sens=0
+  VT_Q2_2 : RAIL no 3623 (rail_r=44_off=4_sens=0_inverse#3623) ; trif|per=9|off=4|sens=1
+  VT_Q2_3 : ROT2 no 20494 (rot2_w1=12_s1=1_w2=42_s2=0_mk=1_direct#20774) ; bif6|per=12|off=5|sens=1
+  VT_Q2_4 : W5C no 112085 (colonnes_w=8_ordre=37405126_sens=0_inverse#112209) ; bif6|per=6|off=0|sens=0
+Ecrit : temoins_<lot>.txt, temoins_secrets.json

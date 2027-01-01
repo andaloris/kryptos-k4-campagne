@@ -1,0 +1,3 @@
+verif_d7.js run textes 1-1 de work/W21-V/d7gr_temoins.txt ; flux GR 221082 (plage 0-4000) ; structures a effB >= 6 : 70 ; systemes par texte 3342759840 -- 19/12/2026 03:40:09
+D7G2 : 1 systemes coherents {"7":1} (28 s)
+duree 28 s

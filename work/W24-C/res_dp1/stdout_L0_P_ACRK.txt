@@ -1,0 +1,14 @@
+lot L0_P_ACRK (P) AC,RK delta 1 jeu base
+flux : AC(96 lags, 444 configurations) x 17430 ; cellules 61911360 ; testables 58216054 ; mortes 58181326 ; duree 17.4 s
+K4 coherent 3608264 (dont testables 34728, v>=6 testables 0) ; melanges coherents min-moy-max 3572023-3612196.1-3650779 ; rang K4 14/21
+rang equitable leave-one-out : K4 34728, melanges 24022-33689.9-54700 ; rang 10/21
+histogramme v (K4 coherent TESTABLE) : 1:29193 2:5531 3:4
+histogramme v (K4 coherent, toutes) : 0:3573149 1:29580 2:5531 3:4
+histogramme v (melanges coherents testables LOO, somme) : 1:594357 2:79351 3:90
+histogramme v (melanges coherents, toutes, somme des 20) : 0:71492705 1:671775 2:79351 3:90 ; v max K4 3 ; v max melanges 3
+K4 coherent a v>=4 : 0 ; v>=6 : 0
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 34728 ; meilleur score K4 aucun
+par texte (K4 puis M01-M20), cellules coherentes LOO-testables a v>=3 : 4 1 2 5 0 2 1 2 1 1 7 2 2 3 0 0 2 36 10 3 10
+par texte, a v>=4 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+coherentes par texte : 3608264 3595385 3612571 3609689 3618334 3598826 3608002 3572023 3627080 3606877 3619213 3588494 3621983 3617837 3594277 3637110 3650779 3608629 3615116 3623357 3618339

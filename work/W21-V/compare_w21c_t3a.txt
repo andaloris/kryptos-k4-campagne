@@ -1,0 +1,4 @@
+compare_w21c_t3a.js -- 19/12/2026 03:25:07
+cellules non nulles (texte, variante, verifications) : 80 ; identiques 80 ; ecarts 0 ; sommes agent 118 moi 118
+par texte (agent/moi) : K4 3/3 ; M01 1/1 ; M02 5/5 ; M03 25/25 ; M04 4/4 ; M05 5/5 ; M06 7/7 ; M07 2/2 ; M09 8/8 ; M10 4/4 ; M11 3/3 ; M12 6/6 ; M13 5/5 ; M14 6/6 ; M15 4/4 ; M16 8/8 ; M17 6/6 ; M18 10/10 ; M19 1/1 ; M20 5/5
+

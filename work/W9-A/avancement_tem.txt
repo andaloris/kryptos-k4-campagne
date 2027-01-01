@@ -1,0 +1,14 @@
+@tem/M1_avance.txt 60 M1 {V,G} temoins
+@tem/M2_avance.txt 60 M2 {V,W} temoins
+@tem/M3_avance.txt 120 M3 {V,GRID} temoins
+@tem/M4_avance.txt 1 M4 {V,N} temoins
+@tem/M5_avance.txt 60 M5 {G,G} temoins
+@tem/M6_avance.txt 60 M6 {G,W} temoins
+@tem/M7_avance.txt 1 M7 {G,N} temoins
+@tem/M8_avance.txt 60 M8 {G,AP} temoins
+@tem/M9_avance.txt 60 M9 {AP,AP} temoins
+@tem/M10_avance.txt 180 M10 {AP,W} temoins
+@tem/M11_avance.txt 240 M11 {AP,GRID} temoins
+@tem/M12_avance.txt 1 M12 {AP,N} temoins
+@tem/M13_avance.txt 180 M13 {AC,W} temoins
+@tem/M14_avance.txt 240 M14 {AC,GRID} temoins

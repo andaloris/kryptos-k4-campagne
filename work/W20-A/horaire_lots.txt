@@ -1,0 +1,38 @@
+23:59:03 debut p1 W5C textes_nul.txt k4_p1_W5C 3 870
+00:02:21 fin p1 W5C
+00:02:21 debut p1 RALL textes_nul.txt k4_p1_RALL 3 870
+00:03:13 fin p1 RALL
+00:03:13 debut p1 MC textes_nul.txt k4_p1_MC 3 870
+00:03:13 fin p1 MC
+00:03:13 debut p2 MC textes_nul.txt k4_p2_MC 3 870
+00:03:17 fin p2 MC
+00:03:17 debut p2 RALL textes_nul.txt k4_p2_RALL 3 870
+00:09:05 fin p2 RALL
+00:09:05 debut p2 W5C textes_nul.txt k4_p2_W5C 3 870
+00:23:39 fin p2 W5C
+00:23:39 debut p3 THEM textes_nul.txt k4_p3_THEM 3 870
+00:23:40 fin p3 THEM
+00:23:40 debut p3 DICT:4-5 textes_nul.txt k4_p3_D4-5 3 870
+00:32:31 fin p3 DICT:4-5
+00:32:31 debut p3 DICT:6-6 textes_nul.txt k4_p3_D6-6 3 870
+00:41:36 fin p3 DICT:6-6
+00:41:36 debut p3 DICT:7-7 textes_nul.txt k4_p3_D7-7 3 870
+00:52:33 fin p3 DICT:7-7
+00:52:33 debut p3 DICT:8-8 textes_nul.txt k4_p3_D8-8 3 870
+01:04:45 fin p3 DICT:8-8
+01:04:45 debut p3 DICT:9-9 textes_nul.txt k4_p3_D9-9 3 870
+01:11:12 fin p3 DICT:9-9
+01:11:12 debut p3 DICT:10-10 textes_nul.txt k4_p3_D10-10 3 870
+01:20:55 fin p3 DICT:10-10
+01:20:55 TOUT FINI
+01:21:15 debut p2 W5C textes_nul.txt k4_p2_W5C_b 3 870 6 114428
+01:27:22 fin p2 W5C
+01:27:22 debut p3 DICT:11-12 textes_nul.txt k4_p3_D11-12 3 870
+01:41:52 fin p3 DICT:11-12
+01:41:52 debut p3 DICT:13-15 textes_nul.txt k4_p3_D13-15 3 870
+01:52:57 fin p3 DICT:13-15
+01:52:57 debut p3 DICT:16-40 textes_nul.txt k4_p3_D16-40 3 870
+01:58:43 fin p3 DICT:16-40
+01:58:43 TOUT FINI 2
+01:58:48 debut p3 FILE:mots_reste_12.txt (reste des mots de 12 lettres, D11-12)
+01:59:46 fin p3 FILE:mots_reste_12

@@ -1,0 +1,9 @@
+w3p7	lignes 29064	mots gardes 29064	nouveaux 29064
+dwyl	lignes 370105	mots gardes 369636	nouveaux 343524
+web2	lignes 236008	mots gardes 235793	nouveaux 14
+noms	lignes 1308	mots gardes 1298	nouveaux 0
+norvig	lignes 333333	mots gardes 332511	nouveaux 235459
+allemand	lignes 239650	mots gardes 238059	nouveaux 206254
+mots distincts	814315
+alphabets distincts	654267
+mots par longueur	3:13000 4:32809 5:48129 6:70672 7:85670 8:95510 9:96045 10:86361 11:73014 12:58723 13:45026 14:33348 15:24237 16:16969 17:11868 18:8084 19:5430 20:3713 21:2447 22:1612 23:1011 24:637

@@ -1,0 +1,4 @@
+AR_1	AR a0c-p c=7 AC1+|RK10+	v_attendu=23 (n=24)	RETROUVE : c 7/7 v 23/23 ; 1 coherents de ce flux pour ce texte
+AR_2	AR a1c+p c=0 AC20-|RK2440-	v_attendu=23 (n=24)	RETROUVE : c 0/0 v 23/23 ; 1 coherents de ce flux pour ce texte
+AR_3	AR a0c+p c=12 AC67+|RK3298+	v_attendu=6 (n=7)	RETROUVE : c 12/12 v 6/6 ; 133 coherents de ce flux pour ce texte
+AR_4	AR a1c-p c=25 AC96-|RK17412-	v_attendu=-1 (n=0)	non testable (v attendu -1) ; absent de la liste, normal

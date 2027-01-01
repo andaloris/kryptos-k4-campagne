@@ -1,0 +1,5 @@
+texte	verifications	cellules_coherentes
+TEMOIN	0	22413722
+TEMOIN	1	223002
+TEMOIN	2	6546
+TEMOIN	3	8

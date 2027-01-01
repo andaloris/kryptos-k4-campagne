@@ -1,0 +1,17 @@
+verif_d1_ac.js delta 1 lots B1,B3,B4,B2,B5 textes work/W13-K/textes_nul.txt -- 19/12/2026 03:59:55
+B1 delta 1 : systemes (1 verification ou plus) K4 5108560, autres 5108560 a 5108560 ; a 6 ou plus K4 3006976 (5 s)
+    K4 par nombre de verifications : 1:15380 2:660 3:25 4:1 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B3 delta 1 : systemes (1 verification ou plus) K4 1211328, autres 1211232 a 1211520 ; a 6 ou plus K4 446960 (7 s)
+    K4 par nombre de verifications : 1:7062 2:238 3:4 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B4 delta 1 : systemes (1 verification ou plus) K4 29344, autres 29344 a 29344 ; a 6 ou plus K4 5872 (7 s)
+    K4 par nombre de verifications : 1:252 2:10 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B2 delta 1 : systemes (1 verification ou plus) K4 2127575520, autres 2127575520 a 2127575520 ; a 6 ou plus K4 1737422400 (17 s)
+    K4 par nombre de verifications : 1:2011526 2:112416 3:3496 4:97 5:8 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 6 (somme 9) ; 0 0 0 0 1 0 0 0 0 0 6 0 0 0 1 0 0 0 1 0
+B5 delta 1 : systemes (1 verification ou plus) K4 79201920, autres 79201920 a 79201920 ; a 6 ou plus K4 33465600 (18 s)
+    K4 par nombre de verifications : 1:418062 2:46705 3:235 4:35 5:1 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Duree : 18 s

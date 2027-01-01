@@ -1,0 +1,4 @@
+c1.exe run val_fast textes_3.txt perm=ident from=0 to=1  2026-12-18T21:03:16
+permutations : lues 1, distinctes 1
+textes 3 ; L 1-96 ; pmax 20 ; noac False ; naive False ; formes F1 F2 F3 ; tranche 0-1
+hits (v >= 6) : 0 ; duree 2.0 s

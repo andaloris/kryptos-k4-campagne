@@ -1,0 +1,37 @@
+verif_d1_ac.js delta 0 lots B1,B3,B4,B2,B5 textes work/W22-V/d1ac_tem_p1.txt -- 19/12/2026 03:59:44
+B1 delta 0 : systemes (1 verification ou plus) DA01 443232, autres 443232 a 443232 ; a 6 ou plus DA01 257408 (0 s)
+    DA01 par nombre de verifications : 1:1492 2:55 3:3 ; coherents a 6 ou plus : 0
+    DA03 par nombre de verifications : 1:1500 2:58 ; coherents a 6 ou plus : 0
+    DA05 par nombre de verifications : 1:1545 2:62 3:2 ; coherents a 6 ou plus : 0
+    DA07 par nombre de verifications : 1:1606 2:65 3:3 ; coherents a 6 ou plus : 0
+    DA09 par nombre de verifications : 1:1511 2:56 ; coherents a 6 ou plus : 0
+    DA11 par nombre de verifications : 1:1454 2:58 3:3 ; coherents a 6 ou plus : 0
+B3 delta 0 : systemes (1 verification ou plus) DA01 243648, autres 243648 a 243648 ; a 6 ou plus DA01 82704 (0 s)
+    DA01 par nombre de verifications : 1:1522 2:65 ; coherents a 6 ou plus : 0
+    DA03 par nombre de verifications : 1:1569 2:53 ; coherents a 6 ou plus : 0
+    DA05 par nombre de verifications : 1:1523 2:58 3:3 4:2 ; coherents a 6 ou plus : 0
+    DA07 par nombre de verifications : 1:1456 2:56 3:2 ; coherents a 6 ou plus : 0
+    DA09 par nombre de verifications : 1:1629 2:69 3:3 4:1 ; coherents a 6 ou plus : 0
+    DA11 par nombre de verifications : 1:1545 2:42 3:2 ; coherents a 6 ou plus : 0
+B4 delta 0 : systemes (1 verification ou plus) DA01 30096, autres 30096 a 30096 ; a 6 ou plus DA01 6000 (1 s)
+    DA01 par nombre de verifications : 1:323 2:22 ; coherents a 6 ou plus : 0
+    DA03 par nombre de verifications : 1:261 2:5 ; coherents a 6 ou plus : 0
+    DA05 par nombre de verifications : 1:257 2:9 ; coherents a 6 ou plus : 0
+    DA07 par nombre de verifications : 1:267 2:5 5:1 ; coherents a 6 ou plus : 0
+    DA09 par nombre de verifications : 1:264 2:2 ; coherents a 6 ou plus : 0
+    DA11 par nombre de verifications : 1:270 2:10 ; coherents a 6 ou plus : 0
+B2 delta 0 : systemes (1 verification ou plus) DA01 279716640, autres 279716640 a 279716640 ; a 6 ou plus DA01 207207840 (1 s)
+    DA01 par nombre de verifications : 1:547519 2:18752 3:568 4:9 ; coherents a 6 ou plus : 0
+    DA03 par nombre de verifications : 1:558997 2:22493 3:705 4:14 5:1 ; coherents a 6 ou plus : 0
+    DA05 par nombre de verifications : 1:570356 2:31603 3:539 4:8 ; coherents a 6 ou plus : 0
+    DA07 par nombre de verifications : 1:550998 2:18426 3:546 4:14 5:4 ; coherents a 6 ou plus : 0
+    DA09 par nombre de verifications : 1:584478 2:33425 3:493 4:11 ; coherents a 6 ou plus : 0
+    DA11 par nombre de verifications : 1:593038 2:16044 3:428 4:12 5:4 ; coherents a 6 ou plus : 0
+B5 delta 0 : systemes (1 verification ou plus) DA01 80875200, autres 80875200 a 80875200 ; a 6 ou plus DA01 34302240 (2 s)
+    DA01 par nombre de verifications : 1:428176 2:17352 3:284 4:9 ; coherents a 6 ou plus : 0
+    DA03 par nombre de verifications : 1:425255 2:14563 3:439 4:15 ; coherents a 6 ou plus : 0
+    DA05 par nombre de verifications : 1:465696 2:26667 3:446 4:20 ; coherents a 6 ou plus : 0
+    DA07 par nombre de verifications : 1:422135 2:17067 3:275 4:10 ; coherents a 6 ou plus : 0
+    DA09 par nombre de verifications : 1:477540 2:31195 3:311 4:4 5:1 8:1 ; coherents a 6 ou plus : 1
+    DA11 par nombre de verifications : 1:435297 2:19028 3:341 4:3 ; coherents a 6 ou plus : 0
+Duree : 2 s

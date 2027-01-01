@@ -1,0 +1,13 @@
+lot A7 X2 AP x cle periodique libre p1-7 (test par cycles)
+cellules 980 ; testables 298 ; mortes (testables ou K4 incoherent) 297 ; duree 0.1 s
+K4 coherent 608 (dont testables 1, v>=6 testables 0) ; melanges coherents min-moy-max 586-597.6-613 ; rang K4 5/21
+rang equitable leave-one-out : K4 1, melanges 0-3.7-9
+histogramme v (K4 coherent TESTABLE) : 1:1
+histogramme v (K4 coherent, toutes) : 0:607 1:1
+histogramme v (melanges coherents testables LOO, somme) : 1:73
+ALERTES (K4 coherent, v>=6, aucun melange) : 0
+lecture directe : lecture non definie (masque et cle non uniques) ; meilleur score K4 aucun (moins de 30 fenetres lisibles partout)
+K4 coherent par decalage (indice lag : nb, v max) : 4:4/v0 5:3/v0 6:6/v0 7:15/v0 8:26/v0 9:23/v0 10:28/v0 11:28/v0 12:28/v0 30:28/v0 31:28/v0 32:28/v0 33:27/v0 34:28/v0 35:26/v0 36:23/v0 37:13/v0 38:15/v0 39:11/v0 40:9/v0 41:11/v0 42:9/v0 43:11/v0 44:11/v1 45:10/v0 46:15/v0 47:17/v0 48:17/v0 49:26/v0 50:28/v0 51:28/v0 52:28/v0 
+coherentes par texte (K4 puis M01-M20) : 608 604 591 587 590 587 611 594 587 602 612 613 594 610 586 594 598 607 595 593 596
+par texte, coherentes LOO-testables a v>=3 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+par texte, a v>=6 (toutes coherentes) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

@@ -1,0 +1,1 @@
+mode=p3 source=DICT:4-4 mots=32782 faits=22820 nonfaits=9962 textes=8 appels_solveur=568817 noeuds=1258585202 appels_non_resolus=1 temps_s=60.0 fils=3 budget=60000000 par_longueur(faits/total)=4:22820/32782 

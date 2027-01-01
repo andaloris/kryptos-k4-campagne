@@ -1,0 +1,9 @@
+## ARR : sans decalage, K4 a 6 verifications ou plus : 3 systemes (work/W24-V/w24a2_k4_ARR_liste.tsv) ; lags 67 a 67
+  delta 1 : 3 systemes ; lag >= 41 (re-indexables) : 3, dont retrouves sans decalage : 3 ; propres au decalage : 0 ; de E80 non retrouves : 0 ; lag < 41 (vraiment nouveaux) : 0
+  delta -1 : 3 systemes ; lag >= 39 (re-indexables) : 3, dont retrouves sans decalage : 3 ; propres au decalage : 0 ; de E80 non retrouves : 0 ; lag < 39 (vraiment nouveaux) : 0
+## ARG : sans decalage, K4 a 6 verifications ou plus : 188 systemes (work/W24-V/w24a2_k4_ARG_liste.tsv) ; lags 66 a 67
+  delta 1 : 188 systemes ; lag >= 41 (re-indexables) : 188, dont retrouves sans decalage : 188 ; propres au decalage : 0 ; de E80 non retrouves : 0 ; lag < 41 (vraiment nouveaux) : 0
+  delta -1 : 189 systemes ; lag >= 39 (re-indexables) : 189, dont retrouves sans decalage : 188 ; propres au decalage : 1 ; de E80 non retrouves : 0 ; lag < 39 (vraiment nouveaux) : 0
+## AGG : sans decalage, K4 a 6 verifications ou plus : 3886 systemes (work/W24-V/w24a2_k4_AGG_liste.tsv) ; lags 65 a 67
+  delta 1 : 3890 systemes ; lag >= 41 (re-indexables) : 3886, dont retrouves sans decalage : 3886 ; propres au decalage : 0 ; de E80 non retrouves : 0 ; lag < 41 (vraiment nouveaux) : 4 [v9 AC35+|GR119065[48731/2]-|GR129718[54086/1]+@g39 ; v9 AC37-|GR131200[54831/1]-|GR176805[77750/2]+@g37 ; v9 AC39-|GR64374[21248/2]+|GR118390[48392/1]-@g34 ; v9 AC39-|GR118390[48392/1]-|GR200909[89862/2]-@g34]
+  delta -1 : 3887 systemes ; lag >= 39 (re-indexables) : 3886, dont retrouves sans decalage : 3886 ; propres au decalage : 0 ; de E80 non retrouves : 0 ; lag < 39 (vraiment nouveaux) : 1 [v10 AC34-|GR10982[4443/1]-|GR211734[95302/2]-@g34]

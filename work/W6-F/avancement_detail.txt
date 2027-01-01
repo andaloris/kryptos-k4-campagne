@@ -1,0 +1,1 @@
+@f1_run_w*.jsonl 243 calculs, cle ligne + colonne (K4 + 8 melanges)

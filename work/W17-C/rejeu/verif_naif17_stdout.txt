@@ -1,0 +1,2 @@
+instances 1500, coherentes (naif) 639, desaccords 0 ; rang p1=1 vs graphe : 500 cas, ecarts 0
+

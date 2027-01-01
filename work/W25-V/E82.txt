@@ -1,0 +1,18 @@
+E82 (W25-A, 19/12) KEY BETWEEN TWO TRANSPOSITIONS, the structured lots E65 had left out: routes (14,760) x DOUBLE
+    rotations (33,722) and back (lot L1, 995,473,440 pairs), double rotations among themselves (lot L2,
+    1,137,173,284 pairs). Model of E65 unchanged: Q[T1[i]] = P[i], a FREE periodic key of period 1-16 on the
+    intermediate text, C[T2[j]] = S(Q[j]); 2 tableaux x 2 signs; base crib set. 2.13e9 pairs, 1.36e11 systems per
+    text, every one with 8 checks or more; expected by chance 4.65e-3 (L1) + 2.78e-3 (L2) per text. K4 and each of
+    the 20 shuffles: NO consistent system in either lot: DEAD in scope. Agent's controls: six slices of E65
+    replayed (identical counts), the 10 witnesses of E65 found, its own witnesses 6/6 (L1) and 4/4 (L2) on the
+    full lots, fast test against a naive one on a test crib set.
+    Main session (work/W25-V/verif_w25a.js, separate code; only the family builder comes from my own wave-19
+    program): table without text identical (312 lines: pairs, systems, checks by lot and period; 0 discrepancy);
+    the agent's test set (4 texts, 40 x 600 slices) identical (78, 22, 26 consistent systems); BOTH FULL LOTS
+    recounted for K4 and 5 shuffles (M01-M05): 0 everywhere; 8 witnesses planted by me (4 per lot; periods 1, 5,
+    8, 11, 13, 16; the 4 streams; first and last permutations) found by my program AND by the agent's program on
+    the full lots, exact reading. Not recounted here: shuffles M06-M20.
+    With E65, every pair among routes, rail fence, simple and double rotations is now covered, and keyword
+    columns x these families. A zero everywhere does not separate K4 from the shuffles: only the scope is dead.
+    NOT covered: period > 16; keyword columns from a dictionary (hour-scale, not launched); wide double columnar;
+    Amsco; any transposition outside the four structured families. Do not redo.

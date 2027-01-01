@@ -1,0 +1,1 @@
+mode=p2 famille=W5C lues=194240 distinctes=194100 T_faites=114428 textes=21 minm=6 appels_solveur=217536 noeuds=56276277565 appels_non_resolus=236 temps_s=872.0 fils=3 budget=60000000

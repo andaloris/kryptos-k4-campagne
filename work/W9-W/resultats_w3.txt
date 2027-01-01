@@ -1,0 +1,12 @@
+p=1 paires(base)=11 colonnes=1 | FP(base,2 alph)=1.93e-30 log10(1/FP)=29.7 | FP(1 erreur)=2.87e-26 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=2 paires(base)=9 colonnes=2 | FP(base,2 alph)=1.15e-23 log10(1/FP)=22.9 | FP(1 erreur)=1.40e-19 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=3 paires(base)=7 colonnes=3 | FP(base,2 alph)=6.81e-17 log10(1/FP)=16.2 | FP(1 erreur)=6.45e-13 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=4 paires(base)=8 colonnes=4 | FP(base,2 alph)=1.31e-18 log10(1/FP)=17.9 | FP(1 erreur)=1.42e-14 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=5 paires(base)=6 colonnes=4 | FP(base,2 alph)=5.99e-13 log10(1/FP)=12.2 | FP(1 erreur)=3.37e-9 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=6 paires(base)=7 colonnes=6 | FP(base,2 alph)=1.50e-13 log10(1/FP)=12.8 | FP(1 erreur)=4.84e-10 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=7 paires(base)=0 colonnes=0 | FP(base,2 alph)=0.00e+0 log10(1/FP)=vacuous | FP(1 erreur)=0.00e+0 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=8 paires(base)=5 colonnes=5 | FP(base,2 alph)=5.26e-9 log10(1/FP)=8.3 | FP(1 erreur)=2.81e-6 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=9 paires(base)=4 colonnes=4 | FP(base,2 alph)=2.74e-7 log10(1/FP)=6.6 | FP(1 erreur)=1.18e-4 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=10 paires(base)=4 colonnes=3 | FP(base,2 alph)=2.10e-8 log10(1/FP)=7.7 | FP(1 erreur)=6.16e-5 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000
+p=11 paires(base)=1 colonnes=1 | FP(base,2 alph)=3.85e-2 log10(1/FP)=1.4 | FP(1 erreur)=8.46e-1 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.045 retraits=0.990
+p=12 paires(base)=0 colonnes=0 | FP(base,2 alph)=0.00e+0 log10(1/FP)=vacuous | FP(1 erreur)=0.00e+0 | K4 coherents base=0 retraits=0 | melanges (200) moyenne base=0.000 retraits=0.000

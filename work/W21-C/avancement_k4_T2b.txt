@@ -1,0 +1,22 @@
+03:07:24 debut ac 72 variantes 70 structures a 24 aretes
+03:07:24 texte K4 fini t=0 s
+03:07:24 texte M01 fini t=0 s
+03:07:24 texte M02 fini t=0 s
+03:07:25 texte M03 fini t=0 s
+03:07:25 texte M04 fini t=0 s
+03:07:25 texte M05 fini t=0 s
+03:07:25 texte M06 fini t=0 s
+03:07:25 texte M07 fini t=0 s
+03:07:25 texte M08 fini t=0 s
+03:07:25 texte M09 fini t=0 s
+03:07:25 texte M10 fini t=0 s
+03:07:25 texte M11 fini t=0 s
+03:07:25 texte M12 fini t=0 s
+03:07:25 texte M13 fini t=0 s
+03:07:25 texte M14 fini t=1 s
+03:07:25 texte M15 fini t=1 s
+03:07:25 texte M16 fini t=1 s
+03:07:25 texte M17 fini t=1 s
+03:07:25 texte M18 fini t=1 s
+03:07:26 texte M19 fini t=1 s
+03:07:26 texte M20 fini t=1 s

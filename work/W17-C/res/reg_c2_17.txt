@@ -1,0 +1,1 @@
+regression 3 (une autocle, test de fonction injective vs W14-M p=1 cote clair) : 8064 cellules comparees, ecarts (coherence ou v) 0 ; K4 coherent dans 108/384 cellules (non testables : lags longs), dont testables 1 sur 275 testables

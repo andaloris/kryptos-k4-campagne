@@ -1,0 +1,49 @@
+chiffre=K4 cribs=24 fils=1
+FINI w=19 sens=0 mode=1 taches=1 noeuds=8770352 compatibles=0 secondes=1.1
+FINI w=19 sens=1 mode=1 taches=1 noeuds=8914170 compatibles=0 secondes=0.9
+FINI w=20 sens=0 mode=1 taches=1 noeuds=81286969 compatibles=0 secondes=8.9
+FINI w=20 sens=1 mode=1 taches=1 noeuds=79888781 compatibles=0 secondes=8.8
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 60 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 120 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 180 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 240 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 301 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 361 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 421 s
+FINI w=21 sens=0 mode=1 taches=1 noeuds=3896838045 compatibles=13063680000 secondes=467.2
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 60 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 120 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 180 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 241 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 301 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 361 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 421 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 481 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 541 s
+FINI w=21 sens=1 mode=1 taches=1 noeuds=3929635800 compatibles=0 secondes=553.6
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 60 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 120 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 180 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 240 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 301 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 361 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 421 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 481 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 541 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 601 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 661 s
+  w22_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 721 s
+FINI w=22 sens=0 mode=1 taches=1 noeuds=7660430248 compatibles=0 secondes=736.5
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 60 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 120 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 180 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 240 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 300 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 361 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 421 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 481 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 541 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 601 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 661 s
+  w22_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 721 s
+FINI w=22 sens=1 mode=1 taches=1 noeuds=7708389048 compatibles=0 secondes=778.3

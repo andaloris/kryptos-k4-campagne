@@ -1,0 +1,37 @@
+Rotations simples déduites (34 002 - 33 722) : 280 (non donné dans le brief : déduit)
+E65 K2 mot-clé x structuré et retour : calculé 49 858 848 ; annoncé 50 000 000 ; rapport 0.997
+E65 K3 rail et routes entre eux : calculé 371 178 756 ; annoncé 370 000 000 ; rapport 1.003
+E65 K4a rotations simples x tout et retour : calculé 30 013 760 ; annoncé 30 000 000 ; rapport 1.000
+E65 K4b rail x rotations doubles et retour : calculé 303 902 664 ; annoncé 300 000 000 ; rapport 1.013
+E82 L1 routes x rotations doubles et retour : calculé 995 473 440 ; annoncé 995 473 440 ; rapport 1.000
+E82 L2 rotations doubles entre elles : calculé 1 137 173 284 ; annoncé 1 137 173 284 ; rapport 1.000
+E65 total (avec K1 = 74 624) : 7.550e+8 (annoncé 7,5e8)
+
+Couverture des couples ordonnés (T1 en ligne, T2 en colonne) :
+  MC x MC : E65 K1 (un mot >= 9 lettres ; mots plus courts : E16 w <= 8)
+  MC x RO : E65 K2
+  MC x RA : E65 K2
+  MC x ROT1 : E65 K2 + E65 K4a
+  MC x ROT2 : E65 K2
+  RO x MC : E65 K2
+  RO x RO : E65 K3
+  RO x RA : E65 K3
+  RO x ROT1 : E65 K4a
+  RO x ROT2 : E82 L1
+  RA x MC : E65 K2
+  RA x RO : E65 K3
+  RA x RA : E65 K3
+  RA x ROT1 : E65 K4a
+  RA x ROT2 : E65 K4b
+  ROT1 x MC : E65 K2 + E65 K4a
+  ROT1 x RO : E65 K4a
+  ROT1 x RA : E65 K4a
+  ROT1 x ROT1 : E65 K4a
+  ROT1 x ROT2 : E65 K4a
+  ROT2 x MC : E65 K2
+  ROT2 x RO : E82 L1
+  ROT2 x RA : E65 K4b
+  ROT2 x ROT1 : E65 K4a
+  ROT2 x ROT2 : E82 L2
+Couples de familles non couverts : 0
+Portée commune : période 1-16, jeu de base seul, 2 tableaux x 2 signes, lettre i en face de lettre i.

@@ -1,0 +1,164 @@
+# resume k4
+cases : 203, cases ou K4 est note : 95, cases ou K4 est premier (avec au moins un melange note) : 8
+
+ALERTES (K4 > -5,0 ou marge >= 0,3) : 0
+
+K4 seul note : 0
+
+NON TESTABLES (K4 non note) : 108
+A std std 25 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A std std 31 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 5/20)
+A std std 32 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A std std 33 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A std std 49 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A std std 50 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A std std 51 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 0/20)
+A std std 52 : K4 non note (teste 54, coherents 6, notes 0 ; melanges notes 0/20)
+A KRY QI 25 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 1/20)
+A KRY QI 31 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QI 32 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QI 33 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QI 49 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QI 50 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QI 51 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QI 52 : K4 non note (teste 54, coherents 6, notes 0 ; melanges notes 0/20)
+A KRY QII 25 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 1/20)
+A KRY QII 31 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 3/20)
+A KRY QII 32 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QII 33 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QII 49 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QII 50 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QII 51 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QII 52 : K4 non note (teste 54, coherents 6, notes 0 ; melanges notes 0/20)
+A KRY QIII 25 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QIII 31 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 1/20)
+A KRY QIII 32 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 1/20)
+A KRY QIII 33 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QIII 49 : K4 non note (teste 18, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QIII 50 : K4 non note (teste 52, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QIII 51 : K4 non note (teste 54, coherents 0, notes 0 ; melanges notes 0/20)
+A KRY QIII 52 : K4 non note (teste 54, coherents 6, notes 0 ; melanges notes 0/20)
+A BIG QI 33 : K4 non note (teste 2529616, coherents 69, notes 0 ; melanges notes 0/20)
+A BIG QI 49 : K4 non note (teste 2529616, coherents 0, notes 0 ; melanges notes 0/20)
+A BIG QI 50 : K4 non note (teste 5059232, coherents 1116, notes 0 ; melanges notes 0/20)
+A BIG QI 51 : K4 non note (teste 7588848, coherents 205583, notes 0 ; melanges notes 0/20)
+A BIG QI 52 : K4 non note (teste 7588848, coherents 2735199, notes 0 ; melanges notes 0/20)
+A BIG QII 33 : K4 non note (teste 2529616, coherents 524, notes 0 ; melanges notes 0/20)
+A BIG QII 49 : K4 non note (teste 2529616, coherents 0, notes 0 ; melanges notes 0/20)
+A BIG QII 50 : K4 non note (teste 5059232, coherents 206, notes 0 ; melanges notes 0/20)
+A BIG QII 51 : K4 non note (teste 7588848, coherents 30233, notes 0 ; melanges notes 0/20)
+A BIG QII 52 : K4 non note (teste 7588848, coherents 2559849, notes 0 ; melanges notes 0/20)
+A BIG QIII 33 : K4 non note (teste 2529616, coherents 41, notes 0 ; melanges notes 0/20)
+A BIG QIII 49 : K4 non note (teste 2529616, coherents 0, notes 0 ; melanges notes 0/20)
+A BIG QIII 50 : K4 non note (teste 5059232, coherents 624, notes 0 ; melanges notes 0/20)
+A BIG QIII 51 : K4 non note (teste 7588848, coherents 25298, notes 0 ; melanges notes 0/20)
+A BIG QIII 52 : K4 non note (teste 7588848, coherents 2554914, notes 0 ; melanges notes 0/20)
+B std std 10 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B std std 11 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 1/20)
+B std std 12 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 2/20)
+B std std 25 : K4 non note (teste 81, coherents 6, notes 0 ; melanges notes 0/20)
+B std std 31 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 3/20)
+B std std 32 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B std std 33 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B std std 49 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B std std 50 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B std std 51 : K4 non note (teste 81, coherents 4, notes 0 ; melanges notes 0/20)
+B std std 52 : K4 non note (teste 81, coherents 9, notes 0 ; melanges notes 0/20)
+B KRY QI 10 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 11 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 12 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 7/20)
+B KRY QI 25 : K4 non note (teste 162, coherents 12, notes 0 ; melanges notes 1/20)
+B KRY QI 31 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 9/20)
+B KRY QI 32 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 33 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 49 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 50 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 51 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QI 52 : K4 non note (teste 162, coherents 18, notes 0 ; melanges notes 0/20)
+B KRY QII 10 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 11 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 12 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 4/20)
+B KRY QII 25 : K4 non note (teste 162, coherents 12, notes 0 ; melanges notes 1/20)
+B KRY QII 32 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 33 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 49 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 50 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 51 : K4 non note (teste 162, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QII 52 : K4 non note (teste 162, coherents 18, notes 0 ; melanges notes 0/20)
+B KRY QIII 10 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 11 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 12 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 4/20)
+B KRY QIII 25 : K4 non note (teste 81, coherents 6, notes 0 ; melanges notes 1/20)
+B KRY QIII 31 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 4/20)
+B KRY QIII 32 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 33 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 49 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 50 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 51 : K4 non note (teste 81, coherents 0, notes 0 ; melanges notes 0/20)
+B KRY QIII 52 : K4 non note (teste 81, coherents 9, notes 0 ; melanges notes 0/20)
+B BIG QI 10 : K4 non note (teste 22766544, coherents 0, notes 0 ; melanges notes 18/20)
+B BIG QI 33 : K4 non note (teste 22766544, coherents 319, notes 0 ; melanges notes 0/20)
+B BIG QI 49 : K4 non note (teste 22766544, coherents 152, notes 0 ; melanges notes 0/20)
+B BIG QI 50 : K4 non note (teste 22766544, coherents 2530, notes 0 ; melanges notes 0/20)
+B BIG QI 51 : K4 non note (teste 22766544, coherents 355375, notes 0 ; melanges notes 0/20)
+B BIG QI 52 : K4 non note (teste 22766544, coherents 7944085, notes 0 ; melanges notes 0/20)
+B BIG QII 10 : K4 non note (teste 22766544, coherents 0, notes 0 ; melanges notes 15/20)
+B BIG QII 33 : K4 non note (teste 22766544, coherents 1464, notes 0 ; melanges notes 0/20)
+B BIG QII 49 : K4 non note (teste 22766544, coherents 219, notes 0 ; melanges notes 0/20)
+B BIG QII 50 : K4 non note (teste 22766544, coherents 8531, notes 0 ; melanges notes 0/20)
+B BIG QII 51 : K4 non note (teste 22766544, coherents 361385, notes 0 ; melanges notes 0/20)
+B BIG QII 52 : K4 non note (teste 22766544, coherents 7950018, notes 0 ; melanges notes 0/20)
+B BIG QIII 10 : K4 non note (teste 11383272, coherents 0, notes 0 ; melanges notes 20/20)
+B BIG QIII 33 : K4 non note (teste 11383272, coherents 163, notes 0 ; melanges notes 0/20)
+B BIG QIII 49 : K4 non note (teste 11383272, coherents 498, notes 0 ; melanges notes 0/20)
+B BIG QIII 50 : K4 non note (teste 11383272, coherents 8526, notes 0 ; melanges notes 0/20)
+B BIG QIII 51 : K4 non note (teste 11383272, coherents 166272, notes 0 ; melanges notes 0/20)
+B BIG QIII 52 : K4 non note (teste 11383272, coherents 3960210, notes 0 ; melanges notes 0/20)
+
+Meilleur par (fam, grp, constr) sur toutes periodes : K4 | meilleur melange
+0|0|std : K4 -7.560 (p 27) | melange -6.814 (p 28)
+0|1|QI : K4 -7.397 (p 28) | melange -7.099 (p 30)
+0|1|QII : K4 -7.570 (p 29) | melange -7.172 (p 30)
+0|1|QIII : K4 -7.397 (p 29) | melange -7.191 (p 26)
+0|2|QI : K4 -6.008 (p 26) | melange -5.462 (p 28)
+0|2|QII : K4 -5.889 (p 28) | melange -5.603 (p 27)
+0|2|QIII : K4 -5.963 (p 27) | melange -5.391 (p 27)
+1|0|std : K4 -7.710 (p 28) | melange -6.853 (p 27)
+1|1|QI : K4 -7.130 (p 29) | melange -6.608 (p 27)
+1|1|QII : K4 -7.109 (p 29) | melange -7.157 (p 27)
+1|1|QIII : K4 -7.617 (p 30) | melange -6.933 (p 27)
+1|2|QI : K4 -6.380 (p 27) | melange -5.997 (p 27)
+1|2|QII : K4 -6.415 (p 29) | melange -5.772 (p 27)
+1|2|QIII : K4 -6.320 (p 27) | melange -6.102 (p 28)
+
+10 meilleurs systemes de K4 (meilleur par case)
+A BIG QII 28 note -5.889 nq 30 alph LOESCHTEICH#2 f0k0 jeu j25
+   clair GSOFERIMEARHOURQI....EASTNORTHEAST............................BERLINCLOCK....ASKLEYMEFUWELFNOZXV..
+   cle   VEVJLKKPVFYTIJKKZ....UAWXAZV|ACAKNMMUAHFYJKMMG....ZLBDLGA
+A BIG QII 27 note -5.929 nq 32 alph AQUATICS#1 f1k0 jeu j26
+   clair SGKVMGC...QNDATBOAROCEASTNORTHEAST..............................BERLINCLOCKSEEAPSHATHKNL...SABSGQY
+   cle   KNYPOYZ...SCKGLQSKYVYOPMOOP|FJYLKYZ...OUFSGMOFYVYKLHKKL
+A BIG QIII 27 note -5.963 nq 32 alph STEREOGRAPHICAL#2 f1k0 jeu j26
+   clair AIDOVDI...YCUTARNHADPEASTNORTHEAST..............................BERLINCLOCKHMPXPSIALLDBE...EAHESHY
+   cle   KEVHFAB...IVKBKOWFBRYZRDRBS|COBPGST...HBCTCQDGTWJKWRWTX
+A BIG QI 26 note -6.008 nq 34 alph HERDENVIEH#2 f1k0 jeu j25
+   clair QUBBQWLY..TSUPOPEDTOBEASTNORTHEAST............................BERLINCLOCKMHRHANFCONCHC..TGCHTALW..
+   cle   BRGNHFGH..JZREZXJIQMSGGFKU|EWIQJVIJ..LGWNGCLKUPXIIVMZ
+A BIG QIII 28 note -6.071 nq 30 alph KSON#1 f1k0 jeu j25
+   clair FFRIERHAYYHEPIFEL....EASTNORTHEAST............................BERLINCLOCK....RVKSLIWSLYTEPLYENSA..
+   cle   LOSECUIGIJFWVNLWA....RSTOUTI|HLRAOUECEFBWVJHWK....QRTLUTE
+A BIG QII 26 note -6.081 nq 34 alph SNOWIER#2 f1k0 jeu j25
+   clair LBECOTIR..UTBUNYVGRMCEASTNORTHEAST............................BERLINCLOCKSEIHADIFTGRAY..UCHPUFMR..
+   cle   NPZIWVST..CPPUPUZXFAFVWYCM|ACQULKGH..OCCJCJQMESEKLPOZ
+A BIG QI 27 note -6.1 nq 32 alph CONVEXEDLY#1 f0k0 jeu j26
+   clair QDBJQMO...MMDEARTHUGNEASTNORTHEAST..............................BERLINCLOCKSELFFYWINOLAI...UCATUAX
+   cle   VVACBXW...DUVOFRMSEPUBCWZOP|SSCNOUT...VRSIXMGPEJRONTZIJ
+A BIG QI 28 note -6.128 nq 30 alph FRIEDRICHSFELD#1 f0k0 jeu j25
+   clair OUSOANUTQUESURZRG....EASTNORTHEAST............................BERLINCLOCK....XVASREULEPHARPAWNAK..
+   cle   YHDBLZDVONREHRPKX....CCKCBAO|YSERGZEVMKPDSPNBX....IIBIRFM
+A BIG QII 29 note -6.179 nq 52 alph ULTRATECHNICAL#1 f1k0 jeu j0
+   clair YHAJNSFSTDPRAGDY.....EASTNORTHEASTSANERVERGAU.....ONGNGWASTIHADBERLINCLOCK.....TZHIVYWHPKPINENDCH.
+   cle   PRPMNJCJGKPSKAUZ.....QBVOGHJW|KOKFGITICBKPBUSZ.....MLVJCHIW
+A BIG QIII 26 note -6.185 nq 34 alph NIU#1 f1k0 jeu j25
+   clair QBNRMNOY..URBODERBSQUEASTNORTHEAST............................BERLINCLOCKSECARGMICHMAI..UUDIGOPT..
+   cle   GIMKQPMN..EFIIVUTMXVYPQLPR|DFKHPOKL..BCFFVTSKXVYOPJOQ

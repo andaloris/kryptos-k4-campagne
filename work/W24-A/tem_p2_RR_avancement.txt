@@ -1,0 +1,9 @@
+05:45:54 lot RR a0 s0 fini, 0.0 s, recherches 209160
+05:45:54 lot RR a1 s0 fini, 0.0 s, recherches 418320
+05:45:54 FINI lot RR, 0.0 s, recherches 418320, systemes DEG 0
+05:55:23 lot RR a0 s0 fini, 0.0 s, recherches 209160
+05:55:23 lot RR a1 s0 fini, 0.0 s, recherches 418320
+05:55:23 FINI lot RR, 0.0 s, recherches 418320, systemes DEG 0
+06:09:05 lot RR a0 s0 fini, 0.0 s, recherches 209160
+06:09:05 lot RR a1 s0 fini, 0.0 s, recherches 418320
+06:09:05 FINI lot RR, 0.0 s, recherches 418320, systemes DEG 0

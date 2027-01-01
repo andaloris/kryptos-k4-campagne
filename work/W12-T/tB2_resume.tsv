@@ -1,0 +1,6 @@
+texte	coh3	meilleure_note	description
+B1	123	-4.216	QIII-D ST L=19 DAMPLY/2 colonnes w=7 ordre=2506314 sens=0 direct
+B2	123	-7.394	QIII-D TS L=20 EVERMORE/2 colonnes w=7 ordre=1603452 sens=1 inverse
+B3	194	-4.254	QII-std-D ST L=21 SUBLIMITY/2 colonnes w=7 ordre=0315642 sens=0 inverse
+B4	152	-4.137	QIII-S TS L=14 CLEVERLY/1 colonnes w=7 ordre=6035241 sens=1 inverse
+B5	200	-4.015	QII-kry-S ST L=14 WATERCRESS/2 colonnes w=7 ordre=4613025 sens=0 direct

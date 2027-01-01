@@ -1,0 +1,2 @@
+RETROUVE C5-S-++ : jeu 0 v 11 attendu 11 (positions utilisees 24) ; production (sliceC5, 10 fenetres) : cellule dans la liste K4 v>=4 : 8	9	0	-1	-1	11		0
+TEMOINS : 1 retrouves sur 1

@@ -1,0 +1,1 @@
+468 468 K1:mc x mc (au moins un mot >= 9) t=2s

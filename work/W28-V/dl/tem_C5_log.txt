@@ -1,0 +1,4 @@
+verif_dlots.js C5 textes 0-1 de work/W28-V/dl_temoins_C5.txt ; fenetres 2070 -- 26/12/2026 19:35:17
+D5 : cellules 17131320 ; coherentes au jeu 0 : 0 ; distinctes coherentes sur un jeu au moins : 1 (nouvelles hors jeu 0 : 1) (14 s)
+D6 : cellules 17131320 ; coherentes au jeu 0 : 0 ; distinctes coherentes sur un jeu au moins : 1 (nouvelles hors jeu 0 : 1) (31 s)
+duree 31 s

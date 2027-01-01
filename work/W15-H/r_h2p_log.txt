@@ -1,0 +1,2 @@
+GL2 = 157248
+fini 567 blocs en 87.2 s

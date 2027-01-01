@@ -1,0 +1,30 @@
+E69 (W21-A, 19/12) ONE LETTER LOST OR ADDED IN THE ENGRAVING between the two cribs (class D1 of the map), on the
+    aligned systems WITHOUT autokey of E57, E58 and E60; and a FEEDBACK KEY (class D2).
+    D1: the engraved text differs from the true ciphertext by one letter somewhere in 34-62: one omitted (delta
+    +1, set 26 of jeux.json) or one added (delta -1, set 25). For the second crib (63-73) everything that depends
+    on the position (rank of a periodic key, letter of a window, Gromark digit, progressive step) is read at
+    i + delta; the 24 (cipher letter, plain letter) pairs do not change, and the position of the letter is not
+    needed. Lots, K4 against 20 shuffles, both deltas: A3 two free periodic keys + progressive key (1.1e4-1.3e4
+    systems per text), A4 two free periodic keys + Gromark (1.0e8-1.1e8), B6 one free key (period 1-20) + two
+    sculpture windows (4.9e10), G3 key + Gromark + window (1.2e12), G4 key + two Gromark streams (7.8e12).
+    A3, A4: no consistent system at 6 checks or more for any text (K4 reaches 2 and 5 checks).
+    B6: delta -1 K4 none (shuffles 0-2); delta +1 K4 7 systems at 6 checks (shuffles 0-44), nobody at 8 or more.
+    G3: delta -1 K4 3 at 7 checks (shuffles 0-53 at 6 or more); delta +1 K4 82 at 6-7 (shuffles 51-557); K4 none
+    at 8 or more. G4: delta -1 K4 10 at 6 or more, of which 5 at 8 checks (11 shuffles of 20 have some at 8 or
+    more, up to 108); delta +1 K4 433 at 6-7 (shuffles 62-2,435), none at 8 or more (17 shuffles have some).
+    K4 is never above the best shuffle at any level. Readings: best K4 -6.90 (shuffles -6.87); the 5 systems at 8
+    checks reread by the main session give the 24 known letters and noise elsewhere (-8.0 to -8.6).
+    D2: the key value kappa_i = A(C_i) -/+ A(P_i) (4 streams) obeys R1 kappa_i = a kappa_(i-1) + b x_(i-L) + e
+    (x = C or P, lag 1-96), R2 kappa_i = a kappa_(i-1) + b kappa_(i-2) + e, or R3 kappa_i = a kappa_(i-L) + e
+    (L 2-12, 30-52): 7.4e6 settings per text, 5.4e6 of them testable (transitions minus parameters >= 6).
+    K4: no consistent testable setting, none at margin 1 or more; the 20 shuffles: 18 in all at margin 1-2.
+    Controls: 25 D1 witnesses (both deltas, letter at 34 and at 62, period 20, 5-digit primer) and 9 D2 witnesses
+    found with the final programs; delta 0 reproduces E57, lot B6 of E58 and G3, G4 of E60; R1 against a naive
+    enumeration. Declared by the agent: a 7 s timing run of D2 on K4 before its D2 witnesses, output deleted unread.
+    Main session, separate programs (work/W21-V/verif_d1_a.js, verif_d1_b.js, d2_verif.js), written and run on
+    their own planted witnesses (6/6 ; 5/6, the sixth has only 6 checks and drowns ; 10/10) before the agent
+    returned: every count identical for the 21 texts (260 + 180 + 840 cells, no difference).
+    DEAD in scope. Not covered: the autokey lots (a ciphertext autokey needs the position of the letter: 29
+    cases; a plaintext autokey only has its cross-crib lag changed by delta); two letters or more; the
+    one-letter-removed sets combined with the shift. Two free keys + sculpture window under the shift is already
+    in E53 (sets 25 and 26); the free-mask systems under the shift are E70.

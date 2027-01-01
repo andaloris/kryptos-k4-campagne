@@ -1,0 +1,1 @@
+FINI w=21 sens=0 mode=1 taches=1 noeuds=3860348694 compatibles=204664320000 secondes=440.1

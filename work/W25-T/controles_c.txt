@@ -1,0 +1,12 @@
+
+## Contrôle (b)
+F7 (W3-P6) : LR(S) = 24.3 [18.5-31.9] (n=101, N=4000000) ; publié 27 (24-30) ; REPRODUIT
+G1 p7 std Beau (E41) : LR(JA) = 13.6 [10.8-17.1], LR(JB) = 175 [170-180], produit 2.38e+3 [1.88e+3-3.00e+3] ; publié 3 900 (21 x 180) ; NON REPRODUIT
+
+## Contrôle (c) : rang de la famille plantée (score P_F(S_o) P_F(JB_o), 0,5/N si nul) parmi 24
+  famille 23 (REF G1 p7 std Beau (E41)) : rangs 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,3 ; médiane 1 ; RECONNUE
+  famille 0 (R1 bifide 5x5 p7 + Vig p1-3) : rangs 15,15,18,23,23,23,23,23,24,24,24,24,24,24,24,24,24,24,24,24 ; médiane 24 ; NON RECONNUE
+  famille 10 (R11 autocle clair Beau L1-12) : rangs 1,1,1,1,1,1,1,1,1,2,3,3,3,3,3,4,4,4,5,7 ; médiane 3 ; RECONNUE
+  famille 14 (R15 Gromark alphabet mele) : rangs 6,6,8,8,9,9,9,10,10,10,10,11,11,11,11,12,12,12,13,13 ; médiane 10 ; NON RECONNUE
+
+Temps par famille (s) : 0:7.1 1:7.3 2:7.3 3:21 4:22.4 5:6.7 6:6.9 7:6.1 8:7 9:5.7 10:7.8 11:6.4 12:6.8 13:7.6 14:6.4 15:6.5 16:7.7 17:6.6 18:7.2 19:7.8 20:6.8 21:7.6 22:25 23:13

@@ -1,0 +1,1 @@
+source=DICT:4-4:0:12000 mots=12000 (AAAA .. HECK) textes=tous tests=2634938040 coherents(lignes)=12 non_resolus=0 temps_s=937.6 fils=3 fin=19/12/2026 02:37:41

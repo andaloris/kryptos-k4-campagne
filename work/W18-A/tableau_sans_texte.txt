@@ -1,0 +1,36 @@
+lot	place	flux	nb flux	cellules (signes x 2 tableaux)	v (positions utilisables - valeurs depart ; base)
+L0	P	AC	96	3.840e+2 (384)	11 si L <= 21, decroit avec L (positions i >= L), 0 pour L >= 74
+L0	P	RK	17430	6.972e+4 (69720)	11 (24 - 13 lettres claires distinctes)
+L0	P	{RK,RK} 2070 x 2070	2070	1.713e+7 (17131320)	11 (24 - 13 lettres claires distinctes)
+L0	P	{AC,RK}	96 x 17430	1.339e+7 (13386240)	11 si L <= 21, decroit avec L (positions i >= L), 0 pour L >= 74
+L0	P	GR	221082	8.843e+5 (884328)	11 (24 - 13 lettres claires distinctes)
+L0	P	PG	575	2.300e+3 (2300)	11 (24 - 13 lettres claires distinctes)
+L0	C	RK	17430	6.972e+4 (69720)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L0	C	GR	221082	8.843e+5 (884328)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L0	C	PG	575	2.300e+3 (2300)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L1	P	{RK,RK}	17430 x 17430	1.215e+9 (1215149880)	11 (24 - 13 lettres claires distinctes)
+L2	P	{GR,RK}	221082 x 17430	3.083e+10 (30827674080)	11 (24 - 13 lettres claires distinctes)
+L2	P	{GR,GR}	221082 x 221082	1.955e+11 (195508118568)	11 (24 - 13 lettres claires distinctes)
+L2	P	{AC,GR}	96 x 221082	1.698e+8 (169790976)	11 si L <= 21, decroit avec L (positions i >= L), 0 pour L >= 74
+L3	C	{RK,RK}	17430 x 17430	1.215e+9 (1215149880)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L3	C	{GR,RK}	221082 x 17430	3.083e+10 (30827674080)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L3	C	{GR,GR}	221082 x 221082	1.955e+11 (195508118568)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L4	P	{AC,PG}	96 x 575	4.416e+5 (441600)	11 si L <= 21, decroit avec L (positions i >= L), 0 pour L >= 74
+L4	P	{PG,RK}	575 x 17430	8.018e+7 (80178000)	11 (24 - 13 lettres claires distinctes)
+L4	P	{PG,GR}	575 x 221082	1.017e+9 (1016977200)	11 (24 - 13 lettres claires distinctes)
+L4	P	{PG,PG}	575 x 575	1.320e+6 (1320200)	11 (24 - 13 lettres claires distinctes)
+L4	C	{PG,RK}	575 x 17430	8.018e+7 (80178000)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L4	C	{PG,GR}	575 x 221082	1.017e+9 (1016977200)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L4	C	{PG,PG}	575 x 575	1.320e+6 (1320200)	24 - lettres chiffrees distinctes aux 24 positions (depend du texte)
+L5	M	RK puis RK	17430 x 17430	2.430e+9 (2430299760)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	RK puis AC	17430 x 96	1.339e+7 (13386240)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	GR puis AC	221082 x 96	1.698e+8 (169790976)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	PG puis AC	575 x 96	4.416e+5 (441600)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	RK puis GR	17430 x 221082	3.083e+10 (30827674080)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	GR puis RK	221082 x 17430	3.083e+10 (30827674080)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	GR puis GR	221082 x 221082	3.910e+11 (391016237136)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	RK puis PG	17430 x 575	8.018e+7 (80178000)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	GR puis PG	221082 x 575	1.017e+9 (1016977200)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	PG puis RK	575 x 17430	8.018e+7 (80178000)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	PG puis GR	575 x 221082	1.017e+9 (1016977200)	24 - valeurs distinctes de f (depend du flux), 0..11
+L5	M	PG puis PG	575 x 575	2.640e+6 (2640400)	24 - valeurs distinctes de f (depend du flux), 0..11

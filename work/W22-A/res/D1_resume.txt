@@ -1,0 +1,13 @@
+lot D1 X1 masque d'abord, autocle sur le texte masque, y=none ; cas non resolus 0 ; composantes max 5
+cellules 140 ; testables 43 ; mortes (testables ou K4 incoherent) 41 ; duree 0.0 s
+K4 coherent 72 (dont testables 2, v>=6 testables 0) ; melanges coherents min-moy-max 59-67.8-78 ; rang K4 5/21
+rang equitable leave-one-out : K4 2, melanges 0-0.7-3
+histogramme v (K4 coherent TESTABLE) : 1:1 4:1
+histogramme v (K4 coherent, toutes) : 0:65 1:5 2:1 4:1
+histogramme v (melanges coherents testables LOO, somme) : 0:4 1:8 2:1
+ALERTES (K4 coherent, v>=6, aucun melange) : 0
+lecture directe : X1 : lecture seulement si solution unique (non faite) ; meilleur score K4 aucun (moins de 30 fenetres lisibles partout)
+K4 coherent par decalage (indice lag : nb, v max) : 7:1/v1 9:1/v4 10:1/v0 11:4/v0 12:4/v0 30:4/v0 31:4/v0 32:4/v0 33:4/v0 34:2/v1 35:4/v0 36:4/v0 37:3/v0 39:3/v0 40:2/v0 41:3/v0 43:1/v2 44:1/v1 45:1/v1 46:3/v0 47:3/v0 48:3/v0 49:3/v0 50:3/v0 51:3/v0 52:3/v0 
+coherentes par texte (K4 puis M01-M20) : 72 64 65 77 67 68 67 72 66 61 59 65 62 64 66 74 69 69 67 75 78
+par texte, coherentes LOO-testables a v>=3 : 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+par texte, a v>=6 (toutes coherentes) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

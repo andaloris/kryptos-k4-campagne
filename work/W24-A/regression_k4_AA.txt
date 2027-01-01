@@ -1,0 +1,1 @@
+textes 21 ; couples (texte,v) non nuls 0 ; systemes comptes par l'ancien solveur (v>=4) 0 ; ecarts 0 : IDENTIQUES

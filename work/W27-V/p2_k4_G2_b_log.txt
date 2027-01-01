@@ -1,0 +1,9 @@
+verif_p2.js lot G2 ; textes 7-13 de work/W13-K/textes_nul.txt ; v >= 4 ; liste v >= 6 ; decalages 1-96 ; flux Gromark 221082 -- 19/12/2026 13:28:47
+M07 : systemes evalues 25930265616 ; coherents {"4":9445,"5":353,"6":6} (264 s)
+M08 : systemes evalues 25930265616 ; coherents {"4":10274,"5":326,"6":13} (474 s)
+M09 : systemes evalues 25930265616 ; coherents {"4":9443,"5":268,"6":8,"7":2} (671 s)
+M10 : systemes evalues 25930265616 ; coherents {"4":8383,"5":293,"6":13,"7":1} (872 s)
+M11 : systemes evalues 25930265616 ; coherents {"4":10676,"5":321,"6":16,"7":3} (1075 s)
+M12 : systemes evalues 25930265616 ; coherents {"4":9037,"5":286,"6":8} (1277 s)
+M13 : systemes evalues 25930265616 ; coherents {"4":9406,"5":281,"6":8} (1475 s)
+duree 1475 s

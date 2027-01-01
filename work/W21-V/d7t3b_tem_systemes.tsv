@@ -1,0 +1,23 @@
+texte	variante	p	v	fenetre_A	fenetre_B
+D7B1	KSS cle@1 A=V B=B ek+	9	15	604	1164
+D7B1	KSS cle@1 A=V B=B ek+	15	9	604	1164
+D7B1	KSS cle@1 A=V B=B ek+	18	7	604	1164
+D7B1	KSS cle@1 A=B B=W ek+	9	15	1164	604
+D7B1	KSS cle@1 A=B B=W ek+	15	9	1164	604
+D7B1	KSS cle@1 A=B B=W ek+	18	7	1164	604
+D7B2	SSK cle@3 A=V B=W ek-	13	11	200	1840
+D7B2	SSK cle@3 A=W B=V ek-	13	11	1840	200
+D7B2	SSK cle@3 A=B B=B ek-	13	11	1840	200
+D7B3	KSK cle@3 A=B B=W ek+	4	20	277	641
+D7B3	KSK cle@3 A=B B=W ek+	8	16	277	641
+D7B3	KSK cle@3 A=B B=W ek+	12	12	277	641
+D7B3	KSK cle@3 A=B B=W ek+	16	8	277	641
+D7B3	KSK cle@3 A=B B=W ek+	18	7	277	641
+D7B3	KSK cle@3 A=B B=W ek+	20	11	277	641
+D7B3	KSK cle@3 A=B B=W ek+	4	20	560	641
+D7B3	KSK cle@3 A=B B=W ek+	8	16	560	641
+D7B3	KSK cle@3 A=B B=W ek+	12	12	560	641
+D7B3	KSK cle@3 A=B B=W ek+	16	8	560	641
+D7B3	KSK cle@3 A=B B=W ek+	18	7	560	641
+D7B3	KSK cle@3 A=B B=W ek+	20	11	560	641
+D7B4	SKS cle@1 A=W B=W ek-	20	11	1350	1780

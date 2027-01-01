@@ -1,0 +1,1 @@
+regress c4_28 jeu 0 vs work/W17-C/res/c4_text_*.json (cellules a v >= 4) : textes 20 ; O1 cellules comparees 92160 ecarts 0 ; O3 cellules comparees 23040 ecarts 0

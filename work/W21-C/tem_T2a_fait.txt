@@ -1,0 +1,1 @@
+prog textes 4 variantes 144 structures 70 t=1 s

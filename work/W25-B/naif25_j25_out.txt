@@ -1,0 +1,5 @@
+jeu 25 : 10584 cellules comparees (naif vs solveur, K4 + 20 melanges, p 1..3), dont 0 coherentes cote solveur, ecarts 0 -> IDENTIQUE (24 s)
+P1a_b_p1_d1_kr_minus_j25 : cellule vraie coherente (naif ET solveur) true
+P1b_c_p3_q13_d13_std_minus_j25 : cellule vraie coherente (naif ET solveur) true
+P1b_b_p2_q26_d25_std_minus_j25 : cellule vraie coherente (naif ET solveur) true
+controle positif jeu 25 : 3 temoins, 147 cellules comparees, 12 coherentes cote solveur, ecarts 0 -> IDENTIQUE

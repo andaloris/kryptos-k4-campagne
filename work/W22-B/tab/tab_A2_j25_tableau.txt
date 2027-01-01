@@ -1,0 +1,1 @@
+jeu 25 (delta -1)	lot A2	cellules (couple, L, configuration) a >= 1 verification 467	max configs par L 0	systemes(v>=1) 3736	systemes(v>=6) 896	attendu hasard par texte (v>=6) 1.013e-6	histogramme v:nb 1:856 2:672 3:552 4:432 5:328 6:304 7:224 8:160 9:112 10:72 11:8 12:16

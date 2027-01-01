@@ -1,0 +1,9 @@
+mel20	T1	ct:K2@127	X>V	std	Vig	std	Vig	24	5.7	retrait:4,23		
+mel20	T1	ct:K2@127	V>X	std	Vig	std	Vig	24	5.7	retrait:4,23		
+mel20	T1	ct:K2@127	V>X	std	Beau	std	Beau	24	5.7	retrait:4,23		
+mel20	T1	ct:K123@190	X>V	std	Vig	std	Vig	24	5.7	retrait:4,23		
+mel20	T1	ct:K123@190	V>X	std	Vig	std	Vig	24	5.7	retrait:4,23		
+mel20	T1	ct:K123@190	V>X	std	Beau	std	Beau	24	5.7	retrait:4,23		
+mel20	T1	ct:K123|rev@274	X>V	std	Var	KA	Vig	24	5.7	retrait:4,23		
+mel20	T1	tab:rows_full@598	X>V	std	Vig	KA	Vig	24	5.7	retrait:4,23		
+mel20	T1	tab:diag_body@557	X>V	std	Vig	KA	Beau	24	5.7	retrait:0,19		

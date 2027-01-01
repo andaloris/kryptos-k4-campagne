@@ -1,0 +1,4 @@
+C1	0	h2p ac=std ph=0	eq=24	d=13	expFP=2.42E-012	v=8.209	cons=0	raw=0
+C1	0	h2p ac=std ph=1	eq=24	d=13	expFP=2.42E-012	v=8.209	cons=0	raw=0
+C1	0	h2p ac=kry ph=0	eq=24	d=13	expFP=2.42E-012	v=8.209	cons=0	raw=0
+C1	0	h2p ac=kry ph=1	eq=24	d=13	expFP=2.42E-012	v=8.209	cons=1	raw=312

@@ -1,0 +1,7 @@
+@res/T2_avance.txt 21 T2 {V|G,AC} K4 + 20 melanges
+@res/T5_avance.txt 21 T5 {V,GR} K4 + 20 melanges
+@res/T4_avance.txt 21 T4 {V,AP} K4 + 20 melanges
+@res/T7_avance.txt 21 T7 {AC,AC} K4 + 20 melanges
+@res/T1_avance.txt 21 T1 {V,RK} K4 + 20 melanges
+@res/T3_avance.txt 21 T3 {M,RK} K4 + 20 melanges
+@res/T6_avance.txt 20 T6 {M,GRID} mesure de testabilite, 20 melanges

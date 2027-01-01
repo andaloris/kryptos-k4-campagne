@@ -1,0 +1,14 @@
+lot L5_M_PGAC (M) PG,AC delta 1 jeu base
+flux : 575 x AC(96 lags, 444 configurations) ; cellules 2042400 ; testables 1907742 ; mortes 1905880 ; duree 1.0 s
+K4 coherent 123278 (dont testables 1862, v>=6 testables 0) ; melanges coherents min-moy-max 119436-122020.2-124378 ; rang K4 4/21
+rang equitable leave-one-out : K4 1862, melanges 500-1455.6-2374 ; rang 7/21
+histogramme v (K4 coherent TESTABLE) : 0:354 1:1164 2:342 3:2
+histogramme v (K4 coherent, toutes) : 0:121770 1:1164 2:342 3:2
+histogramme v (melanges coherents testables LOO, somme) : 0:11588 1:16034 2:1484 3:6
+histogramme v (melanges coherents, toutes, somme des 20) : 0:2422464 1:16450 2:1484 3:6 ; v max K4 3 ; v max melanges 3
+K4 coherent a v>=4 : 0 ; v>=6 : 0
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 1862 ; meilleur score K4 aucun
+par texte (K4 puis M01-M20), cellules coherentes LOO-testables a v>=3 : 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 0 0
+par texte, a v>=4 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+coherentes par texte : 123278 119436 122676 122098 124378 121130 122730 121826 120936 122530 122618 121686 124310 120322 120890 123004 121280 121052 121420 122246 123836

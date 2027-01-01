@@ -1,0 +1,6 @@
+TG01	RETROUVE	variante SKS flux@3 V ea+ eb+	pa,pb=5,6	flux Gromark R1 31415	lignes 1	clair exact 1	flux identique 1
+T2c : 1 / 1 retrouves
+TG02	RETROUVE	variante KKS flux@1 W ea+ eb-	pa,pb=4,7	flux Gromark R2 82	lignes 1	clair exact 1	flux identique 1
+T2c : 1 / 1 retrouves
+TG03	RETROUVE	variante SSK flux@2 B ea- eb+	pa,pb=6,5	flux Gromark R1 271	lignes 1	clair exact 1	flux identique 1
+T2c : 1 / 1 retrouves

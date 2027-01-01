@@ -1,0 +1,6 @@
+regression17 Fri Dec 18 2026 20:41:06 GMT+0100 (heure normale d’Europe centrale)
+(1) X = C : 27216 cellules comparees (27 jeux x 21 textes x 48), ecarts 0 ; K4 coherent dans 0/48 cellules (jeu de base), 1 sur les 27 jeux : jeu1 p=10 KRYPTOS chiffre v=1
+(2) X = D_L : 5225472 cellules comparees, ecarts (coherence ou verifications) 0 ; K4 coherent dans 5010/9216 cellules (jeu de base ; E50 en donnait 27), 137536 sur les 27 jeux
+    cellules K4-coherentes de W14-M (lot1_k4_coherentes_B.tsv) : 5010 ; les miennes : 5010 ; communes : 5010
+duree 11 s
+

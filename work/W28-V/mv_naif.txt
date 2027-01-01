@@ -1,0 +1,1 @@
+controle NAIF : 20000 instances (par periode {"1":6006,"2":6062,"3":5932,"4":2000}), coherentes 8560, desaccords 0, non resolus 0 ; 26/12/2026 18:28:54

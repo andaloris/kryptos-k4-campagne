@@ -1,0 +1,2 @@
+jeu 0 fini, systemes (structures) 88277940, structures avec >= 30 fenetres lisibles 7188446, lignes de candidates non ecrites (plafond) 0, t=26 s
+jeu 0 fini, systemes (structures) 88277940, structures avec >= 30 fenetres lisibles 7188446, lignes de candidates non ecrites (plafond) 0, t=26 s

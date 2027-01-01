@@ -1,0 +1,10 @@
+lot L0_P_AC_r16 (P) AC jeu sans couple 16
+flux : 96 ; cellules 384 ; testables 273 ; mortes 271 ; duree 0.1 s
+K4 coherent 109 (dont testables 2, v>=6 testables 0) ; melanges coherents min-moy-max 104-107.8-112 ; rang K4 6/21
+rang equitable leave-one-out : K4 2, melanges 0-1.4-5 ; rang 5/21
+histogramme v (K4 coherent TESTABLE) : 1:2
+histogramme v (K4 coherent, toutes) : 0:107 1:2
+histogramme v (melanges coherents testables LOO, somme) : 1:28
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 2 ; meilleur score K4 aucun
+coherentes par texte : 109 105 107 107 108 110 108 108 106 107 107 107 108 106 109 110 104 105 111 112 110

@@ -1,0 +1,265 @@
+{
+ "K4": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+ "pairs": [
+  {
+   "pos": 21,
+   "p": "E"
+  },
+  {
+   "pos": 22,
+   "p": "A"
+  },
+  {
+   "pos": 23,
+   "p": "S"
+  },
+  {
+   "pos": 24,
+   "p": "T"
+  },
+  {
+   "pos": 25,
+   "p": "N"
+  },
+  {
+   "pos": 26,
+   "p": "O"
+  },
+  {
+   "pos": 27,
+   "p": "R"
+  },
+  {
+   "pos": 28,
+   "p": "T"
+  },
+  {
+   "pos": 29,
+   "p": "H"
+  },
+  {
+   "pos": 30,
+   "p": "E"
+  },
+  {
+   "pos": 31,
+   "p": "A"
+  },
+  {
+   "pos": 32,
+   "p": "S"
+  },
+  {
+   "pos": 33,
+   "p": "T"
+  },
+  {
+   "pos": 63,
+   "p": "B"
+  },
+  {
+   "pos": 64,
+   "p": "E"
+  },
+  {
+   "pos": 65,
+   "p": "R"
+  },
+  {
+   "pos": 66,
+   "p": "L"
+  },
+  {
+   "pos": 67,
+   "p": "I"
+  },
+  {
+   "pos": 68,
+   "p": "N"
+  },
+  {
+   "pos": 69,
+   "p": "C"
+  },
+  {
+   "pos": 70,
+   "p": "L"
+  },
+  {
+   "pos": 71,
+   "p": "O"
+  },
+  {
+   "pos": 72,
+   "p": "C"
+  },
+  {
+   "pos": 73,
+   "p": "K"
+  }
+ ],
+ "sets": [
+  {
+   "id": 0,
+   "desc": "base",
+   "remove": -1,
+   "delta": 0
+  },
+  {
+   "id": 1,
+   "desc": "sans couple 0 (E@21)",
+   "remove": 0,
+   "delta": 0
+  },
+  {
+   "id": 2,
+   "desc": "sans couple 1 (A@22)",
+   "remove": 1,
+   "delta": 0
+  },
+  {
+   "id": 3,
+   "desc": "sans couple 2 (S@23)",
+   "remove": 2,
+   "delta": 0
+  },
+  {
+   "id": 4,
+   "desc": "sans couple 3 (T@24)",
+   "remove": 3,
+   "delta": 0
+  },
+  {
+   "id": 5,
+   "desc": "sans couple 4 (N@25)",
+   "remove": 4,
+   "delta": 0
+  },
+  {
+   "id": 6,
+   "desc": "sans couple 5 (O@26)",
+   "remove": 5,
+   "delta": 0
+  },
+  {
+   "id": 7,
+   "desc": "sans couple 6 (R@27)",
+   "remove": 6,
+   "delta": 0
+  },
+  {
+   "id": 8,
+   "desc": "sans couple 7 (T@28)",
+   "remove": 7,
+   "delta": 0
+  },
+  {
+   "id": 9,
+   "desc": "sans couple 8 (H@29)",
+   "remove": 8,
+   "delta": 0
+  },
+  {
+   "id": 10,
+   "desc": "sans couple 9 (E@30)",
+   "remove": 9,
+   "delta": 0
+  },
+  {
+   "id": 11,
+   "desc": "sans couple 10 (A@31)",
+   "remove": 10,
+   "delta": 0
+  },
+  {
+   "id": 12,
+   "desc": "sans couple 11 (S@32)",
+   "remove": 11,
+   "delta": 0
+  },
+  {
+   "id": 13,
+   "desc": "sans couple 12 (T@33)",
+   "remove": 12,
+   "delta": 0
+  },
+  {
+   "id": 14,
+   "desc": "sans couple 13 (B@63)",
+   "remove": 13,
+   "delta": 0
+  },
+  {
+   "id": 15,
+   "desc": "sans couple 14 (E@64)",
+   "remove": 14,
+   "delta": 0
+  },
+  {
+   "id": 16,
+   "desc": "sans couple 15 (R@65)",
+   "remove": 15,
+   "delta": 0
+  },
+  {
+   "id": 17,
+   "desc": "sans couple 16 (L@66)",
+   "remove": 16,
+   "delta": 0
+  },
+  {
+   "id": 18,
+   "desc": "sans couple 17 (I@67)",
+   "remove": 17,
+   "delta": 0
+  },
+  {
+   "id": 19,
+   "desc": "sans couple 18 (N@68)",
+   "remove": 18,
+   "delta": 0
+  },
+  {
+   "id": 20,
+   "desc": "sans couple 19 (C@69)",
+   "remove": 19,
+   "delta": 0
+  },
+  {
+   "id": 21,
+   "desc": "sans couple 20 (L@70)",
+   "remove": 20,
+   "delta": 0
+  },
+  {
+   "id": 22,
+   "desc": "sans couple 21 (O@71)",
+   "remove": 21,
+   "delta": 0
+  },
+  {
+   "id": 23,
+   "desc": "sans couple 22 (C@72)",
+   "remove": 22,
+   "delta": 0
+  },
+  {
+   "id": 24,
+   "desc": "sans couple 23 (K@73)",
+   "remove": 23,
+   "delta": 0
+  },
+  {
+   "id": 25,
+   "desc": "bloc 2 indice -1 (lettre en trop dans la gravure)",
+   "remove": -1,
+   "delta": -1
+  },
+  {
+   "id": 26,
+   "desc": "bloc 2 indice +1 (lettre omise dans la gravure)",
+   "remove": -1,
+   "delta": 1
+  }
+ ]
+}

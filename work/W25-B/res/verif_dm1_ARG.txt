@@ -1,0 +1,5 @@
+ARG_1_dm1	ARG a0c-p c=9 g=34 AC8+|GR1_4107-|RK10+	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 9/9 v 23/23 ; g plante 34 g rep 34 (meme classe) ; 55396 coherents de ce flux pour ce texte
+ARG_2_dm1	ARG a1c+p c=0 g=62 AC1-|GR1_73+|RK3298-	v_attendu=23 (n=24, retraits 0)	RETROUVE : c 0/0 v 23/23 ; g plante 62 g rep 62 (meme classe) ; 920 coherents de ce flux pour ce texte
+ARG_3_dm1	ARG a0c+p c=25 g=48 AC30+|GR1_90851-|RK2600-	v_attendu=14 (n=15, retraits 0)	RETROUVE : c 25/25 v 14/14 ; g plante 48 g rep 43 (meme classe) ; 1721 coherents de ce flux pour ce texte
+ARG_4_dm1	ARG a1c-p c=2 g=62 AC40-|GR2_260+|RK1804+	v_attendu=10 (n=11, retraits 0)	RETROUVE : c 2/2 v 10/10 ; g plante 62 g rep 34 (meme classe) ; 578 coherents de ce flux pour ce texte
+TOTAL lot ARG dm1 : retrouves a v attendu 4 ; temoins a v attendu >= 6 : 4

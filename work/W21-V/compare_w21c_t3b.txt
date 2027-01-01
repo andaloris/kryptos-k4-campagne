@@ -1,0 +1,4 @@
+compare_w21c_cnt.js work/W21-C/k4_T3k_b1_cnt.tsv contre work/W21-V/d7t3b_k4_comptes.tsv ; textes K4,M03 -- 19/12/2026 04:04:12
+cellules non nulles (texte, variante, verifications) : 2 ; identiques 2 ; ecarts 0 ; sommes agent 2 moi 2
+par texte (agent/moi) : M03 2/2
+

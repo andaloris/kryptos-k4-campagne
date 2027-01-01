@@ -1,0 +1,6 @@
+E22-1 Myszkowski | Myszkowski largeur 8 (max), mot ABSCISSA (rangs egaux), lecture des lignes bas-haut, mode inverse, subst APRES (cle par chiffre), KRYPTOS C+P, p=16 | cle=DELIVERYMESSAGES
+   ct=TSDQMDJXADKZINJZSZGRLWJKCARYSAOLUODBDYKVHTZORFRMOKSCEWJJAWSUISDOLAKEASMXCDLRNQYUVSSHGDDLZMMHRYPYU
+E22-2 AMSCO | AMSCO largeur 8 (max), depart par 2 lettres, ordre de colonnes 3e avant la fin, T, subst AVANT (cle par clair), std C+P, p=16 | cle=BURIEDOUTTHERESO
+   ct=NCBKAGVKODZOBZMALMBDGDWXPAJDCROAVNYBOOFNLQGAQEHNQBXQVDKVOHTKKEPVIIKWNYUGEINXLANPBBAGAGQMYBALRJELY
+E22-3 route spirale | spirale vers l interieur largeur 48 (max), depart bas-droite, antihoraire, cases vides en fin sautees, mode inverse, subst APRES, KRYPTOS C+P, p=15 | cle=WORLDCLOCKALEXA
+   ct=YXGGPBEQOUSZSWUNZQSVOJKJVRDKVPBVUYVOOKBIPXKIVCRBEZBDDIQVPAMRMTMDKBDQUISDEIYSVBYNBSWXFPZSWULQCYVQB

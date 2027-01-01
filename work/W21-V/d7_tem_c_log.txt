@@ -1,0 +1,3 @@
+verif_d7.js run textes 4-4 de work/W21-V/d7_temoins.txt ; fenetres 17430 ; structures a effB >= 6 : 70 ; systemes par texte 263541600 -- 19/12/2026 03:17:56
+D7T5 : 14 systemes coherents {"6":4,"8":10} (125 s)
+duree 125 s

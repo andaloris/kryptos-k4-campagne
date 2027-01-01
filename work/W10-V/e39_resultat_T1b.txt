@@ -1,0 +1,13 @@
+T1b_meme_STD_1 STD=STD difference (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_meme_STD_-1 STD=STD somme (5,43) : jeu attendu 0 ; jeux coherents [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24] ; ecarts du clair fixe 0 ; cases discriminantes coherentes au jeu de base 1 ; RETROUVE
+T1b_meme_KRY_1 KRY=KRY difference (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_meme_KRY_-1 KRY=KRY somme (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_STD1_KRY1 STD+ puis KRY+ (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_STD1_KRY-1 STD+ puis KRY- (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_STD-1_KRY1 STD- puis KRY+ (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_STD-1_KRY-1 STD- puis KRY- (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_KRY1_STD1 KRY+ puis STD+ (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_KRY1_STD-1 KRY+ puis STD- (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_KRY-1_STD1 KRY- puis STD+ (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+T1b_KRY-1_STD-1 KRY- puis STD- (5,43) : jeu attendu 0 ; jeux coherents [] ; ecarts du clair fixe -1 ; cases discriminantes coherentes au jeu de base 0 ; MANQUE
+Temoins retrouves : 1 sur 12

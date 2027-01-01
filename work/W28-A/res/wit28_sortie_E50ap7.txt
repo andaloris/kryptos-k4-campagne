@@ -1,0 +1,2 @@
+RETROUVE E50-a-p7-K-s--w17429 : jeu 0 v 5 attendu 5 ; coherent aussi aux jeux : 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24 ; melanges coherents dans la cellule (jeu vrai) 0 (TESTABLE E50)
+TEMOINS : 1 retrouves sur 1

@@ -1,0 +1,5 @@
+acfirst:RK resume Sat Dec 26 2026 18:58:59 GMT+0100 (heure normale d’Europe centrale)
+cellules par texte 13386240 ; cellules a v structurel >= vmin : K4 2209139, melanges min-moy-max 2046476-2155024-2235015 ; v structurel max K4 14, melanges max 15
+coherentes (v >= vmin) : K4 0 (non resolues 0), melanges min-moy-max 0-0.1-1 ; rang K4 2/21
+histogramme v K4 :  ; melanges (somme) : 4:1
+K4 v>=6 : 0 ; melanges v>=6 (somme) 0 ; verdict : K4 v max -1 < 6 : NON DISCRIMINANT

@@ -1,0 +1,15 @@
+E34-T1.txt	T1	pt:K3@192	V>X	KA	Vig	KA	Beau	24	7.1	base		
+E34-T1.txt	T1	pt:K3@192	X>V	KA	Beau	KA	Vig	24	7.1	base		
+E34-T1.txt	T1	pt:K3@192	V>X	KA	Beau	KA	Vig	24	7.1	base		
+E34-T1.txt	T1	pt:K3@192	X>V	KA	Var	KA	Beau	24	7.1	base		
+E34-T1.txt	T1	pt:K123eng@624	V>X	KA	Vig	KA	Beau	24	7.1	base		
+E34-T1.txt	T1	pt:K123eng@624	X>V	KA	Beau	KA	Vig	24	7.1	base		
+E34-T1.txt	T1	pt:K123eng@624	V>X	KA	Beau	KA	Vig	24	7.1	base		
+E34-T1.txt	T1	pt:K123eng@624	X>V	KA	Var	KA	Beau	24	7.1	base		
+E34-T1.txt	T1	pt:K123cor@625	V>X	KA	Vig	KA	Beau	24	7.1	base		
+E34-T1.txt	T1	pt:K123cor@625	X>V	KA	Beau	KA	Vig	24	7.1	base		
+E34-T1.txt	T1	pt:K123cor@625	V>X	KA	Beau	KA	Vig	24	7.1	base		
+E34-T1.txt	T1	pt:K123cor@625	X>V	KA	Var	KA	Beau	24	7.1	base		
+E34-T1.txt	T1	tab:diag_full@707	V>X	std	Beau	KA	Vig	24	5.7	delta:-1		
+E34-T1.txt	T1	tab:diag_full|rev@486	V>X	KA	Beau	std	Vig	24	5.7	retrait:2,21		
+E34-T1.txt	T1	tab:anti_full|rev@254	X>V	KA	Beau	std	Beau	24	5.7	retrait:3,22		

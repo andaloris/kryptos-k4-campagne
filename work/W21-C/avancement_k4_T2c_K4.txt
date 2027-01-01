@@ -1,0 +1,2 @@
+03:17:14 debut gr flux 0-221082 216 variantes 70 structures
+03:22:24 texte K4 fini t=310 s

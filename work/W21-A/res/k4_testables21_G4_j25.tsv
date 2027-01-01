@@ -1,0 +1,11 @@
+systeme	verifs	fenetres	moyenne
+std c-p GR-73556 GR-136790 p17 fixees 68 connues justes 24/24	7	44	-7.928
+std c-p GR+82111 GR-206713 p17 fixees 68 connues justes 24/24	7	44	-8.113
+std c+p GR-71974 GR-199339 p17 fixees 68 connues justes 24/24	7	44	-7.898
+KA c-p GR-4611 GR-189817 p16 fixees 68 connues justes 24/24	8	44	-8.368
+KA c-p GR+164348 GR-4611 p16 fixees 68 connues justes 24/24	8	44	-8.308
+KA c-p GR+178747 GR-186439 p17 fixees 68 connues justes 24/24	7	44	-7.874
+KA c+p GR-116255 GR-160670 p16 fixees 68 connues justes 24/24	8	44	-8.031
+KA c+p GR+193495 GR-116255 p16 fixees 68 connues justes 24/24	8	44	-8.031
+KA c+p GR+218108 GR-116255 p16 fixees 68 connues justes 24/24	8	44	-8.364
+KA c+p GR+192247 GR-55960 p17 fixees 68 connues justes 24/24	7	44	-7.977

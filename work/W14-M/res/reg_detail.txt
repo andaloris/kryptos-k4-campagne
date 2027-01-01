@@ -1,0 +1,2 @@
+regression X=C : cellules (p, tableau, cote) coherentes pour K4, par jeu ; nb de melanges coherents dans la meme cellule et le meme jeu
+jeu 1 (sans couple 0 (E@21)) p=10 KRYPTOS cote chiffre ; melanges coherents 1/20

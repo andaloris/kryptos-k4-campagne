@@ -1,0 +1,8 @@
+# W25-B tableau SANS texte, partie 1, delta 1 : par forme, cellules par flux (structure + configurations de g), v generique = m - u ; 4 flux ; attendu hasard generique = somme 26^-(m-u) sur v >= 6
+forme	cellules_structure	cellules_avec_configurations	cellules_x4_flux	cellules_x4_testables(v>=6)	attendu_hasard_generique_x4(v>=6)	m_max	v_gen_max	inconnues
+F1	97	416	1664	1592	4.24e-07	22	19	3
+F2	96	386	1544	1176	1.48e-07	20	16	4
+F3	2190	7700	30800	14216	1.31e-05	20	17	3
+F4	593	2370	9480	5896	1.74e-06	22	18	4
+F5	97	416	1664	1468	5.88e-07	22	18	4
+R0	97	416	1664	1608	6.81e-08	22	20	2

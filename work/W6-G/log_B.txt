@@ -1,0 +1,51 @@
+03:30:09 K4 base noeuds=1772628106 151 s
+03:30:37 K4 p1 noeuds=285647554 28 s
+03:31:16 K4 m1 noeuds=423959128 38 s
+FINI
+K4_FINI
+03:31:47 melange01 base0 noeuds=309907682 31 s
+03:32:18 melange02 base0 noeuds=282009624 31 s
+03:32:51 melange03 base0 noeuds=325723086 33 s
+03:33:22 melange04 base0 noeuds=304746026 31 s
+03:33:50 melange05 base0 noeuds=234042654 27 s
+03:34:21 melange06 base0 noeuds=335917976 31 s
+03:34:52 melange07 base0 noeuds=305374890 30 s
+03:35:21 melange08 base0 noeuds=279654168 28 s
+03:35:52 melange09 base0 noeuds=322193952 31 s
+03:36:22 melange10 base0 noeuds=275667356 30 s
+03:36:54 melange11 base0 noeuds=299329752 31 s
+03:37:26 melange12 base0 noeuds=311058414 31 s
+03:37:57 melange13 base0 noeuds=352999796 31 s
+03:38:26 melange14 base0 noeuds=321122200 28 s
+03:38:54 melange15 base0 noeuds=318809990 27 s
+03:39:23 melange16 base0 noeuds=319341048 29 s
+03:39:56 melange17 base0 noeuds=381759252 32 s
+03:40:26 melange18 base0 noeuds=307962256 30 s
+03:40:58 melange19 base0 noeuds=381597038 32 s
+03:41:29 melange20 base0 noeuds=336847380 31 s
+03:41:58 melange21 base0 noeuds=303000476 28 s
+03:42:26 melange22 base0 noeuds=262224866 27 s
+03:42:54 melange23 base0 noeuds=289143510 27 s
+03:43:23 melange24 base0 noeuds=290019590 28 s
+03:43:50 melange25 base0 noeuds=257533900 27 s
+03:44:21 melange26 base0 noeuds=354101590 30 s
+03:44:50 melange27 base0 noeuds=289118790 28 s
+03:45:17 melange28 base0 noeuds=253335630 27 s
+03:45:46 melange29 base0 noeuds=326509686 29 s
+03:46:15 melange30 base0 noeuds=299185840 28 s
+FINI
+MELANGES_FINI
+03:48:35 melange01 base noeuds=1613110988 140 s
+03:49:03 melange01 p1 noeuds=263143412 28 s
+03:49:52 melange01 m1 noeuds=393200908 48 s
+03:52:40 melange02 base noeuds=1522626920 168 s
+03:53:06 melange02 p1 noeuds=261115236 26 s
+03:53:47 melange02 m1 noeuds=330307078 41 s
+03:56:54 melange03 base noeuds=1674363384 186 s
+03:57:28 melange03 p1 noeuds=261934106 34 s
+03:58:18 melange03 m1 noeuds=380209762 49 s
+04:00:09 melange04 base noeuds=1584936654 111 s
+04:00:27 melange04 p1 noeuds=261413224 17 s
+04:00:52 melange04 m1 noeuds=377804572 25 s
+FINI
+TOUT_FINI

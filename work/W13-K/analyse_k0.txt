@@ -1,0 +1,14 @@
+Textes : 21 (K4 + 20 melanges). Comptes de systemes coherents (tous flux, tous couples de periodes, toutes transpositions).
+
+== jeu 0 ==
+h	K4	melanges min..max (moyenne)	rang K4 (h exact)	cumul h>=k : K4	melanges min..max	rang K4 (cumul)
+1	1333099	1273808..1409191 (1362596.9)	19/21	1372628	1312629..1448937	18/21
+2	38262	35068..44003 (39086.7)	15/21	39529	36472..45842	16/21
+3	1236	905..1789 (1231.4)	10/21	1267	935..1839	9/21
+4	31	20..63 (42.3)	18/21	31	21..64	19/21
+5	0	0..6 (1.5)	15/21	0	0..6	15/21
+h=0 (toujours coherent, non informatif) : 66738888
+
+== lectures directes hors mots connus (note moyenne des fenetres avec au moins une lettre non connue ; -99 = aucun systeme avec >= 30 fenetres) ==
+jeu 0 : K4 meilleure -6.064 [kry-D p1=22 p2=10 h=0 decimation a=96 b=31] ; stricte -6.144 ; melanges : meilleure -5.603 (stricte -5.635) ; K4 - meilleur melange = -0.461 ; systemes lus K4 1443351 dont >= -5.2 : 0 ; melanges lus (min..max) 1444181..1453223
+Aucune alerte (critere : K4 > -5,2 ET K4 > meilleur melange + 0,3).

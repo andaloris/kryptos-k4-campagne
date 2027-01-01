@@ -1,0 +1,27 @@
+texte	variante	cycles	nb_coherents
+TP01	SKS flux@2 V ea+ eb+	9	2
+TP01	SKS flux@2 V ea+ eb+	14	1
+TP02	KSS flux@1 B ea+ eb-	10	2
+TP02	KSS flux@1 B ea+ eb-	14	2
+TP02	KSS flux@1 B ea- eb+	10	2
+TP02	KSS flux@1 B ea- eb+	14	2
+TP03	SKK flux@2 V ea+ eb-	7	2
+TP03	SKK flux@2 V ea+ eb-	8	1
+TP03	SKK flux@2 V ea+ eb-	13	1
+TP03	SKK flux@2 B ea+ eb+	7	2
+TP03	SKK flux@2 B ea+ eb+	8	1
+TP03	SKK flux@2 B ea+ eb+	13	1
+TP03	SKK flux@3 V ea+ eb-	7	2
+TP03	SKK flux@3 V ea+ eb-	8	1
+TP03	SKK flux@3 V ea+ eb-	13	1
+TP03	SKK flux@3 B ea+ eb+	7	2
+TP03	SKK flux@3 B ea+ eb+	8	1
+TP03	SKK flux@3 B ea+ eb+	13	1
+TP04	KKS flux@1 V ea- eb+	8	1
+TP04	KKS flux@1 V ea- eb+	13	1
+TP04	KKS flux@1 B ea+ eb+	8	1
+TP04	KKS flux@1 B ea+ eb+	13	1
+TP04	KKS flux@2 V ea- eb+	8	1
+TP04	KKS flux@2 V ea- eb+	13	1
+TP04	KKS flux@2 B ea+ eb+	8	1
+TP04	KKS flux@2 B ea+ eb+	13	1

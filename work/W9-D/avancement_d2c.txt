@@ -1,0 +1,1 @@
+@res/d2c_base_prog.txt 1309 D2c cle progressive

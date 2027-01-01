@@ -1,0 +1,4 @@
+c1.exe run reg_b textes_nul.txt perm=ident forms=1 hitv=6  2026-12-18T21:18:02
+permutations : lues 1, distinctes 1
+textes 21 ; L 1-96 ; pmax 20 ; noac False ; naive False ; formes F1  ; tranche 0-1
+hits (v >= 6) : 0 ; duree 2.0 s

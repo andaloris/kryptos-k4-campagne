@@ -1,0 +1,20 @@
+Lot B, attendu par hasard (sans texte) : 13200 groupes w7 (20160 engendrees), periodes 7,14,19,20,21, 2 ordres, 10 flux, 56792 alphabets (74965440000 systemes)
+verifs=4 entrees(groupe,ordre,periode)=144 systemes=81780480
+verifs=5 entrees(groupe,ordre,periode)=428 systemes=243069760
+verifs=6 entrees(groupe,ordre,periode)=326 systemes=185141920
+verifs=7 entrees(groupe,ordre,periode)=1856 systemes=1054059520
+verifs=8 entrees(groupe,ordre,periode)=4284 systemes=2432969280
+verifs=9 entrees(groupe,ordre,periode)=20598 systemes=11698016160
+verifs=10 entrees(groupe,ordre,periode)=5306 systemes=3013383520
+verifs=11 entrees(groupe,ordre,periode)=44050 systemes=25016876000
+verifs=12 entrees(groupe,ordre,periode)=6016 systemes=3416606720
+verifs=13 entrees(groupe,ordre,periode)=3432 systemes=1949101440
+verifs=14 entrees(groupe,ordre,periode)=3008 systemes=1708303360
+verifs=15 entrees(groupe,ordre,periode)=2948 systemes=1674228160
+verifs=16 entrees(groupe,ordre,periode)=3124 systemes=1774182080
+verifs=17 entrees(groupe,ordre,periode)=13200 systemes=7496544000
+verifs=18 entrees(groupe,ordre,periode)=6624 systemes=3761902080
+verifs=19 entrees(groupe,ordre,periode)=576 systemes=327121920
+verifs=20 entrees(groupe,ordre,periode)=13200 systemes=7496544000
+verifs=21 entrees(groupe,ordre,periode)=2880 systemes=1635609600
+faux positifs attendus (verifs>=1) : 200.2 ; dont verifs>=3 : 200.2 (74965440000 systemes a >=3 verifs)

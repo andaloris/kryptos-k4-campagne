@@ -1,0 +1,60 @@
+F1 : chiffres complets (27 jeux) : 9 (K4 present : True) ; melanges : 8
+ATTENTION : calcul incomplet (K4 + 30 melanges attendus)
+essais K4 (systemes construits, g compris) : 238968 ; testables (FP<=1e-2) : 84982
+[tous les jeux] H (coherents testables) : K4 = 28 ; melanges moy 5.50, max 20 ; rang K4 (1 = le plus haut, ex aequo compte) 1/9
+[tous les jeux] H4 (FP<=1e-4) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[tous les jeux] H6 (FP<=1e-6) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[tous les jeux] lfp max : K4 = 2.83 ; melanges moy 1.77, max 2.83 ; rang K4 (1 = le plus haut, ex aequo compte) 6/9
+[base (0)] H (coherents testables) : K4 = 1 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 1/9
+[base (0)] H4 (FP<=1e-4) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[base (0)] H6 (FP<=1e-6) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[base (0)] lfp max : K4 = 2.83 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 1/9
+[retraits (1-24)] H (coherents testables) : K4 = 24 ; melanges moy 5.25, max 20 ; rang K4 (1 = le plus haut, ex aequo compte) 1/9
+[retraits (1-24)] H4 (FP<=1e-4) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[retraits (1-24)] H6 (FP<=1e-6) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[retraits (1-24)] lfp max : K4 = 2.83 ; melanges moy 1.42, max 2.83 ; rang K4 (1 = le plus haut, ex aequo compte) 5/9
+[decalages (25-26)] H (coherents testables) : K4 = 3 ; melanges moy 0.25, max 1 ; rang K4 (1 = le plus haut, ex aequo compte) 1/9
+[decalages (25-26)] H4 (FP<=1e-4) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[decalages (25-26)] H6 (FP<=1e-6) : K4 = 0 ; melanges moy 0.00, max 0 ; rang K4 (1 = le plus haut, ex aequo compte) 9/9
+[decalages (25-26)] lfp max : K4 = 2.83 ; melanges moy 0.71, max 2.83 ; rang K4 (1 = le plus haut, ex aequo compte) 3/9
+
+Par modele (tous jeux, systemes uniques) : K4 / moyenne des melanges / max des melanges
+  M1   K4   0 / moy 0.00 / max 0
+  M2   K4   4 / moy 4.38 / max 13
+  M3   K4   0 / moy 0.00 / max 0
+  M3x  K4   0 / moy 0.00 / max 0
+  M4   K4   0 / moy 0.00 / max 0
+  M5   K4  23 / moy 0.00 / max 0
+  M6   K4   1 / moy 1.00 / max 8
+  M5n  K4   0 / moy 0.00 / max 0
+  M6n  K4   0 / moy 0.12 / max 1
+
+K4 : systemes coherents testables, avec FP (jeu, modele, parametres, log10(1/FP)) :
+  jeu  0 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  1 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  2 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  3 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  4 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  5 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  6 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  7 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  8 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu  9 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 10 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 11 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 12 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 13 M2   alpha=STD p=9 p2=20 L=None s=1  lfp=2.83
+  jeu 13 M2   alpha=STD p=9 p2=40 L=None s=1  lfp=2.83
+  jeu 13 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 14 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 15 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 16 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 18 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 19 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 22 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 24 M2   alpha=STD p=9 p2=20 L=None s=1  lfp=2.83
+  jeu 24 M2   alpha=STD p=9 p2=40 L=None s=1  lfp=2.83
+  jeu 24 M5   alpha=KRY p=None p2=None L=52 s=1  lfp=2.83
+  jeu 25 M5   alpha=KRY p=None p2=None L=51 s=1  lfp=2.83
+  jeu 26 M5   alpha=KRY p=None p2=None L=53 s=1  lfp=2.83
+  jeu 26 M6   alpha=STD p=None p2=None L=9 s=1  lfp=2.32

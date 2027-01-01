@@ -1,0 +1,10 @@
+lot L5_M_RKAC_r13 (M) RK,AC jeu sans couple 13
+flux : 17430 x 96 ; cellules 13386240 ; testables 9101488 ; mortes 9070845 ; duree 4.5 s
+K4 coherent 3876508 (dont testables 30643, v>=6 testables 0) ; melanges coherents min-moy-max 3792771-3883066.4-3987142 ; rang K4 11/21
+rang equitable leave-one-out : K4 30643, melanges 17643-32546.3-50262 ; rang 13/21
+histogramme v (K4 coherent TESTABLE) : 0:8662 1:18078 2:3894 3:9
+histogramme v (K4 coherent, toutes) : 0:3854527 1:18078 2:3894 3:9
+histogramme v (melanges coherents testables LOO, somme) : 0:276496 1:360309 2:13882 3:238 4:1
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 30643 ; meilleur score K4 aucun
+coherentes par texte : 3876508 3816904 3931894 3916595 3906295 3851194 3928961 3918955 3848765 3943316 3890874 3886282 3911915 3792771 3863015 3863925 3838113 3856540 3847955 3859917 3987142

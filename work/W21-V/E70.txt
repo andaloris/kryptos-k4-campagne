@@ -1,0 +1,32 @@
+E70 (W21-B, 19/12) THREE aligned stages: FREE mask (26!) + FREE periodic key (period 1-7) + ONE GROMARK stream
+    (221,082 streams, both signs: cell {GR,M,V} of the map, i.e. E50 lot 2 with the sculpture window replaced), the
+    four orders of the mask (types a-d of E50), std and KRYPTOS tableaux; and ONE LETTER LOST OR ADDED IN THE
+    ENGRAVING (class D1, defined in E69) on the free-mask systems without autokey.
+    Exact test: cycles of the key, then existence of an injective mask. Checks = cycles.
+    Part 1, 2.5e7 cells per text: K4 consistent in 126 cells, all of type b (plaintext, key, mask, stream), 10 at
+    period 6 and 116 at period 7, all with 0-2 checks; the 20 shuffles 220-1,798. K4 consistent nowhere at period
+    1-5 and nowhere in types a, c, d. (K4 is below every shuffle; this is not a declared criterion, chance 1 in 21,
+    and the shuffles do not keep K4's repeated cipher letters at the crib positions: 10 equalities against 5-12,
+    median 8.)
+    D1 on part 1: delta -1 K4 24 cells (type d, period 6-7; shuffles 6-2,467); delta +1 K4 41 cells (types b and
+    d, period 6-7; shuffles 76-604). D1 on E50 lot 2 (17,430 windows): delta -1 K4 3 cells (shuffles 0-254),
+    delta +1 K4 6 (shuffles 1-32). K4 has no cell at 3 checks or more anywhere. Best reading K4 -7.27 (shuffles
+    -6.06); a reading here is one valid completion among others.
+    D1 on the 27 lots of E62 without autokey (mask + one or two streams among sculpture window, Gromark,
+    progressive key; forms P, C, M; about 9.1e11 cells per text and per delta) and on E59 C5: K4 consistent in NO
+    cell; the shuffles a handful of cells, mostly in form M with two Gromark streams.
+    Controls: witnesses 24/24, 108/108 and 4/4 with the final programs (letter at 34 and at 62, period 7, 5-digit
+    primer); delta 0 reproduces E50 lot 2 and the 28 lots of E62 and E59 C5.
+    Main session, separate programs: work/W21-V/verif_mv.js (its test agrees with trying every key on 30,000 small
+    instances; 9 planted witnesses found) recounts part 1, the two D1 passes on it, and E50 lot 2 at delta 0, +1,
+    -1: identical for the 21 texts (histograms of checks, the 28 (type, period) lines, and the list of K4's cells,
+    cell by cell). work/W21-V/verif_d1_c.js (from the main session's own recount of E62; 10 planted witnesses
+    found at the right delta, absent at delta 0) recounts 17 lots of mask + streams (the six one-stream lots, E59
+    C5, the ten two-stream lots without progressive key) at delta 0, +1, -1: identical for the 21 texts.
+    Not recounted: the 11 two-stream lots with a progressive key.
+    DEAD in scope for period 1-5, for types a and c, for type d without shift, and for every mask + streams lot
+    under the shift. NOT DISCRIMINATING for type b (and type d under the shift) at period 6-7: the test has 0-2
+    checks there, K4's cells (126 ; 24 and 41 ; 16 for E50 lot 2 without shift, 3 and 6 with it) are fewer than
+    chance gives the shuffles, and a true system hidden among them could only be told apart by searching the free
+    cells of its mask for English: NOT DONE. Not covered: primers above 5 digits; period 8 and more; autokeys;
+    the one-letter-removed sets; lots where the position of the lost letter matters.

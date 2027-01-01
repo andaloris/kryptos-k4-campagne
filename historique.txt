@@ -1,0 +1,105 @@
+2026-12-13 --:--;E1-E9;ACQUIS;exclusions donnees au depart dans le brief (avant la campagne)
+2026-12-13 --:--;W1-D1;MORT;indice de coincidence par periodes 2-26 : aucun pic, periodique defavorise
+2026-12-13 --:--;W1-D2;MORT;colonnes largeur 11 tous ordres x cle periodique <= 16 : 0 compatible
+2026-12-13 --:--;W1-D3;MORT;cle courante sur les textes de la sculpture, alphabets mixtes, 38 M alignements
+2026-12-13 --:--;W1-D4;CURIOSITE;C3 trouvee : Beaufort standard, 22 coincidences (creusee en W2-P2, W5-C)
+2026-12-13 --:--;W1-D5;CURIOSITE;C2 trouvee : periode 7 progressive, 13 lettres sur 24
+2026-12-13 --:--;W1-D6;MORT;modele additif general largeur 7 : 14/24 contre 13,5 attendu, C2 dissoute
+2026-12-13 21:15;W1-A;MORT;methode publiee : aucune divulgation publique
+2026-12-13 21:15;W1-B;MORT;Gromark base 10 et generalise, Quagmire a cle non periodique
+2026-12-13 21:28;W1-C;MORT;Hill 2 et 3, bifide, trifide, Playfair, Porta, Gronsfeld
+2026-12-13 21:30;W2-P3;OUVERT;K5 non publie ; lecture en profondeur non soutenue
+2026-12-13 21:30;W2-P5;MORT;cle courante tiree du recit de Carter, 1,1 M alignements
+2026-12-13 21:32;W2-P4;OUTIL;table de quadgrammes anglais construite (le recuit general n'a pas ete lance)
+2026-12-13 21:34;W2-P2;CURIOSITE;anomalie Beaufort C3 : faible (p 0,05 a 0,11 corrige)
+2026-12-13 21:57;W2-P1;MORT;colonnes tous ordres largeurs 12-16 ; double colonnes 2-8
+2026-12-13 22:00;W3-C;MORT;Hill 2x2 et 3x3, 2-carres, 4-carres contraints, trifide
+2026-12-13 22:00;W3-P6;MORT;familles simulees pour C1 (largeurs 7 et 21) : aucune
+2026-12-13 22:07;W3-M;MORT;masque quelconque + tableau, periodes testables
+2026-12-13 22:15;W3-P7;MORT;Gromark generalise bases 12-26, un alphabet mot-cle
+2026-12-13 22:22;W3-H;MORT;Hill 4x4 affine et lineaire, 9 632 systemes
+2026-12-13 22:22;W3-S;REPORTE;indices publics : suspendue (limite d'usage), reprise et finie en W4-S
+2026-12-13 22:26;W3-R;MORT;routes, Myszkowski, AMSCO : 2,6 M permutations
+2026-12-13 22:52;W3-G;SANS CANDIDAT;colonnes 17-22 : rien ; outil non verifie alors (voir W4-G)
+2026-12-13 22:52;W3-K;MORT;cles de K1-K3 empilees + transposition, 2,7e12 config.
+2026-12-13 23:35;W3-A;MORT;colonnes tous ordres largeur 17, exhaustif (3,6e11 noeuds)
+2026-12-13 23:51;W3-I;MORT;colonnes inverses 19-25 (2 familles restees ouvertes : 21, 25)
+2026-12-14 01:55;W4-S;NEGATIF;indices publics depuis 2025 : rien ne contraint la methode
+2026-12-14 02:00;W4-E;MORT;5 empilements tires des procedes exacts de K1-K3
+2026-12-14 02:04;W4-L;REVUE;litterature : 31 tentatives publiees, aucune ne nous contredit
+2026-12-14 02:07;W4-G;MORT;les 2 familles ouvertes (inverse 21 et 25) : pas d'anglais
+2026-12-14 02:15;W4-K;MORT;132 mots de la sculpture empiles, 1,7e13 config., max 9/24
+2026-12-14 02:39;W5-C;SANS SIGNAL;C3 apres transposition : rien (p 0,075), test peu puissant
+2026-12-14 02:41;W4-I;MORT;2 familles inverses 21 et 25 : 2e recherche, texte illisible
+2026-12-14 02:59;W5-A;AUDIT OK;6 exclusions reverifiees : 18 controles plantes, 0 manque
+2026-12-14 02:59;W5-X;MORT;masque + transposition simple (p<=10) ; Gromark Bean, 38 amorces
+2026-12-14 03:02;W5-X;MORT;Gromark amorce 98800, solveur renforce : les 39 amorces closes
+2026-12-14 03:07;W6-R;MORT;cle courante de la sculpture x 202 376 transpositions, 4,2e10
+2026-12-14 03:15;W6-O;REVUE;hypotheses neuves : 1 erreur possible dans les 24 lettres
+2026-12-14 03:39;W4-G;ARRETE;colonnes libres : largeur 18 faite (rien), 19-30 non faites
+2026-12-14 03:43;W5-D;ARRETE;double colonnes 9-14 : outil pret (99 controles sur 102), K4 non lance
+2026-12-14 03:59;W6-F;MORT;exclusions rejouees avec 1 erreur toleree (27 jeux) : aucune famille ne revient
+2026-12-14 04:21;W7-Q;MORT;Gromark generalise et Quagmire non periodique avec 1 erreur toleree : rien
+2026-12-14 04:31;W6-G;MORT;cle qui repart a chaque mot, cle ecrite en colonnes (largeurs 9-13), cle courante en colonnes
+2026-12-14 22:40;W7-H;MORT;deux segments : chaque bloc de lettres connues teste seul (7 familles, 200 melanges) : rien ; alphabets libres non testables au-dela de p 5
+2026-12-14 22:40;W7-M;MORT;cle lue sur la sculpture, case contre case : rien
+2026-12-14 23:26;W7-C;MORT;deux etages alignes, six paires testees : rien
+2026-12-14 23:35;W8-B;MORT;cle calculee depuis la position : rien
+2026-12-14 23:59;W8-A;MORT;deux etages alignes, deuxieme rang : rien
+2026-12-16 22:29;W9-A;MORT;cases restantes de la carte, lot 1 : rien
+2026-12-17 00:02;W9-I;RIEN DE NEUF;documents publics de Sanborn et Scheidt : pas de contrainte forte
+2026-12-17 00:02;W5-D;EN ATTENTE;double colonnes 9-14 : 381 sur 4608, rien ; reprise possible
+2026-12-17 11:55;W9-C;MORT;cases de la carte, lot 3 (Gromark, cle courante) : rien
+2026-12-17 11:55;W9-E;MORT;empilement, marche 1 : deux cles periodiques libres : rien
+2026-12-17 11:59;W9-B;MORT;cases de la carte, lot 2 (masques, tableaux mot-cle) : rien
+2026-12-17 12:18;W9-E;MORT;empilement, marche 2 : les curiosites ne designent rien
+2026-12-17 12:29;W9-W;MORT;Wheatstone, Slidefair, Portax, cle interrompue : rien
+2026-12-17 13:03;W9-D;MORT;mot de la liste + cle libre ; autocle sur alphabet mot-cle
+2026-12-17 14:30;W9-Q;MORT;tableau type K1 a alphabet inconnu ; grande liste : rien
+2026-12-17 14:51;W10-V;TIENT;audit a l aveugle : 11 sur 12, six exclusions tiennent
+2026-12-17 15:09;W9-D;MORT;reprises apres audit : 2e construction, autocle, pas : rien
+2026-12-17 15:53;W10-P;MORT;lecture directe, periodes 25-32 et autocle : rien
+2026-12-17 16:04;W11-V;TIENT;audit, second lot : 18 sur 19, huit exclusions tiennent
+2026-12-18 00:28;W12-T;MORT;curiosites + transposition avant ou apres : rien
+2026-12-18 17:29;W13-S;MORT;3 ou 4 cles additionnees : rien (total <= 23 lettres)
+2026-12-18 17:34;W13-C;REVUE;carte des superpositions : 5 cases sourcees a tester
+2026-12-18 17:49;W14-M;MORT;masque + mot-cle + autocle ou texte sculpture : rien
+2026-12-18 18:44;W14-B;MORT;cle lue en 2D sur la sculpture + un etage : rien
+2026-12-18 19:14;W13-K;MORT;cle, transposition, cle (2 cles libres) : rien
+2026-12-18 19:27;W15-V;MORT;deux mots-cles + texte de la sculpture : rien
+2026-12-18 19:48;W15-R;MORT;routes, rail, rotations : rien ; 1 curiosite 8 sur 9
+2026-12-18 19:57;W15-H;MORT;Hill 2x2 + un etage (cle, masque, autocle, transpo) : rien
+2026-12-18 20:06;W16-E;MORT;periodes 2 a 52 : rien ; curiosite C5 ni dissoute ni confirmee
+2026-12-18 20:32;W17-A;MORT;deux mots-cles + un flux (autocle, progressive, Gromark) : rien
+2026-12-18 20:43;W17-B;MORT;un mot-cle + deux flux (autocles, fenetres sculpture) : rien
+2026-12-18 20:49;W17-C;MORT;masque + deux etages (cles, autocles, fenetres) : rien
+2026-12-18 21:25;W18-B;MORT;un mot-cle + deux flux dont un Gromark : rien
+2026-12-18 21:48;W18-C;MORT;transposition + deux etages alignes : rien, E27 corrigee
+2026-12-18 21:55;W18-A;MORT;masque + deux flux (fenetres, Gromark, progressive) : rien
+2026-12-18 22:22;W5-D;MORT;double colonnes 9-14 tranche a : rien, 3 fausses alertes
+2026-12-18 22:50;W19-B;MORT;Playfair + un etage (autocle, cle courte) : rien
+2026-12-18 23:25;W19-C;MORT;cle entre deux transpositions (7,5e8 couples) : rien
+2026-12-18 23:33;W19-A;MORT;bifide/trifide + un etage : rien, alerte autocle = hasard
+2026-12-18 23:46;W20-C;OUTIL;carte des superpositions v2 : reste classe min / heures / non
+2026-12-19 02:27;W20-A;MORT;Playfair + transposition, + cle-mot : rien (recompte entier)
+2026-12-19 02:38;W20-B;MORT;bifide/trifide + transposition : rien, cle-mot = hasard
+2026-12-19 03:14;W21-A;MORT;lettre perdue (cles + flux), retroaction : rien, recompte
+2026-12-19 03:14;W21-B;MORT;masque + cle + Gromark, lettre perdue : rien, p 6-7 faible
+2026-12-19 04:19;W21-C;MORT;trois etages a tableaux differents : rien, recompte
+2026-12-19 04:25;W22-A;MORT;masque + autocle clair + etage : rien, X1 a refaire
+2026-12-19 04:25;W22-C;MORT;216 + 17 cellules lues sans anglais, Playfair mort
+2026-12-19 04:47;W22-B;MORT;lettre perdue + autocles : rien, 5 lots recomptes
+2026-12-19 05:17;W23-C;MORT;deux cles + pas progressif + flux : rien, 5 lots recomptes
+2026-12-19 05:24;W23-B;MORT;Hill + routes, rails, rotations : rien, trou de E55 ferme
+2026-12-19 05:32;W23-A;MORT;masque puis autocle + etage : mort L 1-6, faible au-dela
+2026-12-19 05:55;W24-B;MORT;masque + pas progressif, deux cles + 3e periode : rien
+2026-12-19 06:23;W24-A;MORT;cle a retroaction et trois flux connus : rien
+2026-12-19 06:24;W24-C;MORT;lettre perdue sur lots a masque : rien a 6 verifications
+2026-12-19 10:31;W25-T;MORT;curiosites : 7 faits, bruit, aucune famille a tester
+2026-12-19 11:30;W25-A;MORT;cle entre deux transpositions, routes x rot. doubles : rien
+2026-12-19 11:45;W25-B;MORT;lettre perdue, restes vague 24 et RGG : rien de lisible
+2026-12-19 12:02;W26-C;REVUE;carte v3 : plus de famille nouvelle en minutes, 12 trous
+2026-12-19 12:02;W26-L;REVUE;litterature : aucun fait nouveau, 27 negatifs publies
+2026-12-19 13:58;W27-B;MORT;lettre perdue E75 E71, tableaux differents : rien de lisible
+2026-12-19 13:58;W27-A;MORT;masque cle autocle, lettre perdue : sans pouvoir, rien lu
+2026-12-26 19:47;W28-A;MORT;lettre retiree, ordres masque AC : rien a 6 verifications

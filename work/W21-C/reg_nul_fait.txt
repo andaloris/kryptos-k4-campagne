@@ -1,0 +1,1 @@
+t1 nul textes 21 variantes 8 structures 389 flux 1 t=0 s

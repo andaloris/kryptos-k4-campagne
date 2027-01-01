@@ -1,0 +1,26 @@
+id	lot	jeu	cellule vraie (flux,type,p,A,si)	flux dans catalogue	verifs vraie cellule	melanges coherents dans la cellule	testable	cellules coherentes du temoin (balayage)	retrouve	lecture: lues/fausses
+P1_a_p7_std_gr5	P1	0	43327,a,7,0,0	oui	5	0	true	10	true	60/0
+P1_b_p5_kr_gr2	P1	0	53,b,5,1,1	oui	4	0	true	34	true	57/0
+P1_c_p7_kr_gr5	P1	0	31985,c,7,1,0	oui	2	0	true	6	true	49/0
+P1_d_p6_std_gr4	P1	0	9208,d,6,0,1	oui	6	0	true	9	true	45/0
+P1_a_p1_kr_gr3	P1	0	577,a,1,1,1	oui	11	0	true	15	true	60/0
+P1_c_p4_std_gr5	P1	0	175883,c,4,0,1	oui	5	0	true	17	true	50/0
+D1a_+_lo_a_p7_0	D1a	26	96,a,7,0,0	oui	5	0	true	2	true	62/0
+D1a_+_hi_b_p6_1	D1a	26	95706,b,6,1,1	oui	1	0	true	11	true	55/0
+D1a_+_rand_c_p5_2	D1a	26	4,c,5,0,1	oui	2	0	true	61	true	56/0
+D1a_+_rand_d_p7_3	D1a	26	35352,d,7,1,0	oui	2	0	true	7	true	54/0
+D1a_-_lo_a_p5_4	D1a	25	858,a,5,1,1	oui	7	0	true	1	true	60/0
+D1a_-_hi_b_p7_5	D1a	25	89457,b,7,0,0	oui	2	0	true	1	true	53/6
+D1a_-_rand_c_p6_6	D1a	25	74,c,6,1,0	oui	5	0	true	4	true	42/0
+D1a_-_rand_d_p4_7	D1a	25	91023,d,4,0,1	oui	3	0	true	11	true	56/0
+D1b_+_lo_a_p7_0	D1b	26	7015,a,7,0,0	oui	5	0	true	3	true	57/0
+D1b_+_hi_b_p6_1	D1b	26	14800,b,6,1,1	oui	3	0	true	96	true	50/0
+D1b_+_rand_c_p5_2	D1b	26	12508,c,5,0,1	oui	5	0	true	2	true	46/0
+D1b_+_rand_d_p7_3	D1b	26	4065,d,7,1,0	oui	2	0	true	12	true	53/0
+D1b_-_lo_a_p5_4	D1b	25	10343,a,5,1,1	oui	7	0	true	19	true	60/0
+D1b_-_hi_b_p7_5	D1b	25	2387,b,7,0,0	oui	4	0	true	1	true	49/0
+D1b_-_rand_c_p6_6	D1b	25	8958,c,6,1,0	oui	5	0	true	4	true	49/0
+D1b_-_rand_d_p4_7	D1b	25	3971,d,4,0,1	oui	4	0	true	7	true	54/0
+D1b_+_hi_a_p7_lastwin	D1b	26	17429,a,7,1,0	oui	5	0	true	4	true	59/0
+D1b_-_lo_c_p7_lastwin	D1b	25	17429,c,7,0,1	oui	2	0	true	4	true	52/0
+TOTAL temoins 24 retrouves 24 ; testables 24 dont retrouves 24 (balayage 3000 flux + le vrai)

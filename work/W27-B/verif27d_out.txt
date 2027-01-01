@@ -1,0 +1,72 @@
+2026-12-19T11:26:32.848Z
+WB101 B1 SSK cle@1 A=V B=B ek+ p1 AC1/AC2 v=23 : RETROUVE lecture : 95 lettres, 0 fausses
+WB102 B1 KKS cle@3 A=W B=W ek- p20 AC5/AC7 v=11 : RETROUVE lecture : 59 lettres, 0 fausses
+WB103 B1 SKK cle@2 A=B B=V ek- p7 AC20/AC20 v=17 : RETROUVE lecture : 77 lettres, 0 fausses
+WB104 B1 KSK cle@2 A=V B=W ek+ p3 AC30/AC4 v=12 : RETROUVE lecture : 76 lettres, 0 fausses
+B1 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T11:26:33.643Z
+WB301 B3 SKS cle@1 A=V B=V ek+ p4 AC1/AP1 v=18 : RETROUVE lecture : 76 lettres, 0 fausses
+WB302 B3 KKS cle@2 A=B B=W ek- p13 AP2/AC30 v=4 : RETROUVE lecture : 25 lettres, 0 fausses
+WB303 B3 SSK cle@3 A=W B=B ek+ p2 AC12/AP5 v=12 : RETROUVE lecture : 76 lettres, 0 fausses
+WB304 B3 KSK cle@1 A=B B=B ek- p9 AP1/AC3 v=13 : RETROUVE lecture : 76 lettres, 0 fausses
+B3 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T11:26:34.309Z
+WB401 B4 SKS cle@2 A=V B=W ek+ p5 AP1/AP2 v=15 : RETROUVE lecture : 76 lettres, 0 fausses
+WB402 B4 KKS cle@1 A=W B=B ek- p11 AP3/AP3 v=7 : RETROUVE lecture : 76 lettres, 0 fausses
+WB403 B4 SSK cle@3 A=B B=V ek+ p1 AP5/AP4 v=13 : RETROUVE lecture : 76 lettres, 0 fausses
+WB404 B4 KSS cle@2 A=V B=V ek- p8 AP2/AP1 v=12 : RETROUVE lecture : 76 lettres, 0 fausses
+B4 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T11:26:40.760Z
+WB501 B5 SKS cle@3 A=V B=W ek+ p6 AP1/RK v=16 : RETROUVE lecture : 76 lettres, 0 fausses
+WB502 B5 KKS cle@1 A=W B=B ek- p10 RK17429/AP2 v=10 : RETROUVE lecture : 76 lettres, 0 fausses
+WB503 B5 SSK cle@2 A=B B=V ek+ p20 AP4/RK8765 v=7 : RETROUVE lecture : 24 lettres, 0 fausses
+WB504 B5 KSK cle@2 A=V B=W ek- p1 RK1234/AP3 v=17 : RETROUVE lecture : 76 lettres, 0 fausses
+B5 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T11:26:59.216Z
+WG101 G1 SKS cle@1 A=V B=W ek+ p5 AC1/GR v=19 : RETROUVE lecture : 96 lettres, 0 fausses
+WG102 G1 KKS cle@3 A=B B=V ek- p12 GR/AC6 v=12 : RETROUVE lecture : 91 lettres, 0 fausses
+WG103 G1 SSK cle@2 A=W B=B ek+ p3 AC17/GR v=21 : RETROUVE lecture : 80 lettres, 0 fausses
+WG104 G1 KSK cle@2 A=V B=V ek- p20 GR/AC2 v=11 : RETROUVE lecture : 64 lettres, 0 fausses
+G1 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T11:27:06.313Z
+WG201 G2 SKS cle@3 A=V B=V ek+ p7 AP1/GR v=15 : RETROUVE lecture : 76 lettres, 0 fausses
+WG202 G2 KKS cle@1 A=B B=W ek- p4 GR/AP3 v=14 : RETROUVE lecture : 76 lettres, 0 fausses
+WG203 G2 SSK cle@2 A=W B=V ek+ p16 AP2/GR v=4 : RETROUVE lecture : 76 lettres, 0 fausses
+WG204 G2 KSK cle@3 A=V B=B ek- p1 GR/AP5 v=13 : RETROUVE lecture : 76 lettres, 0 fausses
+G2 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T12:03:46.429Z
+WB101 B1 SSK cle@1 A=V B=B ek+ p1 AC1/AC2 v=23 : RETROUVE lecture : 95 lettres, 0 fausses
+WB102 B1 KKS cle@3 A=W B=W ek- p20 AC5/AC7 v=11 : RETROUVE lecture : 59 lettres, 0 fausses
+WB103 B1 SKK cle@2 A=B B=V ek- p7 AC20/AC20 v=17 : RETROUVE lecture : 77 lettres, 0 fausses
+WB104 B1 KSK cle@2 A=V B=W ek+ p3 AC30/AC4 v=12 : RETROUVE lecture : 76 lettres, 0 fausses
+B1 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T12:03:47.109Z
+WB301 B3 SKS cle@1 A=V B=V ek+ p4 AC1/AP1 v=18 : RETROUVE lecture : 76 lettres, 0 fausses
+WB302 B3 KKS cle@2 A=B B=W ek- p13 AP2/AC30 v=4 : RETROUVE lecture : 25 lettres, 0 fausses
+WB303 B3 SSK cle@3 A=W B=B ek+ p2 AC12/AP5 v=12 : RETROUVE lecture : 76 lettres, 0 fausses
+WB304 B3 KSK cle@1 A=B B=B ek- p9 AP1/AC3 v=13 : RETROUVE lecture : 76 lettres, 0 fausses
+B3 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T12:03:47.653Z
+WB401 B4 SKS cle@2 A=V B=W ek+ p5 AP1/AP2 v=15 : RETROUVE lecture : 76 lettres, 0 fausses
+WB402 B4 KKS cle@1 A=W B=B ek- p11 AP3/AP3 v=7 : RETROUVE lecture : 76 lettres, 0 fausses
+WB403 B4 SSK cle@3 A=B B=V ek+ p1 AP5/AP4 v=13 : RETROUVE lecture : 76 lettres, 0 fausses
+WB404 B4 KSS cle@2 A=V B=V ek- p8 AP2/AP1 v=12 : RETROUVE lecture : 76 lettres, 0 fausses
+B4 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T12:03:48.582Z
+WB501 B5 SKS cle@3 A=V B=W ek+ p6 AP1/RK v=16 : RETROUVE lecture : 76 lettres, 0 fausses
+WB502 B5 KKS cle@1 A=W B=B ek- p10 RK17429/AP2 v=10 : RETROUVE lecture : 76 lettres, 0 fausses
+WB503 B5 SSK cle@2 A=B B=V ek+ p20 AP4/RK8765 v=7 : RETROUVE lecture : 24 lettres, 0 fausses
+WB504 B5 KSK cle@2 A=V B=W ek- p1 RK1234/AP3 v=17 : RETROUVE lecture : 76 lettres, 0 fausses
+B5 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T12:04:06.972Z
+WG101 G1 SKS cle@1 A=V B=W ek+ p5 AC1/GR v=19 : RETROUVE lecture : 96 lettres, 0 fausses
+WG102 G1 KKS cle@3 A=B B=V ek- p12 GR/AC6 v=12 : RETROUVE lecture : 91 lettres, 0 fausses
+WG103 G1 SSK cle@2 A=W B=B ek+ p3 AC17/GR v=21 : RETROUVE lecture : 80 lettres, 0 fausses
+WG104 G1 KSK cle@2 A=V B=V ek- p20 GR/AC2 v=11 : RETROUVE lecture : 64 lettres, 0 fausses
+G1 : 4/4 temoins testables retrouves (4 lus)
+2026-12-19T12:04:14.242Z
+WG201 G2 SKS cle@3 A=V B=V ek+ p7 AP1/GR v=15 : RETROUVE lecture : 76 lettres, 0 fausses
+WG202 G2 KKS cle@1 A=B B=W ek- p4 GR/AP3 v=14 : RETROUVE lecture : 76 lettres, 0 fausses
+WG203 G2 SSK cle@2 A=W B=V ek+ p16 AP2/GR v=4 : RETROUVE lecture : 76 lettres, 0 fausses
+WG204 G2 KSK cle@3 A=V B=B ek- p1 GR/AP5 v=13 : RETROUVE lecture : 76 lettres, 0 fausses
+G2 : 4/4 temoins testables retrouves (4 lus)

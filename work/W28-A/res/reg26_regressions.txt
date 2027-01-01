@@ -1,0 +1,21 @@
+lot21 gr jeu 0 contre W21-B p1_gr_j0 : regcmp28 : 20 textes comparees, ecarts 0
+lot21 rk jeu 0 contre W21-B d1b_rk_j0 : regcmp28 : 20 textes comparees, ecarts 0
+E50 lot 2 (melanges W6-F = textes_nul) : lignes (type,p) comparees 28 ; ecarts sur cellules, testables, min/moy/max des melanges : 0
+c3 contre W17-C : 88 nombres compares (cellules, testables, coherents par melange, histogramme) ; ecarts 0
+c5 contre W17-C : 88 nombres compares (cellules, testables, coherents par melange, histogramme) ; ecarts 0
+regress c4_28 jeu 0 vs work/W17-C/res/c4_text_*.json (cellules a v >= 4) : textes 20 ; O1 cellules comparees 92160 ecarts 0 ; O3 cellules comparees 23040 ecarts 0
+
+regress nu28 (melanges M01-M20, jeu de base, K4 non lu) Sat Dec 26 2026 18:33:34 GMT+0100 (heure normale d’Europe centrale)
+(1) (AC,M,y=0) = O3 p=1 de W17-C : cellules comparees 7680 ; ecarts 0
+(2) filtre consistent26 contre lin26.decide (sans injectivite) : 300000 systemes tires (coherents 189705) ; desaccords 0
+(3) E59 C2b mode 1 (melanges) : cellules 36480 ; testables 9172 ; melanges coherents min-moy-max 27143-27155-27184 (origine W17-C c2_resume « B mode1 » : 36480 ; 9172 ; 27143-27155-27184)
+
+A. noyau : 300000 vecteurs, coherents au jeu 0 : 160095, coherents seulement apres un retrait (jeu, vecteur) : 100135 ; desaccords avec le naif : 0
+B. c3 : 3 fenetres, M01 (deux fois) + M02-M20, 25 jeux (K4 non lu) : cellules coherentes (jeu, texte) comptees naivement 340352 ; histogrammes differents : 0 ; temoin plante (texte 0) coherent aux jeux : 0(643),1(644),2(643),3(643),4(643),5(643),6(643),7(643),8(643),9(643),10(643),11(643),12(643),13(643),14(643),15(643),16(644),17(649),18(643),19(643),20(696),21(647),22(646),23(703),24(647)
+B. p2a : 3 fenetres, M01 (deux fois) + M02-M20, 25 jeux (K4 non lu) : cellules coherentes (jeu, texte) comptees naivement 339552 ; histogrammes differents : 0 ; temoin plante (texte 0) coherent aux jeux : 0(643),1(644),2(643),3(643),4(643),5(643),6(643),7(643),8(643),9(643),10(643),11(643),12(643),13(643),14(643),15(643),16(643),17(657),18(643),19(644),20(686),21(654),22(649),23(695),24(646)
+B. c5 : 5 fenetres, M01 (deux fois) + M02-M20, 25 jeux (K4 non lu) : cellules coherentes (jeu, texte) comptees naivement 1 ; histogrammes differents : 0 ; temoin plante (texte 0) coherent aux jeux : 1(1)
+
+(1) (RK,M,AC) = E62 L5 « RK puis AC » : 20000 temoins tires (fenetre, L, signes, tableau, masque au hasard) : test de partition de W18 ET test inverse passes : 20000/20000 ; chiffres perturbes : 20000, verdicts identiques 20000, encore coherents (les deux) 10709
+(2) composition de deux autocles (cle = sortie de l'etage) : 20000 tirages ; ordre (L1,s1) puis (L2,s2) : D(L1,L2,s1,s2) = mu(P) pour tout i >= L1+L2 dans 20000/20000 ; ordre (L2,s2) puis (L1,s1) : meme formule, 20000/20000 (operateur (1 - s1 S^L1)(1 - s2 S^L2) symetrique)
+
+FIN

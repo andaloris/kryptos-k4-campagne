@@ -1,0 +1,1 @@
+source=FILE:work/W20-B/mots_temoins.txt mots=160 (ABSCISSA .. ALIGEROUS) textes=tous tests=16847040 coherents(lignes)=21 non_resolus=0 temps_s=9.3 fils=3 fin=19/12/2026 02:15:36

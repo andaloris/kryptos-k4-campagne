@@ -1,0 +1,19 @@
+Tableau SANS texte (aucun calcul sur K4 ni sur les melanges)
+structures F : 420 (p=2..20 avec tous les decalages, message entier ; enc/dec) ; egalites par test : bifide 2x24=48, trifide 3x24=72 (toutes presentes)
+lot	permutations	tests_par_texte(840 par permutation : bifide partage 6x6/7x7 + trifide)	familles_comptees
+Q1 et Q2 : rall	52988	44509920	bif6,bif7,trif
+Q1 et Q2 : mc	468	393120	bif6,bif7,trif
+Q1 et Q2 : w5clo	32852	27595680	bif6,bif7,trif
+Q1 et Q2 : w5c8	161248	135448320	bif6,bif7,trif
+Q1 et Q2 : ident	1	840	bif6,bif7,trif
+recouvrement mc inter rall : 0
+recouvrement w5clo avec (rall ou mc) : 324 ; w5c8 avec (rall ou mc) : 56
+validation des colonnes a mot-cle contre w5c (mots <= 8 lettres) : testees 440, identiques 440, absentes 0, differentes 0
+Q3 : par mot : 2 tableaux x 2 formes x 2 etages (apres F, avant F) x 420 structures x 2 types (bifide, trifide) = 6720 tests par texte et par mot (le 5x5 est teste apres F quand les lettres requises tiennent en 25)
+dictionnaire work/W9-L/mots.txt : mots par longueur (4 a 15) : 4:32809 5:48129 6:70672 7:85670 8:95510 9:96045 10:86361 11:73014 12:58723 13:45026 14:33348 15:24237
+
+ensemble rall : lignes lues 53268, permutations distinctes gardees 52988
+ensemble mc : lignes lues 528, permutations distinctes gardees 468
+ensemble w5clo : lignes lues 194240, permutations distinctes gardees 32852
+ensemble w5c8 : lignes lues 194240, permutations distinctes gardees 161248
+ensemble ident : lignes lues 1, permutations distinctes gardees 1

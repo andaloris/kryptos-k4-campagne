@@ -1,0 +1,16 @@
+w22a_tem_verdict.js -- 19/12/2026 04:04:04
+WA01 X2 lot A2 tableau 0 L1=3 s1=1 y=AC7 s2=-1 : RETROUVE a 6 verifications ; cellules listees du temoin : 43822 dont 15186 dans son lot
+WA02 X2 lot A5 tableau 1 L1=5 s1=-1 y=RK604 s2=1 : RETROUVE a 3 verifications ; cellules listees du temoin : 43859 dont 1 dans son lot
+WA03 X3 lot B3 tableau 0 L1=1 s1=1 y=AP2 s2=1 : RETROUVE a 8 verifications ; cellules listees du temoin : 43162 dont 2691 dans son lot
+WA04 X3 lot B4 tableau 1 L1=1 s1=-1 y=PG127 s2=1 : RETROUVE a 7 verifications ; cellules listees du temoin : 43787 dont 2 dans son lot
+WA05 X4 lot C5 tableau 0 L1=4 s1=1 y=RK1654 s2=-1 : RETROUVE a 5 verifications ; cellules listees du temoin : 43943 dont 4 dans son lot
+WA06 X4 lot C3 tableau 1 L1=6 s1=1 y=AP6 s2=-1 : RETROUVE a 3 verifications ; cellules listees du temoin : 44105 dont 6763 dans son lot
+WA07 X4 lot C2 tableau 1 L1=1 s1=-1 y=AC52 s2=1 : RETROUVE a 3 verifications ; cellules listees du temoin : 44201 dont 15462 dans son lot
+WA08 X2 lot A1 tableau 0 L1=2 s1=-1 y=- s2=0 : RETROUVE a 8 verifications ; cellules listees du temoin : 44355 dont 57 dans son lot
+WA09 X3 lot B5 tableau 1 L1=3 s1=1 y=RK31 s2=-1 : RETROUVE a 5 verifications ; cellules listees du temoin : 43072 dont 1 dans son lot
+WA10 X2 lot A4 tableau 0 L1=1 s1=1 y=PG85 s2=-1 : RETROUVE a 10 verifications ; cellules listees du temoin : 43054 dont 2 dans son lot
+WA11 X3 lot B1 tableau 0 L1=1 s1=-1 y=- s2=0 : RETROUVE a 9 verifications ; cellules listees du temoin : 44230 dont 53 dans son lot
+WA12 X4 lot C4 tableau 0 L1=2 s1=1 y=PG574 s2=1 : RETROUVE a 7 verifications ; cellules listees du temoin : 43321 dont 4 dans son lot
+WA13 X3 lot B1 tableau 0 L1=43 s1=-1 y=- s2=0 : RETROUVE a 2 verifications ; cellules listees du temoin : 43599 dont 34 dans son lot
+WA14 X2 lot A2 tableau 1 L1=12 s1=1 y=AC1 s2=-1 : RETROUVE a 0 verifications ; cellules listees du temoin : 43066 dont 15247 dans son lot
+retrouves : 14 sur 14

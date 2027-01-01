@@ -1,0 +1,5 @@
+id	ncons	WR0	WR1
+REG|D=C|ph=0|sq=6	11	1	0
+REG|D=C|ph=0|sq=5	11	1	0
+REG|D=C|ph=1|sq=6	11	0	1
+REG|D=C|ph=1|sq=5	11	0	0

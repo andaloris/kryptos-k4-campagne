@@ -1,0 +1,12 @@
+D1	0	h2c pa=std ph=0	eq=22	d=15	expFP=7.97E-005	v=2.896	cons=0
+D1	0	h2c pa=std ph=1	eq=22	d=16	expFP=8.77E-004	v=2.160	cons=0
+D1	0	h2c pa=kry ph=0	eq=22	d=15	expFP=7.97E-005	v=2.896	cons=312
+D1	0	h2c pa=kry ph=1	eq=22	d=16	expFP=8.77E-004	v=2.160	cons=0
+D2	0	h2c pa=std ph=0	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=0
+D2	0	h2c pa=std ph=1	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=312
+D2	0	h2c pa=kry ph=0	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=0
+D2	0	h2c pa=kry ph=1	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=0
+D3	0	h2c pa=std ph=0	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=312
+D3	0	h2c pa=std ph=1	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=0
+D3	0	h2c pa=kry ph=0	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=0
+D3	0	h2c pa=kry ph=1	eq=22	d=17	expFP=8.77E-003	v=1.454	cons=0

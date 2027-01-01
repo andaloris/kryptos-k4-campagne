@@ -1,0 +1,46 @@
+=== B1 jeu 26 (delta +1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B2 jeu 26 (delta +1) ; textes comptes 21/21
+  v=6 : K4 0 ; melanges min 0 moy 0.5 max 6 ; melanges avec au moins autant que K4 : 20/20
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B3 jeu 26 (delta +1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B4 jeu 26 (delta +1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B5 jeu 26 (delta +1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== G1 jeu 26 (delta +1) ; textes comptes 21/21
+  v=6 : K4 0 ; melanges min 0 moy 5.0 max 19 ; melanges avec au moins autant que K4 : 20/20
+  v=7 : K4 0 ; melanges min 0 moy 0.3 max 3 ; melanges avec au moins autant que K4 : 20/20
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange -7.54 ; K4 testables 0 ; pas d'alerte
+=== G2 jeu 26 (delta +1) ; textes comptes 21/21
+  v=6 : K4 0 ; melanges min 0 moy 0.3 max 2 ; melanges avec au moins autant que K4 : 20/20
+  v=7 : K4 0 ; melanges min 0 moy 0.1 max 1 ; melanges avec au moins autant que K4 : 20/20
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== A1 jeu 26 (delta +1) ; systemes testes par texte 276592
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== A2 jeu 26 (delta +1) ; systemes testes par texte 3952
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B1 jeu 25 (delta -1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B2 jeu 25 (delta -1) ; textes comptes 21/21
+  v=6 : K4 1 ; melanges min 0 moy 0.4 max 6 ; melanges avec au moins autant que K4 : 3/20
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 1 ; pas d'alerte
+=== B3 jeu 25 (delta -1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B4 jeu 25 (delta -1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== B5 jeu 25 (delta -1) ; textes comptes 21/21
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== G1 jeu 25 (delta -1) ; textes comptes 21/21
+  v=6 : K4 1 ; melanges min 0 moy 2.5 max 10 ; melanges avec au moins autant que K4 : 18/20
+  v=7 : K4 1 ; melanges min 0 moy 0.1 max 1 ; melanges avec au moins autant que K4 : 1/20
+  v=8 : K4 0 ; melanges min 0 moy 0.1 max 1 ; melanges avec au moins autant que K4 : 20/20
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange -8.11 ; K4 testables 2 ; pas d'alerte
+=== G2 jeu 25 (delta -1) ; textes comptes 21/21
+  v=6 : K4 0 ; melanges min 0 moy 0.8 max 14 ; melanges avec au moins autant que K4 : 20/20
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== A1 jeu 25 (delta -1) ; systemes testes par texte 250568
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte
+=== A2 jeu 25 (delta -1) ; systemes testes par texte 3736
+  lecture hors mots connus (hits a v>=6) : meilleur K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; K4 testables 0 ; pas d'alerte

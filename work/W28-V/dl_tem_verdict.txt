@@ -1,0 +1,16 @@
+D1 C3 tableau 1 L 7 s1 1 s2 -1 fenetres 16000 lettre fausse en 24 (jeu 4) : RETROUVE ; jeux ou le vrai systeme est coherent : j4(v=10) ; au jeu de base : incoherent
+D2 C3 tableau 0 L 20 s1 -1 s2 1 fenetres 5 lettre fausse en 70 (jeu 21) : RETROUVE ; jeux ou le vrai systeme est coherent : j21(v=10) ; au jeu de base : incoherent
+D3 P2A tableau 1 L 3 s1 1 s2 1 fenetres 12345 lettre fausse en 33 (jeu 13) : RETROUVE ; jeux ou le vrai systeme est coherent : j13(v=10) ; au jeu de base : incoherent
+D4 P2A tableau 0 L 15 s1 -1 s2 -1 fenetres 17429 lettre fausse en 63 (jeu 14) : RETROUVE ; jeux ou le vrai systeme est coherent : j0(v=11) j1(v=10) j2(v=10) j3(v=10) j4(v=10) j5(v=10) j6(v=10) j7(v=10) j8(v=10) j9(v=11) j10(v=10) j11(v=10) j12(v=10) j13(v=10) j14(v=11) j15(v=10) j16(v=10) j17(v=10) j18(v=11) j19(v=10) j20(v=10) j21(v=10) j22(v=10) j23(v=10) j24(v=11) ; au jeu de base : coherent
+D5 C5 tableau 0 L 0 s1 1 s2 -1 fenetres 10+2000 lettre fausse en 21 (jeu 1) : RETROUVE ; jeux ou le vrai systeme est coherent : j1(v=10) ; au jeu de base : incoherent
+D6 C5 tableau 1 L 0 s1 -1 s2 -1 fenetres 1500+2069 lettre fausse en 73 (jeu 24) : RETROUVE ; jeux ou le vrai systeme est coherent : j14(v=11) j24(v=11) ; au jeu de base : incoherent
+temoins retrouves au jeu qui retire la lettre fausse : 6/6 ; incoherents au jeu de base : 5/6
+NOTES (session principale, 26/12) :
+- D4 est coherent au jeu de base : attendu. La lettre fausse est le B de BERLINCLOCK (position 63), seule occurrence de
+  B parmi les 24 lettres connues, et la lettre plantee (Z) n'est pas une des 13 lettres connues : avec un masque libre,
+  « B -> mu(Z) » ne contredit rien. Une lettre connue fausse qui n'apparait qu'une fois est invisible pour ces lots
+  (limite de l'hypothese, pas du programme) ; le temoin reste retrouve au jeu 14.
+- D6 est coherent aux jeux 14 et 24 : la lettre plantee en 73 est B, comme en 63 ; le conflit oppose ces deux positions
+  et retirer l'une ou l'autre le leve (meme propriete que le temoin E50-d-p2-wrong12 du sous-agent).
+- Les listes completes des temoins (dl/tem_*_liste.tsv, 1,7 million de lignes a v >= 1) sont supprimees apres ce
+  verdict ; elles se refont par : W28_VLISTE=1 node work/W28-V/verif_dlots.js <lot> 0 1 work/W28-V/dl/tem_<lot> work/W28-V/dl_temoins_<lot>.txt

@@ -1,0 +1,4 @@
+verif_w25b_p2.js delta -1 lot ARG -- 19/12/2026 11:27:43 ; jeux de lags 68, configurations (jeux de lags x classes de g) 376 ; flux Gromark nul : indice 0
+K4 : requetes 104858880, systemes coherents a 4 verifications ou plus 175285 [4:133193 5:41903 6:185 7:4] (22 s)
+M01 : requetes 104858880, systemes coherents a 4 verifications ou plus 725287 [4:718772 5:6350 6:164 7:1] (42 s)
+M02 : requetes 104858880, systemes coherents a 4 verifications ou plus 711452 [4:707337 5:3742 6:366 7:7] (68 s)

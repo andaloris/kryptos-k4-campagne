@@ -1,0 +1,17 @@
+fini ou temps ecoule ; tranches restantes : 0 ; duree 12 s
+C:\Users\utilisateur\Desktop\k4-campagne\work\W28-A\dlots28.js:129
+  const bc = sumA(Gs, 'baseCnt', NT * 98 * HV), cc = sumA(Gs, 'candCnt', NT * NJ * HV);
+             ^
+
+ReferenceError: Cannot access 'sumA' before initialization
+    at merge (C:\Users\utilisateur\Desktop\k4-campagne\work\W28-A\dlots28.js:129:14)
+    at Object.<anonymous> (C:\Users\utilisateur\Desktop\k4-campagne\work\W28-A\dlots28.js:118:36)
+    at Module._compile (node:internal/modules/cjs/loader:1871:14)
+    at Object..js (node:internal/modules/cjs/loader:2002:10)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.18.0

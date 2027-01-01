@@ -1,0 +1,25 @@
+texte	variante	cycles	nb_coherents
+D7T1	SKS flux@1 V ea+ eb+	9	1
+D7T1	SKS flux@1 V ea+ eb+	10	1
+D7T1	SKS flux@1 V ea+ eb+	12	1
+D7T2	KKS flux@1 W ea- eb-	8	1
+D7T2	KKS flux@1 W ea- eb-	10	1
+D7T2	KKS flux@1 B ea+ eb-	8	1
+D7T2	KKS flux@1 B ea+ eb-	10	1
+D7T2	KKS flux@2 V ea- eb-	8	1
+D7T2	KKS flux@2 V ea- eb-	10	1
+D7T2	KKS flux@2 B ea+ eb-	8	1
+D7T2	KKS flux@2 B ea+ eb-	10	1
+D7T3	SSK flux@3 W ea+ eb-	8	2
+D7T3	SSK flux@3 W ea- eb+	8	2
+D7T4	KSK flux@2 V ea- eb-	7	1
+D7T5	SKS flux@2 B ea+ eb+	9	1
+D7T5	KSS flux@1 B ea+ eb+	9	2
+D7T5	KSS flux@1 B ea+ eb+	11	2
+D7T5	KSS flux@1 B ea- eb-	9	2
+D7T5	KSS flux@1 B ea- eb-	11	2
+D7T5	KSK flux@1 B ea+ eb+	9	1
+D7T5	KKS flux@1 W ea- eb+	9	1
+D7T5	KKS flux@1 B ea+ eb+	9	1
+D7T5	KKS flux@2 V ea- eb+	9	1
+D7T5	KKS flux@2 B ea+ eb+	9	1

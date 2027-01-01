@@ -1,0 +1,17 @@
+texte	lot	flux	p	v	nombre
+X2	A=rot2,B=route	0	16	9	1
+X2	A=rot2,B=route	2	16	9	1
+X3	A=rot2,B=route	0	12	12	1
+X3	A=rot2,B=route	0	13	11	1
+X3	A=rot2,B=route	0	13	12	1
+X3	A=rot2,B=route	0	15	9	4
+X3	A=rot2,B=route	0	15	10	1
+X3	A=rot2,B=route	1	12	12	1
+X3	A=rot2,B=route	1	16	8	1
+X3	A=rot2,B=route	2	12	12	1
+X3	A=rot2,B=route	2	13	11	1
+X3	A=rot2,B=route	2	13	12	1
+X3	A=rot2,B=route	2	15	9	4
+X3	A=rot2,B=route	2	15	10	1
+X3	A=rot2,B=route	3	12	12	1
+X3	A=rot2,B=route	3	16	8	1

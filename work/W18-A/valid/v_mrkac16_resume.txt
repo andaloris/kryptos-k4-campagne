@@ -1,0 +1,10 @@
+lot v_mrkac16 (M) RK,AC jeu base
+flux : 60 x 96 ; cellules 46080 ; testables 14916 ; mortes 14892 ; duree 0.3 s
+K4 coherent 29028 (dont testables 24, v>=6 testables 0) ; melanges coherents min-moy-max 28378-29071.9-29779 ; rang K4 11/21
+rang equitable leave-one-out : K4 24, melanges 26-50.7-98 ; rang 21/21
+histogramme v (K4 coherent TESTABLE) : 0:3 1:20 2:1
+histogramme v (K4 coherent, toutes) : 0:29007 1:20 2:1
+histogramme v (melanges coherents testables LOO, somme) : 0:87 1:919 2:8
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 24 ; meilleur score K4 aucun
+coherentes par texte : 29028 29139 28829 29632 29190 28969 29679 29386 29779 28585 28520 28630 28810 29546 28378 28666 29385 28956 29440 29126 28792

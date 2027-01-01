@@ -1,0 +1,10 @@
+partie 1, F1 : valeurs identiques 42, ecarts 0
+partie 1, F2 : valeurs identiques 42, ecarts 0
+partie 1, F3 : valeurs identiques 42, ecarts 0
+partie 2, AAA (21 textes) : valeurs identiques 5, ecarts 0 ; K4 []
+partie 2, AAR (21 textes) : valeurs identiques 27, ecarts 0 ; K4 [4:33 5:1]
+partie 2, AAG (21 textes) : valeurs identiques 55, ecarts 0 ; K4 [4:968 5:39]
+partie 2, ARR (21 textes) : valeurs identiques 58, ecarts 0 ; K4 [4:1922 5:31 6:3]
+partie 2, ARG (21 textes) : valeurs identiques 84, ecarts 0 ; K4 [4:133172 5:41886 6:184 7:4]
+partie 2, AGG (21 textes) : valeurs identiques 98, ecarts 0 ; K4 [4:788080 5:179985 6:3885 8:1]
+TOTAL partie 2 : valeurs identiques 327, ecarts 0

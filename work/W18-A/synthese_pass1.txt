@@ -1,0 +1,71 @@
+lot	jeu	cellules	testables	K4 coherent	K4 coh. testables	v>=6 testables	v max (testables)	alertes	melanges moy	melanges max	rang K4	lectures>=30 fenetres	meilleur score	LOO K4 / mel min-moy-max / rang	attention e<4
+L0_C_GR	base	884328	884328	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L0_C_PG	base	2300	2300	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L0_C_RK	base	69720	69720	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L0_P_AC	base	384	275	108	1	0	2	0	106.5	108	1	0/1	aucun	1 0 0.3 2 2	false
+L0_P_ACRK	base	13386240	9568203	3725091	12182	0	2	0	3729824	3755901	15	0/12182	aucun	12182 5804 11993.7 20450 10	false
+L0_P_GR	base	884328	884328	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L0_P_PG	base	2300	2300	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L0_P_RK	base	69720	69720	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L0_P_RKRK2070	base	17131320	17131320	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L1_P_RKRK	base	1215149880	1215149880	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L2_P_ACGR	base	169790976	121602165	47300721	162465	0	3	0	47265402	47370042	11	0/162465	aucun	162465 85682 140629.5 185706 5	false
+L2_P_GRGR	base	195508118568	195508118568	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L2_P_GRRK	base	30827674080	30827674080	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L3_C_GRGR	base	195508118568	195508118568	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L3_C_GRRK	base	30827674080	30827674080	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L3_C_RKRK	base	1215149880	1215149880	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L4_C_PGGR	base	1016977200	1016977200	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L4_C_PGPG	base	1320200	1320200	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L4_C_PGRK	base	80178000	80178000	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L4_P_ACPG	base	441600	316198	123138	498	0	2	0	122553.1	124012	8	0/498	aucun	498 172 358.0 908 6	false
+L4_P_PGGR	base	1016977200	1016977200	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L4_P_PGPG	base	1320200	1320200	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L4_P_PGRK	base	80178000	80178000	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_GRAC	base	169790976	115917474	48961849	456893	0	4	0	49050400	50401792	11	0/456893	aucun	456893 230051 388450.5 574561 5	false
+L5_M_GRGR	base	391016237136	391016237136	0	0	0	-1	0	0.5	2	8	0/0	aucun	0 0 0.5 2 8	false
+L5_M_GRPG	base	1016977200	1016977200	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_GRRK	base	30827674080	30827674080	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_PGAC	base	441600	305846	126836	1052	0	2	0	126441.7	129574	9	0/1052	aucun	1052 352 843.5 1496 6	false
+L5_M_PGGR	base	1016977200	1016977200	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_PGPG	base	2640400	2640400	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_PGRK	base	80178000	80178000	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_RKAC	base	13386240	9274300	3855912	29871	0	3	0	3850032.6	3950165	9	0/29871	aucun	29871 10500 22178.9 39070 5	false
+L5_M_RKGR	base	30827674080	30827674080	0	0	0	-1	0	0.1	1	2	0/0	aucun	0 0 0.1 1 2	false
+L5_M_RKPG	base	80178000	80178000	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+L5_M_RKRK	base	2430299760	2430299760	0	0	0	-1	0	0	0	1	0/0	aucun	0 0 0.0 0 1	false
+
+JEUX A UNE LETTRE RETIREE : somme sur les 24 jeux (K4 coherent testable ; v max atteint ; alertes ; jeux avec texte a moins de 4 aretes)
+lot	jeux	K4 coherent (somme)	K4 coh. testables (somme)	v>=6 testables (somme)	v max testables	alertes (somme)	max melanges moy.	jeux a attention
+L0_C_GR	24	0	0	0	-1	0	0.0	0
+L0_C_PG	24	0	0	0	-1	0	0.0	0
+L0_C_RK	24	0	0	0	-1	0	0.0	0
+L0_P_AC	24	2612	27	0	2	0	117.1	0
+L0_P_ACRK	24	90230451	433387	0	3	0	4060153.6	0
+L0_P_GR	24	0	0	0	-1	0	0.0	0
+L0_P_PG	24	0	0	0	-1	0	0.0	0
+L0_P_RK	24	0	0	0	-1	0	0.0	0
+L1_P_RKRK	24	0	0	0	-1	0	0.0	0
+L2_P_GRGR	24	0	0	0	-1	0	0.0	0
+L2_P_GRRK	24	0	0	0	-1	0	0.0	0
+L3_C_GRGR	24	0	0	0	-1	0	1.7	0
+L3_C_GRRK	24	0	0	0	-1	0	1.3	0
+L3_C_RKRK	24	0	0	0	-1	0	0.1	0
+L4_C_PGGR	24	0	0	0	-1	0	0.1	0
+L4_C_PGPG	24	0	0	0	-1	0	0.0	0
+L4_C_PGRK	24	0	0	0	-1	0	0.0	0
+L4_P_ACPG	24	2981690	16836	0	2	0	134576.4	0
+L4_P_PGGR	24	0	0	0	-1	0	0.0	0
+L4_P_PGPG	24	0	0	0	-1	0	0.0	0
+L4_P_PGRK	24	0	0	0	-1	0	0.0	0
+L5_M_GRGR	24	22	22	1	6	0	8.2	0
+L5_M_GRPG	24	0	0	0	-1	0	0.0	0
+L5_M_GRRK	24	54	54	0	5	0	0.6	0
+L5_M_PGAC	24	3084862	29650	0	3	0	135846.3	0
+L5_M_PGGR	24	0	0	0	-1	0	0.0	0
+L5_M_PGPG	24	0	0	0	-1	0	0.0	0
+L5_M_PGRK	24	0	0	0	-1	0	0.0	0
+L5_M_RKAC	24	93791285	873634	0	3	0	4077093.3	0
+L5_M_RKGR	24	0	0	0	-1	0	0.5	0
+L5_M_RKPG	24	0	0	0	-1	0	0.0	0
+L5_M_RKRK	24	0	0	0	-1	0	0.1	0

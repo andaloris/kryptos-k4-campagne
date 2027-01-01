@@ -1,0 +1,8 @@
+== E5-T1
+  double couche: 5076 combinaisons (p1+p2<=19), 0 compatibles
+  alphabet masque: 42 combinaisons, 0 compatibles
+== E5-T2
+  HIT double couche p1=8 std/V cle~FJUJMTYG | p2=11 KRYPTOS/B cle~AYLZSIEKNMZ | contraintes=6
+  HIT double couche p1=8 std/R cle~VRGROHCU | p2=11 KRYPTOS/B cle~AYLZSIEKNMZ | contraintes=6
+  double couche: 5076 combinaisons (p1+p2<=19), 2 compatibles
+  alphabet masque: 42 combinaisons, 0 compatibles

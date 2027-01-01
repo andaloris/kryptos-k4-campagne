@@ -1,0 +1,2 @@
+verif_w24a2.js ARR -- 19/12/2026 06:17:02
+V4 : requetes 19242720, systemes coherents a 4 verifications ou plus 1902 [4:1668 5:156 6:1 9:77] (1 s)

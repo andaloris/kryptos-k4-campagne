@@ -1,0 +1,1 @@
+naif 1 systemes ; solveur 1 ; seulement naif 0 ; seulement solveur 0 : IDENTIQUES

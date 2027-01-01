@@ -1,0 +1,4 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+XR1	0	-6.172	kry-S p1=32 p2=4 h=0 route_w=17_mk=0_id=38_idx=0_direct#4462	-6.583	std-S p1=22 p2=10 h=0 route_w=40_mk=1_id=25_idx=1_inverse#12168
+XR2	0	-6.317	kry-S p1=18 p2=18 h=0 route_w=36_mk=1_id=4_idx=0_direct#10802	-6.398	kry-S p1=18 p2=18 h=0 route_w=36_mk=1_id=4_idx=0_direct#10802
+XR3	0	-6.223	kry-S p1=5 p2=26 h=0 route_w=11_mk=0_id=37_idx=1_inverse#2837	-6.368	kry-D p1=2 p2=29 h=0 route_w=46_mk=1_id=35_idx=1_inverse#14145

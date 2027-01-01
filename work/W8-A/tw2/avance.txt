@@ -1,0 +1,27 @@
+A1b fini 23:45:06
+A1d fini 23:45:06
+A1a fini 23:45:06
+A1c fini 23:45:07
+A2 A2b.txt fini en 9 s
+A2b fini 23:45:14
+A2 A2a.txt fini en 10 s
+A2a fini 23:45:14
+A2 A2c.txt fini en 10 s
+A2c fini 23:45:17
+A4a fini 23:45:23
+A5a fini 23:45:25
+A5b fini 23:45:27
+A5c fini 23:45:29
+A4b fini 23:45:31
+A4c fini 23:45:32
+A6b fini 23:45:33
+A6a fini 23:45:33
+A4d fini 23:45:34
+A7a fini 23:45:34
+A7b fini 23:45:35
+A7c fini 23:45:37
+A7d fini 23:45:37
+A3 A3a.txt fini en 53 s
+A3a fini 23:46:00
+A3 A3b.txt fini en 54 s
+A3b fini 23:46:01

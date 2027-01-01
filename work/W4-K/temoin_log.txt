@@ -1,0 +1,17 @@
+﻿132 mots, 870 couples (mot, phase), 5220 couches possibles
+jeu reduit pour les temoins : 1500 transpositions distinctes (1625 nominales)
+TEMOIN 1 plante : double rotation w1=11 s1=0 w2=9 s2=1 ; Vig/KRY/SHADOW+2 AVANT puis Beau/std/LANGLEY+4 APRES -> QPWHPRUWCJYNGTGZCQTMAVAJIDKIZEYUOFBNMAIBCFGNIRCEZHKSHRCJHMUORZOHHZOIRTCBTAOPUAMYFEMYOWVNOEHZYQZWC
+temoin 1 : 1500 transpositions distinctes x 8,176E+007 empilements = 1,226E+011 configurations, 9 s
+  ont passe la 1re lettre : 4723518757 (attendu par hasard 4,717E+009)
+  lettres justes d'affilee -> nombre de configurations : 6:302(att 381,7) 7:10(att 14,7) 8:0(att 0,6) 9:0(att 0,0) 10:0(att 0,0) 11:0(att 0,0)
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+TEMOIN 1 : RETROUVE (1 description(s) donnent le clair exact, 1 passage(s) en tout)
+  ex. double rotation w1=11 s1=0 w2=9 s2=1 T | couches=2 avant_transpo=1 | Vig/KRY/SHADOW+2 puis Beau/std/LANGLEY+4
+TEMOIN 2 plante : colonnes w=5 ordre 3,0,4,1,2 sens 1 inverse ; Var/KRY/INVISIBLE+5 puis Vig/std/CLOCK+1, toutes deux APRES -> QGSDHKWHZYHRXVIZAKURFWQEXTDNFZFXOTBCMURZGXDPMKSKUUPBNHOYYSDWNTWFXJYSTGTMOZFFJNWNCNPQMGSGDZRRSDLPQ
+temoin 2 : 1500 transpositions distinctes x 8,176E+007 empilements = 1,226E+011 configurations, 9 s
+  ont passe la 1re lettre : 4693149867 (attendu par hasard 4,717E+009)
+  lettres justes d'affilee -> nombre de configurations : 6:390(att 381,7) 7:18(att 14,7) 8:0(att 0,6) 9:0(att 0,0) 10:0(att 0,0) 11:0(att 0,0)
+  maximum : 24 lettres sur 24 ; passages 24/24 : 12
+TEMOIN 2 : RETROUVE (1 description(s) donnent le clair exact, 12 passage(s) en tout)
+  ex. colonnes w=5 ordre=3,0,2,1,4 sens=1 inverse | couches=2 avant_transpo=0 | Var/KRY/INVISIBLE+5 puis Vig/std/LOWER+0
+TEMOINS : tous retrouves

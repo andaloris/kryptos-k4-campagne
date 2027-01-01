@@ -1,0 +1,3 @@
+TR2_1	RETROUVE	v attendu 23 v solveur 23 lettres fixees 90 erreurs 0 (24 connues justes : 24/24)
+TR2_2	RETROUVE	v attendu 23 v solveur 23 lettres fixees 82 erreurs 0 (24 connues justes : 24/24)
+BILAN R2 : testables 2, retrouves 2, non testables 0

@@ -1,0 +1,7 @@
+#D2 fam=a mode=base alphabets=[132721,134721)
+TEXT	S2	exact_distinct=0	one_error_distinct=2	non_testable=0	bug=0
+HIT	S2	fama	set0	kind1	rem1	comb1	sgn-1	LP=47	par=0	npar=1	chk=4	alpha=DEUTEROTOKY:DEUTROKYABCFGHIJLMNPQSVWXZ	fixed=36	nq=30	avg=-5,80	clair=................IVNRXEVSTNORTHEAST.............................BERLINCLOCKIREWXVG................
+HIT	S2	fama	set0	kind1	rem19	comb1	sgn-1	LP=47	par=0	npar=1	chk=4	alpha=DEUTEROTOKY:DEUTROKYABCFGHIJLMNPQSVWXZ	fixed=36	nq=30	avg=-5,92	clair=................IVNRXEASTNORTHEAST.............................BERLINVLOCKIREWXVG................
+HIT	S2	fama	set0	kind1	rem10	comb0	sgn-1	LP=35	par=14	npar=1	chk=4	alpha=DETACHMENTS:DETACHMNSBFGIJKLOPQRUVWXYZ	fixed=46	nq=34	avg=-6,43	clair=HUDJ.................EASTNORTHEXSTTSDFR.................VEWWPEZBERLINCLOCK.................ETDGQY
+HIT	S2	fama	set0	kind1	rem16	comb0	sgn-1	LP=35	par=14	npar=1	chk=4	alpha=DETACHMENTS:DETACHMNSBFGIJKLOPQRUVWXYZ	fixed=46	nq=34	avg=-6,06	clair=HUDJ.................EASTNORTHEASTTSDFR.................VEWWPEZBERVINCLOCK.................ETDGQY
+#FIN

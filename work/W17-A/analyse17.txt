@@ -1,0 +1,57 @@
+== A1 : jeux 25 ; systemes testes par texte et par jeu (base) 28952 ; total sur les jeux x 21 textes 13998936
+(a) jeu de base, par niveau de verifications k : K4 | melanges min/moy/max | rang K4 (1+nb melanges strictement au-dessus) | melanges egaux a K4
+  k=1 : K4 232 | 184 / 226.9 / 256 | rang 8/21 | egaux 0
+  k=2 : K4 5 | 0 / 2.9 / 6 | rang 3/21 | egaux 1
+  k=3 : K4 0 | 0 / 0.6 / 2 | rang 10/21 | egaux 11
+(b) niveau maximal de verifications d'un systeme coherent : K4 | melanges (max sur 20) | nb de melanges au niveau de K4 ou plus, par jeu
+  0:2|3|19  1:2|3|19  2:2|3|19  3:2|3|20  4:2|3|20  5:2|3|20  6:2|3|20  7:2|3|20  8:2|3|20  9:2|3|20  10:3|3|7  11:2|3|20  12:2|3|20  13:2|3|20  14:2|3|20  15:3|3|7  16:2|3|20  17:2|3|20  18:2|3|20  19:2|3|20  20:2|3|20  21:2|3|20  22:2|2|20  23:2|3|20  24:2|3|20
+(c) K4 jeu de base : systemes coherents a >= 6 verifications : 0 (niveau max 2, melanges max 3) -> MORT sur le critere de la consigne
+    K4, jeux (hors base) avec systemes coherents a >= 6 : aucun
+    Critere ALERTE (a) K4 a >= 8 verifications : aucun systeme de K4 a >= 8 sur les 25 jeux
+    Lectures (jeu de base, systemes coherents a >= 4 verifications, au moins 30 fenetres) : K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; systemes lus (tous textes) 0
+    Critere ALERTE (b) lecture : non declenche
+    Lectures sur les 25 jeux : K4 aucune ; meilleur melange aucune
+
+== A2 : jeux 25 ; systemes testes par texte et par jeu (base) 3888 ; total sur les jeux x 21 textes 1822968
+(a) jeu de base, par niveau de verifications k : K4 | melanges min/moy/max | rang K4 (1+nb melanges strictement au-dessus) | melanges egaux a K4
+  k=1 : K4 26 | 20 / 32.6 / 50 | rang 16/21 | egaux 1
+  k=2 : K4 0 | 0 / 1.2 / 8 | rang 14/21 | egaux 7
+  k=3 : K4 0 | 0 / 0.1 / 1 | rang 2/21 | egaux 19
+(b) niveau maximal de verifications d'un systeme coherent : K4 | melanges (max sur 20) | nb de melanges au niveau de K4 ou plus, par jeu
+  0:1|3|20  1:1|2|20  2:1|2|20  3:1|4|20  4:1|2|20  5:2|3|10  6:2|2|11  7:2|2|10  8:2|4|11  9:2|4|13  10:1|2|20  11:2|2|6  12:1|2|20  13:1|2|20  14:1|3|20  15:1|2|20  16:2|4|13  17:1|2|20  18:1|2|20  19:1|2|20  20:2|2|10  21:2|4|12  22:2|4|14  23:2|2|12  24:2|2|9
+(c) K4 jeu de base : systemes coherents a >= 6 verifications : 0 (niveau max 1, melanges max 3) -> MORT sur le critere de la consigne
+    K4, jeux (hors base) avec systemes coherents a >= 6 : aucun
+    Critere ALERTE (a) K4 a >= 8 verifications : aucun systeme de K4 a >= 8 sur les 25 jeux
+    Lectures (jeu de base, systemes coherents a >= 4 verifications, au moins 30 fenetres) : K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; systemes lus (tous textes) 0
+    Critere ALERTE (b) lecture : non declenche
+    Lectures sur les 25 jeux : K4 aucune ; meilleur melange aucune
+
+== A3 : jeux 25 ; systemes testes par texte et par jeu (base) 26200 ; total sur les jeux x 21 textes 12684000
+(a) jeu de base, par niveau de verifications k : K4 | melanges min/moy/max | rang K4 (1+nb melanges strictement au-dessus) | melanges egaux a K4
+  k=1 : K4 140 | 144 / 206.1 / 296 | rang 21/21 | egaux 0
+  k=2 : K4 2 | 0 / 1.8 / 7 | rang 9/21 | egaux 1
+(b) niveau maximal de verifications d'un systeme coherent : K4 | melanges (max sur 20) | nb de melanges au niveau de K4 ou plus, par jeu
+  0:2|2|11  1:1|2|20  2:2|2|10  3:2|3|14  4:2|2|13  5:2|3|14  6:2|3|15  7:2|2|18  8:2|2|15  9:2|3|14  10:1|2|20  11:1|2|20  12:2|3|16  13:2|2|20  14:1|3|20  15:1|2|20  16:2|3|15  17:2|3|14  18:2|2|14  19:2|3|17  20:2|3|17  21:2|2|10  22:2|3|17  23:2|2|13  24:2|3|14
+(c) K4 jeu de base : systemes coherents a >= 6 verifications : 0 (niveau max 2, melanges max 2) -> MORT sur le critere de la consigne
+    K4, jeux (hors base) avec systemes coherents a >= 6 : aucun
+    Critere ALERTE (a) K4 a >= 8 verifications : aucun systeme de K4 a >= 8 sur les 25 jeux
+    Lectures (jeu de base, systemes coherents a >= 4 verifications, au moins 30 fenetres) : K4 aucune lecture >= 30 fenetres ; meilleur melange aucune ; systemes lus (tous textes) 0
+    Critere ALERTE (b) lecture : non declenche
+    Lectures sur les 25 jeux : K4 aucune ; meilleur melange aucune
+
+== A4 : jeux 1 ; systemes testes par texte et par jeu (base) 233462592 ; total sur les jeux x 21 textes 4902714432
+(a) jeu de base, par niveau de verifications k : K4 | melanges min/moy/max | rang K4 (1+nb melanges strictement au-dessus) | melanges egaux a K4
+  k=1 : K4 1864254 | 1519041 / 1726734.5 / 2001398 | rang 5/21 | egaux 0
+  k=2 : K4 17626 | 13216 / 15669.9 / 18896 | rang 3/21 | egaux 0
+  k=3 : K4 1509 | 1029 / 1937.0 / 3458 | rang 19/21 | egaux 0
+  k=4 : K4 15 | 10 / 29.4 / 78 | rang 16/21 | egaux 0
+  k=5 : K4 1 | 0 / 1.7 / 10 | rang 9/21 | egaux 6
+(b) niveau maximal de verifications d'un systeme coherent : K4 | melanges (max sur 20) | nb de melanges au niveau de K4 ou plus, par jeu
+  0:5|5|14
+(c) K4 jeu de base : systemes coherents a >= 6 verifications : 0 (niveau max 5, melanges max 5) -> MORT sur le critere de la consigne
+    K4, jeux (hors base) avec systemes coherents a >= 6 : aucun
+    Critere ALERTE (a) K4 a >= 8 verifications : aucun systeme de K4 a >= 8 sur les 1 jeux
+    Lectures (jeu de base, systemes coherents a >= 4 verifications, au moins 30 fenetres) : K4 -7.84 (76 fenetres, 10,11 GR2_25220) ; meilleur melange -7.36 ; systemes lus (tous textes) 639
+    Critere ALERTE (b) lecture : non declenche
+    Lectures sur les 25 jeux : K4 -7.84 (jeu 0, 10,11 GR2_25220, verifs 4) ; meilleur melange -7.36
+

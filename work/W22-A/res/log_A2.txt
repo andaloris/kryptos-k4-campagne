@@ -1,0 +1,13 @@
+lot A2 place P (X2) AP x AC jeu 24 lettres
+cellules 26880 ; testables 9818 ; mortes (testables ou K4 incoherent) 9729 ; duree 0.1 s
+K4 coherent 15211 (dont testables 89, v>=6 testables 0) ; melanges coherents min-moy-max 15145-15210.8-15292 ; rang K4 12/21
+rang equitable leave-one-out : K4 89, melanges 69-86.4-109
+histogramme v (K4 coherent TESTABLE) : 0:2 1:84 2:3
+histogramme v (K4 coherent, toutes) : 0:15118 1:90 2:3
+histogramme v (melanges coherents testables LOO, somme) : 0:19 1:1655 2:54
+ALERTES (K4 coherent, v>=6, aucun melange) : 0
+lecture directe : cellules K4 testables lues 89 sur 89 (>=30 fenetres : 0) ; meilleur score K4 aucun (moins de 30 fenetres lisibles partout)
+K4 coherent par decalage (indice lag : nb, v max) : 1:210/v0 2:216/v1 3:215/v0 4:223/v1 5:223/v1 6:216/v1 7:447/v1 8:566/v0 9:644/v0 10:709/v0 11:754/v0 12:768/v0 30:768/v0 31:752/v0 32:714/v0 33:655/v0 34:598/v0 35:547/v0 36:450/v0 37:248/v1 38:247/v1 39:216/v1 40:213/v0 41:215/v2 42:211/v1 43:213/v0 44:215/v1 45:213/v2 46:224/v1 47:231/v1 48:224/v1 49:656/v0 50:703/v0 51:739/v0 52:768/v0 
+coherentes par texte (K4 puis M01-M20) : 15211 15292 15174 15172 15220 15192 15246 15178 15262 15211 15222 15155 15224 15234 15180 15145 15219 15207 15216 15249 15217
+par texte, coherentes LOO-testables a v>=3 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+par texte, a v>=6 (toutes coherentes) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

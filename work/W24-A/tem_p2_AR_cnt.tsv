@@ -1,0 +1,8 @@
+texte	v	systemes_coherents
+AR_1	23	1
+AR_2	23	1
+AR_3	6	133
+AR_1	total_v>=4	1
+AR_2	total_v>=4	1
+AR_3	total_v>=4	133
+AR_4	total_v>=4	0

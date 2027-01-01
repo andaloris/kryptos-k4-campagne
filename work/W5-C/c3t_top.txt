@@ -1,0 +1,21 @@
+coincidences	flux	transposition
+41	standard C-P	colonnes w=8 ordre=37046512 sens=1 direct
+41	standard C-P	colonnes w=8 ordre=03746512 sens=1 direct
+41	standard C-P	colonnes w=8 ordre=30746512 sens=1 direct
+37	standard C-P	colonnes w=8 ordre=70563412 sens=0 direct
+36	standard C-P	colonnes w=8 ordre=47036512 sens=1 direct
+35	standard C-P	colonnes w=8 ordre=70463512 sens=0 direct
+35	standard C-P	colonnes w=8 ordre=57046312 sens=1 direct
+35	standard C+P	colonnes w=8 ordre=47130652 sens=0 direct
+35	standard C-P	colonnes w=8 ordre=70263415 sens=0 direct
+34	standard C+P	colonnes w=8 ordre=73510426 sens=0 direct
+34	standard C+P	colonnes w=8 ordre=74510326 sens=0 direct
+34	standard C-P	colonnes w=8 ordre=03647512 sens=1 direct
+34	standard C-P	colonnes w=8 ordre=40736512 sens=1 direct
+34	standard C-P	colonnes w=8 ordre=50746312 sens=1 direct
+34	standard C+P	colonnes w=8 ordre=73140652 sens=0 direct
+34	KRYPTOS C-P	colonnes w=8 ordre=12756403 sens=1 direct
+34	KRYPTOS C-P	colonnes w=8 ordre=27013465 sens=0 direct
+34	KRYPTOS C-P	colonnes w=8 ordre=36254710 sens=1 direct
+33	standard C-P	colonnes w=8 ordre=04736512 sens=1 direct
+33	standard C-P	colonnes w=8 ordre=73046512 sens=1 direct

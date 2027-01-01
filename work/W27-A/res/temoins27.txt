@@ -1,0 +1,86 @@
+TEMOINS W27-A 19/12/2026 13:35:16
+A  M,V,AC tab0 p5 L7 s1 delta1 g34 [delta+1 g=34 (bord bas)]
+   classe g0=34 (23 g) ; equations 24 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  V,M,AC tab1 p11 L33 s-1 delta1 g63 [delta+1 g=63 (bord haut), KRYPTOS, signe -]
+   classe g0=42 (22 g) ; equations 12 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+A  M,AC,V tab0 p8 L30 s1 delta1 g40 [delta+1 g tombe sur une lettre lue (z=g, equation retiree)]
+   classe g0=40 (1 g) ; equations 14 ; v attendu 0 ; v solveur 0 ; melanges coherents 13/20 -> NON TESTABLE ; TROUVE
+A  M,V,AC tab1 p3 L30 s-1 delta1 g38 [delta+1 g ENTRE les sources du 2e mot (34..44)]
+   classe g0=38 (1 g) ; equations 14 ; v attendu 1 ; v solveur 1 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  V,M,AC tab0 p2 L1 s1 delta1 g48 [delta+1 L=1 p=2 g avant toutes les sources]
+   classe g0=34 (29 g) ; equations 24 ; v attendu 8 ; v solveur 8 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  M,V,AC tab0 p12 L60 s1 delta1 g55 [delta+1 p=12 L=60]
+   classe g0=34 (30 g) ; equations 11 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+A  M,AC,V tab1 p1 L2 s-1 delta1 g62 [delta+1 p=1 L=2 KRYPTOS signe -]
+   classe g0=62 (1 g) ; equations 23 ; v attendu 11 ; v solveur 11 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  M,V,AC tab0 p6 L96 s1 delta1 g50 [delta+1 L=96 (hors portee : aucune equation)]
+   classe g0=34 (30 g) ; equations 0 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+A  V,M,AC tab0 p4 L20 s1 delta1 g47 [delta+1 g=47 apres les sources z=44..54 (milieu)]
+   classe g0=47 (1 g) ; equations 23 ; v attendu 5 ; v solveur 5 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  M,V,AC tab0 p5 L7 s1 delta-1 g34 [delta-1 g=34 (bord bas)]
+   classe g0=34 (22 g) ; equations 24 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  V,M,AC tab1 p11 L33 s-1 delta-1 g62 [delta-1 g=62 (bord haut), KRYPTOS, signe -]
+   classe g0=40 (23 g) ; equations 12 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+A  M,AC,V tab0 p8 L30 s1 delta-1 g38 [delta-1 g ENTRE les sources du 2e mot (32..42)]
+   classe g0=38 (1 g) ; equations 15 ; v attendu 0 ; v solveur 0 ; melanges coherents 10/20 -> NON TESTABLE ; TROUVE
+A  M,V,AC tab1 p3 L28 s-1 delta-1 g35 [delta-1 g=35 KRYPTOS signe -]
+   classe g0=35 (1 g) ; equations 17 ; v attendu 2 ; v solveur 2 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  V,M,AC tab0 p2 L1 s1 delta-1 g50 [delta-1 L=1 p=2]
+   classe g0=34 (28 g) ; equations 24 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  M,AC,V tab1 p1 L4 s-1 delta-1 g62 [delta-1 p=1 L=4 g=62]
+   classe g0=62 (1 g) ; equations 24 ; v attendu 11 ; v solveur 11 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  M,V,AC tab0 p12 L60 s1 delta-1 g55 [delta-1 p=12 L=60]
+   classe g0=34 (29 g) ; equations 11 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+A  M,V,AC tab0 p5 L7 s1 delta0 g-1 [delta 0 (regression de forme)]
+   classe g0=-1 (1 g) ; equations 24 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+A  V,M,AC tab1 p9 L33 s-1 delta0 g-1 [delta 0 KRYPTOS signe -]
+   classe g0=-1 (1 g) ; equations 12 ; v attendu 0 ; v solveur 0 ; melanges coherents 18/20 -> NON TESTABLE ; TROUVE
+A  M,AC,V tab0 p4 L12 s1 delta0 g-1 [delta 0]
+   classe g0=-1 (1 g) ; equations 24 ; v attendu 8 ; v solveur 8 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O1 V,AC,M tab0 p5 L6 s1 delta1 g34 [delta+1 g=34]
+   classe g0=34 (24 g) ; equations 24 ; v attendu 1 ; v solveur 1 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O1 V,AC,M tab1 p12 L33 s-1 delta1 g63 [delta+1 g=63 KRYPTOS signe - p=12]
+   classe g0=42 (22 g) ; equations 12 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+B O1 V,AC,M tab0 p3 L30 s1 delta1 g38 [delta+1 g ENTRE les sources (34..44)]
+   classe g0=38 (1 g) ; equations 14 ; v attendu 1 ; v solveur 1 ; melanges coherents 15/20 -> NON TESTABLE ; TROUVE
+B O1 V,AC,M tab0 p2 L30 s-1 delta1 g40 [delta+1 g tombe sur une source (z=g)]
+   classe g0=40 (1 g) ; equations 14 ; v attendu 1 ; v solveur 1 ; melanges coherents 11/20 -> NON TESTABLE ; TROUVE
+B O2 AC,V,M tab0 p4 L9 s1 delta1 g45 [delta+1 g=45]
+   classe g0=34 (21 g) ; equations 24 ; v attendu 1 ; v solveur 1 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O2 AC,V,M tab1 p7 L30 s-1 delta1 g36 [delta+1 g=36 KRYPTOS signe -]
+   classe g0=36 (1 g) ; equations 14 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+B O2 AC,V,M tab0 p1 L2 s1 delta1 g62 [delta+1 p=1 L=2 g=62]
+   classe g0=62 (1 g) ; equations 23 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O3 AC,M,V tab0 p3 L9 s1 delta1 g34 [delta+1 g=34 p=3]
+   classe g0=34 (21 g) ; equations 24 ; v attendu 6 ; v solveur 6 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O3 AC,M,V tab1 p2 L30 s-1 delta1 g38 [delta+1 g ENTRE les sources, KRYPTOS signe -]
+   classe g0=38 (1 g) ; equations 14 ; v attendu 0 ; v solveur 0 ; melanges coherents 13/20 -> NON TESTABLE ; TROUVE
+B O3 AC,M,V tab0 p1 L30 s1 delta1 g40 [delta+1 g tombe sur une source p=1]
+   classe g0=40 (1 g) ; equations 14 ; v attendu 1 ; v solveur 1 ; melanges coherents 5/20 -> NON TESTABLE ; TROUVE
+B O3 AC,M,V tab0 p3 L2 s-1 delta1 g63 [delta+1 g=63 L=2]
+   classe g0=63 (1 g) ; equations 23 ; v attendu 4 ; v solveur 4 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O1 V,AC,M tab0 p5 L6 s1 delta-1 g34 [delta-1 g=34]
+   classe g0=34 (23 g) ; equations 24 ; v attendu 1 ; v solveur 1 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O1 V,AC,M tab1 p12 L33 s-1 delta-1 g62 [delta-1 g=62 KRYPTOS signe -]
+   classe g0=40 (23 g) ; equations 12 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+B O1 V,AC,M tab0 p3 L30 s1 delta-1 g38 [delta-1 g ENTRE les sources (32..42)]
+   classe g0=38 (1 g) ; equations 15 ; v attendu 0 ; v solveur 0 ; melanges coherents 8/20 -> NON TESTABLE ; TROUVE
+B O2 AC,V,M tab0 p4 L9 s1 delta-1 g45 [delta-1 g=45]
+   classe g0=34 (20 g) ; equations 24 ; v attendu 3 ; v solveur 3 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O2 AC,V,M tab1 p7 L30 s-1 delta-1 g36 [delta-1 g=36 KRYPTOS signe -]
+   classe g0=36 (1 g) ; equations 15 ; v attendu 0 ; v solveur 0 ; melanges coherents 20/20 -> NON TESTABLE ; TROUVE
+B O2 AC,V,M tab0 p1 L2 s1 delta-1 g62 [delta-1 p=1 L=2]
+   classe g0=62 (1 g) ; equations 24 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O3 AC,M,V tab0 p3 L9 s1 delta-1 g34 [delta-1 g=34 p=3]
+   classe g0=34 (20 g) ; equations 24 ; v attendu 7 ; v solveur 7 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O3 AC,M,V tab1 p2 L30 s-1 delta-1 g38 [delta-1 g ENTRE les sources, KRYPTOS signe -]
+   classe g0=38 (1 g) ; equations 15 ; v attendu 2 ; v solveur 2 ; melanges coherents 10/20 -> NON TESTABLE ; TROUVE
+B O3 AC,M,V tab0 p1 L30 s1 delta-1 g62 [delta-1 p=1 g=62]
+   classe g0=43 (20 g) ; equations 15 ; v attendu 2 ; v solveur 2 ; melanges coherents 2/20 -> NON TESTABLE ; TROUVE
+B O1 V,AC,M tab0 p5 L6 s1 delta0 g-1 [delta 0]
+   classe g0=-1 (1 g) ; equations 24 ; v attendu 2 ; v solveur 2 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O2 AC,V,M tab1 p4 L9 s-1 delta0 g-1 [delta 0 KRYPTOS]
+   classe g0=-1 (1 g) ; equations 24 ; v attendu 2 ; v solveur 2 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+B O3 AC,M,V tab0 p3 L9 s1 delta0 g-1 [delta 0]
+   classe g0=-1 (1 g) ; equations 24 ; v attendu 5 ; v solveur 5 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+RESUME : 42/42 trouves ; testables (<= 1 melange) trouves : 23 ; 23 testables

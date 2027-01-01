@@ -1,0 +1,26 @@
+TC01	RETROUVE	variante SKS flux@1 V ea+ eb+	pa,pb=5,6	flux fenetres#1234	lignes 1	clair exact 1	flux identique 1
+TC02	RETROUVE	variante KKS flux@2 B ea- eb+	pa,pb=7,10	flux fenetres#8765	lignes 3	clair exact 1	flux identique 1
+TC03	RETROUVE	variante SKS flux@3 W ea+ eb-	pa,pb=13,5	flux fenetres#15000	lignes 1	clair exact 1	flux identique 1
+TC04	RETROUVE	variante KSK flux@1 B ea+ eb-	pa,pb=22,3	flux fenetres#432	lignes 1	clair exact 1	flux identique 1
+T1 : 4 / 4 retrouves
+TC05	NON RETROUVE	variante SSK flux@2 W ea- eb-	pa,pb=4,26	flux fenetres#777	lignes 1	clair exact 0	flux identique 0
+T1 : 0 / 1 retrouves
+TP01	RETROUVE	variante SKS flux@2 V ea+ eb+	pa,pb=4,7	flux prog d=7 q=4	lignes 1	clair exact 1	flux identique 1
+TP02	RETROUVE	variante KSS flux@1 B ea- eb+	pa,pb=5,6	flux prog d=19 q=6	lignes 1	clair exact 1	flux identique 1
+TP03	RETROUVE	variante SKK flux@3 V ea+ eb-	pa,pb=7,5	flux prog d=3 q=5	lignes 1	clair exact 1	flux identique 1
+TP04	RETROUVE	variante KKS flux@2 B ea+ eb+	pa,pb=5,7	flux prog d=24 q=7	lignes 1	clair exact 1	flux identique 1
+T2a : 4 / 4 retrouves
+TA01	RETROUVE	variante SKS flux@3 V ea+ eb+	pa,pb=5,6	flux AC L=3	lignes 1	clair exact 1	flux identique 1
+TA02	RETROUVE	variante KKS flux@3 B ea- eb+	pa,pb=4,7	flux AC L=12	lignes 1	clair exact 1	flux identique 1
+TA03	RETROUVE	variante SSK flux@3 W ea+ eb-	pa,pb=7,5	flux AC L=20	lignes 1	clair exact 1	flux identique 1
+TA04	NON RETROUVE	variante KSK flux@3 V ea+ eb+	pa,pb=5,6	flux AC L=96	lignes 0	clair exact 0	flux identique 0
+T2b : 3 / 4 retrouves
+TW01	RETROUVE	variante SKS cle@2 A=V B=B ek+	p=17	flux fen2000+fen9000	lignes 1	clair exact 1	flux identique 1
+TW02	RETROUVE	variante KKS cle@2 A=W B=V ek-	p=5	flux fen100+fen16000	lignes 1	clair exact 1	flux identique 1
+TW03	RETROUVE	variante SKK cle@2 A=B B=W ek+	p=12	flux fen5555+fen5555	lignes 2	clair exact 1	flux identique 1
+TW04	RETROUVE	variante KSK cle@2 A=V B=V ek-	p=18	flux fen321+fen12321	lignes 1	clair exact 1	flux identique 1
+T3a : 4 / 4 retrouves
+TX01	RETROUVE	variante SKS cle@2 A=V B=B ek+	p=12	flux fen3000+AC5	lignes 1	clair exact 1	flux identique 1
+TX02	RETROUVE	variante KKS cle@2 A=B B=V ek-	p=15	flux fen8000+AC20	lignes 207	clair exact 1	flux identique 1
+TX03	RETROUVE	variante SSK cle@2 A=W B=W ek+	p=19	flux fen11000+AC2	lignes 13	clair exact 1	flux identique 1
+T3ac : 3 / 3 retrouves

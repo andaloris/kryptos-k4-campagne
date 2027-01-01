@@ -1,0 +1,45 @@
+# B5 suites=701063 flux=12 essais K4 (suites x flux)=8412756 duree=0s
+# par texte : max lettres justes /24 (flux), suites exactes (somme flux), suites coherentes sur >=1 jeu (somme flux)
+K4 max=8 (flux 0) exact=0 coherent=0
+M1 max=9 (flux 2) exact=0 coherent=0
+M2 max=9 (flux 9) exact=0 coherent=0
+M3 max=8 (flux 1) exact=0 coherent=0
+M4 max=9 (flux 11) exact=0 coherent=0
+M5 max=9 (flux 3) exact=0 coherent=0
+M6 max=8 (flux 5) exact=0 coherent=0
+M7 max=8 (flux 0) exact=0 coherent=0
+M8 max=8 (flux 0) exact=0 coherent=0
+M9 max=9 (flux 2) exact=0 coherent=0
+M10 max=8 (flux 0) exact=0 coherent=0
+M11 max=9 (flux 4) exact=0 coherent=0
+M12 max=9 (flux 5) exact=0 coherent=0
+M13 max=9 (flux 8) exact=0 coherent=0
+M14 max=8 (flux 0) exact=0 coherent=0
+M15 max=9 (flux 3) exact=0 coherent=0
+M16 max=8 (flux 0) exact=0 coherent=0
+M17 max=9 (flux 10) exact=0 coherent=0
+M18 max=9 (flux 10) exact=0 coherent=0
+M19 max=9 (flux 10) exact=0 coherent=0
+M20 max=10 (flux 4) exact=0 coherent=0
+W-base max=24 (flux 4) exact=1 coherent=1
+W-err max=23 (flux 4) exact=0 coherent=1
+melanges max lettres justes : min 8 mediane 9 max 10 ; K4 8
+# K4 par flux : max lettres justes, exact, coherent
+flux 0 : 8 0 0
+flux 1 : 8 0 0
+flux 2 : 7 0 0
+flux 3 : 7 0 0
+flux 4 : 7 0 0
+flux 5 : 7 0 0
+flux 6 : 7 0 0
+flux 7 : 7 0 0
+flux 8 : 7 0 0
+flux 9 : 8 0 0
+flux 10 : 8 0 0
+flux 11 : 7 0 0
+TEMOIN W-base flux 4 : exact=1 coherent=1 max=24 -> RETROUVE
+TEMOIN W-err flux 4 : exact=0 coherent=1 max=23 -> RETROUVE
+incoherences Gen/Test : 0 ; hits K4+temoins enregistres : 2
+hits K4 : 0
+temoin W-base type 0 score -4,12 ITWASTHEBESTOFTIMESITEASTNORTHEASTTIMESITWASTHEAGEOFWISDOMITWASBERLINCLOCKLISHNESSITWASTHEEPOCHOF
+temoin W-err type 1 score -4,20 ITWASTHEBESTOFTIMESITEASTNOROHEASTTIMESITWASTHEAGEOFWISDOMITWASBERLINCLOCKLISHNESSITWASTHEEPOCHOF

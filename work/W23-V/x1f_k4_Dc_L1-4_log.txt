@@ -1,0 +1,3 @@
+verif_x1f.js lot Dc textes 0-0 de work/W13-K/textes_nul.txt -- 19/12/2026 05:26:40
+K4 (113 s) : cellules avec arete 7074624, coherentes 0 []
+non resolues (plafond du retour arriere) : 0 ; duree 113 s

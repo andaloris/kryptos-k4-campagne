@@ -1,0 +1,6 @@
+distinct28 c3 C3-L1-S Sat Dec 26 2026 19:25:20 GMT+0100 (heure normale d’Europe centrale)
+cellules 13386240
+coherentes au jeu 0 (portees par les 25 jeux) : 3729016 ; histogramme v : 0:3711473 1:15036 2:2506 11:1
+nouvelles (coherentes seulement sur des jeux retires) : 482412 distinctes, dont portees par 1 jeu 136119, par 2 jeux 346293 ; histogramme du plus grand v : 0:365448 1:114289 2:2675
+nouvelles par jeu (1..24) : 0,0,0,0,0,0,0,0,0,2,1,7,26,864,815,795,43306,1121,1045,331826,64213,21842,328646,34196
+lecture directe des 3729016 cellules du jeu 0 : maximum de fenetres lues 32 ; cellules a >= 30 fenetres 1 ; meilleure note -4.03 : 16999 1 -1 -1 0 32 .HEST..IE.THE.A.SONCEEASTNORTHEASTAN..ARKE.THERO.TETHATLE.TOTHEBERLINCLOCKOL.HARBOR.HEREHESLE.TIN

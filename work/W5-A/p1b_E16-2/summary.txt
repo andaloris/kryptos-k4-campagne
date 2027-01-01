@@ -1,0 +1,1 @@
+FINI A2-8_B2-8 taches=140 etagesA=1 noeuds=51217 compatibles=1 secondes=0.0

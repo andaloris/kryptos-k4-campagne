@@ -1,0 +1,1 @@
+bench lot 2 : 300 fenetres x 20 melanges en 0.20 s ; extrapolation 17430 fenetres x 21 textes : 12 s sur un fil, 4 s sur 3 fils (K4 non touche)

@@ -1,0 +1,2 @@
+MC lues=528 distinctes=468
+validation MC vs w5c (mots <= 8 lettres) : total=440 identiques=440 differents=0 absents=0

@@ -1,0 +1,190 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+K4	1	-7.032	std-S p1=17 p2=6 h=3 colonnes w=8 ordre=32415706 sens=0 direct	-7.398	kry-D p1=24 p2=2 h=3 colonnes w=8 ordre=34607125 sens=1 inverse
+M01	1	-6.980	std-D p1=15 p2=8 h=3 colonnes w=7 ordre=6235104 sens=1 inverse	-7.226	std-D p1=21 p2=7 h=4 colonnes w=8 ordre=47035216 sens=1 inverse
+M02	1	-7.054	kry-S p1=24 p2=2 h=3 colonnes w=8 ordre=61724503 sens=1 inverse	-7.369	kry-S p1=24 p2=2 h=3 colonnes w=8 ordre=61724503 sens=1 inverse
+M03	1	-7.142	std-D p1=7 p2=16 h=3 colonnes w=8 ordre=32610574 sens=1 direct	-7.460	kry-S p1=21 p2=8 h=3 colonnes w=8 ordre=61473502 sens=0 direct
+M04	1	-6.614	std-S p1=10 p2=17 h=3 colonnes w=8 ordre=36541270 sens=0 inverse	-6.905	std-S p1=10 p2=17 h=3 colonnes w=8 ordre=76541230 sens=0 inverse
+M05	1	-6.901	kry-D p1=17 p2=6 h=3 colonnes w=8 ordre=61275304 sens=1 direct	-7.457	std-D p1=24 p2=3 h=3 colonnes w=8 ordre=12437056 sens=1 inverse
+M06	1	-6.574	std-S p1=6 p2=18 h=3 decimation a=22 b=72	-7.332	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=35146072 sens=0 direct
+M07	1	-7.052	kry-D p1=2 p2=23 h=3 colonnes w=8 ordre=73615042 sens=0 direct	-7.628	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=72163054 sens=0 direct
+M08	1	-6.756	kry-D p1=12 p2=10 h=3 colonnes w=8 ordre=27346051 sens=1 direct	-7.264	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse
+M09	1	-7.214	kry-S p1=22 p2=6 h=3 colonnes w=8 ordre=42650137 sens=0 inverse	-7.290	kry-D p1=6 p2=21 h=3 colonnes w=8 ordre=75632140 sens=1 direct
+M10	1	-7.151	std-D p1=2 p2=25 h=3 colonnes w=7 ordre=1624350 sens=1 inverse	-7.156	kry-S p1=19 p2=7 h=3 colonnes w=8 ordre=45630712 sens=0 direct
+M11	1	-7.090	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=52743160 sens=0 direct	-7.375	kry-D p1=8 p2=14 h=3 colonnes w=8 ordre=17620534 sens=1 direct
+M12	1	-6.738	kry-S p1=12 p2=14 h=3 colonnes w=8 ordre=35217460 sens=0 inverse	-7.236	std-S p1=24 p2=2 h=3 colonnes w=8 ordre=36054172 sens=1 inverse
+M13	1	-6.716	std-S p1=13 p2=9 h=3 colonnes w=8 ordre=26403715 sens=1 direct	-7.495	std-D p1=8 p2=14 h=3 colonnes w=8 ordre=15620743 sens=0 direct
+M14	1	-7.031	std-S p1=11 p2=12 h=3 decimation a=9 b=41	-7.256	std-S p1=17 p2=5 h=3 decimation a=72 b=31
+M15	1	-7.028	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=46531702 sens=0 direct	-7.208	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=46531702 sens=0 direct
+M16	1	-7.007	kry-S p1=3 p2=21 h=4 colonnes w=8 ordre=10325674 sens=0 direct	-7.154	kry-S p1=11 p2=11 h=3 colonnes w=8 ordre=32617450 sens=0 inverse
+M17	1	-7.262	kry-D p1=5 p2=19 h=3 colonnes w=8 ordre=65120743 sens=0 direct	-7.533	std-D p1=8 p2=15 h=3 colonnes w=6 ordre=312504 sens=1 inverse
+M18	1	-7.156	kry-D p1=19 p2=7 h=3 colonnes w=8 ordre=23065471 sens=1 direct	-7.428	kry-D p1=19 p2=7 h=3 colonnes w=8 ordre=23065471 sens=1 direct
+M19	1	-7.218	std-D p1=9 p2=19 h=3 decimation a=20 b=42	-7.244	std-S p1=18 p2=5 h=3 colonnes w=8 ordre=23105764 sens=0 inverse
+M20	1	-6.934	kry-S p1=11 p2=11 h=3 colonnes w=8 ordre=70463125 sens=1 inverse	-7.594	kry-S p1=19 p2=7 h=3 decimation a=55 b=55
+K4	2	-6.905	kry-D p1=5 p2=23 h=3 decimation a=44 b=32	-7.432	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=42107563 sens=0 direct
+M01	2	-6.797	std-D p1=15 p2=8 h=3 colonnes w=7 ordre=6235104 sens=1 inverse	-7.186	std-D p1=19 p2=7 h=3 colonnes w=8 ordre=40526371 sens=1 direct
+M02	2	-7.024	std-S p1=12 p2=9 h=3 colonnes w=8 ordre=76103542 sens=1 direct	-7.189	std-S p1=12 p2=9 h=3 colonnes w=8 ordre=76103542 sens=1 direct
+M03	2	-7.075	kry-D p1=7 p2=15 h=3 colonnes w=8 ordre=76543021 sens=0 inverse	-7.375	kry-D p1=7 p2=17 h=3 colonnes w=8 ordre=43765021 sens=1 direct
+M04	2	-7.135	kry-S p1=17 p2=6 h=3 colonnes w=8 ordre=50237641 sens=0 direct	-7.450	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=73416250 sens=0 direct
+M05	2	-7.032	kry-S p1=23 p2=4 h=3 colonnes w=8 ordre=13467025 sens=0 direct	-7.322	kry-S p1=23 p2=4 h=3 colonnes w=8 ordre=13467025 sens=0 direct
+M06	2	-6.519	std-S p1=6 p2=18 h=3 decimation a=22 b=72	-6.715	std-D p1=3 p2=25 h=3 decimation a=96 b=37
+M07	2	-6.978	kry-D p1=2 p2=23 h=3 colonnes w=8 ordre=73615042 sens=0 direct	-7.430	std-S p1=23 p2=4 h=3 colonnes w=7 ordre=6201354 sens=1 inverse
+M08	2	-6.924	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse	-6.996	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse
+M09	2	-6.892	std-D p1=10 p2=15 h=3 colonnes w=8 ordre=52076143 sens=1 inverse	-7.614	kry-D p1=18 p2=5 h=3 colonnes w=8 ordre=52604713 sens=0 direct
+M10	2	-7.113	kry-S p1=6 p2=18 h=3 colonnes w=7 ordre=4063251 sens=1 direct	-7.056	kry-S p1=19 p2=7 h=3 colonnes w=8 ordre=45630712 sens=0 direct
+M11	2	-7.226	std-S p1=9 p2=13 h=3 colonnes w=8 ordre=71405236 sens=0 direct	-7.303	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=13650724 sens=0 direct
+M12	2	-6.790	kry-S p1=12 p2=14 h=3 colonnes w=8 ordre=15273460 sens=0 inverse	-7.370	kry-S p1=24 p2=2 h=3 colonnes w=7 ordre=4532610 sens=1 direct
+M13	2	-6.888	kry-S p1=24 p2=2 h=3 colonnes w=8 ordre=36427015 sens=0 inverse	-6.999	kry-S p1=24 p2=2 h=3 colonnes w=8 ordre=36427015 sens=0 inverse
+M14	2	-7.256	kry-D p1=7 p2=15 h=3 colonnes w=8 ordre=50164237 sens=0 direct	-7.372	kry-S p1=11 p2=10 h=3 colonnes w=8 ordre=21450763 sens=0 inverse
+M15	2	-6.379	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=21036457 sens=0 direct	-6.682	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=21036457 sens=0 direct
+M16	2	-7.056	std-S p1=2 p2=23 h=3 colonnes w=8 ordre=10547632 sens=0 direct	-7.300	kry-S p1=2 p2=25 h=3 colonnes w=8 ordre=47120653 sens=1 inverse
+M17	2	-7.153	kry-S p1=9 p2=14 h=3 colonnes w=8 ordre=07624351 sens=0 inverse	-7.175	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=17435620 sens=1 direct
+M18	2	-7.138	std-D p1=17 p2=6 h=3 colonnes w=8 ordre=54032761 sens=0 direct	-7.365	std-D p1=21 p2=8 h=3 colonnes w=8 ordre=37401625 sens=0 direct
+M19	2	-7.202	kry-S p1=17 p2=6 h=3 colonnes w=8 ordre=36042715 sens=0 direct	-7.170	std-S p1=18 p2=5 h=3 colonnes w=8 ordre=23105764 sens=0 inverse
+M20	2	-6.967	kry-S p1=14 p2=8 h=3 colonnes w=8 ordre=24570613 sens=0 direct	-6.961	kry-S p1=14 p2=8 h=3 colonnes w=8 ordre=24570613 sens=0 direct
+K4	3	-6.739	kry-D p1=24 p2=3 h=3 colonnes w=6 ordre=130524 sens=0 inverse	-7.269	kry-S p1=4 p2=21 h=3 colonnes w=8 ordre=75426013 sens=1 direct
+M01	3	-6.899	std-D p1=19 p2=7 h=3 colonnes w=8 ordre=40526371 sens=1 direct	-7.090	std-D p1=22 p2=6 h=3 colonnes w=8 ordre=06475132 sens=0 inverse
+M02	3	-7.084	std-D p1=14 p2=9 h=3 colonnes w=8 ordre=73452106 sens=1 direct	-7.415	kry-S p1=24 p2=2 h=3 decimation a=71 b=61
+M03	3	-7.123	kry-S p1=7 p2=17 h=3 colonnes w=8 ordre=61235047 sens=1 direct	-7.319	kry-D p1=11 p2=11 h=3 colonnes w=7 ordre=6235041 sens=0 direct
+M04	3	-7.261	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=06315427 sens=1 direct	-7.395	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=06315427 sens=1 direct
+M05	3	-7.100	std-S p1=6 p2=17 h=3 colonnes w=7 ordre=1645023 sens=0 direct	-7.428	kry-S p1=23 p2=4 h=3 colonnes w=8 ordre=13467025 sens=0 direct
+M06	3	-6.460	std-S p1=6 p2=18 h=3 decimation a=22 b=72	-6.831	kry-D p1=21 p2=8 h=3 colonnes w=7 ordre=4306152 sens=1 inverse
+M07	3	-6.897	kry-D p1=2 p2=22 h=3 colonnes w=8 ordre=02361547 sens=0 direct	-7.388	std-D p1=13 p2=10 h=3 colonnes w=7 ordre=2650413 sens=0 direct
+M08	3	-6.938	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse	-7.017	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse
+M09	3	-7.067	kry-D p1=12 p2=10 h=3 colonnes w=8 ordre=07621453 sens=1 direct	-7.470	kry-D p1=18 p2=5 h=3 colonnes w=8 ordre=52604713 sens=0 direct
+M10	3	-7.045	kry-S p1=23 p2=4 h=3 colonnes w=7 ordre=6534210 sens=1 inverse	-7.288	kry-S p1=9 p2=13 h=3 colonnes w=7 ordre=6451032 sens=1 direct
+M11	3	-6.917	std-S p1=9 p2=13 h=3 colonnes w=8 ordre=71405236 sens=0 direct	-7.123	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=13650724 sens=0 direct
+M12	3	-6.649	kry-S p1=12 p2=14 h=3 colonnes w=8 ordre=71235460 sens=0 inverse	-7.297	kry-D p1=23 p2=3 h=4 colonnes w=8 ordre=36705142 sens=1 direct
+M13	3	-6.853	kry-D p1=2 p2=22 h=3 colonnes w=8 ordre=60452317 sens=1 inverse	-7.039	kry-D p1=2 p2=22 h=3 colonnes w=8 ordre=60452317 sens=1 inverse
+M14	3	-6.919	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct	-6.998	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct
+M15	3	-6.787	kry-D p1=3 p2=25 h=3 colonnes w=8 ordre=65234107 sens=1 direct	-7.286	kry-D p1=18 p2=5 h=3 colonnes w=8 ordre=63542017 sens=1 direct
+M16	3	-6.992	std-S p1=2 p2=23 h=3 colonnes w=8 ordre=10547632 sens=0 direct	-7.570	kry-D p1=2 p2=22 h=3 colonnes w=5 ordre=12034 sens=1 direct
+M17	3	-6.855	kry-D p1=10 p2=13 h=3 colonnes w=8 ordre=15027436 sens=1 direct	-7.093	std-D p1=11 p2=13 h=3 colonnes w=8 ordre=25460137 sens=0 inverse
+M18	3	-7.216	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=63274510 sens=1 direct	-7.311	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=63274510 sens=1 direct
+M19	3	-6.834	std-D p1=12 p2=10 h=3 colonnes w=8 ordre=35740621 sens=1 direct	-7.094	std-S p1=18 p2=5 h=3 colonnes w=8 ordre=23105764 sens=0 inverse
+M20	3	-6.900	std-D p1=8 p2=14 h=3 colonnes w=8 ordre=34026715 sens=0 direct	-7.331	std-D p1=8 p2=14 h=3 colonnes w=8 ordre=34026715 sens=0 direct
+K4	4	-6.838	kry-S p1=12 p2=10 h=3 colonnes w=8 ordre=24605173 sens=1 direct	-7.288	kry-S p1=17 p2=5 h=3 decimation a=7 b=95
+M01	4	-6.765	std-D p1=6 p2=20 h=3 colonnes w=8 ordre=01274356 sens=1 direct	-7.368	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=67312045 sens=0 direct
+M02	4	-6.612	kry-S p1=8 p2=16 h=3 colonnes w=8 ordre=72056134 sens=1 direct	-7.440	kry-D p1=12 p2=9 h=3 colonnes w=8 ordre=52063471 sens=1 direct
+M03	4	-6.935	std-D p1=22 p2=6 h=3 colonnes w=7 ordre=1453026 sens=0 direct	-7.319	std-D p1=22 p2=6 h=3 colonnes w=7 ordre=1453026 sens=0 direct
+M04	4	-6.988	kry-D p1=23 p2=4 h=3 colonnes w=8 ordre=30127546 sens=1 direct	-7.031	kry-D p1=23 p2=4 h=3 colonnes w=8 ordre=30127546 sens=1 direct
+M05	4	-6.972	std-D p1=21 p2=8 h=3 colonnes w=8 ordre=76124053 sens=0 direct	-7.146	std-S p1=21 p2=8 h=3 decimation a=78 b=48
+M06	4	-6.349	kry-D p1=21 p2=8 h=3 colonnes w=7 ordre=4306152 sens=1 inverse	-6.734	kry-D p1=21 p2=8 h=3 colonnes w=7 ordre=4306152 sens=1 inverse
+M07	4	-6.849	kry-D p1=2 p2=23 h=3 colonnes w=8 ordre=73615042 sens=0 direct	-7.735	kry-D p1=8 p2=15 h=3 colonnes w=8 ordre=10452736 sens=1 direct
+M08	4	-6.990	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse	-7.084	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse
+M09	4	-6.748	std-D p1=13 p2=14 h=3 colonnes w=7 ordre=1543062 sens=1 inverse	-7.372	std-D p1=21 p2=8 h=3 colonnes w=8 ordre=27416035 sens=0 direct
+M10	4	-7.218	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=36412507 sens=1 direct	-7.361	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=35671402 sens=1 direct
+M11	4	-7.064	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=13650724 sens=0 direct	-7.022	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=13650724 sens=0 direct
+M12	4	-6.887	std-D p1=9 p2=16 h=3 colonnes w=8 ordre=15762430 sens=1 direct	-7.265	std-D p1=6 p2=20 h=3 colonnes w=7 ordre=0321456 sens=1 inverse
+M13	4	-6.949	std-S p1=22 p2=6 h=3 colonnes w=8 ordre=63572014 sens=0 inverse	-7.032	std-S p1=22 p2=6 h=3 colonnes w=8 ordre=63572014 sens=0 inverse
+M14	4	-6.820	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct	-6.998	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct
+M15	4	-6.928	std-D p1=8 p2=16 h=3 colonnes w=8 ordre=23076451 sens=0 direct	-7.265	kry-D p1=18 p2=5 h=3 colonnes w=8 ordre=63542017 sens=1 direct
+M16	4	-6.820	std-D p1=7 p2=16 h=3 colonnes w=8 ordre=42536701 sens=0 direct	-7.403	kry-D p1=21 p2=8 h=3 colonnes w=8 ordre=10473526 sens=1 direct
+M17	4	-7.308	kry-D p1=4 p2=25 h=3 colonnes w=8 ordre=46053217 sens=0 inverse	-7.484	kry-S p1=24 p2=2 h=3 colonnes w=8 ordre=05613427 sens=1 inverse
+M18	4	-6.723	kry-S p1=10 p2=14 h=3 colonnes w=8 ordre=57406213 sens=1 inverse	-7.356	kry-S p1=10 p2=14 h=3 colonnes w=8 ordre=31406275 sens=1 inverse
+M19	4	-7.004	std-D p1=22 p2=6 h=3 colonnes w=7 ordre=4135206 sens=1 direct	-7.071	kry-S p1=2 p2=22 h=3 colonnes w=8 ordre=64031752 sens=1 inverse
+M20	4	-7.073	kry-D p1=5 p2=18 h=3 decimation a=75 b=77	-7.491	kry-S p1=14 p2=8 h=3 colonnes w=8 ordre=24570613 sens=0 direct
+K4	5	-6.943	std-S p1=4 p2=25 h=3 colonnes w=7 ordre=1063425 sens=1 inverse	-7.159	kry-S p1=11 p2=11 h=3 colonnes w=8 ordre=60145372 sens=0 direct
+M01	5	-6.786	std-D p1=6 p2=20 h=3 colonnes w=8 ordre=01274356 sens=1 direct	-7.466	kry-S p1=23 p2=4 h=3 colonnes w=8 ordre=50231467 sens=0 direct
+M02	5	-6.841	kry-S p1=6 p2=20 h=3 colonnes w=8 ordre=21630457 sens=0 direct	-7.283	kry-D p1=21 p2=8 h=3 colonnes w=8 ordre=01456273 sens=1 direct
+M03	5	-6.779	std-S p1=7 p2=16 h=3 decimation a=26 b=0	-7.511	std-D p1=15 p2=8 h=3 colonnes w=8 ordre=47560231 sens=1 direct
+M04	5	-6.757	std-D p1=19 p2=7 h=3 colonnes w=8 ordre=63507421 sens=1 direct	-7.437	std-S p1=19 p2=6 h=3 colonnes w=7 ordre=3621054 sens=0 direct
+M05	5	-6.839	kry-D p1=9 p2=14 h=3 colonnes w=8 ordre=54710326 sens=0 direct	-7.329	kry-S p1=23 p2=4 h=3 colonnes w=8 ordre=76320451 sens=1 direct
+M06	5	-6.439	std-S p1=6 p2=18 h=3 decimation a=22 b=72	-7.304	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=35146072 sens=0 direct
+M07	5	-6.747	kry-D p1=8 p2=16 h=3 colonnes w=8 ordre=60534271 sens=0 direct	-7.509	std-S p1=19 p2=6 h=3 colonnes w=7 ordre=3254106 sens=1 inverse
+M08	5	-6.956	kry-D p1=13 p2=9 h=3 colonnes w=8 ordre=07561432 sens=0 direct	-7.210	kry-S p1=5 p2=19 h=3 colonnes w=6 ordre=145203 sens=0 inverse
+M09	5	-6.766	std-D p1=13 p2=14 h=3 colonnes w=7 ordre=1543062 sens=1 inverse	-7.108	kry-D p1=22 p2=6 h=3 colonnes w=7 ordre=0263145 sens=0 inverse
+M10	5	-6.991	kry-D p1=22 p2=6 h=3 colonnes w=8 ordre=17342650 sens=0 inverse	-7.368	kry-D p1=22 p2=6 h=3 colonnes w=8 ordre=17342650 sens=0 inverse
+M11	5	-6.903	kry-S p1=5 p2=21 h=3 colonnes w=8 ordre=50372641 sens=1 direct	-7.073	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=13650724 sens=0 direct
+M12	5	-6.905	std-D p1=9 p2=16 h=3 colonnes w=8 ordre=15762430 sens=1 direct	-7.214	std-D p1=22 p2=6 h=3 colonnes w=8 ordre=15360472 sens=1 inverse
+M13	5	-6.959	std-D p1=6 p2=26 h=3 colonnes w=8 ordre=15762340 sens=0 inverse	-7.348	kry-D p1=24 p2=2 h=3 colonnes w=8 ordre=65371240 sens=0 inverse
+M14	5	-6.903	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct	-7.060	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct
+M15	5	-6.604	kry-S p1=6 p2=20 h=3 colonnes w=8 ordre=50672314 sens=0 direct	-7.290	kry-D p1=18 p2=5 h=3 colonnes w=8 ordre=63542017 sens=1 direct
+M16	5	-6.891	kry-D p1=6 p2=21 h=3 decimation a=40 b=34	-7.475	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=72360145 sens=1 inverse
+M17	5	-6.913	std-S p1=22 p2=6 h=3 colonnes w=7 ordre=3210465 sens=1 direct	-7.295	std-S p1=22 p2=6 h=3 colonnes w=7 ordre=3210465 sens=1 direct
+M18	5	-7.067	std-S p1=8 p2=17 h=3 colonnes w=8 ordre=64102735 sens=0 direct	-7.456	std-S p1=13 p2=8 h=3 colonnes w=7 ordre=1560432 sens=1 direct
+M19	5	-6.552	kry-S p1=4 p2=20 h=3 colonnes w=8 ordre=21470365 sens=1 direct	-6.763	std-S p1=24 p2=2 h=3 colonnes w=8 ordre=67134520 sens=0 inverse
+M20	5	-6.887	std-S p1=7 p2=22 h=3 colonnes w=8 ordre=43615027 sens=0 inverse	-6.966	kry-S p1=20 p2=8 h=3 colonnes w=7 ordre=2531460 sens=0 inverse
+K4	6	-7.038	kry-S p1=7 p2=20 h=3 colonnes w=8 ordre=45360217 sens=1 inverse	-7.274	kry-S p1=17 p2=5 h=3 decimation a=7 b=95
+M01	6	-6.718	std-D p1=5 p2=19 h=3 colonnes w=8 ordre=27635401 sens=1 direct	-7.552	kry-S p1=20 p2=7 h=4 colonnes w=8 ordre=05623417 sens=1 direct
+M02	6	-7.014	std-D p1=13 p2=9 h=3 colonnes w=8 ordre=32067514 sens=1 direct	-7.254	kry-S p1=22 p2=6 h=3 colonnes w=7 ordre=3504621 sens=0 inverse
+M03	6	-6.990	std-D p1=9 p2=13 h=3 colonnes w=8 ordre=32546071 sens=1 direct	-7.360	kry-S p1=13 p2=9 h=3 colonnes w=8 ordre=57204136 sens=1 direct
+M04	6	-6.902	kry-S p1=16 p2=8 h=3 colonnes w=8 ordre=34625071 sens=1 direct	-7.097	std-S p1=20 p2=7 h=4 colonnes w=8 ordre=76213450 sens=1 direct
+M05	6	-7.105	kry-D p1=24 p2=3 h=3 colonnes w=8 ordre=17345620 sens=1 inverse	-7.301	kry-D p1=24 p2=3 h=3 colonnes w=8 ordre=17345620 sens=1 inverse
+M06	6	-7.117	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=35146072 sens=0 direct	-7.306	kry-S p1=18 p2=5 h=3 colonnes w=8 ordre=35146072 sens=0 direct
+M07	6	-6.861	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=61475230 sens=1 direct	-7.159	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=62175430 sens=1 direct
+M08	6	-7.035	std-D p1=17 p2=6 h=3 colonnes w=8 ordre=36704251 sens=0 direct	-7.033	std-D p1=24 p2=3 h=3 colonnes w=7 ordre=3645102 sens=0 direct
+M09	6	-6.728	std-D p1=13 p2=14 h=3 colonnes w=7 ordre=1543062 sens=1 inverse	-7.546	kry-S p1=12 p2=10 h=3 colonnes w=8 ordre=31706245 sens=0 inverse
+M10	6	-7.282	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=61054327 sens=0 inverse	-7.382	kry-S p1=22 p2=5 h=4 colonnes w=8 ordre=54613702 sens=0 direct
+M11	6	-6.697	std-S p1=2 p2=24 h=3 colonnes w=7 ordre=1402635 sens=0 direct	-7.106	kry-D p1=23 p2=4 h=3 colonnes w=8 ordre=42037156 sens=1 direct
+M12	6	-6.867	std-D p1=9 p2=16 h=3 colonnes w=8 ordre=15762430 sens=1 direct	-7.273	std-D p1=21 p2=8 h=3 colonnes w=8 ordre=05417623 sens=1 direct
+M13	6	-6.563	std-D p1=9 p2=19 h=3 decimation a=27 b=10	-7.417	kry-S p1=21 p2=8 h=3 colonnes w=8 ordre=30651247 sens=1 direct
+M14	6	-7.021	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct	-7.203	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct
+M15	6	-6.862	std-S p1=13 p2=14 h=3 colonnes w=8 ordre=74621035 sens=1 inverse	-7.414	std-D p1=22 p2=6 h=3 colonnes w=7 ordre=2530164 sens=0 inverse
+M16	6	-7.076	std-S p1=3 p2=23 h=4 colonnes w=8 ordre=10547632 sens=0 direct	-7.294	std-S p1=21 p2=8 h=3 colonnes w=8 ordre=24301657 sens=1 direct
+M17	6	-7.180	std-S p1=24 p2=3 h=3 decimation a=10 b=87	-7.449	std-S p1=22 p2=6 h=3 colonnes w=8 ordre=02314765 sens=0 inverse
+M18	6	-7.173	std-D p1=17 p2=6 h=3 colonnes w=8 ordre=23764501 sens=0 direct	-7.434	std-S p1=23 p2=4 h=3 colonnes w=8 ordre=16305247 sens=1 direct
+M19	6	-7.127	std-S p1=3 p2=21 h=3 colonnes w=8 ordre=12543706 sens=1 direct	-7.204	kry-S p1=2 p2=22 h=3 colonnes w=8 ordre=34016752 sens=1 inverse
+M20	6	-7.082	kry-S p1=22 p2=6 h=3 colonnes w=7 ordre=1430256 sens=1 direct	-7.413	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=45237016 sens=0 direct
+K4	7	-7.144	std-S p1=7 p2=17 h=3 colonnes w=8 ordre=06217543 sens=0 direct	-7.331	kry-S p1=17 p2=5 h=3 decimation a=7 b=95
+M01	7	-6.700	std-D p1=6 p2=20 h=3 colonnes w=8 ordre=01274356 sens=1 direct	-7.398	kry-S p1=19 p2=6 h=3 decimation a=64 b=32
+M02	7	-6.801	std-D p1=6 p2=20 h=3 colonnes w=8 ordre=14635270 sens=0 direct	-7.162	std-D p1=20 p2=8 h=3 colonnes w=7 ordre=3625410 sens=1 inverse
+M03	7	-6.408	kry-D p1=7 p2=23 h=3 decimation a=90 b=0	-6.859	std-S p1=7 p2=16 h=3 colonnes w=8 ordre=34516027 sens=1 direct
+M04	7	-6.876	std-S p1=20 p2=7 h=4 colonnes w=8 ordre=76315420 sens=1 direct	-7.144	std-S p1=20 p2=7 h=4 colonnes w=8 ordre=76315420 sens=1 direct
+M05	7	-6.968	kry-D p1=23 p2=4 h=3 colonnes w=8 ordre=52160374 sens=0 direct	-7.265	kry-D p1=23 p2=4 h=3 colonnes w=8 ordre=52160374 sens=0 direct
+M06	7	-6.960	std-S p1=6 p2=20 h=3 colonnes w=8 ordre=50264731 sens=1 direct	-7.273	std-S p1=16 p2=6 h=3 decimation a=89 b=23
+M07	7	-6.618	std-D p1=2 p2=23 h=3 colonnes w=8 ordre=31740526 sens=0 direct	-7.073	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=61475320 sens=1 direct
+M08	7	-6.277	kry-D p1=7 p2=17 h=3 colonnes w=8 ordre=07134625 sens=1 direct	-6.563	kry-D p1=7 p2=17 h=3 colonnes w=8 ordre=07134625 sens=1 direct
+M09	7	-6.692	std-D p1=13 p2=14 h=3 colonnes w=7 ordre=1543062 sens=1 inverse	-7.258	kry-S p1=19 p2=6 h=3 decimation a=64 b=78
+M10	7	-6.650	std-D p1=8 p2=16 h=3 colonnes w=8 ordre=27613054 sens=0 direct	-7.567	kry-S p1=22 p2=5 h=4 colonnes w=5 ordre=13024 sens=0 direct
+M11	7	-6.852	std-D p1=3 p2=23 h=3 colonnes w=8 ordre=02346157 sens=0 direct	-7.364	kry-D p1=21 p2=7 h=4 colonnes w=8 ordre=56327104 sens=1 direct
+M12	7	-6.761	std-S p1=4 p2=23 h=3 colonnes w=7 ordre=6430215 sens=0 direct	-7.515	std-D p1=16 p2=6 h=3 colonnes w=7 ordre=6231450 sens=1 inverse
+M13	7	-6.797	kry-S p1=11 p2=11 h=3 colonnes w=8 ordre=27345601 sens=1 direct	-7.495	std-D p1=8 p2=14 h=3 colonnes w=8 ordre=15620743 sens=0 direct
+M14	7	-6.767	std-D p1=9 p2=16 h=3 colonnes w=8 ordre=57261430 sens=1 direct	-7.026	std-D p1=23 p2=4 h=3 colonnes w=8 ordre=05261437 sens=1 direct
+M15	7	-6.596	std-S p1=3 p2=21 h=3 colonnes w=8 ordre=16734052 sens=1 direct	-7.425	kry-S p1=23 p2=3 h=4 colonnes w=8 ordre=15634702 sens=0 inverse
+M16	7	-6.813	kry-S p1=15 p2=7 h=3 colonnes w=8 ordre=13620745 sens=0 inverse	-7.216	kry-S p1=2 p2=25 h=3 colonnes w=8 ordre=47120653 sens=1 inverse
+M17	7	-6.873	std-S p1=12 p2=11 h=3 colonnes w=8 ordre=17246350 sens=1 direct	-7.406	std-S p1=19 p2=5 h=4 colonnes w=8 ordre=03762415 sens=1 direct
+M18	7	-7.099	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=47653201 sens=1 direct	-7.518	std-S p1=15 p2=8 h=3 colonnes w=8 ordre=47653201 sens=1 direct
+M19	7	-6.598	std-D p1=5 p2=20 h=3 colonnes w=8 ordre=12670534 sens=0 direct	-7.230	kry-D p1=17 p2=5 h=3 colonnes w=8 ordre=07651243 sens=1 direct
+M20	7	-7.049	kry-S p1=22 p2=6 h=3 colonnes w=7 ordre=1430256 sens=1 direct	-7.435	kry-S p1=6 p2=20 h=3 decimation a=13 b=22
+K4	8	-6.870	kry-D p1=8 p2=16 h=3 colonnes w=8 ordre=51264037 sens=1 direct	-7.306	kry-D p1=21 p2=8 h=3 decimation a=45 b=96
+M01	8	-6.616	std-D p1=5 p2=19 h=3 colonnes w=8 ordre=27635401 sens=1 direct	-7.563	kry-D p1=5 p2=17 h=3 colonnes w=8 ordre=54017623 sens=0 inverse
+M02	8	-7.036	kry-D p1=13 p2=9 h=3 colonnes w=8 ordre=36547201 sens=1 direct	-7.281	kry-S p1=22 p2=5 h=4 colonnes w=7 ordre=0564213 sens=1 inverse
+M03	8	-6.880	kry-D p1=13 p2=18 h=3 decimation a=76 b=12	-7.341	std-S p1=8 p2=14 h=3 colonnes w=8 ordre=52764031 sens=1 direct
+M04	8	-6.959	kry-S p1=16 p2=8 h=3 colonnes w=8 ordre=34625071 sens=1 direct	-7.281	std-S p1=21 p2=8 h=3 colonnes w=8 ordre=40175326 sens=1 direct
+M05	8	-6.819	std-D p1=12 p2=10 h=3 colonnes w=8 ordre=13504726 sens=1 direct	-7.451	kry-D p1=8 p2=15 h=3 colonnes w=8 ordre=14752603 sens=0 direct
+M06	8	-6.727	kry-D p1=11 p2=14 h=3 colonnes w=8 ordre=52306174 sens=0 inverse	-7.231	kry-S p1=7 p2=17 h=3 colonnes w=8 ordre=36451207 sens=0 direct
+M07	8	-6.600	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=61275430 sens=1 direct	-6.964	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=61275430 sens=1 direct
+M08	8	-6.984	kry-S p1=7 p2=17 h=3 colonnes w=8 ordre=57643210 sens=1 direct	-7.407	kry-D p1=6 p2=17 h=3 colonnes w=8 ordre=76320541 sens=0 direct
+M09	8	-6.565	kry-S p1=6 p2=20 h=3 colonnes w=8 ordre=25137640 sens=1 direct	-7.170	std-S p1=19 p2=6 h=3 colonnes w=7 ordre=1405326 sens=1 inverse
+M10	8	-6.776	kry-D p1=18 p2=6 h=3 colonnes w=8 ordre=06574231 sens=1 direct	-7.658	std-S p1=21 p2=8 h=3 colonnes w=7 ordre=3124605 sens=1 inverse
+M11	8	-6.915	std-S p1=10 p2=13 h=3 decimation a=49 b=24	-7.520	kry-D p1=5 p2=21 h=3 colonnes w=8 ordre=64251730 sens=0 direct
+M12	8	-6.681	kry-D p1=9 p2=16 h=3 colonnes w=8 ordre=47236510 sens=0 direct	-7.472	std-D p1=16 p2=6 h=3 colonnes w=7 ordre=6231450 sens=1 inverse
+M13	8	-6.958	std-D p1=5 p2=19 h=3 colonnes w=7 ordre=4561032 sens=0 direct	-7.498	kry-D p1=11 p2=10 h=3 colonnes w=8 ordre=37214560 sens=0 inverse
+M14	8	-6.869	std-S p1=18 p2=6 h=3 colonnes w=8 ordre=04173265 sens=0 direct	-7.380	std-D p1=17 p2=4 h=4 colonnes w=8 ordre=07532164 sens=0 direct
+M15	8	-6.955	std-S p1=4 p2=22 h=3 colonnes w=8 ordre=52146037 sens=1 direct	-7.421	std-D p1=6 p2=17 h=3 colonnes w=7 ordre=4265301 sens=1 direct
+M16	8	-6.599	kry-S p1=8 p2=15 h=3 colonnes w=8 ordre=36174502 sens=1 direct	-7.109	kry-S p1=8 p2=15 h=3 colonnes w=8 ordre=36174502 sens=1 direct
+M17	8	-6.762	std-D p1=11 p2=13 h=3 colonnes w=8 ordre=75406132 sens=0 inverse	-7.206	std-D p1=11 p2=13 h=3 colonnes w=8 ordre=75460132 sens=0 inverse
+M18	8	-6.998	std-D p1=5 p2=20 h=3 colonnes w=8 ordre=43760215 sens=1 direct	-7.656	std-D p1=9 p2=13 h=3 colonnes w=7 ordre=3421560 sens=0 inverse
+M19	8	-6.804	std-D p1=12 p2=10 h=3 colonnes w=8 ordre=52647031 sens=0 direct	-7.200	kry-D p1=17 p2=5 h=3 colonnes w=8 ordre=07651243 sens=1 direct
+M20	8	-6.815	kry-S p1=15 p2=7 h=3 colonnes w=6 ordre=031254 sens=1 direct	-7.236	std-S p1=11 p2=10 h=3 colonnes w=7 ordre=6531042 sens=0 direct
+K4	9	-6.612	std-D p1=9 p2=21 h=3 colonnes w=7 ordre=5246301 sens=0 direct	-7.390	std-S p1=7 p2=17 h=3 colonnes w=7 ordre=4021653 sens=0 direct
+M01	9	-6.608	std-D p1=5 p2=19 h=3 colonnes w=8 ordre=27635401 sens=1 direct	-7.276	kry-D p1=19 p2=5 h=4 colonnes w=8 ordre=76231054 sens=0 direct
+M02	9	-6.645	kry-S p1=8 p2=20 h=3 colonnes w=8 ordre=74326510 sens=1 inverse	-7.114	kry-S p1=7 p2=15 h=3 colonnes w=8 ordre=50641273 sens=0 inverse
+M03	9	-6.880	std-S p1=11 p2=15 h=3 colonnes w=8 ordre=04632517 sens=0 inverse	-7.196	kry-D p1=11 p2=12 h=3 decimation a=9 b=90
+M04	9	-6.920	std-D p1=18 p2=6 h=3 colonnes w=8 ordre=03412756 sens=1 direct	-7.199	std-S p1=20 p2=7 h=4 colonnes w=8 ordre=72613450 sens=1 direct
+M05	9	-6.785	kry-D p1=17 p2=7 h=3 colonnes w=7 ordre=2534061 sens=0 direct	-7.602	kry-S p1=22 p2=6 h=3 colonnes w=7 ordre=0412563 sens=0 inverse
+M06	9	-6.320	std-S p1=6 p2=18 h=3 decimation a=22 b=72	-7.470	std-S p1=16 p2=6 h=3 decimation a=89 b=23
+M07	9	-6.641	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=61275430 sens=1 direct	-7.070	kry-D p1=16 p2=8 h=3 colonnes w=8 ordre=61275430 sens=1 direct
+M08	9	-7.133	std-D p1=6 p2=17 h=3 colonnes w=7 ordre=5423106 sens=1 direct	-7.415	std-S p1=19 p2=6 h=3 colonnes w=7 ordre=4265103 sens=1 direct
+M09	9	-6.833	kry-S p1=6 p2=20 h=3 colonnes w=8 ordre=25137640 sens=1 direct	-7.454	kry-S p1=22 p2=6 h=3 colonnes w=8 ordre=24630175 sens=0 inverse
+M10	9	-6.869	kry-S p1=17 p2=6 h=3 colonnes w=8 ordre=05743162 sens=1 inverse	-7.125	std-D p1=2 p2=25 h=3 colonnes w=7 ordre=0614325 sens=1 inverse
+M11	9	-6.941	kry-D p1=18 p2=6 h=3 colonnes w=8 ordre=02465371 sens=1 direct	-7.457	std-D p1=12 p2=9 h=3 colonnes w=8 ordre=02463751 sens=0 inverse
+M12	9	-6.679	std-D p1=2 p2=21 h=3 colonnes w=8 ordre=47610253 sens=1 direct	-6.921	std-D p1=2 p2=21 h=3 colonnes w=8 ordre=47610253 sens=1 direct
+M13	9	-6.959	std-D p1=6 p2=20 h=3 colonnes w=8 ordre=76340152 sens=1 direct	-7.416	kry-S p1=22 p2=6 h=3 colonnes w=7 ordre=2403561 sens=0 inverse
+M14	9	-6.989	kry-D p1=2 p2=23 h=3 colonnes w=8 ordre=24615307 sens=1 direct	-7.362	std-D p1=17 p2=4 h=3 colonnes w=8 ordre=07532164 sens=0 direct
+M15	9	-6.981	kry-S p1=11 p2=11 h=3 colonnes w=8 ordre=12074536 sens=0 direct	-7.381	std-D p1=16 p2=5 h=4 colonnes w=8 ordre=63472051 sens=1 direct
+M16	9	-6.860	std-S p1=2 p2=23 h=3 colonnes w=8 ordre=10547632 sens=0 direct	-7.175	kry-S p1=13 p2=9 h=3 colonnes w=8 ordre=41723650 sens=1 direct
+M17	9	-6.962	std-S p1=11 p2=15 h=3 colonnes w=8 ordre=17504632 sens=1 inverse	-7.649	std-S p1=4 p2=19 h=3 decimation a=44 b=60
+M18	9	-6.642	kry-D p1=21 p2=7 h=4 colonnes w=8 ordre=25473160 sens=1 inverse	-6.805	kry-D p1=21 p2=7 h=4 colonnes w=8 ordre=25473160 sens=1 inverse
+M19	9	-6.803	std-S p1=17 p2=6 h=3 colonnes w=8 ordre=71360254 sens=1 direct	-7.572	kry-D p1=9 p2=12 h=3 colonnes w=7 ordre=4362051 sens=0 direct
+M20	9	-6.930	kry-D p1=18 p2=6 h=3 colonnes w=8 ordre=61432570 sens=1 direct	-7.374	kry-S p1=8 p2=16 h=3 colonnes w=8 ordre=02451673 sens=0 direct

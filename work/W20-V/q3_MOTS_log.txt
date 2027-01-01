@@ -1,0 +1,1 @@
+source=FILE:work/W20-V/q3_mots_agent.txt mots=34 (ABUT .. VILLAGESOUP) textes=tous tests=7483140 coherents(lignes)=47 non_resolus=0 temps_s=5.0 fils=3 fin=19/12/2026 02:16:11

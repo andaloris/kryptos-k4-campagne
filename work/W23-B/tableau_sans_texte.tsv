@@ -1,0 +1,5 @@
+lot	ordre	m	groupes	phases	tableaux	cellules_par_texte_et_jeu	verifs_par_cellule_(jeu_0)	testables_sur_3_textes_aleatoires	coherentes_sur_3_textes_aleatoires	couples_texte_jeu	cellules_totales
+T2a	T apres Hill	2	50682	2	4	405456	18	100%	0	525 (K4 + 20 melanges x 25 jeux)	212864400
+T2b	T avant Hill	2	50462	2	4	403696	18	100%	0	525	211940400
+T3a	T apres Hill	3	50898	3	4	610776	12	100%	0	45 (K4 x 25 jeux + 20 melanges x jeu 0)	27484920
+T3b	T avant Hill	3	50462	3	4	605544	12	100%	0	45	27249480

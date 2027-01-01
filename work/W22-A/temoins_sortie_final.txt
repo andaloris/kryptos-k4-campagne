@@ -1,0 +1,57 @@
+W_X2_none_L1_1	X2 none	cellule trouvee True ; coherentes dans l'echantillon 54 ; lettres relues 26 fausses 0	retrouve True
+W_X2_none_L12_2	X2 none	cellule trouvee True ; coherentes dans l'echantillon 58 ; lettres relues 27 fausses 0	retrouve True
+W_X2_none_L52_3	X2 none	cellule trouvee True ; coherentes dans l'echantillon 45 ; lettres relues 24 fausses 0	retrouve True
+W_X2_none_L43_4	X2 none	cellule trouvee True ; coherentes dans l'echantillon 50 ; lettres relues 25 fausses 0	retrouve True
+W_X2_AC_L3_17_5	X2 AC	cellule trouvee True ; coherentes dans l'echantillon 15204 ; lettres relues 49 fausses 0	retrouve True
+W_X2_AC_L12_96_6	X2 AC	cellule trouvee True ; coherentes dans l'echantillon 15162 ; lettres relues 24 fausses 0	retrouve True
+W_X2_AC_L31_2_7	X2 AC	cellule trouvee True ; coherentes dans l'echantillon 15212 ; lettres relues 26 fausses 0	retrouve True
+W_X2_AP_L3_7_8	X2 AP	cellule trouvee True ; coherentes dans l'echantillon 3292 ; lettres relues 31 fausses 0	retrouve True
+W_X2_AP_L12_52_9	X2 AP	cellule trouvee True ; coherentes dans l'echantillon 3265 ; lettres relues 24 fausses 0	retrouve True
+W_X2_AP_L30_45_10	X2 AP	cellule trouvee True ; coherentes dans l'echantillon 3284 ; lettres relues 24 fausses 0	retrouve True
+W_X2_AP_L52_30_11	X2 AP	cellule trouvee True ; coherentes dans l'echantillon 3242 ; lettres relues 24 fausses 0	retrouve True
+W_X2_PG_L4_12	X2 PG	cellule trouvee True ; coherentes dans l'echantillon 29997 ; lettres relues 47 fausses 0	retrouve True
+W_X2_PG_L2_13	X2 PG	cellule trouvee True ; coherentes dans l'echantillon 31072 ; lettres relues 37 fausses 0	retrouve True
+W_X2_RK_L2_14	X2 RK	cellule trouvee True ; coherentes dans l'echantillon 30171 ; lettres relues 40 fausses 0	retrouve True
+W_X2_RK_L10_15	X2 RK	cellule trouvee True ; coherentes dans l'echantillon 29981 ; lettres relues 29 fausses 0	retrouve True
+W_X2_GR_L9_16	X2 GR	cellule trouvee True ; coherentes dans l'echantillon 30795 ; lettres relues 32 fausses 0	retrouve True
+W_X2_GR_L52_17	X2 GR	cellule trouvee True ; coherentes dans l'echantillon 30116 ; lettres relues 24 fausses 0	retrouve True
+W_X2_GR_L1_18	X2 GR	cellule trouvee True ; coherentes dans l'echantillon 30580 ; lettres relues 27 fausses 0	retrouve True
+W_PK_none_L2_p7_19	PK none	cle libre p=7 coherent True	retrouve True
+NEG_W_PK_none_L2_p7_19	PK none	cle libre p=7 coherent True	controle negatif : rejete False
+W_PK_none_L1_p1_20	PK none	cle libre p=1 coherent True	retrouve True
+NEG_W_PK_none_L1_p1_20	PK none	cle libre p=1 coherent False	controle negatif : rejete True
+W_PK_none_L40_p5_21	PK none	cle libre p=5 coherent True	retrouve True
+W_PK_none_L3_p6_22	PK none	cle libre p=6 coherent True	retrouve True
+W_X3_none_L6_23	X3 none	cellule trouvee True ; coherentes dans l'echantillon 58 ; lettres relues 28 fausses 0	retrouve True
+W_X3_none_L12_24	X3 none	cellule trouvee True ; coherentes dans l'echantillon 56 ; lettres relues 24 fausses 0	retrouve True
+W_X3_AP_L1_2_25	X3 AP	cellule trouvee True ; coherentes dans l'echantillon 3293 ; lettres relues 24 fausses 0	retrouve True
+W_X3_AP_L52_12_26	X3 AP	cellule trouvee True ; coherentes dans l'echantillon 3548 ; lettres relues 24 fausses 0	retrouve True
+W_X3_PG_L5_27	X3 PG	cellule trouvee True ; coherentes dans l'echantillon 28648 ; lettres relues 28 fausses 0	retrouve True
+W_X3_RK_L3_28	X3 RK	cellule trouvee True ; coherentes dans l'echantillon 35530 ; lettres relues 29 fausses 0	retrouve True
+W_X3_GR_L7_29	X3 GR	cellule trouvee True ; coherentes dans l'echantillon 24261 ; lettres relues 35 fausses 0	retrouve True
+W_X3_GR_L52_30	X3 GR	cellule trouvee True ; coherentes dans l'echantillon 37262 ; lettres relues 25 fausses 0	retrouve True
+W_X4_none_L8_31	X4 none	cellule trouvee True ; coherentes dans l'echantillon 42 ; lettres relues 26 fausses 0	retrouve True
+W_X4_none_L52_32	X4 none	cellule trouvee True ; coherentes dans l'echantillon 55 ; lettres relues 24 fausses 0	retrouve True
+W_X4_AC_L4_33_33	X4 AC	cellule trouvee True ; coherentes dans l'echantillon 15344 ; lettres relues 26 fausses 0	retrouve True
+W_X4_AC_L12_96_34	X4 AC	cellule trouvee True ; coherentes dans l'echantillon 15203 ; lettres relues 24 fausses 0	retrouve True
+W_X4_AP_L5_5_35	X4 AP	cellule trouvee True ; coherentes dans l'echantillon 6636 ; lettres relues 30 fausses 0	retrouve True
+W_X4_AP_L30_3_36	X4 AP	cellule trouvee True ; coherentes dans l'echantillon 6740 ; lettres relues 24 fausses 0	retrouve True
+W_X4_PG_L1_37	X4 PG	cellule trouvee True ; coherentes dans l'echantillon 25859 ; lettres relues 29 fausses 0	retrouve True
+W_X4_RK_L11_38	X4 RK	cellule trouvee True ; coherentes dans l'echantillon 29707 ; lettres relues 26 fausses 0	retrouve True
+W_X4_GR_L2_39	X4 GR	cellule trouvee True ; coherentes dans l'echantillon 28250 ; lettres relues 38 fausses 0	retrouve True
+W_X4_GR_L30_40	X4 GR	cellule trouvee True ; coherentes dans l'echantillon 28002 ; lettres relues 25 fausses 0	retrouve True
+W_X4_RK_L45_41	X4 RK	cellule trouvee True ; coherentes dans l'echantillon 26462 ; lettres relues 25 fausses 0	retrouve True
+W_X1_none_L1_42	X1 none	X1 verifications 10 verite dans l'ensemble des solutions True	retrouve True
+NEG_W_X1_none_L1_42	X1 none	X1 verifications -1 verite dans l'ensemble des solutions True	controle negatif : rejete True
+W_X1_none_L1_43	X1 none	X1 verifications 10 verite dans l'ensemble des solutions True	retrouve True
+NEG_W_X1_none_L1_43	X1 none	X1 verifications -1 verite dans l'ensemble des solutions True	controle negatif : rejete True
+W_X1_none_L12_44	X1 none	X1 verifications 0 verite dans l'ensemble des solutions True	retrouve True
+W_X1_none_L52_45	X1 none	X1 verifications 0 verite dans l'ensemble des solutions True	retrouve True
+W_X1_AC_L2_40_46	X1 AC	X1 verifications 1 verite dans l'ensemble des solutions True	retrouve True
+W_X1_AC_L12_96_47	X1 AC	X1 verifications 0 verite dans l'ensemble des solutions True	retrouve True
+W_X1_PG_L3_48	X1 PG	X1 verifications 6 verite dans l'ensemble des solutions True	retrouve True
+W_X1_RK_L6_49	X1 RK	X1 verifications 1 verite dans l'ensemble des solutions True	retrouve True
+W_X1_GR_L1_50	X1 GR	X1 verifications 10 verite dans l'ensemble des solutions True	retrouve True
+W_X1_GR_L45_51	X1 GR	X1 verifications 1 verite dans l'ensemble des solutions True	retrouve True
+NEG_X2_none_L1	X2 none	cellule trouvee False ; coherentes dans l'echantillon 50 ; lettres relues 42 fausses 1	controle negatif : rejete True
+TOTAL temoins 56 retrouves 55

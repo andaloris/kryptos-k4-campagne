@@ -1,0 +1,10 @@
+E34-T1s.txt	T1	ct:K2@28	X>V	std	Var	KA	Beau	11	18.4	base	-4.225	WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN
+E34-T1s.txt	T1	ct:K2@28	X>V	std	Var	KA	Beau	22	12.7	base		
+E34-T1s.txt	T1	ct:K123@91	X>V	std	Var	KA	Beau	11	18.4	base	-4.225	WEKNEWTHEPLACEWELLTOOEASTNORTHEASTOFTHEQUIETVILLAGEBYTHERIVERATBERLINCLOCKTHEBELLSRANGOUTOVERTOWN
+E34-T1s.txt	T1	ct:K123@91	X>V	std	Var	KA	Beau	22	12.7	base		
+E34-T1s.txt	T1	tab:rows_full@612	V>X	KA	Vig	std	Vig	24	5.7	delta:-1		
+E34-T1s.txt	T1	tab:anti_full|rev@33	X>V	KA	Vig	KA	Vig	24	5.7	retrait:4,23		
+E34-T1s.txt	T1	tab:anti_full|rev@33	V>X	KA	Vig	KA	Vig	24	5.7	retrait:4,23		
+E34-T1s.txt	T1	tab:anti_full|rev@33	V>X	KA	Beau	KA	Beau	24	5.7	retrait:4,23		
+E34-T1s.txt	T1	tab:boustro_full|rev@112	V>X	KA	Vig	std	Vig	24	5.7	delta:-1		
+E34-T1s.txt	T1	tab:boustro_full|rev@703	V>X	KA	Var	std	Vig	24	5.7	delta:-1		

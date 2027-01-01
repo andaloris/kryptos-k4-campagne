@@ -1,0 +1,1 @@
+@res/d2a_base_prog.txt 1309 D2a autocle clair

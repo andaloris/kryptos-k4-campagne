@@ -1,0 +1,9 @@
+GPU : gfx1031
+etalonnage double : largeurs 9-14, 3 temoins par couple, chaines=32768, pas=24000 x1..x4, lambda=12, unk=-4.8, clairs=5, deja faits=102
+w14x13_k0	TROUVE_EXACT	x1	w1=14 w2=13 d1=1 d2=1 i1=0 i2=0 c4=1 modele=0 p=6	vraie=-401.5 (incoh 0, connus 97, quad -4.271)	trouvee=-401.5 (incoh 0, justes 97, quad -4.271, cle 6/6)	21 s
+w14x13_k1	TROUVE_CLE	x1	w1=14 w2=13 d1=0 d2=1 i1=1 i2=1 c4=0 modele=1 p=12	vraie=-405.4 (incoh 0, connus 89, quad -4.116)	trouvee=-396.5 (incoh 0, justes 52, quad -4.030, cle 11/11)	22 s
+w14x13_k2	TROUVE_CLE	x1	w1=14 w2=13 d1=1 d2=0 i1=1 i2=1 c4=3 modele=0 p=3	vraie=-397.1 (incoh 0, connus 97, quad -4.225)	trouvee=-394.6 (incoh 0, justes 83, quad -4.198, cle 3/3)	22 s
+w14x14_k0	TROUVE_EXACT	x1	w1=14 w2=14 d1=1 d2=1 i1=0 i2=0 c4=1 modele=1 p=9	vraie=-401.5 (incoh 0, connus 97, quad -4.271)	trouvee=-401.5 (incoh 0, justes 97, quad -4.271, cle 9/9)	21 s
+w14x14_k1	TROUVE_CLE	x1	w1=14 w2=14 d1=1 d2=0 i1=1 i2=0 c4=2 modele=1 p=3	vraie=-380.1 (incoh 0, connus 97, quad -4.044)	trouvee=-372.4 (incoh 0, justes 68, quad -3.961, cle 3/3)	19 s
+w14x14_k2	TROUVE_EXACT	x1	w1=14 w2=14 d1=1 d2=1 i1=1 i2=1 c4=1 modele=0 p=9	vraie=-397.1 (incoh 0, connus 97, quad -4.225)	trouvee=-397.1 (incoh 0, justes 97, quad -4.225, cle 9/9)	22 s
+ETALONNAGE FINI : 6/6 temoins retrouves dans cette passe

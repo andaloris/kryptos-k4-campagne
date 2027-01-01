@@ -1,0 +1,14 @@
+F1a	VAT	forme F1	p=9 L=7 s=1 tableau 0	perm colonnes_w=8_ordre=56370412_sens=0_direct#150000	v(calc. independant)=15 TESTABLE	RETROUVE v=15 lettres fixees 90 fausses 0
+F1b	ACVT	forme F1	p=14 L=20 s=-1 tableau 1	perm route_w=19_mk=0_id=2_idx=0_direct#5000	v(calc. independant)=11 TESTABLE	RETROUVE v=11 lettres fixees 71 fausses 0
+F1c	VAT	forme F1	p=5 L=40 s=1 tableau 0	perm rail_r=33_off=5_sens=1_direct#2000	v(calc. independant)=6 TESTABLE	RETROUVE v=6 lettres fixees 57 fausses 0
+F1d	ACVT	forme F1	p=20 L=1 s=-1 tableau 1	perm rot2_w1=10_s1=1_w2=17_s2=1_mk=1_direct#20000	v(calc. independant)=11 TESTABLE	RETROUVE v=11 lettres fixees 65 fausses 0
+F1e	VAT	forme F1	p=20 L=64 s=1 tableau 0	perm decimation_a=31_b=90#3000	v(calc. independant)=0 sous le seuil de lecture 5	non retrouve
+F2a	TVAC	forme F2	p=6 L=5 s=1 tableau 0	perm decimation_a=2_b=3#100	v(calc. independant)=18 TESTABLE	RETROUVE v=18 lettres fixees 92 fausses 0
+F2b	TACV	forme F2	p=11 L=3 s=-1 tableau 1	perm rot2_w1=10_s1=0_w2=30_s2=0_mk=0_inverse#3000	v(calc. independant)=13 TESTABLE	RETROUVE v=13 lettres fixees 85 fausses 0
+F2c	TVAC	forme F2	p=16 L=2 s=1 tableau 0	perm route_w=31_mk=0_id=6_idx=0_direct#9000	v(calc. independant)=9 TESTABLE	RETROUVE v=9 lettres fixees 77 fausses 0
+F2d	TACV	forme F2	p=4 L=60 s=-1 tableau 1	perm rail_r=8_off=5_sens=0_direct#100	v(calc. independant)=5 non testable (v<6) mais vu au seuil	RETROUVE v=5 lettres fixees 37 fausses 0
+F3a	VTAC	forme F3	p=10 L=4 s=1 tableau 0	perm colonnes_w=8_ordre=75306214_sens=0_direct#190000	v(calc. independant)=12 TESTABLE	RETROUVE v=12 lettres fixees 93 fausses 0
+F3b	VTAC	forme F3	p=7 L=12 s=-1 tableau 1	perm rot2_w1=35_s1=0_w2=11_s2=1_mk=0_inverse#12000	v(calc. independant)=14 TESTABLE	RETROUVE v=14 lettres fixees 85 fausses 0
+F3c	VTAC	forme F3	p=20 L=1 s=1 tableau 0	perm route_w=2_mk=1_id=2_idx=1_direct#100	v(calc. independant)=11 TESTABLE	RETROUVE v=11 lettres fixees 64 fausses 0
+F3d	VTAC	forme F3	p=3 L=50 s=-1 tableau 1	perm colonnes_w=8_ordre=32164507_sens=0_direct#100000	v(calc. independant)=10 TESTABLE	RETROUVE v=10 lettres fixees 47 fausses 0
+bilan : retrouves 12 ; testables 11 dont retrouves 11

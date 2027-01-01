@@ -1,0 +1,8 @@
+03:26:35 tB2 base0 noeuds=479780962 32 s
+03:27:05 tB3 base0 noeuds=353439130 29 s
+FINI
+03:27:06 tB1 base0 noeuds=3505660 0 s
+FINI
+03:27:07 tB4 base0 noeuds=12615594 1 s
+FINI
+TOUT_FINI

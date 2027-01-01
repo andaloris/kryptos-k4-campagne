@@ -1,0 +1,2 @@
+T6c.txt fini en 40 s
+T6 T6c.txt fini en 31 s

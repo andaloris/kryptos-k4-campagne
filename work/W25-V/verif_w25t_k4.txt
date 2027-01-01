@@ -1,0 +1,19 @@
+A=5
+B=11
+S3=22
+S4=2
+S5=2
+S6=1
+C2=13
+PAR=1
+impaires_c_plus_p=8
+flux_c_plus_p=JLJODEGKUKKKLOCGGBGOKTRU
+doublet=pos=18 lettre=BB classe_mod7=4 clair_connu=- k_i-k_(i+1)_exige=-
+doublet=pos=25 lettre=QQ classe_mod7=4 clair_connu=NO k_i-k_(i+1)_exige=1
+doublet=pos=32 lettre=SS classe_mod7=4 clair_connu=ST k_i-k_(i+1)_exige=1
+doublet=pos=42 lettre=SS classe_mod7=0 clair_connu=- k_i-k_(i+1)_exige=-
+doublet=pos=46 lettre=ZZ classe_mod7=4 clair_connu=- k_i-k_(i+1)_exige=-
+doublet=pos=67 lettre=TT classe_mod7=4 clair_connu=IN k_i-k_(i+1)_exige=5
+periode_7_cle_additive_alignee=CONTRADICTION
+periode_14_cle_additive_alignee=CONTRADICTION
+periode_21_cle_additive_alignee=CONTRADICTION

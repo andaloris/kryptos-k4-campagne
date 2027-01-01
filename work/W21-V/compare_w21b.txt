@@ -1,0 +1,27 @@
+compare_w21b.js -- 19/12/2026 03:07:23
+
+p1_gr_j0 (GR_0) : textes identiques 21 sur 21 (315 valeurs) ; K4 126 cellules coherentes, melanges 220 a 1798, rang de K4 21/21
+  par (type, p) : 28 lignes identiques sur 28 (K4, minimum, moyenne et maximum des melanges)
+  cellules coherentes de K4 : agent 126, moi 126, communes 126, chez lui seul 0, chez moi seul 0
+
+d1a_gr_j25 (GR_-1) : textes identiques 21 sur 21 (315 valeurs) ; K4 24 cellules coherentes, melanges 6 a 2467, rang de K4 17/21
+  par (type, p) : 28 lignes identiques sur 28 (K4, minimum, moyenne et maximum des melanges)
+  cellules coherentes de K4 : agent 24, moi 24, communes 24, chez lui seul 0, chez moi seul 0
+
+d1a_gr_j26 (GR_1) : textes identiques 21 sur 21 (315 valeurs) ; K4 41 cellules coherentes, melanges 76 a 604, rang de K4 21/21
+  par (type, p) : 28 lignes identiques sur 28 (K4, minimum, moyenne et maximum des melanges)
+  cellules coherentes de K4 : agent 41, moi 41, communes 41, chez lui seul 0, chez moi seul 0
+
+d1b_rk_j0 (RK_0) : textes identiques 21 sur 21 (315 valeurs) ; K4 16 cellules coherentes, melanges 4 a 137, rang de K4 17/21
+  par (type, p) : 28 lignes identiques sur 28 (K4, minimum, moyenne et maximum des melanges)
+  cellules coherentes de K4 : agent 16, moi 16, communes 16 (rang de fenetre en base 0), chez lui seul 0, chez moi seul 0
+
+d1b_rk_j25 (RK_-1) : textes identiques 21 sur 21 (315 valeurs) ; K4 3 cellules coherentes, melanges 0 a 254, rang de K4 13/21
+  par (type, p) : 28 lignes identiques sur 28 (K4, minimum, moyenne et maximum des melanges)
+  cellules coherentes de K4 : agent 3, moi 3, communes 3 (rang de fenetre en base 0), chez lui seul 0, chez moi seul 0
+
+d1b_rk_j26 (RK_1) : textes identiques 21 sur 21 (315 valeurs) ; K4 6 cellules coherentes, melanges 1 a 32, rang de K4 15/21
+  par (type, p) : 28 lignes identiques sur 28 (K4, minimum, moyenne et maximum des melanges)
+  cellules coherentes de K4 : agent 6, moi 6, communes 6 (rang de fenetre en base 0), chez lui seul 0, chez moi seul 0
+
+ECARTS en tout : 0

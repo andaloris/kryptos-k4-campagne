@@ -1,0 +1,1 @@
+lot 2 : 1952160 cellules par texte (976080 pour les types a,b demandes) ; x21 textes = 40995360 tests ; types a+b : cellules 976080, testables 976079, mortes 976063, K4 coherentes 16 (testables 16), alertes 0

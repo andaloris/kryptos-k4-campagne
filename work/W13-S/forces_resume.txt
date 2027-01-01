@@ -1,0 +1,16 @@
+{
+ "3": {
+  "equivalent": 768,
+  "force>=4": 122,
+  "force<4": 94,
+  "force=0": 1316,
+  "total": 2300
+ },
+ "4": {
+  "equivalent": 940,
+  "force>=4": 19,
+  "force<4": 33,
+  "force=0": 373,
+  "total": 1365
+ }
+}

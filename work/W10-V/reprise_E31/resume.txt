@@ -1,0 +1,6 @@
+E2B1 : K4 base=0 distincts_jeux1-24=0 (somme 0) | melanges base moy=0.00 max=0 ; distincts moy=0.00 min=0 max=0 ; rang K4 (distincts) 1/21
+E1B1 : K4 base=0 distincts_jeux1-24=0 (somme 0) | melanges base moy=0.00 max=0 ; distincts moy=0.00 min=0 max=0 ; rang K4 (distincts) 1/21
+E2B2 : K4 base=0 distincts_jeux1-24=0 (somme 0) | melanges base moy=0.00 max=0 ; distincts moy=0.00 min=0 max=0 ; rang K4 (distincts) 1/21
+E1B2 : K4 base=0 distincts_jeux1-24=0 (somme 0) | melanges base moy=0.00 max=0 ; distincts moy=0.00 min=0 max=0 ; rang K4 (distincts) 1/21
+K4 systemes coherents (tous jeux, tous decoupages) : 0
+Alertes (jeu de base, nq>=8, note>-5.2), tous textes : 0

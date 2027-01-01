@@ -1,0 +1,16 @@
+W27_DELTA=1 node work/W27-V/verif_d7_d.js run 0 0 work/W27-V/d7d_tem_T1_d1 work/W27-V/d7d_temoins_d1.txt RK 577 977 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 0 0 work/W27-V/d7d_tem_T1_d0 work/W27-V/d7d_temoins_d1.txt RK 577 977 > /dev/null
+W27_DELTA=1 node work/W27-V/verif_d7_d.js run 1 1 work/W27-V/d7d_tem_T2_d1 work/W27-V/d7d_temoins_d1.txt RK 17229 17430 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 1 1 work/W27-V/d7d_tem_T2_d0 work/W27-V/d7d_temoins_d1.txt RK 17229 17430 > /dev/null
+W27_DELTA=1 node work/W27-V/verif_d7_d.js run 2 2 work/W27-V/d7d_tem_T3_d1 work/W27-V/d7d_temoins_d1.txt RK 4878 5278 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 2 2 work/W27-V/d7d_tem_T3_d0 work/W27-V/d7d_temoins_d1.txt RK 4878 5278 > /dev/null
+W27_DELTA=1 node work/W27-V/verif_d7_d.js run 3 3 work/W27-V/d7d_tem_T4_d1 work/W27-V/d7d_temoins_d1.txt RK 8801 9201 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 3 3 work/W27-V/d7d_tem_T4_d0 work/W27-V/d7d_temoins_d1.txt RK 8801 9201 > /dev/null
+W27_DELTA=-1 node work/W27-V/verif_d7_d.js run 0 0 work/W27-V/d7d_tem_T5_d-1 work/W27-V/d7d_temoins_d-1.txt RK 0 200 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 0 0 work/W27-V/d7d_tem_T5_d0 work/W27-V/d7d_temoins_d-1.txt RK 0 200 > /dev/null
+W27_DELTA=-1 node work/W27-V/verif_d7_d.js run 1 1 work/W27-V/d7d_tem_T6_d-1 work/W27-V/d7d_temoins_d-1.txt RK 12145 12545 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 1 1 work/W27-V/d7d_tem_T6_d0 work/W27-V/d7d_temoins_d-1.txt RK 12145 12545 > /dev/null
+W27_DELTA=-1 node work/W27-V/verif_d7_d.js run 2 2 work/W27-V/d7d_tem_T7_d-1 work/W27-V/d7d_temoins_d-1.txt RK 4586 4986 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 2 2 work/W27-V/d7d_tem_T7_d0 work/W27-V/d7d_temoins_d-1.txt RK 4586 4986 > /dev/null
+W27_DELTA=-1 node work/W27-V/verif_d7_d.js run 3 3 work/W27-V/d7d_tem_T8_d-1 work/W27-V/d7d_temoins_d-1.txt RK 15800 16200 > /dev/null
+W27_DELTA=0 node work/W27-V/verif_d7_d.js run 3 3 work/W27-V/d7d_tem_T8_d0 work/W27-V/d7d_temoins_d-1.txt RK 15800 16200 > /dev/null

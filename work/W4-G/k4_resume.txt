@@ -1,0 +1,11 @@
+
+Passe K4 sur carte graphique (runK4/gpu_results.txt), releve du 14/12/2026 03:39:17
+Reperes : une solution anglaise note entre -420 et -380 ; le bruit est vers -500 et en dessous.
+Signale = note > -440, ou aucune lettre connue incoherente avec une moyenne > -5,2.
+
+largeur mode     configurations  meilleure note  (configuration)            sans incoherence
+18 direct        256/256         -478.3          w18_i0_d0_c0_m1_p16        0
+19 direct        72/256          -547.7          w19_i0_d1_c0_m0_p14        0
+
+Total : 328 configurations faites sur 4 864.
+SIGNALES : 0

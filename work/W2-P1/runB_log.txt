@@ -1,0 +1,7 @@
+﻿chiffre=K4 cribs=24 fils=10
+  A2-8_B2-8 : 8/140 taches, 1,44E+009 noeuds, 0 compatibles, 60 s
+  A2-8_B2-8 : 14/140 taches, 3,14E+009 noeuds, 0 compatibles, 120 s
+  A2-8_B2-8 : 30/140 taches, 7,07E+009 noeuds, 0 compatibles, 181 s
+  A2-8_B2-8 : 47/140 taches, 9,20E+009 noeuds, 0 compatibles, 241 s
+FINI A2-8_B2-8 taches=140 etagesA=184928 noeuds=11403412535 compatibles=0 secondes=272.6
+TOUT FINI

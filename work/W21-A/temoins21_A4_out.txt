@@ -1,0 +1,6 @@
+TA4_1 | delta 1 | g 34 | couple (2,17) | v attendu 6 | std | c-p | {"kind":"GR","rule":1,"primer":"31415","sg":1} | coherent au bon systeme : oui, v 6 | lecture exacte : oui (67 lettres fixees) | autres coherents (>= 6) : 0 | 24.4 s | RETROUVE
+TA4_2 | delta -1 | g 62 | couple (3,10) | v attendu 12 | KRY | c+p | {"kind":"GR","rule":2,"primer":"92653","sg":-1} | coherent au bon systeme : oui, v 12 | lecture exacte : oui (68 lettres fixees) | autres coherents (>= 6) : 26 | 20.9 s | RETROUVE
+TA4_3 | delta 1 | g 62 | couple (2,13) | v attendu 10 | std | c+p | {"kind":"GR","rule":1,"primer":"07","sg":-1} | coherent au bon systeme : oui, v 10 | lecture exacte : oui (67 lettres fixees) | autres coherents (>= 6) : 2 | 22.7 s | RETROUVE
+TA4_4 | delta -1 | g 34 | couple (2,13) | v attendu 10 | KRY | c-p | {"kind":"GR","rule":2,"primer":"58979","sg":1} | coherent au bon systeme : oui, v 10 | lecture exacte : oui (68 lettres fixees) | autres coherents (>= 6) : 19 | 22.0 s | RETROUVE
+TA4_5 | delta 1 | g 41 | couple (4,7) | v attendu 14 | std | c-p | {"kind":"GR","rule":2,"primer":"27182","sg":1} | coherent au bon systeme : oui, v 14 | lecture exacte : oui (67 lettres fixees) | autres coherents (>= 6) : 69 | 26.0 s | RETROUVE
+BILAN : retrouves 5 sur 5 (tous testables)

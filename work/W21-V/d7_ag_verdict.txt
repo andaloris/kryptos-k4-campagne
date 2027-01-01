@@ -1,0 +1,7 @@
+d7_ag_verdict.js -- 19/12/2026 03:54:06
+D7T1 SKS flux@1 V ea+ eb+ (3,10) fenetre 604 : plante RETROUVE par son programme ; systemes coherents : son programme 3, le mien 3 ; chez lui seul 0, chez moi seul 0
+D7T2 KKS flux@2 B ea+ eb- (13,2) fenetre 1609 : plante RETROUVE par son programme ; systemes coherents : son programme 8, le mien 8 ; chez lui seul 0, chez moi seul 0
+D7T3 SSK flux@3 W ea- eb+ (2,15) fenetre 10 : plante RETROUVE par son programme ; systemes coherents : son programme 4, le mien 4 ; chez lui seul 0, chez moi seul 0
+D7T4 KSK flux@2 V ea- eb- (7,11) fenetre 120 : plante RETROUVE par son programme ; systemes coherents : son programme 1, le mien 1 ; chez lui seul 0, chez moi seul 0
+D7T5 KSS flux@1 B ea+ eb+ (8,10) fenetre 2300 : plante RETROUVE par son programme ; systemes coherents : son programme 14, le mien 14 ; chez lui seul 0, chez moi seul 0
+temoins retrouves avec listes identiques : 5 sur 5

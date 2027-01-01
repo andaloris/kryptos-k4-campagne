@@ -1,0 +1,25 @@
+B1 j26 1 s
+B3 j26 0 s
+B4 j26 1 s
+B5 j26 6 s
+B2 j26 140 s
+G2 j26 34 s
+A1 j26 8 s
+A2 j26 1 s
+B1 j25 0 s
+B3 j25 0 s
+B4 j25 1 s
+B5 j25 3 s
+B2 j25 56 s
+G2 j25 28 s
+A1 j25 6 s
+A2 j25 0 s
+G1 j26 chunk 00 217 s
+G1 j26 chunk 01 216 s
+G1 j26 chunk 02 214 s
+G1 j26 chunk 03 107 s
+G1 j25 chunk 00 220 s
+G1 j25 chunk 01 220 s
+G1 j25 chunk 02 217 s
+G1 j25 chunk 03 152 s
+FINI

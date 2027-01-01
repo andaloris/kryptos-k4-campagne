@@ -1,0 +1,26 @@
+flux Gromark 221082
+lot D flux 110541-221082 L 13-52 (decalages avec arete : 37) ; duree 543.4 s ; 05:04:28
+place a : cellules testees 32720136
+  cellules coherentes : K4 17191030 ; melanges min 17027622 max 17688112 (M06)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 16030582 / 42705 / 8245 / 16508963
+   v=1 : 1075560 / 144538 / 108949 / 1103795
+   v=2 : 84888 / 1186 / 1095 / 96348
+  liste K4 (v >= 3) : 0 cellules
+place b : cellules testees 32720136
+  cellules coherentes : K4 17064920 ; melanges min 17057197 max 17574440 (M06)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 15845790 / 43298 / 8292 / 16401112
+   v=1 : 1134929 / 211864 / 137258 / 1123322
+   v=2 : 84201 / 923 / 851 / 93480
+  liste K4 (v >= 3) : 0 cellules
+place c : cellules testees 32720136
+  cellules coherentes : K4 17264030 ; melanges min 15656895 max 20067595 (M20)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 16310607 / 14544 / 3040 / 18939283
+   v=1 : 908150 / 63618 / 32192 / 1332818
+   v=2 : 43833 / 5066 / 2198 / 76614
+   v=3 : 1410 / 455 / 159 / 3170
+   v=4 : 30 / 17 / 8 / 99
+   v=5 : 0 / 0 / 0 / 3
+  liste K4 (v >= 3) : 1440 cellules

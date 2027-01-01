@@ -1,0 +1,5 @@
+#D2 fam=b mode=base alphabets=[213700,213900)
+TEXT	T1	exact_distinct=2	one_error_distinct=0	non_testable=0	bug=0
+HIT	T1	famb	set0	kind0	rem-1	comb4	sgn1	LP=69	par=7	npar=1	chk=4	alpha=GUERTEN:GUERTNOPQSVWXYZABCDFHIJKLM	fixed=28	nq=25	avg=-4,22	clair=.....................................................................CLOCKAREHEARDACROSSTHESQUARE
+HIT	T1	famb	set0	kind0	rem-1	comb4	sgn1	LP=69	par=7	npar=1	chk=4	alpha=GUESTEN:GUESTNOPQRVWXYZABCDFHIJKLM	fixed=28	nq=25	avg=-5,75	clair=.....................................................................CLOCKAAEHERRDACROSSDHESQUARE
+#FIN

@@ -1,0 +1,6 @@
+verif_x1f.js lot Bc textes 0-3 de work/W13-K/textes_nul.txt -- 19/12/2026 04:37:42
+K4 (244 s) : cellules avec arete 6832560, coherentes 2684607 [0:2511347 1:161432 2:11603 3:223 4:2]
+M01 (481 s) : cellules avec arete 6832560, coherentes 2701909 [0:2503930 1:185924 2:11321 3:728 4:6]
+M02 (700 s) : cellules avec arete 6832560, coherentes 2496260 [0:2256393 1:222875 2:16271 3:711 4:10]
+M03 (912 s) : cellules avec arete 6832560, coherentes 3026732 [0:2878681 1:139974 2:7927 3:147 4:3]
+non resolues (plafond du retour arriere) : 0 ; duree 912 s

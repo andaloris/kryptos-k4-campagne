@@ -1,0 +1,34 @@
+== r_h3 (h3) : textes 21, jeux 27 ==
+-- jeu de base (0)
+   cellules                       K4 = 1536   melanges : moyenne 1536.00 [1536, 1536]   rang K4 1/21 (ex aequo avec 20)
+   testables (v>=6)               K4 = 520   melanges : moyenne 520.20 [520, 524]   rang K4 2/21 (ex aequo avec 19)
+   coherentes lineaires           K4 = 460   melanges : moyenne 452.85 [438, 462]   rang K4 3/21 (ex aequo avec 2)
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 444   melanges : moyenne 441.55 [434, 450]   rang K4 7/21
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- jeux 1-24 (une lettre retiree)
+   cellules                       K4 = 36864   melanges : moyenne 36864.00 [36864, 36864]   rang K4 1/21 (ex aequo avec 20)
+   testables (v>=6)               K4 = 12288   melanges : moyenne 12290.90 [12288, 12346]   rang K4 2/21 (ex aequo avec 19)
+   coherentes lineaires           K4 = 11115   melanges : moyenne 10938.35 [10610, 11149]   rang K4 3/21
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 10718   melanges : moyenne 10662.90 [10487, 10858]   rang K4 7/21
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- jeux 25-26 (decalage)
+   cellules                       K4 = 3072   melanges : moyenne 3072.00 [3072, 3072]   rang K4 1/21 (ex aequo avec 20)
+   testables (v>=6)               K4 = 1040   melanges : moyenne 1040.20 [1040, 1044]   rang K4 2/21 (ex aequo avec 19)
+   coherentes lineaires           K4 = 920   melanges : moyenne 905.70 [876, 924]   rang K4 3/21 (ex aequo avec 2)
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 888   melanges : moyenne 883.10 [868, 900]   rang K4 7/21
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- par groupe, jeu de base : cellules / testables / coherentes inversibles (K4) | melanges : somme des coherentes inversibles
+   L1-24      384 / 384 / 0 | 0
+   L25-48     384 / 136 / 0 | 0
+   L49-72     384 / 0 / 60 | 1151
+   L73-96     384 / 0 / 384 | 7680
+-- candidats coherents inversibles : K4 12050, melanges 239751
+   v maximal : K4 1.21, melanges 1.64   (jeu de base : K4 0.21, melanges 1.00)
+   lecture (>= 30 fenetres hors mots connus) : K4 0 systemes, meilleure note NaN ; melanges 0, meilleure note NaN
+-- ALERTE (a) K4 a v>=8 (jeu de base) : 0 systemes, melanges 0 -> non ; (b) lecture > -5,2 et > melanges + 0,3 : non

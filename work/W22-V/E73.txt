@@ -1,0 +1,18 @@
+E73 (W22-C, 19/12) CLOSURE BY READING of the cells left "coherent, not discriminated": the 216 cells of E70 and
+    E50 lot 2 (free mask + free periodic key p 6-7 + known flux, Gromark or sculpture window, with or without the
+    D1 shift), the 17 bifid/trifid + keyword cells of E68 (27 lines) and the 2 Playfair + keyword cells of E67.
+    Method: simulated annealing over everything the 24 known letters leave free (they stay right at every step),
+    scored by quadgrams outside the cribs, read against a calibration made BEFORE K4 at the same budget: planted
+    true witnesses against false cells (the coherent cells of the shuffles).
+    Mask + key + flux: witnesses 36/36 read (-3.88 to -4.25); 440 false cells, best -7.05 without shift and -6.58
+    with shift. K4: best -7.21 without shift; -6.58 with shift (window tab:anti_full@761, type b, p 7), unchanged
+    at 10 times the budget and equalled by one of the 50 best false cells. No English. CLOSED.
+    Bifid/trifid: witnesses 27/30 read; only 21 false cells exist (best -7.86); K4 best -7.77, unchanged at 10
+    times the budget. CLOSED within that power (90 %).
+    Playfair: DEAD by an exact check. In both cells the text that enters the key stage has doubled digrams outside
+    the cribs (MULTIPEL: 45-46 VV, 77-78 VV; SPHERIER: 12-13 QQ, 16-17 KK); a Playfair never outputs one.
+    Checks (main session, work/W22-V/): the 216 cells are exactly my wave-21 lists; my 9 wave-21 witnesses, passed
+    through the agent's solver, are all read (-3.85 to -4.22); a replay with another seed gives the same scores;
+    the Playfair doubled digrams recomputed separately (verif_pf_doubles.js).
+    Limits: under the D1 shift, positions 34-62 are not scored (38 windows instead of 64); few bifid/trifid false
+    cells; the bifid/trifid and Playfair solvers were not replayed by the main session.

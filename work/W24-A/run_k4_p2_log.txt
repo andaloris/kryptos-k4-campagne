@@ -1,0 +1,10 @@
+debut 05:51:03
+AAA fini : 0 s (05:51:03)
+AAR fini : 1 s (05:51:04)
+ARR fini : 1 s (05:51:05)
+RRR fini : 90 s (05:52:35)
+AAG fini : 1 s (05:52:36)
+ARG fini : 3 s (05:52:40)
+RRG fini : 102 s (05:54:22)
+AGG fini : 22 s (05:54:44)
+FINI

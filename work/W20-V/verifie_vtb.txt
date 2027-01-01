@@ -1,0 +1,9 @@
+VT_Q1_1 (mc:INTERPRETATU_sens=0_direct, bif6|per=7|off=3|sens=0) : RETROUVE ; lignes coherentes rendues pour ce temoin : 2
+VT_Q1_2 (rail_r=33_off=1_sens=1_inverse#1985, bif7|per=5|off=0|sens=1) : RETROUVE ; lignes coherentes rendues pour ce temoin : 1
+VT_Q1_3 (rot2_w1=46_s1=0_w2=21_s2=1_mk=1_inverse#33033, trif|per=20|off=11|sens=0) : RETROUVE ; lignes coherentes rendues pour ce temoin : 1
+VT_Q1_4 (colonnes_w=8_ordre=36417520_sens=1_direct#109470, trif|per=97|off=0|sens=1) : RETROUVE ; lignes coherentes rendues pour ce temoin : 1
+VT_Q2_1 (mc:ENCUMBERED_sens=1_direct, bif7|per=4|off=1|sens=0) : RETROUVE ; lignes coherentes rendues pour ce temoin : 2
+VT_Q2_2 (rail_r=44_off=4_sens=0_inverse#3623, trif|per=9|off=4|sens=1) : RETROUVE ; lignes coherentes rendues pour ce temoin : 1
+VT_Q2_3 (rot2_w1=12_s1=1_w2=42_s2=0_mk=1_direct#20774, bif6|per=12|off=5|sens=1) : RETROUVE ; lignes coherentes rendues pour ce temoin : 2
+VT_Q2_4 (colonnes_w=8_ordre=37405126_sens=0_inverse#112209, bif6|per=6|off=0|sens=0) : RETROUVE ; lignes coherentes rendues pour ce temoin : 24
+Bilan : 8 temoins retrouves sur 8 par w20b.exe

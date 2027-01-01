@@ -1,0 +1,17 @@
+texte	flux	c	v	systeme	fen	note	fen_strict	note_strict	connues	[DEG]	lecture (hits non listes au-dela de 300000 : 0)
+AAG_1	a0c-p	c=6	v=23	AC5+|AC11-|GR1_4107+	65	-4.41	53	-4.33	connues_ok	...........OFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+AAG_1	a0c+p	c=13	v=6	AC23-|AC67+|GR1_88905-	23		20		connues_ok	...................................................................INCLOCKZZSNCEIAZQTAZJJBSBBLMBZ
+AAG_1	a0c+p	c=3	v=6	AC23-|AC67+|GR1_22105+	23		20		connues_ok	...................................................................INCLOCKZZSNCEIQZQTAZJJRSBBLMRP
+AAG_2	a0c-p	c=11	v=6	AC8-|AC67+|GR2_81684-	23		20		connues_ok	...................................................................INCLOCKYTEONCOPWYUVVPFMEOSWVPN
+AAG_2	a0c-p	c=1	v=6	AC8-|AC67+|GR2_29426+	23		20		connues_ok	...................................................................INCLOCKYTEONCOPWYEVVPFMEOSWVPN
+AAG_3	a0c-p	c=14	v=6	AC12+|AC67+|GR1_15913-	23		20		connues_ok	...................................................................INCLOCKSTPFCTLEKBTRNZTCRPPWRMI
+AAG_3	a0c+p	c=19	v=6	AC17+|AC67-|GR1_82976+	23		20		connues_ok	...................................................................INCLOCKSXMRFGRTDFBXEKJIJYKIMSW
+AAG_3	a0c+p	c=3	v=6	AC17+|AC67-|GR1_28134-	23		20		connues_ok	...................................................................INCLOCKSXMRFQRTDFBHEKTIJIKIMSW
+AAG_3	a0c+p	c=25	v=6	AC30-|AC67-|GR1_90851+	23		20		connues_ok	...................................................................INCLOCKTHEBELLSRANGOUTOVERTOWN
+AAG_4	a0c+p	c=0	v=6	AC36+|AC67-|GR1_96375+	23		20		connues_ok	...................................................................INCLOCKERILCKKHNRRQQZKLBOPFHOB
+AAG_4	a1c-p	c=16	v=23	AC20+|AC21+|GR2_5555-	55	-3.95	46	-3.82	connues_ok	.....................EASTNORTHEASTOLDFIRETHATBURNEDALLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVER
+AAG_2	a1c+p	c=0	v=7	AC2-|AC66+|GR1_73-	23		20		connues_ok	..................................................................LINCLOCKANDTHEWINDCARRIEDITAWAY
+AAG_2	a1c+p	c=16	v=7	AC2-|AC66+|GR1_37+	23		20		connues_ok	..................................................................LINCLOCKANDQHEWINDCARRIEDIQAWAY
+AAG_2	a1c+p	c=19	v=6	AC59+|AC67-|GR1_04190+	23		20		connues_ok	...................................................................INCLOCKTHQCDQDVAMFLXDIXFUEQQBU
+AAG_3	a1c-p	c=7	v=6	AC43+|AC67-|GR2_47789-	23		20		connues_ok	...................................................................INCLOCKWVOSNGPIHFQZSSNDCKQTRUG
+AAG_3	a1c-p	c=20	v=6	AC57+|AC67-|GR1_5394+	23		20		connues_ok	...................................................................INCLOCKCEADMRBIXKXFOQCVOZQXFLR

@@ -1,0 +1,9 @@
+verif_p2.js lot B5 ; textes 7-13 de work/W13-K/textes_nul.txt ; v >= 4 ; liste v >= 5 ; decalages 1-96 ; fenetres 17430 -- 19/12/2026 13:25:16
+M07 : systemes evalues 2044329840 ; coherents {"4":780,"5":13} (35 s)
+M08 : systemes evalues 2044329840 ; coherents {"4":535,"5":20} (66 s)
+M09 : systemes evalues 2044329840 ; coherents {"4":595,"5":40,"6":1} (95 s)
+M10 : systemes evalues 2044329840 ; coherents {"4":509,"5":33} (124 s)
+M11 : systemes evalues 2044329840 ; coherents {"4":682,"5":18} (150 s)
+M12 : systemes evalues 2044329840 ; coherents {"4":806,"5":12} (179 s)
+M13 : systemes evalues 2044329840 ; coherents {"4":540,"5":12} (208 s)
+duree 208 s

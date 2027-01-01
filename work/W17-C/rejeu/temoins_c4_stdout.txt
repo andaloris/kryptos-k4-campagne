@@ -1,0 +1,37 @@
+temoins C4 Fri Dec 18 2026 20:40:59 GMT+0100 (heure normale d’Europe centrale)
+bords O1 (melanges seuls) : p max testable a L=2 std s=+ : 9 ; L max testable a p=2 : 26
+O1 T1 bord p
+  chiffre CYJNCMQMBFOFQTROUKYHSZJSSSARPTMBZTTURJVGNQGRSMNIJJYXZWITDBLTVNCJQBJFOZDBBBQZOUWEHKNCXJTDAOQAITDJF
+  cellule p=9 L=2 s=1 std : coherente true v=1 ; solution plantee relue 24/24 ; melanges coherents 1/20 -> TESTABLE ; TROUVE
+O1 T2 bord L
+  chiffre OAQPQYFITVICLWXYGXGFORWHYUTOLIJQBJOIGQADYGZXQJYTHSXVAVWBDEQKXNFDLPXBBJEQRIWUXVTOOGTIATMYIGKQOMTLY
+  cellule p=2 L=26 s=-1 ka : coherente true v=2 ; solution plantee relue 19/19 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+O1 T3 p=6 L=9 KRYPTOS
+  chiffre HHLHIEGZGYPLNJJXSSJRJBWAKHMQCOGASKQOOTTEKZLXLFUXOFYYSPLSKFVEQIZYJVVSZMQEIDMAJQUREOLMRQXDCFPOLRCTP
+  cellule p=6 L=9 s=1 ka : coherente true v=0 ; solution plantee relue 24/24 ; melanges coherents 1/20 -> TESTABLE ; TROUVE
+O1 T4 p=12 L=3 std
+  chiffre VOELIKMWFEFXYMFJFXYTODWVWHTHTKBCXEYCWTXHONLVOWCBIGHUHAKPWQDAEMCVHXIRJABGYTQRVRIUYVKNQIOZQRKKQIPPQ
+  cellule p=12 L=3 s=-1 std : coherente true v=0 ; solution plantee relue 24/24 ; melanges coherents 18/20 -> NON TESTABLE ; TROUVE
+O2 T1 p=3 L=2 std
+  chiffre XTDIJUXNDLJIVRUAVWHDCGDAMVJEDJGPAEGYBNTXVDWJNVSMGOHVIUDAEUTNZDXYCOVDSLIGVDMFXODVIIDNNUWYTMIZPULYN
+  cellule p=3 L=2 s=1 std : coherente true v=7 ; solution plantee relue 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+O2 T2 p=8 L=14 KRYPTOS
+  chiffre WFPLYINJKGKRNXTMSDVZOBACAIPWWCXYHVTSMXFEOXLTXCGJCFISXRALNWZWHTNUKNBUDBJBSUDCZPRHXCHAJCLRRHRKWZTVG
+  cellule p=8 L=14 s=-1 ka : coherente true v=0 (non resolu) ; solution plantee relue 24/24 ; melanges coherents 14/20 -> NON TESTABLE ; TROUVE
+O2 T3 p=1 L=5 std
+  chiffre FDLDCXCLFENCZPWLTODKSROCGLPSVKHPYWDFFQUMIQHHYWPLHPZQWGWOGUIUKPTCKBXBGMMKGZMHZXECLLVRNLMYJXDETJNDN
+  cellule p=1 L=5 s=1 std : coherente true v=5 ; solution plantee relue 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+O3 T1 p=3 L=4 std
+  chiffre SLXCLEOSXXSSEVXANLOLILAHNNJQNZJCCBGFIZTLEQXANTESBDLQVWHWQFUNORRVOMELFTNFDZYFDKTQIBIQVABZJJTXULULJ
+  cellule p=3 L=4 s=1 std : coherente true v_max=9 ; solution plantee relue 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+O3 T2 p=2 L=25 KRYPTOS
+  chiffre ZSRBYJIIIQUQIYWGDSZGRKUTOXJMFYTLVOVFPJCUAYCHXAEBFEQRZVDZVZFFXCLPIZIYXOAOWZIOYMXYTLNBCWFPFQVUZXMGY
+  cellule p=2 L=25 s=-1 ka : coherente true v_max=2 ; solution plantee relue 20/20 ; melanges coherents 7/20 -> NON TESTABLE ; TROUVE
+O3 T3 p=1 L=7 std
+  chiffre MTAGRUJAIWDXRLASIRTPFXSHGXHURTTGKYUSCWGHGRHHSCXXTYTWQXRFSCKNRXYELHAOTVKJNSUFEWJYEBUBSGRNZRPICJVKS
+  cellule p=1 L=7 s=1 std : coherente true v_max=7 ; solution plantee relue 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+O3 T4 p=3 L=12 KRYPTOS
+  chiffre CRUBHXKBPKCSFHGOIAUPJTVJATDNURKDTUJNRYXTFNNIGHVZAQAFNXZKUGAJXDGXFSRSDAHQBDSRLZHWXCMLZUJQNHYFGRFYI
+  cellule p=3 L=12 s=1 ka : coherente true v_max=5 ; solution plantee relue 24/24 ; melanges coherents 0/20 -> TESTABLE ; TROUVE
+RESUME : 11 temoins, trouves 11, testables 8, testables trouves 8
+

@@ -1,0 +1,2 @@
+verif_w24c.js P_ACGR delta -1 -- 19/12/2026 06:11:32 ; configurations 404, flux 221082
+C5 : cellules 714537024, coherentes 49245849 [0:49026411 1:186437 2:32915 3:84 4:1 11:1] (10 s)

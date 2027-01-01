@@ -1,0 +1,4 @@
+verif_w23b.js lot t2a (m = 2, mode a) famille w5c -- 19/12/2026 05:21:50
+permutations lues 194240, ecartees (signature deja dans W5-C) 0, groupes distincts 112592 ; cellules par texte 900736
+K4 : cellules 900736, coherentes 0, equations par cellule au minimum 24 (1 s)
+VW5C : cellules 900736, coherentes 0, equations par cellule au minimum 24 (1 s)

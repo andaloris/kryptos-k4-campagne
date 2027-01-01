@@ -1,0 +1,3 @@
+texte	nom	structure	famille	statut	carre
+VT_Q1_2	rail_r=33_off=1_sens=1_inverse#1985	5|0|dec	bif7	coherent	R=7 A=34 B=10 C=00 D=21 E=43 F=03 G=20 H=60 I=54 J=11 K=01 L=24 M=30 N=13 O=25 Q=50 R=31 S=23 T=40 U=42 V=51 W=04 X=02 Y=41 Z=56
+VT_Q1_3	rot2_w1=46_s1=0_w2=21_s2=1_mk=1_inverse#33033	20|11|enc	trif	coherent	A=220 B=221 C=210 D=020 E=110 F=102 G=120 H=121 I=201 K=202 L=011 M=211 N=000 O=010 P=012 Q=100 R=200 S=001 T=122 U=002 V=101 W=111 X=022 Y=021 Z=212

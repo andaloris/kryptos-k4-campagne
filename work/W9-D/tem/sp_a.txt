@@ -1,0 +1,32 @@
+#D2 fam=a mode=base alphabets=[0,2000)
+TEXT	K4	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+TEXT	mel1	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel2	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel3	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel4	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel5	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel6	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel7	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel8	exact_distinct=1	one_error_distinct=2	non_testable=0	bug=0
+TEXT	mel9	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel10	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel11	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel12	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel13	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel14	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel15	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel16	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel17	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel18	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel19	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+TEXT	mel20	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+HIT	mel8	fama	set0	kind1	rem3	comb0	sgn1	LP=47	par=5	npar=1	chk=4	alpha=ABGERIEGELT:ABGERILTCDFHJKMNOPQSUVWXYZ	fixed=36	nq=30	avg=-5,87	clair=................RGSHAEASBNORTHEAST.............................BERLINCLOCKTTQIAXV................
+HIT	mel8	fama	set0	kind1	rem21	comb0	sgn1	LP=47	par=5	npar=1	chk=4	alpha=ABGERIEGELT:ABGERILTCDFHJKMNOPQSUVWXYZ	fixed=36	nq=30	avg=-6,07	clair=................RGSHAEASTNORTHEAST.............................BERLINCLFCKTTQIAXV................
+HIT	mel8	fama	set0	kind0	rem-1	comb2	sgn1	LP=48	par=14	npar=1	chk=4	alpha=ABDRUCK:ABDRUCKEFGHIJLMNOPQSTVWXYZ	fixed=38	nq=32	avg=-5,80	clair=...............XPWWLVEASTNORTHEAST.............................BERLINCLOCKBNBDTFXA...............
+HIT	mel19	fama	set0	kind1	rem8	comb4	sgn1	LP=35	par=6	npar=1	chk=4	alpha=ABESSINIEN:ABESINCDFGHJKLMOPQRTUVWXYZ	fixed=46	nq=34	avg=-6,25	clair=XPYG.................EASTNORTSEASTNBKTH.................NZELWGFBERLINCLOCK.................VFQEOP
+HIT	mel19	fama	set0	kind1	rem14	comb4	sgn1	LP=35	par=6	npar=1	chk=4	alpha=ABESSINIEN:ABESINCDFGHJKLMOPQRTUVWXYZ	fixed=46	nq=34	avg=-6,44	clair=XPYG.................EASTNORTHEASTNBKTH.................NZELWGFBPRLINCLOCK.................VFQEOP
+HIT	K4	fama	set0	kind1	rem10	comb0	sgn1	LP=35	par=10	npar=1	chk=4	alpha=ABIERTO:ABIERTOCDFGHJKLMNPQSUVWXYZ	fixed=46	nq=34	avg=-5,78	clair=USVQ.................EASTNORTHEXSTYBSAN.................MNSKNSKBERLINCLOCK.................VEGGAB
+HIT	K4	fama	set0	kind1	rem16	comb0	sgn1	LP=35	par=10	npar=1	chk=4	alpha=ABIERTO:ABIERTOCDFGHJKLMNPQSUVWXYZ	fixed=46	nq=34	avg=-5,43	clair=USVQ.................EASTNORTHEASTYBSAN.................MNSKNSKBERHINCLOCK.................VEGGAB
+HIT	mel8	fama	set0	kind1	rem8	comb2	sgn1	LP=35	par=18	npar=1	chk=4	alpha=ABIMELECH:ABIMELCHDFGJKNOPQRSTUVWXYZ	fixed=46	nq=34	avg=-6,37	clair=GIXW.................EASTNORTQEASTIERPL.................VAQPURQBERLINCLOCK.................TUTWBV
+HIT	mel8	fama	set0	kind1	rem14	comb2	sgn1	LP=35	par=18	npar=1	chk=4	alpha=ABIMELECH:ABIMELCHDFGJKNOPQRSTUVWXYZ	fixed=46	nq=34	avg=-6,04	clair=GIXW.................EASTNORTHEASTIERPL.................VAQPURQBNRLINCLOCK.................TUTWBV
+#FIN

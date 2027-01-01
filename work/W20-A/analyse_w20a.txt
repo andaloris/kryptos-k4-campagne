@@ -1,0 +1,72 @@
+== k4_p1_W5C
+mode=p1 famille=W5C lues=194240 distinctes=194100 T_faites=194100 textes=21 minm=0 appels_solveur=1948781 noeuds=355080548 appels_non_resolus=0 temps_s=195.5 fils=3 budget=60000000
+  m=11 cellules=388200 K4=0 melanges min/med/max=0/0/2
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/0/2 ; non resolues melanges=0
+== k4_p1_RALL
+mode=p1 famille=RALL lues=53268 distinctes=52988 T_faites=52988 textes=21 minm=0 appels_solveur=500120 noeuds=84827879 appels_non_resolus=0 temps_s=50.9 fils=3 budget=60000000
+  m=11 cellules=105976 K4=0 melanges min/med/max=0/0/0
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/0/0 ; non resolues melanges=0
+== k4_p1_MC
+mode=p1 famille=MC lues=528 distinctes=468 T_faites=468 textes=21 minm=0 appels_solveur=4532 noeuds=979430 appels_non_resolus=0 temps_s=0.3 fils=3 budget=60000000
+  m=11 cellules=936 K4=0 melanges min/med/max=0/0/1
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/0/1 ; non resolues melanges=0
+== k4_p2_MC
+mode=p2 famille=MC lues=528 distinctes=468 T_faites=468 textes=21 minm=6 appels_solveur=1350 noeuds=107938869 appels_non_resolus=0 temps_s=3.6 fils=3 budget=60000000
+  m=6 cellules=63 K4=7 melanges min/med/max=2/8/13
+  m=7 cellules=71 K4=1 melanges min/med/max=0/2/7
+  m=8 cellules=70 K4=0 melanges min/med/max=0/0/2
+  m=9 cellules=15 K4=0 melanges min/med/max=0/0/0
+  m=10 cellules=37 K4=0 melanges min/med/max=0/0/0
+  m=11 cellules=1 K4=0 melanges min/med/max=0/0/0
+  TOTAL coherentes K4=8 (non resolues 0) ; melanges min/med/max=2/10/17 ; non resolues melanges=0
+== k4_p2_RALL
+mode=p2 famille=RALL lues=53268 distinctes=52988 T_faites=52988 textes=21 minm=6 appels_solveur=168552 noeuds=18376998650 appels_non_resolus=64 temps_s=347.5 fils=3 budget=60000000
+  m=6 cellules=6525 K4=553 melanges min/med/max=469/665/806
+  m=7 cellules=6104 K4=138 melanges min/med/max=112/169/238
+  m=8 cellules=5662 K4=15 melanges min/med/max=8/22/38
+  m=9 cellules=7354 K4=3 melanges min/med/max=0/1/8
+  m=10 cellules=5425 K4=0 melanges min/med/max=0/0/1
+  m=11 cellules=5474 K4=0 melanges min/med/max=0/0/0
+  m=12 cellules=8 K4=0 melanges min/med/max=0/0/0
+  TOTAL coherentes K4=709 (non resolues 2) ; melanges min/med/max=606/864/1090 ; non resolues melanges=62
+== k4_p2_W5C+k4_p2_W5C_b
+mode=p2 famille=W5C lues=194240 distinctes=194100 T_faites=114428 textes=21 minm=6 appels_solveur=217536 noeuds=56276277565 appels_non_resolus=236 temps_s=872.0 fils=3 budget=60000000
+mode=p2 famille=W5C lues=194240 distinctes=194100 T_faites=79672 textes=21 minm=6 debut=114428 appels_solveur=100296 noeuds=23992359624 appels_non_resolus=48 temps_s=364.8 fils=3 budget=60000000
+  m=6 cellules=4660 K4=551 melanges min/med/max=362/557/832
+  m=7 cellules=17602 K4=777 melanges min/med/max=108/1116/3254
+  m=8 cellules=11474 K4=1 melanges min/med/max=1/8/963
+  m=9 cellules=1310 K4=0 melanges min/med/max=0/0/1
+  m=10 cellules=3266 K4=0 melanges min/med/max=0/0/1
+  m=11 cellules=498 K4=0 melanges min/med/max=0/0/0
+  TOTAL coherentes K4=1329 (non resolues 1) ; melanges min/med/max=764/1880/4657 ; non resolues melanges=283
+== k4_p3_THEM
+mode=p3 source=THEM mots=132 faits=132 nonfaits=0 textes=21 appels_solveur=8959 noeuds=12346488 appels_non_resolus=0 temps_s=0.8 fils=3 budget=60000000 par_longueur(faits/total)=3:1/1 4:27/27 5:21/21 6:21/21 7:26/26 8:14/14 9:7/7 10:3/3 11:8/8 12:1/1 13:1/1 14:2/2
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/0/0 ; non resolues melanges=0
+== k4_p3_D4-5
+mode=p3 source=DICT:4-5 mots=80891 faits=80891 nonfaits=0 textes=21 appels_solveur=5545460 noeuds=9900874488 appels_non_resolus=5 temps_s=530.9 fils=3 budget=60000000 par_longueur(faits/total)=4:32782/32782 5:48109/48109
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/1/5 ; non resolues melanges=5
+== k4_p3_D6-6
+mode=p3 source=DICT:6-6 mots=70651 faits=70651 nonfaits=0 textes=21 appels_solveur=4901369 noeuds=11048236521 appels_non_resolus=12 temps_s=544.7 fils=3 budget=60000000 par_longueur(faits/total)=6:70651/70651
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/1/16 ; non resolues melanges=12
+== k4_p3_D7-7
+mode=p3 source=DICT:7-7 mots=85644 faits=85644 nonfaits=0 textes=21 appels_solveur=5878041 noeuds=13803858312 appels_non_resolus=12 temps_s=657.1 fils=3 budget=60000000 par_longueur(faits/total)=7:85644/85644
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/1/17 ; non resolues melanges=12
+== k4_p3_D8-8
+mode=p3 source=DICT:8-8 mots=95497 faits=95497 nonfaits=0 textes=21 appels_solveur=6673187 noeuds=14955431068 appels_non_resolus=15 temps_s=731.3 fils=3 budget=60000000 par_longueur(faits/total)=8:95497/95497
+  TOTAL coherentes K4=2 (non resolues 0) ; melanges min/med/max=0/2/12 ; non resolues melanges=15
+== k4_p3_D9-9
+mode=p3 source=DICT:9-9 mots=96038 faits=96038 nonfaits=0 textes=21 appels_solveur=6362706 noeuds=3477155879 appels_non_resolus=0 temps_s=387.3 fils=3 budget=60000000 par_longueur(faits/total)=9:96038/96038
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/0/9 ; non resolues melanges=0
+== k4_p3_D10-10
+mode=p3 source=DICT:10-10 mots=86358 faits=86358 nonfaits=0 textes=21 appels_solveur=5918247 noeuds=11092654830 appels_non_resolus=10 temps_s=582.6 fils=3 budget=60000000 par_longueur(faits/total)=10:86358/86358
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/1/9 ; non resolues melanges=10
+== k4_p3_D11-12+k4_p3_D12r
+mode=p3 source=DICT:11-12 mots=131730 faits=122961 nonfaits=8769 textes=21 appels_solveur=8489223 noeuds=17034420679 appels_non_resolus=12 temps_s=870.2 fils=3 budget=60000000 par_longueur(faits/total)=11:73007/73007 12:49954/58723
+mode=p3 source=FILE:mots_reste_12.txt mots=8769 faits=8769 nonfaits=0 textes=21 appels_solveur=615588 noeuds=1008223947 appels_non_resolus=1 temps_s=57.9 fils=3 budget=60000000 par_longueur(faits/total)=12:8769/8769
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/2/14 ; non resolues melanges=13
+== k4_p3_D13-15
+mode=p3 source=DICT:13-15 mots=102609 faits=102609 nonfaits=0 textes=21 appels_solveur=7033750 noeuds=12271230938 appels_non_resolus=5 temps_s=664.8 fils=3 budget=60000000 par_longueur(faits/total)=13:45026/45026 14:33346/33346 15:24237/24237
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/1/15 ; non resolues melanges=5
+== k4_p3_D16-40
+mode=p3 source=DICT:16-40 mots=51771 faits=51771 nonfaits=0 textes=21 appels_solveur=3592390 noeuds=6537586703 appels_non_resolus=7 temps_s=345.5 fils=3 budget=60000000 par_longueur(faits/total)=16:16969/16969 17:11868/11868 18:8084/8084 19:5430/5430 20:3713/3713 21:2447/2447 22:1612/1612 23:1011/1011 24:637/637
+  TOTAL coherentes K4=0 (non resolues 0) ; melanges min/med/max=0/0/8 ; non resolues melanges=7

@@ -1,0 +1,143 @@
+OK   ap P none rand1.txt keep=14 : 111 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AC rand1.txt keep=14 : 25106 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AP rand1.txt keep=14 : 4549 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P PG rand1.txt keep=14 : 26575 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P RK rand1.txt keep=14 : 26319 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P GR rand1.txt keep=14 : 26301 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C none rand1.txt keep=14 : 109 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C AP rand1.txt keep=14 : 4551 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C PG rand1.txt keep=14 : 26175 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C RK rand1.txt keep=14 : 26143 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C GR rand1.txt keep=14 : 26056 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M none rand1.txt keep=14 : 109 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AC rand1.txt keep=14 : 25099 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AP rand1.txt keep=14 : 9305 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M PG rand1.txt keep=14 : 26387 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M RK rand1.txt keep=14 : 26574 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M GR rand1.txt keep=14 : 26312 cellules coherentes ; 0 ignorees (naif trop long)
+OK   pk rand1.txt keep=14 : 860 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 none rand1.txt keep=14 : 107 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 AC rand1.txt keep=14 : 24991 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 PG rand1.txt keep=14 : 12777 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 GR rand1.txt keep=14 : 12940 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P none rand1.txt keep=24 : 54 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AC rand1.txt keep=24 : 15165 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AP rand1.txt keep=24 : 3253 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P PG rand1.txt keep=24 : 12586 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P RK rand1.txt keep=24 : 12284 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P GR rand1.txt keep=24 : 12364 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C none rand1.txt keep=24 : 44 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C AP rand1.txt keep=24 : 3260 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C PG rand1.txt keep=24 : 10653 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C RK rand1.txt keep=24 : 11250 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C GR rand1.txt keep=24 : 11178 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M none rand1.txt keep=24 : 44 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AC rand1.txt keep=24 : 15198 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AP rand1.txt keep=24 : 6812 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M PG rand1.txt keep=24 : 11652 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M RK rand1.txt keep=24 : 11623 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M GR rand1.txt keep=24 : 11589 cellules coherentes ; 0 ignorees (naif trop long)
+OK   pk rand1.txt keep=24 : 595 cellules coherentes ; 0 ignorees (naif trop long)
+DIFF x1 none rand1.txt keep=24
+28,37d27
+< L=34	y=-	s1=1	s2=0	tab=0	1
+< L=35	y=-	s1=-1	s2=0	tab=1	0
+< L=35	y=-	s1=1	s2=0	tab=0	0
+< L=35	y=-	s1=1	s2=0	tab=1	0
+DIFF x1 AC rand1.txt keep=24
+5903,6026d5902
+< L=34	y=1	s1=-1	s2=-1	tab=1	1
+< L=34	y=1	s1=1	s2=-1	tab=0	1
+< L=34	y=1	s1=1	s2=-1	tab=1	1
+< L=34	y=1	s1=1	s2=1	tab=0	1
+DIFF x1 PG rand1.txt keep=24
+3185,4442d3184
+< L=34	y=10/24	s1=-1	s2=1	tab=0	1
+< L=34	y=10/24	s1=1	s2=-1	tab=0	1
+< L=34	y=10/24	s1=1	s2=1	tab=0	1
+< L=34	y=10/8	s1=1	s2=-1	tab=0	1
+DIFF x1 GR rand1.txt keep=24
+3152,4327d3151
+< L=34	y=0045904949433337666032263548989277719448038283100141015511606276689324725619717068876465300183019	s1=1	s2=-1	tab=0	1
+< L=34	y=0045904949433337666032263548989277719448038283100141015511606276689324725619717068876465300183019	s1=1	s2=1	tab=0	1
+< L=34	y=0048204202462260848682244046844042844602806208682844002840202422266448208202802208242806608626848	s1=1	s2=-1	tab=0	1
+< L=34	y=0048204202462260848682244046844042844602806208682844002840202422266448208202802208242806608626848	s1=1	s2=1	tab=0	1
+OK   ap P none rand2.txt keep=14 : 111 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AC rand2.txt keep=14 : 25118 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AP rand2.txt keep=14 : 4554 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P PG rand2.txt keep=14 : 26538 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P RK rand2.txt keep=14 : 26218 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P GR rand2.txt keep=14 : 26347 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C none rand2.txt keep=14 : 113 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C AP rand2.txt keep=14 : 4597 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C PG rand2.txt keep=14 : 27620 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C RK rand2.txt keep=14 : 27491 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C GR rand2.txt keep=14 : 27649 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M none rand2.txt keep=14 : 113 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AC rand2.txt keep=14 : 25099 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AP rand2.txt keep=14 : 9308 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M PG rand2.txt keep=14 : 26862 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M RK rand2.txt keep=14 : 26319 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M GR rand2.txt keep=14 : 26018 cellules coherentes ; 0 ignorees (naif trop long)
+OK   pk rand2.txt keep=14 : 865 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 none rand2.txt keep=14 : 106 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 AC rand2.txt keep=14 : 24956 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 PG rand2.txt keep=14 : 12924 cellules coherentes ; 0 ignorees (naif trop long)
+OK   x1 GR rand2.txt keep=14 : 13000 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P none rand2.txt keep=24 : 53 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AC rand2.txt keep=24 : 15155 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AP rand2.txt keep=24 : 3251 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P PG rand2.txt keep=24 : 12483 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P RK rand2.txt keep=24 : 12089 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P GR rand2.txt keep=24 : 12091 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C none rand2.txt keep=24 : 37 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C AP rand2.txt keep=24 : 2979 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C PG rand2.txt keep=24 : 9121 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C RK rand2.txt keep=24 : 9384 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C GR rand2.txt keep=24 : 9404 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M none rand2.txt keep=24 : 37 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AC rand2.txt keep=24 : 15236 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M AP rand2.txt keep=24 : 6781 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M PG rand2.txt keep=24 : 9092 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M RK rand2.txt keep=24 : 11020 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M GR rand2.txt keep=24 : 11221 cellules coherentes ; 0 ignorees (naif trop long)
+OK   pk rand2.txt keep=24 : 606 cellules coherentes ; 0 ignorees (naif trop long)
+DIFF x1 none rand2.txt keep=24
+28,39d27
+< L=34	y=-	s1=1	s2=0	tab=0	1
+< L=35	y=-	s1=-1	s2=0	tab=0	0
+< L=35	y=-	s1=-1	s2=0	tab=1	0
+< L=35	y=-	s1=1	s2=0	tab=0	0
+DIFF x1 AC rand2.txt keep=24
+5854,6005d5853
+< L=34	y=1	s1=1	s2=-1	tab=1	1
+< L=34	y=1	s1=1	s2=1	tab=1	1
+< L=34	y=10	s1=1	s2=-1	tab=1	1
+< L=34	y=10	s1=1	s2=1	tab=1	1
+DIFF x1 PG rand2.txt keep=24
+3192,4457d3191
+< L=34	y=10/24	s1=-1	s2=1	tab=0	1
+< L=34	y=10/24	s1=1	s2=-1	tab=0	1
+< L=34	y=10/24	s1=1	s2=1	tab=0	1
+< L=34	y=10/8	s1=1	s2=-1	tab=0	1
+DIFF x1 GR rand2.txt keep=24
+3173,4354d3172
+< L=34	y=0045904949433337666032263548989277719448038283100141015511606276689324725619717068876465300183019	s1=1	s2=-1	tab=0	1
+< L=34	y=0045904949433337666032263548989277719448038283100141015511606276689324725619717068876465300183019	s1=1	s2=1	tab=0	1
+< L=34	y=0048204202462260848682244046844042844602806208682844002840202422266448208202802208242806608626848	s1=1	s2=-1	tab=0	1
+< L=34	y=0048204202462260848682244046844042844602806208682844002840202422266448208202802208242806608626848	s1=1	s2=1	tab=0	1
+OK   ap P none W_X2_AP_L3_7_8.txt keep=14 : 110 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AC W_X2_AP_L3_7_8.txt keep=14 : 25162 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P AP W_X2_AP_L3_7_8.txt keep=14 : 4557 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P PG W_X2_AP_L3_7_8.txt keep=14 : 26350 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P RK W_X2_AP_L3_7_8.txt keep=14 : 26403 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap P GR W_X2_AP_L3_7_8.txt keep=14 : 26246 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C none W_X2_AP_L3_7_8.txt keep=14 : 109 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C AP W_X2_AP_L3_7_8.txt keep=14 : 4548 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C PG W_X2_AP_L3_7_8.txt keep=14 : 26151 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C RK W_X2_AP_L3_7_8.txt keep=14 : 26166 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap C GR W_X2_AP_L3_7_8.txt keep=14 : 26038 cellules coherentes ; 0 ignorees (naif trop long)
+OK   ap M none W_X2_AP_L3_7_8.txt keep=14 : 109 cellules coherentes ; 0 ignorees (naif trop long)
+      0 [main] bash (20196) child_copy: cygheap read copy failed, 0x800000000..0x80000D7C0, done 0, windows pid 20196, Win32 error 299
+   2102 [main] bash 631 child_copy: dll data read copy failed, 0x210225000..0x210232010, done 0, windows pid 20196, Win32 error 299
+   3735 [main] bash 631 C:\Program Files\Git\usr\bin\bash.exe: *** fatal error in forked process - couldn't create signal pipe, Win32 error 5

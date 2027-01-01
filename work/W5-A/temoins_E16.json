@@ -1,0 +1,118 @@
+[
+ {
+  "id": "E16-1",
+  "A": {
+   "w": 8,
+   "dir": 1,
+   "mode": "inv",
+   "ord": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  "B": {
+   "w": 8,
+   "dir": 1,
+   "mode": "T",
+   "ord": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ]
+  },
+  "sub": 2,
+  "alpha": "KRYPTOS",
+  "form": "C+P",
+  "p": 16,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "key": "LODESTONEMAGNETS",
+  "note": "A et B largeur 8 (max), ordres decroissants, lecture bas-haut, A inverse, subst ENTRE les deux, KRYPTOS C+P, p=16",
+  "ct": "LKYOUDUKYBOHMRJJXVIRYQWZAESPAJKWOKZPHHMRIUGOFYOZMOTWXNYORDBNPVVYVCJUHRJOCOETALAXLUEVJSEOGWSOWJDDS"
+ },
+ {
+  "id": "E16-2",
+  "A": {
+   "w": 2,
+   "dir": 0,
+   "mode": "T",
+   "ord": [
+    1,
+    0
+   ]
+  },
+  "B": {
+   "w": 8,
+   "dir": 0,
+   "mode": "inv",
+   "ord": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    0,
+    2,
+    1
+   ]
+  },
+  "sub": 1,
+  "alpha": "std",
+  "form": "C+P",
+  "p": 15,
+  "plain": "ATDAWNTHEFERRYLEFTTHEEASTNORTHEASTSHOREANDCROSSEDTHEWIDERIVERTOBERLINCLOCKSTRUCKNOONASTHEYARRIVED",
+  "key": "WESTERNPOINTLAB",
+  "note": "A largeur 2 (min) ordre (1,0), B largeur 8 inverse, 5e avant la fin, subst APRES (cle par chiffre final), std C+P, p=15",
+  "ct": "DMLTUYAWARRQSWKWLQQIXFIBEACSQXWXAFJNZHVDVTUWOSXBFLDWXVRPPHWQPDSPRRCKQRKAJJODNKCXDSEKALBHIYUEOFAZK"
+ },
+ {
+  "id": "E16-3",
+  "A": {
+   "w": 7,
+   "dir": 0,
+   "mode": "inv",
+   "ord": [
+    6,
+    5,
+    4,
+    3,
+    1,
+    2,
+    0
+   ]
+  },
+  "B": {
+   "w": 8,
+   "dir": 1,
+   "mode": "inv",
+   "ord": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    0,
+    1
+   ]
+  },
+  "sub": 0,
+  "alpha": "KRYPTOS",
+  "form": "C-P",
+  "p": 16,
+  "plain": "INTHECENTEROFTHISCITYEASTNORTHEASTFROMROTESRATHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUARE",
+  "key": "SHADOWFORCESAXIS",
+  "note": "A largeur 7 inverse, B largeur 8 inverse bas-haut, subst AVANT (cle par clair), KRYPTOS C-P, p=16",
+  "ct": "AJIQHODEEONFMJJLOWQHGWMPGHNFAGEGQXDXFYUSALJAWCFUXNKNSXAYVYLRVEDAFDRMFXDQEIOKPFYSIXBVMKAEXZEWEHPNG"
+ }
+]

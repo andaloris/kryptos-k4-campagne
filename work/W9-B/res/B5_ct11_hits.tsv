@@ -1,0 +1,13 @@
+mel11	B5 F>Q p=6	F>Q a=std s=-1 GR0315 p=6	base	base	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=-1 GR0595 p=3	retrait	retrait:12	4.2
+mel11	B5 F>Q p=6	F>Q a=std s=-1 GR0595 p=6	base	base	4.2
+mel11	B5 F>Q p=6	F>Q a=std s=1 GR0795 p=6	retrait	retrait:14	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=-1 GR5220 p=3	retrait	retrait:12	4.2
+mel11	B5 F>Q p=6	F>Q a=std s=-1 GR5220 p=6	base	base	4.2
+mel11	B5 F>Q p=6	F>Q a=std s=1 GR5240 p=6	retrait	retrait:9	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=-1 GR13338 p=3	retrait	retrait:2	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=-1 GR42343 p=3	retrait	retrait:2	4.2
+mel11	B5 Q>F p=2	Q>F a=std s=1 GR68685 p=2	retrait	retrait:20	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=-1 GR69545 p=3	retrait	retrait:2	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=1 GR87888 p=3	retrait	retrait:2	4.2
+mel11	B5 F>Q p=3	F>Q a=std s=1 GR97772 p=3	retrait	retrait:2	4.2

@@ -1,0 +1,5 @@
+verif_w24b2.js -- 19/12/2026 05:35:52
+lot R : systemes par texte 26200, testables 11000, dont le pas ne change aucune contrainte 600 ; K4 [1:140 2:2] niveau maximal K4 2, melanges 2 ; coherents a 6 ou plus : K4 0, melanges 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    regression contre E57 A3 (work/W17-A/res/k4_A3_comptes.tsv, jeu 0) : valeurs identiques 33, ecarts 0
+lot Q : systemes par texte 607400, testables 253000, dont le pas ne change aucune contrainte 5200 ; K4 [1:3886 2:87 3:1] niveau maximal K4 3, melanges 4 ; coherents a 6 ou plus : K4 0, melanges 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+duree 0 s

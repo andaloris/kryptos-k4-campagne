@@ -1,0 +1,9 @@
+VT_P1_1 (MC, mc:INTERPRETATION_sens=1_inverse, o=0|m=11) : RETROUVE ; cellules coherentes rendues pour ce temoin : 1 ; m lu par l'agent = 11
+VT_P1_2 (RAIL, rail_r=25_off=16_sens=0_direct#1162, o=1|m=11) : RETROUVE ; cellules coherentes rendues pour ce temoin : 1 ; m lu par l'agent = 11
+VT_P1_3 (ROT2, rot2_w1=25_s1=0_w2=20_s2=1_mk=0_inverse#8356, o=0|m=11) : RETROUVE ; cellules coherentes rendues pour ce temoin : 1 ; m lu par l'agent = 11
+VT_P1_4 (W5C, colonnes_w=8_ordre=24371065_sens=0_direct#83292, o=1|m=11) : RETROUVE ; cellules coherentes rendues pour ce temoin : 1 ; m lu par l'agent = 11
+VT_P2_1 (MC, mc:UNDERGROUND_sens=1_inverse, o=1|m=8) : RETROUVE ; cellules coherentes rendues pour ce temoin : 18 ; m lu par l'agent = 8
+VT_P2_2 (RAIL, rail_r=22_off=14_sens=0_direct#890, o=0|m=9) : RETROUVE ; cellules coherentes rendues pour ce temoin : 606 ; m lu par l'agent = 9
+VT_P2_3 (ROT2, rot2_w1=15_s1=0_w2=12_s2=0_mk=0_direct#4726, o=1|m=9) : RETROUVE ; cellules coherentes rendues pour ce temoin : 784 ; m lu par l'agent = 9
+VT_P2_4 (W5C, colonnes_w=8_ordre=54062173_sens=0_inverse#145597, o=0|m=8) : RETROUVE ; cellules coherentes rendues pour ce temoin : 3812 ; m lu par l'agent = 8
+Bilan : 8 temoins retrouves sur 8 par w20a_b.exe

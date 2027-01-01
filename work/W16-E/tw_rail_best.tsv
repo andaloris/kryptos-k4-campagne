@@ -1,0 +1,5 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+XL1	0	-6.193	kry-D p1=15 p2=11 h=0 rail_r=19_off=9_sens=0_inverse#645	-6.262	kry-D p1=15 p2=11 h=0 rail_r=19_off=9_sens=0_inverse#645
+XL2	0	-6.498	kry-S p1=17 p2=9 h=0 rail_r=45_off=36_sens=0_inverse#3923	-6.756	kry-S p1=17 p2=9 h=0 rail_r=45_off=36_sens=0_inverse#3923
+XL3	0	-6.369	std-D p1=7 p2=30 h=0 rail_r=32_off=21_sens=1_inverse#1941	-6.685	std-D p1=30 p2=2 h=0 rail_r=17_off=11_sens=0_inverse#521
+XL4	0	-6.404	std-S p1=12 p2=14 h=0 rail_r=29_off=7_sens=1_direct#1536	-6.566	kry-D p1=20 p2=11 h=1 rail_r=26_off=12_sens=1_direct#1244

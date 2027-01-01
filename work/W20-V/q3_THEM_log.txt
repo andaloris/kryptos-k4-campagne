@@ -1,0 +1,1 @@
+source=THEM mots=132 (BETWEEN .. INTERPRETATION) textes=tous tests=29085000 coherents(lignes)=1 non_resolus=0 temps_s=14.5 fils=3 fin=19/12/2026 02:16:06

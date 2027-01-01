@@ -1,0 +1,5 @@
+A3-t1 | couple (2,13) | verifs 10 | TESTABLE | KRY | c-p | {"type":"G","q":2,"dd":7} | coherent au bon systeme : oui | lecture exacte : oui (97 lettres fixees) | autres systemes coherents (>= 6 verifs) : 38 [(2,13)q2d1 v10 (2,13)q2d3 v10 (2,13)q2d5 v10 (2,13)q2d9 v10 (2,13)q2d11 v10 (2,13)q2d13 v10] | 0.1 s | RETROUVE
+A3-t2 | couple (2,17) | verifs 6 | TESTABLE | std | c+p | {"type":"G","q":17,"dd":25} | coherent au bon systeme : oui | lecture exacte : oui (97 lettres fixees) | autres systemes coherents (>= 6 verifs) : 2 [(2,17)q2d6 v6 (2,17)q17d12 v6] | 0.1 s | RETROUVE
+A3-t3 | couple (4,7) | verifs 14 | TESTABLE | KRY | c+p | {"type":"G","q":4,"dd":1} | coherent au bon systeme : oui | lecture exacte : oui (97 lettres fixees) | autres systemes coherents (>= 6 verifs) : 6 [(4,14)q4d1 v9 (4,21)q4d1 v9 (7,8)q7d5 v10 (7,8)q7d18 v10 (7,8)q8d2 v10 (7,12)q12d3 v6] | 0.1 s | RETROUVE
+A3-t4 | couple (2,25) | verifs 3 | non testable | std | c-p | {"type":"G","q":25,"dd":13} | coherent au bon systeme : oui | lecture exacte : oui (42 lettres fixees) | autres systemes coherents (>= 1 verifs) : 0 | 0.0 s | RETROUVE
+TESTABLES retrouves : 3 sur 3

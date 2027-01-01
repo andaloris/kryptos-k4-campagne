@@ -1,0 +1,28 @@
+== K1 (3 s, 000b746e)
+TK1_1 grand x petit | T1=mc:INFORMATION_sens=0_inverse T2=mc:DEGREES_sens=1_inverse flux=0 p=7 | retrouve=true v=17 lettres_fixees=97 fausses=0 | systemes coherents du texte=2
+TK1_2 petit x grand | T1=mc:REMAINS_sens=1_inverse T2=mc:ALEXANDERPLATZ_sens=1_direct flux=2 p=12 | retrouve=true v=13 lettres_fixees=89 fausses=0 | systemes coherents du texte=1
+TK1_3 BORD : 14 lettres x 14 lettres, p = 16 | T1=mc:INTERPRETATION_sens=1_inverse T2=mc:ALEXANDERPLATZ_sens=1_direct flux=3 p=16 | retrouve=true v=10 lettres_fixees=85 fausses=0 | systemes coherents du texte=1
+TK1_4 grand x grand | T1=mc:EASTNORTHEAST_sens=0_inverse T2=mc:PALIMPSEST_sens=1_direct flux=1 p=5 | retrouve=true v=19 lettres_fixees=97 fausses=0 | systemes coherents du texte=3
+RETROUVES 4/4
+== K2 (13 s, 000b746e)
+TK2_1 mc x route | T1=mc:UPPER_sens=1_inverse T2=route_w=40_mk=1_id=17_idx=0_inverse#12136 flux=1 p=5 | retrouve=true v=22 lettres_fixees=39 fausses=0 | systemes coherents du texte=3
+TK2_2 rot x mc | T1=rot2_w1=12_s1=1_w2=30_s2=0_mk=0_inverse#3868 T2=mc:TREMBLING_sens=0_inverse flux=2 p=11 | retrouve=true v=13 lettres_fixees=97 fausses=0 | systemes coherents du texte=1
+TK2_3 BORD : mc 14 lettres x rail, p = 16 | T1=mc:INTERPRETATION_sens=0_direct T2=rail_r=31_off=14_sens=1_direct#1792 flux=3 p=16 | retrouve=true v=10 lettres_fixees=85 fausses=0 | systemes coherents du texte=1
+RETROUVES 3/3
+== K3 (97 s, 000b746e)
+TK3_1 rail x rail | T1=rail_r=37_off=21_sens=0_direct#2598 T2=rail_r=15_off=5_sens=1_direct#382 flux=0 p=9 | retrouve=true v=15 lettres_fixees=97 fausses=0 | systemes coherents du texte=1
+TK3_2 BORD : rail x route p = 16 | T1=rail_r=16_off=3_sens=0_inverse#429 T2=route_w=26_mk=0_id=35_idx=1_direct#7428 flux=3 p=16 | retrouve=true v=10 lettres_fixees=85 fausses=0 | systemes coherents du texte=1
+TK3_3 route x rail | T1=route_w=35_mk=1_id=26_idx=0_direct#10537 T2=rail_r=44_off=38_sens=1_inverse#3761 flux=1 p=3 | retrouve=true v=21 lettres_fixees=97 fausses=0 | systemes coherents du texte=5
+TK3_4 route x route | T1=route_w=24_mk=1_id=28_idx=1_direct#6892 T2=route_w=11_mk=1_id=1_idx=1_direct#2880 flux=2 p=13 | retrouve=true v=11 lettres_fixees=97 fausses=0 | systemes coherents du texte=2
+RETROUVES 4/4
+== K4a (9 s, 000b746e)
+TK4a_1 BORD : rot1 x route p = 16 | T1=route_w=11_mk=0_id=10_idx=0_inverse#2731 T2=route_w=9_mk=0_id=12_idx=0_inverse#2065 flux=3 p=16 | retrouve=true v=11 lettres_fixees=79 fausses=0 | systemes coherents du texte=2
+TK4a_2 tout x rot1 | T1=rot2_w1=38_s1=1_w2=19_s2=0_mk=0_inverse#13346 T2=route_w=21_mk=0_id=9_idx=0_direct#5676 flux=0 p=8 | retrouve=true v=16 lettres_fixees=97 fausses=0 | systemes coherents du texte=4
+TK4a_3 rot1 x rail | T1=route_w=15_mk=1_id=10_idx=0_direct#3874 T2=rail_r=46_off=4_sens=1_direct#3972 flux=1 p=12 | retrouve=true v=17 lettres_fixees=56 fausses=0 | systemes coherents du texte=1
+RETROUVES 3/3
+== K4b (63 s, 000b746e)
+TK4b_1 BORD : rail x rot2 p = 16 | T1=rail_r=26_off=6_sens=0_direct#1218 T2=rot2_w1=45_s1=0_w2=35_s2=0_mk=1_inverse#32715 flux=2 p=16 | retrouve=true v=12 lettres_fixees=73 fausses=0 | systemes coherents du texte=1
+TK4b_2 rot2 x rail | T1=rot2_w1=43_s1=1_w2=12_s2=1_mk=1_direct#32060 T2=rail_r=34_off=8_sens=1_direct#2140 flux=3 p=6 | retrouve=true v=18 lettres_fixees=97 fausses=0 | systemes coherents du texte=2
+TK4b_3 rail x rot2 | T1=rail_r=20_off=4_sens=0_direct#695 T2=rot2_w1=27_s1=0_w2=36_s2=1_mk=0_inverse#9172 flux=0 p=10 | retrouve=true v=16 lettres_fixees=78 fausses=0 | systemes coherents du texte=1
+RETROUVES 3/3
+FINI

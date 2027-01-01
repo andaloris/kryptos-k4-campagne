@@ -1,0 +1,17 @@
+E66 (W19-A, 18/12) BIFID or TRIFID + ONE aligned stage (class A3 of the W13-C map). F = bifid on a 5x5, 6x6 or 7x7
+    square, or trifid 3x3x3; period 2-20 with every block offset, or whole message; F or its inverse (420
+    structures per family); 5x5 allowed when F is not the last stage. A2 periodic key p 1-3 AFTER F and A3 periodic
+    key p 1-3 BEFORE F (4.5e9 keys, 35,280 cells, all testable; exact on the crib equalities, 48 or 72 of them):
+    K4 consistent in NO cell; shuffles 0-2 cells each. A1 ciphertext autokey after F (lag 1-96, sign +-1, 2
+    tableaux; 515,564 cells): WEAK test (few equalities at large lags): K4 consistent in 155,995 cells, shuffles
+    150,003-160,885; nothing in the cells that keep every equality. Literal alert in A1: K4 alone consistent in 976
+    cells with 8 equalities or more. Settled by a test declared beforehand: 200 fresh shuffles measured against
+    the same panel of 20 shuffles: mean 825, sd 103, 19 of 200 reach K4. CHANCE; no autokey setting stands out
+    (K4 touches 116 settings of 384, shuffles 100-118). F alone dead again (E14). Witnesses 17/17.
+    Main session, solver written separately (validated on 400 instances against brute force and 300 planted
+    squares): F alone identical; A1 recounted for K4 and two shuffles, verdicts identical except 7 cells of 1.5
+    million, where the agent counts as consistent a search it does not finish (a third search confirms they are
+    dead); A2 and A3 identical at p 1-2 for the 21 texts and at p 3 for K4; the 8 shuffle cells at p 3 identical.
+    DEAD in scope. Measured on the way: with every equality present the false-positive rate is about 1e-10 per
+    test, so fractionation + TRANSPOSITION is testable (the W13-C map said it was not). Not covered: period above
+    3; plaintext autokey; no reading (a consistent system has no unique square); F + transposition.

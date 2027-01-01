@@ -1,0 +1,1 @@
+mode=p1 famille=RALL lues=53268 distinctes=52988 T_faites=52988 textes=8 minm=0 appels_solveur=190463 noeuds=29951768 appels_non_resolus=0 temps_s=7.1 fils=3 budget=60000000

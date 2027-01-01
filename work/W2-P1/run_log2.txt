@@ -1,0 +1,15 @@
+﻿chiffre=K4 cribs=24 fils=3
+  reprise w16_d0_m0 : 3360/3360 taches deja faites
+  w16_d0_m0 : 3360/3360 taches, 1,40E+010 noeuds, 14 compatibles, 0 s
+  w16_d0_m0 : 3360/3360 taches, 1,40E+010 noeuds, 14 compatibles, 0 s
+  w16_d0_m0 : 3360/3360 taches, 1,40E+010 noeuds, 14 compatibles, 0 s
+  w16_d0_m0 : 3360/3360 taches, 1,40E+010 noeuds, 14 compatibles, 0 s
+FINI w=16 sens=0 mode=0 taches=3360 noeuds=13997087851 compatibles=14 secondes=0.0
+  reprise w16_d1_m0 : 887/3360 taches deja faites
+  w16_d1_m0 : 2099/3360 taches, 8,28E+009 noeuds, 48 compatibles, 60 s
+  w16_d1_m0 : 2539/3360 taches, 1,05E+010 noeuds, 48 compatibles, 120 s
+  w16_d1_m0 : 3019/3360 taches, 1,30E+010 noeuds, 71 compatibles, 180 s
+FINI w=16 sens=1 mode=0 taches=3360 noeuds=14315640980 compatibles=84 secondes=207.2
+FINI w=16 sens=0 mode=1 taches=1 noeuds=457220 compatibles=0 secondes=0.0
+FINI w=16 sens=1 mode=1 taches=1 noeuds=415067 compatibles=0 secondes=0.0
+TOUT FINI

@@ -1,0 +1,8 @@
+verif_acm.js RK textes 14-20 de work/W13-K/textes_nul.txt ; VMIN 4 -- 26/12/2026 19:43:20
+M14 : cellules 13386240 ; a v >= 4 : 2142877 ; v max 14 ; coherentes a v >= 4 : 1 (non resolues 0) ; 4:1 (10 s)
+M15 : cellules 13386240 ; a v >= 4 : 2213559 ; v max 15 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (16 s)
+M16 : cellules 13386240 ; a v >= 4 : 2134697 ; v max 15 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (24 s)
+M17 : cellules 13386240 ; a v >= 4 : 2112113 ; v max 15 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (30 s)
+M18 : cellules 13386240 ; a v >= 4 : 2143132 ; v max 14 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (36 s)
+M19 : cellules 13386240 ; a v >= 4 : 2116945 ; v max 14 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (43 s)
+M20 : cellules 13386240 ; a v >= 4 : 2235015 ; v max 15 ; coherentes a v >= 4 : 0 (non resolues 0) ;  (49 s)

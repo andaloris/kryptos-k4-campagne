@@ -1,0 +1,46 @@
+B1a_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 11.3 tag base
+B1a_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:6 ; 1 systemes coherents en tout) lfp 9.9 tag retrait:6 (rang faux 15)
+B1b_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 5.7 tag base
+B1b_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:4 ; 1 systemes coherents en tout) lfp 11.3 tag retrait:4 (rang faux 6)
+B2a_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 2.8 tag base
+B2a_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:4 ; 1 systemes coherents en tout) lfp 4.2 tag retrait:4 (rang faux 4)
+B2b_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 14.1 tag base
+B2b_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:18 ; 1 systemes coherents en tout) lfp 8.5 tag retrait:18 (rang faux 18)
+B3a_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 2.8 tag base
+B3a_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:3 ; 1 systemes coherents en tout) lfp 1.4 tag retrait:3 (rang faux 3)
+B3b_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 0.0 tag base
+B3b_err : ECHEC (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout)
+B3a_dl : RETROUVE (1 lignes aux parametres plantes, classes : delta/delta:+1 ; 1 systemes coherents en tout) lfp 8.5 tag delta:+1
+B4_ok : RETROUVE (10 lignes aux parametres plantes, classes : base/base delta/delta:-1 retrait/retrait:5 ; 10 systemes coherents en tout) lfp 2.8 tag base
+B4_err : RETROUVE (11 lignes aux parametres plantes, classes : retrait/retrait:0 base/base retrait/retrait:6 retrait/retrait:3 ; 11 systemes coherents en tout) lfp 5.7 tag retrait:0 (rang faux 12)
+B5a_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 2.8 tag base
+B5a_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:5 ; 1 systemes coherents en tout) lfp 7.1 tag retrait:5 (rang faux 5)
+B5b_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 1.4 tag base
+B5b_err : ECHEC (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout)
+B6a_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 2.8 tag base
+B6a_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:2 ; 1 systemes coherents en tout) lfp 7.1 tag retrait:2 (rang faux 2)
+B6b_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 2.8 tag base
+B6b_err : ECHEC (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout)
+B7_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 11.3 tag base
+B7_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:8 ; 1 systemes coherents en tout) lfp 5.7 tag retrait:8 (rang faux 8)
+B8_ok : RETROUVE (9 lignes aux parametres plantes, classes : base/base retrait/retrait:14 retrait/retrait:16 ; 9 systemes coherents en tout) lfp 11.3 tag base
+B8_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:10 ; 1 systemes coherents en tout) lfp 4.2 tag retrait:10 (rang faux 10)
+B9_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 9.9 tag base
+B9_err : RETROUVE (11 lignes aux parametres plantes, classes : retrait/retrait:2 base/base retrait/retrait:1 retrait/retrait:16 retrait/retrait:19 ; 11 systemes coherents en tout) lfp 8.8 tag retrait:2 (rang faux 7)
+B10_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 19.8 tag base ; clair IDENTIQUE note -4.271
+B10_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:14 ; 1 systemes coherents en tout) lfp 21.2 tag retrait:14 ; clair IDENTIQUE note -4.218 (rang faux 14)
+B10_dl : RETROUVE (1 lignes aux parametres plantes, classes : delta/delta:+1 ; 1 systemes coherents en tout) lfp 21.2 tag delta:+1 ; clair IDENTIQUE note -4.225
+B11_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 11.3 tag base
+B11_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:4 ; 1 systemes coherents en tout) lfp 18.4 tag retrait:4 (rang faux 4)
+B12a_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 22.6 tag base
+B12a_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:13 ; 1 systemes coherents en tout) lfp 21.2 tag retrait:13 (rang faux 16)
+B12b_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 25.5 tag base
+B12b_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:18 ; 1 systemes coherents en tout) lfp 26.9 tag retrait:18 (rang faux 18)
+B13_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 19.8 tag base ; clair IDENTIQUE note -4.044
+B13_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:11 ; 1 systemes coherents en tout) lfp 21.2 tag retrait:11 ; clair IDENTIQUE note -4.351 (rang faux 11)
+B13_dl : RETROUVE (1 lignes aux parametres plantes, classes : delta/delta:-1 ; 1 systemes coherents en tout) lfp 21.2 tag delta:-1 ; clair IDENTIQUE note -4.063
+B14_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 22.6 tag base ; clair IDENTIQUE note -4.124
+B14_err : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:9 ; 1 systemes coherents en tout) lfp 17.0 tag retrait:9 ; clair IDENTIQUE note -4.413 (rang faux 9)
+B15_ok : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) lfp 6.2 tag base
+B15_err : ECHEC (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout)
+TEMOINS RETROUVES : 41/45

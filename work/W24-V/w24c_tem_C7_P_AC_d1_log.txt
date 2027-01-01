@@ -1,0 +1,2 @@
+verif_w24c.js P_AC delta 1 -- 19/12/2026 06:11:42 ; configurations 444, flux 0
+C7 : cellules 1776, coherentes 107 [0:104 1:1 11:2] (0 s)

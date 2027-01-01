@@ -1,0 +1,7 @@
+mel19	T1	tab:cols_full@337	V>X	KA	Var	std	Beau	24	5.7	delta:-1		
+mel19	T1	tab:diag_full|rev@116	X>V	KA	Var	std	Vig	24	5.7	retrait:2,21		
+mel19	T1	tab:diag_full|rev@444	V>X	std	Vig	std	Beau	24	5.7	retrait:4,23		
+mel19	T1	tab:diag_full|rev@444	X>V	std	Beau	std	Vig	24	5.7	retrait:4,23		
+mel19	T1	tab:diag_full|rev@444	V>X	std	Beau	std	Vig	24	5.7	retrait:4,23		
+mel19	T1	tab:diag_full|rev@444	X>V	std	Var	std	Beau	24	5.7	retrait:4,23		
+mel19	T1	tab:anti_full@539	V>X	KA	Vig	std	Beau	24	5.7	retrait:0,19		

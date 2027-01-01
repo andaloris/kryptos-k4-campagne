@@ -1,0 +1,1 @@
+B7 | {GR,GRID} | parametres 4700 | systemes_uniques 1088 | testables(lfp>=4 base ou delta) 1040 | non_testables 48 | parametres_testables 3992 | histogramme_lfp_max(0..11+) 4,16,28,0,24,56,0,92,84,104,0,680 | duree_s 3

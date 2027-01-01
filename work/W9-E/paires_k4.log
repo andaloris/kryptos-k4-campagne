@@ -1,0 +1,102 @@
+W9-E marche 1 : deux cles periodiques libres, periodes 1 a 52 (2026-12-16T23:07:51.565Z UTC)
+Cases testees (au moins 1 verification) : 161668 ; cases non testables ecartees : 571220
+
+Jeu de base, K4 contre 200 melanges
+verifications	cases	K4 coherent	melanges : moyenne de cases coherentes par melange
+1	844	14	24.53
+2	608	0	0.95
+3	712	0	0.05
+4	556	0	0.00
+5	672	0	0.00
+6 et plus	3008	0	0.00
+
+26 autres jeux (une lettre retiree, bloc 2 decale), K4 contre 20 melanges
+verifications	cases	K4 coherent	melanges : moyenne de cases coherentes par melange
+1	19924	448	626.90
+2	17920	8	25.00
+3	16696	0	0.10
+4	16784	0	0.00
+5	14548	0	0.00
+6 et plus	69396	0	0.00
+
+Paires declarees avant calcul (jeu de base) :
+  STD=STD difference (7,19) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD somme (7,19) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY difference (7,19) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY somme (7,19) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  STD- puis KRY+ (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  KRY+ puis STD+ (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD- (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (7,19) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD difference (7,20) : 5 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD somme (7,20) : 5 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY difference (7,20) : 5 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY somme (7,20) : 5 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY+ (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD+ (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD- (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (7,20) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD difference (7,21) : 11 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD somme (7,21) : 11 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY difference (7,21) : 11 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY somme (7,21) : 11 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY+ (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD+ (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD- (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (7,21) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD difference (7,38) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD=STD somme (7,38) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY difference (7,38) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY=KRY somme (7,38) : 3 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  STD- puis KRY+ (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  KRY+ puis STD+ (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD- (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (7,38) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY+ (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  KRY+ puis STD+ (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  KRY+ puis STD- (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (19,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY+ (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD+ (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD- (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (20,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY+ (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD+ (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY+ puis STD- (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (21,7) : 4 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY+ (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD+ puis KRY- (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY+ (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  STD- puis KRY- (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  KRY+ puis STD+ (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 1/200
+  KRY+ puis STD- (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD+ (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200
+  KRY- puis STD- (38,7) : 2 verifications ; K4 incoherent ; melanges coherents 0/200

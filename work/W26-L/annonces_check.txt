@@ -1,0 +1,9 @@
+solvekryptos.com (lu le 19/12/2026), « reconstruction »
+  lettres = 97 ; EASTNORTHEAST en 21-33 : oui ; BERLINCLOCK en 63-73 : oui
+  indexOf(EASTNORTHEAST) = 21 ; indexOf(BERLINCLOC) = 63
+github.com/ElodineOfficial/KryptosK4 (lu le 19/12/2026), fragment 1 (position non donnée)
+  lettres = 24 ; EASTNORTHEAST en 21-33 : non ; BERLINCLOCK en 63-73 : non
+  indexOf(EASTNORTHEAST) = -1 ; indexOf(BERLINCLOC) = 14
+github.com/ElodineOfficial/KryptosK4 (lu le 19/12/2026), fragment 2 (position non donnée)
+  lettres = 24 ; EASTNORTHEAST en 21-33 : non ; BERLINCLOCK en 63-73 : non
+  indexOf(EASTNORTHEAST) = -1 ; indexOf(BERLINCLOC) = -1

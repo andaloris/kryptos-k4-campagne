@@ -1,0 +1,1 @@
+Cellules (couple x texte) comparees : 404 ; systemes coherents recomptes (total) 319 ; desaccords 0 : IDENTIQUE a k4_comptes.tsv

@@ -1,0 +1,1 @@
+mode=p3 source=DICT:16-40 mots=51771 faits=51771 nonfaits=0 textes=21 appels_solveur=3592390 noeuds=6537586703 appels_non_resolus=7 temps_s=345.5 fils=3 budget=60000000 par_longueur(faits/total)=16:16969/16969 17:11868/11868 18:8084/8084 19:5430/5430 20:3713/3713 21:2447/2447 22:1612/1612 23:1011/1011 24:637/637 

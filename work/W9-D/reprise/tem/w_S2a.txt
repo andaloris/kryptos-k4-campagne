@@ -1,0 +1,3 @@
+#D2 fam=a mode=base alphabets=[133600,133800)
+TEXT	S2	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+#FIN

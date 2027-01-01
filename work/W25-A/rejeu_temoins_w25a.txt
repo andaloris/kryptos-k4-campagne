@@ -1,0 +1,15 @@
+== L1 (369 s, md5 8bce7965)
+TL1a_1 route x rot2 milieu | T1=route_w=30_mk=1_id=1_idx=1_inverse#8825 T2=rot2_w1=33_s1=0_w2=45_s2=1_mk=1_inverse#28245 flux=0 p=7 | retrouve=true v=17 lettres_fixees=97 fausses=0 | systemes coherents du texte=4
+TL1a_2 BORD : premiere route x derniere rot2, p = 16, flux 3 (KRYPTOS, c+p) | T1=route_w=2_mk=0_id=1_idx=0_direct#0 T2=rot2_w1=48_s1=1_w2=47_s2=1_mk=1_inverse#34001 flux=3 p=16 | retrouve=true v=8 lettres_fixees=97 fausses=0 | systemes coherents du texte=34
+TL1a_3 BORD : derniere route x premiere rot2, p = 1, flux 1 (c+p) | T1=route_w=48_mk=1_id=47_idx=1_inverse#14759 T2=rot2_w1=2_s1=0_w2=5_s2=0_mk=0_direct#280 flux=1 p=1 | retrouve=true v=23 lettres_fixees=97 fausses=0 | systemes coherents du texte=352
+TL1b_1 rot2 x route, flux 2 (KRYPTOS, c-p) | T1=rot2_w1=9_s1=1_w2=28_s2=0_mk=1_direct#19666 T2=route_w=37_mk=0_id=9_idx=0_inverse#10976 flux=2 p=11 | retrouve=true v=14 lettres_fixees=88 fausses=0 | systemes coherents du texte=2
+TL1b_2 BORD : derniere rot2 x premiere route, p = 16, flux 3 | T1=rot2_w1=48_s1=1_w2=47_s2=1_mk=1_inverse#34001 T2=route_w=2_mk=0_id=1_idx=0_direct#0 flux=3 p=16 | retrouve=true v=12 lettres_fixees=73 fausses=0 | systemes coherents du texte=8
+TL1b_3 BORD : premiere rot2 x derniere route, p = 1, flux 1 | T1=rot2_w1=2_s1=0_w2=5_s2=0_mk=0_direct#280 T2=route_w=48_mk=1_id=47_idx=1_inverse#14759 flux=1 p=1 | retrouve=true v=23 lettres_fixees=97 fausses=0 | systemes coherents du texte=36
+RETROUVES 6/6
+== L2 (272 s, md5 8bce7965)
+TL2_1 rot2 x rot2 milieu | T1=rot2_w1=28_s1=0_w2=25_s2=1_mk=0_direct#9503 T2=rot2_w1=12_s1=1_w2=21_s2=1_mk=0_direct#3837 flux=0 p=5 | retrouve=true v=19 lettres_fixees=97 fausses=0 | systemes coherents du texte=6
+TL2_2 BORD : premiere x derniere rot2, p = 16, flux 3 | T1=rot2_w1=2_s1=0_w2=5_s2=0_mk=0_direct#280 T2=rot2_w1=48_s1=1_w2=47_s2=1_mk=1_inverse#34001 flux=3 p=16 | retrouve=true v=11 lettres_fixees=79 fausses=0 | systemes coherents du texte=2
+TL2_3 BORD : derniere x premiere rot2, p = 1, flux 1 | T1=rot2_w1=48_s1=1_w2=47_s2=1_mk=1_inverse#34001 T2=rot2_w1=2_s1=0_w2=5_s2=0_mk=0_direct#280 flux=1 p=1 | retrouve=true v=23 lettres_fixees=97 fausses=0 | systemes coherents du texte=32
+TL2_4 rot2 x rot2 flux 2 | T1=rot2_w1=42_s1=0_w2=28_s2=1_mk=0_inverse#14700 T2=rot2_w1=44_s1=0_w2=47_s2=0_mk=0_direct#15525 flux=2 p=13 | retrouve=true v=12 lettres_fixees=90 fausses=0 | systemes coherents du texte=2
+RETROUVES 4/4
+FINI

@@ -1,0 +1,4 @@
+AAG_1	AAG a0c-p c=6 AC11-|AC5+|GR1_4107+	v_attendu=23 (n=24)	RETROUVE : c 6/6 v 23/23 ; 201 coherents de ce flux pour ce texte
+AAG_2	AAG a1c+p c=0 AC2-|AC66+|GR1_73-	v_attendu=7 (n=8)	RETROUVE : c 0/0 v 7/7 ; 337 coherents de ce flux pour ce texte
+AAG_3	AAG a0c+p c=25 AC30-|AC67-|GR1_90851+	v_attendu=6 (n=7)	RETROUVE : c 25/25 v 6/6 ; 282 coherents de ce flux pour ce texte
+AAG_4	AAG a1c-p c=16 AC20+|AC21+|GR2_5555-	v_attendu=23 (n=24)	RETROUVE : c 16/16 v 23/23 ; 365 coherents de ce flux pour ce texte

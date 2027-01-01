@@ -1,0 +1,2 @@
+q3_D1 : tests/texte=80640000 ; K4 coherents=0 ; non resolus K4=0 ; melanges coherents (min,max,somme)=0,2,12 ; non resolus melanges=0
+   cellules coherentes de K4 : 0 dont absentes de tous les melanges : 0 ; ALERTE=non

@@ -1,0 +1,5 @@
+WR1	spirale horaire vers interieur w=10 coin 0	fichier: route_w=10_mk=0_id=16_idx=0_direct#2414	p1=5 p2=6	std VV	flux std-D	h_independant=14 h_solveur=14	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+WR2	diagonales zigzag w=7 inverse	fichier: route_w=7_mk=0_id=36_idx=0_inverse#1513	p1=3 p2=9	kry BV	flux kry-S	h_independant=16 h_solveur=16	TESTABLE	trouve, fixees=65, erreurs de lecture=0
+WR3	boustrophedon colonnes w=13	fichier: route_w=13_mk=0_id=12_idx=0_direct#3388	p1=8 p2=4	std WB	flux std-S	h_independant=14 h_solveur=14	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+WR4	spirale horaire vers exterieur w=12 coin 3	fichier: route_w=12_mk=0_id=27_idx=0_direct#3118	p1=26 p2=2	kry VV	flux kry-D	h_independant=0 h_solveur=0	non testable (h<6)	trouve, fixees=85, erreurs de lecture=0
+BILAN route : 4 temoins ; testables (h>=6) 3 dont retrouves 3 ; retrouves tous niveaux 4

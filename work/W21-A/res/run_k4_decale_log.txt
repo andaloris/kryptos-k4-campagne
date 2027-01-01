@@ -1,0 +1,7 @@
+debut 02:48:59
+FINI A3 work/W21-A/res/k4_A3
+A3 fini 02:49:02
+B6 fini 02:49:22
+G3 fini 02:54:17
+G4 fini 02:58:12
+FINI

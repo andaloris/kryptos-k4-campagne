@@ -1,0 +1,6 @@
+textes presents dans les comptes : 0 ; K4 + melanges demandes : 21
+niveau	K4 (a ce niveau)	melanges : min	moyenne	max	rang K4 (nb de melanges >= K4, sur 20)	K4 cumule (>= niveau)	melanges cumule : max
+K4 testable (>= 6) : 0 systemes coherents ; melanges (par texte) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ALERTE (>= 8 verifications la ou aucun melange n'en a) : non
+Lecture directe hors mots connus (>= 30 fenetres de 4 lettres) : meilleure note K4 -99 ; meilleur melange -99 ; ALERTE lecture (K4 > -5,2 ET > melange + 0,3) : non
+hits K4 enregistres (coherents a effB/v >= recmin) : 0

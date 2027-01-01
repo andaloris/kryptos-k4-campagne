@@ -1,0 +1,41 @@
+Etalonnage du recuit GPU par controles a solution connue (calib_a.txt), releve du 14/12/2026 03:39:17
+Budget : 32 768 chaines x 24 000 pas, puis x4 en cas d'echec. "detectes" = solution retrouvee (cle juste, note anglaise) ;
+"ordre exact" = l'ordre des colonnes aussi ; "x4" = il a fallu le budget quadruple.
+
+largeur mode     detectes  ordre exact  x4
+17 direct        5/5       5            0
+17 inverse       5/5       4            0
+18 direct        5/5       5            0
+18 inverse       5/5       1            0
+19 direct        5/5       5            0
+19 inverse       5/5       2            0
+20 direct        5/5       5            0
+20 inverse       5/5       1            0
+21 direct        5/5       4            0
+21 inverse       5/5       1            0
+22 direct        5/5       5            0
+22 inverse       5/5       3            0
+23 direct        5/5       5            0
+23 inverse       5/5       2            0
+24 direct        5/5       5            0
+24 inverse       5/5       2            0
+25 direct        5/5       5            0
+25 inverse       5/5       2            0
+26 direct        5/5       5            0
+26 inverse       5/5       1            0
+27 direct        4/5       4            1
+27 inverse       5/5       1            0
+28 direct        3/5       2            1
+28 inverse       5/5       1            0
+29 direct        5/5       4            2
+29 inverse       5/5       1            0
+30 direct        3/5       1            0
+30 inverse       5/5       1            0
+
+Total : 135/140 detectes.
+Rates : 5
+  w27_i0_k2 | ECHEC_RECHERCHE | x4 | w=27 inv=0 sens=0 c4=2 modele=1 p=15 | vraie=-416.3 (incoh 0, connus 84, quad -4.187) | trouvee=-432.7 (incoh 0, justes 25, quad -3.998, cle 3/13)
+  w28_i0_k0 | ECHEC_RECHERCHE | x4 | w=28 inv=0 sens=1 c4=3 modele=0 p=13 | vraie=-401.5 (incoh 0, connus 97, quad -4.271) | trouvee=-529.3 (incoh 4, justes 25, quad -5.120, cle 1/13)
+  w28_i0_k1 | ECHEC_RECHERCHE | x4 | w=28 inv=0 sens=0 c4=0 modele=1 p=16 | vraie=-409.7 (incoh 0, connus 85, quad -4.031) | trouvee=-430.5 (incoh 0, justes 25, quad -4.085, cle 2/14)
+  w30_i0_k2 | ECHEC_RECHERCHE | x4 | w=30 inv=0 sens=1 c4=1 modele=0 p=13 | vraie=-397.1 (incoh 0, connus 97, quad -4.225) | trouvee=-506.7 (incoh 1, justes 28, quad -5.262, cle 2/13)
+  w30_i0_k3 | ECHEC_RECHERCHE | x4 | w=30 inv=0 sens=0 c4=2 modele=1 p=16 | vraie=-397.3 (incoh 0, connus 91, quad -4.091) | trouvee=-423.1 (incoh 0, justes 32, quad -3.893, cle 8/15)

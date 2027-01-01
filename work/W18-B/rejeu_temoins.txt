@@ -1,0 +1,5 @@
+BILAN G1 : testables 3, retrouves 3, non testables 1
+BILAN G2 : testables 2, retrouves 2, non testables 2
+BILAN G3 : testables 4, retrouves 4, non testables 0
+BILAN G4 : testables 4, retrouves 4, non testables 0
+BILAN R3 : testables 2, retrouves 2, non testables 1

@@ -1,0 +1,471 @@
+jeu	variante	p1	p2	verifications	solutions_K4	melanges_coherents	melanges_testes
+0	KRY=KRY difference	2	31	1	26	16	200
+0	KRY+ puis STD+	2	32	1	3	2	200
+0	KRY+ puis STD+	4	34	1	1	9	200
+0	KRY=KRY somme	6	34	1	676	10	200
+0	KRY+ puis STD-	7	37	1	1	7	200
+0	KRY=KRY somme	8	45	1	26	8	200
+0	KRY=KRY somme	9	19	1	26	10	200
+0	KRY=KRY somme	9	38	1	26	10	200
+0	STD+ puis KRY+	10	13	1	1	6	200
+0	STD+ puis KRY-	10	41	1	1	12	200
+0	KRY=KRY somme	12	15	1	456976	6	200
+0	STD+ puis KRY+	37	7	1	1	9	200
+0	STD+ puis KRY-	45	7	1	1	8	200
+0	KRY+ puis STD-	49	3	1	1	3	200
+1	KRY+ puis STD+	1	25	1	1	2	20
+1	KRY+ puis STD+	1	50	1	1	2	20
+1	KRY=KRY difference	2	31	1	26	0	20
+1	KRY+ puis STD+	2	32	1	3	0	20
+1	KRY+ puis STD+	4	34	1	1	1	20
+1	STD+ puis KRY+	4	47	1	1	0	20
+1	KRY=KRY somme	6	17	1	26	1	20
+1	KRY=KRY somme	6	34	1	676	1	20
+1	STD- puis KRY+	7	15	1	1	0	20
+1	KRY+ puis STD-	7	37	1	1	1	20
+1	KRY=KRY somme	9	19	1	26	2	20
+1	KRY=KRY somme	9	38	1	26	2	20
+1	STD+ puis KRY-	10	41	1	1	1	20
+1	STD- puis KRY-	12	10	1	1	1	20
+1	KRY=KRY somme	12	15	1	11881376	0	20
+1	STD+ puis KRY-	16	6	1	4	0	20
+1	KRY- puis STD+	17	5	1	1	1	20
+1	STD+ puis KRY-	24	3	1	2	0	20
+1	STD+ puis KRY+	37	7	1	1	0	20
+1	STD+ puis KRY-	48	3	1	2	0	20
+1	KRY+ puis STD+	49	2	1	1	1	20
+2	KRY=KRY difference	2	31	1	26	0	20
+2	KRY+ puis STD+	2	32	1	3	0	20
+2	KRY+ puis STD+	4	34	1	1	1	20
+2	KRY=KRY somme	6	17	1	26	1	20
+2	KRY=KRY somme	6	34	1	676	1	20
+2	KRY+ puis STD-	7	37	1	1	1	20
+2	KRY=KRY somme	9	19	1	26	2	20
+2	KRY=KRY somme	9	38	1	26	2	20
+2	STD+ puis KRY+	10	13	1	1	1	20
+2	KRY=KRY somme	12	15	1	11881376	0	20
+2	KRY- puis STD-	15	7	1	1	0	20
+2	STD+ puis KRY+	37	7	1	1	0	20
+2	KRY+ puis STD+	41	9	1	1	1	20
+3	KRY=KRY difference	2	31	1	26	0	20
+3	KRY+ puis STD+	2	32	1	3	0	20
+3	KRY+ puis STD+	4	34	1	1	1	20
+3	KRY+ puis STD+	4	47	1	1	0	20
+3	KRY=KRY somme	6	34	1	676	1	20
+3	STD+ puis KRY-	7	22	1	1	3	20
+3	KRY+ puis STD-	7	37	1	1	1	20
+3	STD+ puis KRY-	7	44	1	1	3	20
+3	KRY=KRY somme	9	19	1	26	2	20
+3	KRY=KRY somme	9	38	1	26	2	20
+3	KRY+ puis STD+	9	41	1	1	0	20
+3	STD+ puis KRY+	10	13	1	1	1	20
+3	KRY=KRY somme	12	15	1	11881376	0	20
+3	STD+ puis KRY+	23	5	1	1	1	20
+3	STD+ puis KRY+	37	7	1	1	0	20
+3	STD+ puis KRY+	46	5	1	1	1	20
+3	KRY+ puis STD+	47	4	1	2	0	20
+4	KRY=KRY difference	2	31	1	26	0	20
+4	KRY+ puis STD+	2	32	1	3	0	20
+4	KRY+ puis STD+	4	34	1	1	1	20
+4	KRY+ puis STD+	4	47	1	1	0	20
+4	KRY=KRY somme	6	34	1	676	1	20
+4	KRY+ puis STD-	7	37	1	1	1	20
+4	KRY=KRY somme	9	19	1	26	2	20
+4	KRY=KRY somme	9	38	1	26	2	20
+4	STD=STD somme	10	13	1	26	2	20
+4	STD+ puis KRY+	20	9	1	1	0	20
+4	KRY+ puis STD+	20	9	1	1	1	20
+4	KRY- puis STD-	20	9	1	1	0	20
+4	STD+ puis KRY+	23	5	1	1	1	20
+4	STD+ puis KRY+	37	7	1	1	0	20
+4	STD+ puis KRY+	40	9	1	1	0	20
+4	KRY+ puis STD+	40	9	1	1	1	20
+4	KRY- puis STD-	40	9	1	1	0	20
+4	STD- puis KRY-	41	9	1	1	2	20
+4	STD+ puis KRY+	46	5	1	1	1	20
+4	KRY+ puis STD+	47	4	1	2	0	20
+5	KRY=KRY difference	2	31	1	26	0	20
+5	KRY+ puis STD+	2	32	1	3	0	20
+5	KRY+ puis STD+	4	34	1	1	1	20
+5	KRY=KRY somme	6	34	1	676	1	20
+5	STD+ puis KRY-	7	22	1	1	3	20
+5	KRY+ puis STD-	7	37	1	1	1	20
+5	STD+ puis KRY-	7	44	1	1	3	20
+5	KRY- puis STD-	10	12	1	1	0	20
+5	STD=STD somme	10	13	1	26	2	20
+5	KRY=KRY difference	11	12	1	26	1	20
+5	KRY=KRY somme	11	12	1	26	1	20
+5	KRY=KRY somme	12	15	1	11881376	0	20
+5	KRY- puis STD-	15	7	1	1	0	20
+5	STD+ puis KRY+	23	5	1	1	1	20
+5	STD+ puis KRY+	37	7	1	1	0	20
+5	STD- puis KRY-	41	9	1	1	2	20
+5	STD+ puis KRY+	46	5	1	1	1	20
+5	STD- puis KRY+	47	4	1	1	0	20
+5	KRY+ puis STD-	49	3	1	1	1	20
+6	KRY=KRY difference	2	31	1	26	0	20
+6	KRY+ puis STD+	2	32	1	3	0	20
+6	KRY+ puis STD+	4	34	1	1	1	20
+6	STD- puis KRY-	4	47	1	1	0	20
+6	KRY+ puis STD+	5	23	1	1	1	20
+6	KRY+ puis STD+	5	46	1	1	1	20
+6	KRY=KRY somme	6	34	1	676	1	20
+6	KRY- puis STD+	6	37	1	1	0	20
+6	KRY- puis STD-	7	19	1	1	1	20
+6	KRY- puis STD-	7	38	1	1	1	20
+6	KRY- puis STD-	8	39	1	1	1	20
+6	STD=STD somme	10	13	1	26	2	20
+6	KRY=KRY somme	12	15	1	456976	0	20
+6	KRY- puis STD-	15	7	1	1	0	20
+6	STD+ puis KRY+	19	7	1	1	1	20
+6	STD+ puis KRY+	38	7	1	1	1	20
+6	STD- puis KRY-	41	9	1	1	2	20
+6	KRY+ puis STD-	49	3	1	1	1	20
+7	KRY=KRY difference	2	31	1	26	0	20
+7	KRY+ puis STD+	2	32	1	3	0	20
+7	KRY+ puis STD+	4	34	1	1	1	20
+7	KRY=KRY somme	6	34	1	676	1	20
+7	KRY- puis STD-	6	37	1	2	0	20
+7	STD+ puis KRY-	7	22	1	1	3	20
+7	STD+ puis KRY-	7	44	1	1	3	20
+7	KRY- puis STD-	8	39	1	1	1	20
+7	STD+ puis KRY+	9	41	1	1	2	20
+7	STD=STD somme	10	13	1	26	2	20
+7	KRY- puis STD+	12	10	1	2	0	20
+7	STD- puis KRY+	23	5	1	1	0	20
+7	STD- puis KRY+	46	5	1	1	0	20
+7	KRY+ puis STD-	49	3	1	1	1	20
+8	KRY=KRY difference	2	31	1	26	0	20
+8	KRY+ puis STD+	2	32	1	3	0	20
+8	KRY+ puis STD+	4	34	1	1	1	20
+8	KRY=KRY somme	6	34	1	676	1	20
+8	KRY+ puis STD+	7	15	1	1	0	20
+8	KRY- puis STD-	8	39	1	1	1	20
+8	STD=STD somme	10	13	1	26	2	20
+8	KRY=KRY somme	12	15	1	11881376	0	20
+8	STD- puis KRY-	18	5	1	1	1	20
+8	STD+ puis KRY-	20	9	1	1	2	20
+8	STD- puis KRY-	36	5	1	1	1	20
+8	STD+ puis KRY-	40	9	1	1	2	20
+8	STD- puis KRY-	41	9	1	1	2	20
+8	KRY+ puis STD-	49	3	1	1	1	20
+9	KRY=KRY difference	2	31	1	26	0	20
+9	KRY+ puis STD+	2	32	1	3	0	20
+9	KRY+ puis STD-	3	34	1	1	0	20
+9	STD+ puis KRY-	4	35	1	1	0	20
+9	KRY- puis STD+	5	17	1	1	0	20
+9	KRY- puis STD-	5	18	1	1	0	20
+9	KRY- puis STD-	5	36	1	1	0	20
+9	KRY- puis STD+	7	19	1	1	0	20
+9	KRY- puis STD+	7	38	1	1	0	20
+9	KRY- puis STD-	8	39	1	1	1	20
+9	KRY=KRY somme	8	45	1	26	1	20
+9	KRY- puis STD-	10	12	1	1	0	20
+9	STD=STD somme	10	13	1	26	2	20
+9	KRY=KRY difference	11	12	1	26	1	20
+9	KRY=KRY somme	11	12	1	26	1	20
+9	KRY=KRY somme	12	15	1	456976	0	20
+9	STD+ puis KRY+	34	3	1	1	1	20
+9	KRY+ puis STD+	35	4	1	1	1	20
+9	STD- puis KRY-	41	9	1	1	2	20
+9	STD+ puis KRY-	45	7	1	1	1	20
+9	KRY+ puis STD-	49	3	1	1	1	20
+10	KRY=KRY difference	2	31	1	26	0	20
+10	KRY+ puis STD+	2	32	1	3	0	20
+10	KRY- puis STD+	5	17	1	1	0	20
+10	KRY- puis STD-	5	18	1	1	0	20
+10	KRY- puis STD-	5	36	1	1	0	20
+10	KRY=KRY somme	6	17	1	26	1	20
+10	KRY=KRY somme	6	34	1	17576	1	20
+10	KRY=KRY difference	7	17	1	676	1	20
+10	KRY- puis STD-	8	39	1	1	1	20
+10	KRY=KRY somme	8	45	1	26	1	20
+10	STD=STD somme	10	13	1	26	2	20
+10	KRY=KRY somme	12	15	1	456976	0	20
+10	STD- puis KRY-	41	9	1	1	2	20
+10	KRY+ puis STD-	43	8	1	1	1	20
+10	STD+ puis KRY-	45	7	1	1	1	20
+10	KRY+ puis STD-	49	3	1	1	1	20
+11	KRY+ puis STD+	1	32	1	3	0	20
+11	KRY- puis STD-	1	32	1	1	1	20
+11	KRY=KRY difference	2	31	1	26	0	20
+11	KRY- puis STD+	5	17	1	1	0	20
+11	KRY- puis STD-	5	18	1	1	0	20
+11	KRY- puis STD-	5	36	1	1	0	20
+11	KRY- puis STD-	8	39	1	1	1	20
+11	STD- puis KRY+	8	41	2	1	0	20
+11	KRY=KRY somme	8	45	1	26	1	20
+11	STD- puis KRY-	9	41	1	1	1	20
+11	STD=STD somme	10	13	1	26	2	20
+11	KRY- puis STD+	12	10	1	2	0	20
+11	KRY=KRY somme	12	15	1	456976	0	20
+11	KRY+ puis STD+	32	1	1	3	2	20
+11	STD+ puis KRY-	34	3	1	1	1	20
+11	STD+ puis KRY-	45	7	1	1	1	20
+11	KRY+ puis STD-	49	3	1	1	1	20
+12	KRY+ puis STD+	1	32	1	1	0	20
+12	STD- puis KRY-	5	18	1	1	0	20
+12	STD- puis KRY-	5	36	1	1	0	20
+12	KRY=KRY somme	6	34	1	17576	1	20
+12	KRY=KRY somme	8	45	1	26	1	20
+12	STD+ puis KRY-	9	20	1	1	1	20
+12	KRY+ puis STD-	9	20	1	1	1	20
+12	KRY- puis STD+	9	20	1	1	0	20
+12	STD+ puis KRY-	9	40	1	1	1	20
+12	KRY+ puis STD-	9	40	1	1	1	20
+12	KRY- puis STD+	9	40	1	1	0	20
+12	STD+ puis KRY+	9	41	1	1	0	20
+12	KRY=KRY somme	12	15	1	456976	0	20
+12	STD+ puis KRY+	17	4	2	1	0	20
+12	KRY+ puis STD+	17	5	1	1	1	20
+12	KRY- puis STD+	20	9	1	1	0	20
+12	KRY- puis STD+	40	9	1	1	0	20
+12	STD+ puis KRY+	41	9	1	1	3	20
+12	STD+ puis KRY-	45	7	1	1	1	20
+12	KRY+ puis STD-	49	3	1	1	1	20
+13	STD- puis KRY+	4	35	1	1	2	20
+13	STD- puis KRY+	7	19	1	1	1	20
+13	STD- puis KRY+	7	38	1	1	1	20
+13	KRY=KRY somme	8	15	1	26	1	20
+13	KRY+ puis STD+	8	39	1	1	1	20
+13	KRY=KRY somme	8	45	1	26	1	20
+13	STD=STD difference	9	20	2	26	0	20
+13	STD=STD difference	9	40	2	26	0	20
+13	STD+ puis KRY-	10	41	1	1	1	20
+13	STD+ puis KRY-	15	7	1	1	1	20
+13	STD- puis KRY-	20	9	1	1	1	20
+13	STD+ puis KRY-	33	2	1	1	0	20
+13	STD+ puis KRY+	39	8	1	1	1	20
+13	KRY- puis STD-	39	8	1	1	2	20
+13	STD- puis KRY-	40	9	1	1	1	20
+13	STD+ puis KRY-	45	7	1	1	1	20
+13	KRY+ puis STD-	49	3	1	1	1	20
+14	KRY+ puis STD+	1	32	1	3	0	20
+14	KRY- puis STD-	1	32	1	1	1	20
+14	KRY+ puis STD-	3	34	1	1	0	20
+14	KRY- puis STD+	5	17	1	1	0	20
+14	KRY- puis STD+	6	37	1	1	0	20
+14	KRY=KRY somme	8	15	1	26	1	20
+14	KRY=KRY somme	8	45	1	26	1	20
+14	STD=STD somme	10	13	1	26	2	20
+14	KRY- puis STD+	12	10	1	2	0	20
+14	STD+ puis KRY-	15	7	1	1	1	20
+14	KRY+ puis STD+	32	1	1	3	2	20
+14	STD+ puis KRY+	34	3	1	1	1	20
+14	KRY+ puis STD+	41	9	1	1	1	20
+14	STD+ puis KRY-	45	7	1	1	1	20
+14	KRY+ puis STD-	49	3	1	1	1	20
+15	KRY+ puis STD+	1	32	1	1	0	20
+15	STD+ puis KRY-	4	35	1	1	0	20
+15	KRY- puis STD+	5	17	1	1	0	20
+15	KRY=KRY somme	6	17	1	26	1	20
+15	KRY=KRY somme	6	34	1	17576	1	20
+15	KRY- puis STD-	6	37	1	2	0	20
+15	KRY=KRY difference	7	17	1	676	1	20
+15	KRY- puis STD-	7	19	1	1	1	20
+15	KRY- puis STD-	7	38	1	1	1	20
+15	KRY=KRY somme	8	45	1	26	1	20
+15	KRY+ puis STD+	9	41	1	1	0	20
+15	STD=STD somme	10	13	1	26	2	20
+15	KRY=KRY somme	12	15	1	456976	0	20
+15	STD- puis KRY-	18	5	1	1	1	20
+15	STD+ puis KRY+	19	7	1	1	1	20
+15	STD+ puis KRY+	20	9	1	1	0	20
+15	KRY+ puis STD+	20	9	1	1	1	20
+15	KRY- puis STD-	20	9	1	1	0	20
+15	KRY+ puis STD+	35	4	1	1	1	20
+15	STD- puis KRY-	36	5	1	1	1	20
+15	STD+ puis KRY+	38	7	1	1	1	20
+15	STD+ puis KRY+	40	9	1	1	0	20
+15	KRY+ puis STD+	40	9	1	1	1	20
+15	KRY- puis STD-	40	9	1	1	0	20
+15	STD+ puis KRY-	45	7	1	1	1	20
+15	KRY+ puis STD-	49	3	1	1	1	20
+16	KRY=KRY difference	2	31	1	26	0	20
+16	KRY- puis STD+	5	17	1	1	0	20
+16	KRY- puis STD-	5	18	1	1	0	20
+16	KRY- puis STD-	5	36	1	1	0	20
+16	KRY- puis STD-	8	39	1	1	1	20
+16	KRY=KRY somme	8	45	1	26	1	20
+16	KRY- puis STD-	10	12	1	1	0	20
+16	STD=STD somme	10	13	1	26	2	20
+16	KRY=KRY difference	11	12	1	26	1	20
+16	KRY=KRY somme	11	12	1	26	1	20
+16	KRY=KRY somme	12	15	1	456976	0	20
+16	STD+ puis KRY-	34	3	1	1	1	20
+16	STD- puis KRY-	41	9	1	1	2	20
+16	STD+ puis KRY-	45	7	1	1	1	20
+16	KRY+ puis STD-	49	3	1	1	1	20
+17	KRY=KRY difference	2	31	1	26	0	20
+17	KRY+ puis STD+	2	32	1	3	0	20
+17	KRY- puis STD-	5	18	1	1	0	20
+17	KRY- puis STD-	5	36	1	1	0	20
+17	KRY=KRY somme	6	34	1	17576	1	20
+17	STD- puis KRY+	7	15	1	1	0	20
+17	KRY- puis STD-	8	39	1	1	1	20
+17	STD=STD somme	10	13	1	26	2	20
+17	KRY=KRY somme	12	15	1	11881376	0	20
+17	STD+ puis KRY+	17	4	2	1	0	20
+17	KRY+ puis STD+	17	5	1	1	1	20
+17	STD+ puis KRY-	33	2	1	1	0	20
+17	STD- puis KRY-	41	9	1	1	2	20
+17	KRY+ puis STD-	49	3	1	1	1	20
+18	KRY=KRY difference	2	31	1	26	0	20
+18	KRY+ puis STD+	2	32	1	3	0	20
+18	KRY- puis STD-	5	18	1	1	0	20
+18	KRY- puis STD-	5	36	1	1	0	20
+18	KRY- puis STD+	7	19	1	1	0	20
+18	STD+ puis KRY-	7	22	1	1	3	20
+18	KRY- puis STD+	7	38	1	1	0	20
+18	STD+ puis KRY-	7	44	1	1	3	20
+18	KRY- puis STD-	8	39	1	1	1	20
+18	STD=STD somme	10	13	1	26	2	20
+18	KRY- puis STD+	12	10	1	2	0	20
+18	KRY=KRY somme	12	15	1	11881376	0	20
+18	KRY- puis STD-	15	7	1	1	0	20
+18	STD- puis KRY-	41	9	1	1	2	20
+18	KRY+ puis STD-	49	3	1	1	1	20
+19	KRY=KRY difference	2	31	1	26	0	20
+19	KRY+ puis STD+	2	32	1	3	0	20
+19	KRY+ puis STD+	4	34	1	1	1	20
+19	STD- puis KRY+	4	35	1	1	2	20
+19	STD+ puis KRY+	4	47	1	1	0	20
+19	STD- puis KRY-	5	18	1	1	0	20
+19	STD- puis KRY-	5	36	1	1	0	20
+19	KRY=KRY somme	6	34	1	676	1	20
+19	KRY- puis STD-	8	39	1	1	1	20
+19	STD+ puis KRY+	9	41	1	1	2	20
+19	STD=STD somme	10	13	1	26	2	20
+19	KRY=KRY somme	12	15	1	11881376	0	20
+19	STD+ puis KRY-	20	9	1	1	2	20
+19	STD+ puis KRY-	40	9	1	1	2	20
+19	KRY+ puis STD-	49	3	1	1	1	20
+20	KRY=KRY difference	2	31	1	26	0	20
+20	KRY+ puis STD+	2	32	1	3	0	20
+20	KRY+ puis STD+	4	34	1	1	1	20
+20	KRY=KRY somme	6	34	1	676	1	20
+20	STD+ puis KRY-	7	22	1	1	3	20
+20	STD+ puis KRY-	7	44	1	1	3	20
+20	KRY- puis STD-	8	39	1	1	1	20
+20	KRY- puis STD-	10	12	1	1	0	20
+20	STD=STD somme	10	13	1	26	2	20
+20	KRY=KRY difference	11	12	1	26	1	20
+20	KRY=KRY somme	11	12	1	26	1	20
+20	STD+ puis KRY-	16	6	1	4	0	20
+20	STD+ puis KRY+	23	5	1	1	1	20
+20	STD+ puis KRY-	24	3	1	2	0	20
+20	STD- puis KRY-	41	9	1	1	2	20
+20	STD+ puis KRY+	46	5	1	1	1	20
+20	STD+ puis KRY-	48	3	1	2	0	20
+20	KRY+ puis STD-	49	3	1	1	1	20
+21	KRY=KRY difference	2	31	1	26	0	20
+21	KRY+ puis STD+	2	32	1	3	0	20
+21	KRY+ puis STD+	4	34	1	1	1	20
+21	KRY+ puis STD+	4	47	1	1	0	20
+21	KRY=KRY somme	6	34	1	676	1	20
+21	KRY- puis STD-	8	39	1	1	1	20
+21	STD=STD somme	10	13	1	26	2	20
+21	KRY=KRY somme	12	15	1	11881376	0	20
+21	KRY- puis STD-	15	7	1	1	0	20
+21	STD+ puis KRY+	23	5	1	1	1	20
+21	STD- puis KRY-	41	9	1	1	2	20
+21	STD+ puis KRY+	46	5	1	1	1	20
+21	KRY+ puis STD+	47	4	1	2	0	20
+21	KRY+ puis STD+	49	2	1	1	1	20
+22	KRY+ puis STD+	1	25	1	1	2	20
+22	KRY+ puis STD+	1	50	1	1	2	20
+22	KRY=KRY difference	2	31	1	26	0	20
+22	KRY+ puis STD+	2	32	1	3	0	20
+22	KRY+ puis STD+	4	34	1	1	1	20
+22	KRY+ puis STD+	4	47	1	1	0	20
+22	KRY=KRY somme	6	34	1	676	1	20
+22	STD- puis KRY+	7	19	1	1	1	20
+22	STD+ puis KRY-	7	22	1	1	3	20
+22	KRY+ puis STD-	7	37	1	1	1	20
+22	STD- puis KRY+	7	38	1	1	1	20
+22	STD+ puis KRY-	7	44	1	1	3	20
+22	KRY=KRY somme	12	15	1	11881376	0	20
+22	KRY- puis STD-	15	7	1	1	0	20
+22	STD+ puis KRY+	23	5	1	1	1	20
+22	STD+ puis KRY+	37	7	1	1	0	20
+22	STD- puis KRY-	41	9	1	1	2	20
+22	STD+ puis KRY+	46	5	1	1	1	20
+22	KRY+ puis STD+	47	4	1	2	0	20
+23	KRY=KRY difference	2	31	1	26	0	20
+23	KRY+ puis STD+	2	32	1	3	0	20
+23	KRY+ puis STD+	4	34	1	1	1	20
+23	KRY+ puis STD+	5	23	1	1	1	20
+23	KRY+ puis STD+	5	46	1	1	1	20
+23	KRY=KRY somme	6	17	1	26	1	20
+23	KRY=KRY somme	6	34	1	676	1	20
+23	KRY+ puis STD-	7	37	1	1	1	20
+23	KRY+ puis STD+	8	39	1	1	1	20
+23	STD- puis KRY+	8	41	2	1	0	20
+23	KRY=KRY somme	9	19	1	26	2	20
+23	STD+ puis KRY-	9	20	1	1	1	20
+23	KRY+ puis STD-	9	20	1	1	1	20
+23	KRY- puis STD+	9	20	1	1	0	20
+23	KRY=KRY somme	9	38	1	26	2	20
+23	STD+ puis KRY-	9	40	1	1	1	20
+23	KRY+ puis STD-	9	40	1	1	1	20
+23	KRY- puis STD+	9	40	1	1	0	20
+23	STD- puis KRY-	9	41	1	1	1	20
+23	KRY- puis STD+	17	5	1	1	1	20
+23	KRY- puis STD+	20	9	1	1	0	20
+23	STD+ puis KRY+	37	7	1	1	0	20
+23	STD+ puis KRY+	39	8	1	1	1	20
+23	KRY- puis STD-	39	8	1	1	2	20
+23	KRY- puis STD+	40	9	1	1	0	20
+23	STD- puis KRY+	47	4	1	1	0	20
+24	KRY=KRY difference	2	31	1	26	0	20
+24	KRY+ puis STD+	2	32	1	3	0	20
+24	KRY+ puis STD+	4	34	1	1	1	20
+24	STD- puis KRY-	4	47	1	1	0	20
+24	KRY=KRY somme	6	17	1	26	1	20
+24	KRY=KRY somme	6	34	1	676	1	20
+24	KRY+ puis STD+	7	15	1	1	0	20
+24	KRY+ puis STD-	7	37	1	1	1	20
+24	KRY=KRY somme	9	19	1	26	2	20
+24	STD=STD difference	9	20	2	26	0	20
+24	KRY=KRY somme	9	38	1	26	2	20
+24	STD=STD difference	9	40	2	26	0	20
+24	STD+ puis KRY+	9	41	1	1	0	20
+24	KRY- puis STD-	10	12	1	1	0	20
+24	KRY=KRY difference	11	12	1	26	1	20
+24	KRY=KRY somme	11	12	1	26	1	20
+24	KRY=KRY somme	12	15	1	11881376	0	20
+24	STD- puis KRY-	20	9	1	1	1	20
+24	STD- puis KRY+	23	5	1	1	0	20
+24	STD+ puis KRY+	37	7	1	1	0	20
+24	STD- puis KRY-	40	9	1	1	1	20
+24	STD+ puis KRY+	41	9	1	1	3	20
+24	KRY+ puis STD-	43	8	1	1	1	20
+24	STD- puis KRY+	46	5	1	1	0	20
+25	KRY- puis STD-	4	33	1	1	0	20
+25	STD- puis KRY-	5	34	1	1	0	20
+25	STD- puis KRY+	6	35	1	1	0	20
+25	KRY- puis STD-	8	37	1	1	1	20
+25	KRY=KRY somme	9	37	1	26	2	20
+25	KRY+ puis STD-	16	7	1	1	0	20
+25	KRY+ puis STD-	22	7	1	1	0	20
+25	KRY+ puis STD+	34	5	1	1	2	20
+25	KRY+ puis STD-	41	10	1	1	0	20
+25	KRY+ puis STD-	44	7	1	1	0	20
+26	STD+ puis KRY+	3	25	1	1	2	20
+26	KRY- puis STD+	3	25	1	1	2	20
+26	STD+ puis KRY+	3	50	1	1	2	20
+26	KRY- puis STD+	3	50	1	1	2	20
+26	KRY+ puis STD+	5	18	1	1	0	20
+26	KRY+ puis STD+	5	36	1	1	0	20
+26	STD+ puis KRY-	6	47	1	1	0	20
+26	KRY+ puis STD-	7	16	1	1	0	20
+26	KRY- puis STD-	7	16	1	1	0	20
+26	KRY- puis STD+	7	23	1	1	1	20
+26	KRY- puis STD+	7	46	1	1	1	20
+26	STD+ puis KRY+	8	39	1	1	0	20
+26	STD+ puis KRY+	23	7	1	1	1	20
+26	KRY- puis STD-	23	7	1	1	0	20
+26	KRY- puis STD-	34	3	1	1	1	20
+26	KRY+ puis STD-	35	4	1	1	0	20
+26	STD+ puis KRY+	46	7	1	1	1	20
+26	KRY- puis STD-	46	7	1	1	0	20

@@ -1,0 +1,8 @@
+﻿entrees : 316 ; T deja dans E6/E23 : 24 (dont 12 avec la meme indexation de cle) ; textes cle courante : 20
+T1 (H1b + cle periodique p=11) : RETROUVE ; compatibles 4
+T2 (H2 + cle par ligne p=5) : RETROUVE ; compatibles 5
+T3 (H1a + 2 couches connues) : RETROUVE ; 1 passages / 37176720
+T4 (H2 + cle connue par ligne) : RETROUVE ; 1 passages / 132720
+T5 (H1a + cle courante K3) : RETROUVE ; 3 passages / 79608
+T6 (H1b + mots-cles par ligne) : RETROUVE ; 2 passages / 3456
+TEMOINS : tous retrouves

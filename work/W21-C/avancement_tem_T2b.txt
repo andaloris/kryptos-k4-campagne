@@ -1,0 +1,10 @@
+02:50:59 debut ac 72 variantes 70 structures a 24 aretes
+02:50:59 texte TA01 fini t=0 s
+02:50:59 texte TA02 fini t=0 s
+02:50:59 texte TA03 fini t=0 s
+02:50:59 texte TA04 fini t=0 s
+02:51:32 debut ac 72 variantes 70 structures a 24 aretes
+02:51:32 texte TA01 fini t=0 s
+02:51:32 texte TA02 fini t=0 s
+02:51:32 texte TA03 fini t=0 s
+02:51:33 texte TA04 fini t=0 s

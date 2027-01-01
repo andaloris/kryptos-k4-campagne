@@ -1,0 +1,5 @@
+TG2_1	NON TESTABLE (v attendu 5)	absent des hits (normal)
+TG2_2	RETROUVE	v attendu 6 v solveur 6 p 5 lettres fixees 26 erreurs 0 (24 connues justes : 11/11)
+TG2_3	RETROUVE	v attendu 8 v solveur 8 p 12 lettres fixees 76 erreurs 0 (24 connues justes : 22/22)
+TG2_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN G2 : testables 2, retrouves 2, non testables 2

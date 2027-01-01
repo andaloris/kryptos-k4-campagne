@@ -1,0 +1,1 @@
+Temoins ecrits : 20 (4 par lot), periodes 16, 5, 11, 8 ; fichiers verif_principale_temoins_<lot>.txt et _secrets.json

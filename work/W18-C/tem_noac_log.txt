@@ -1,0 +1,5 @@
+c1.exe run tem_noac temoins_c1_noac.txt perm=../W15-R/w5c.txt noac forms=12 hitv=4  2026-12-18T21:36:02
+permutations ../W15-R/w5c.txt : lues 194240, nouvelles apres dedoublonnage entier 194100
+permutations : lues 194240, distinctes 194100
+textes 3 ; L 1-96 ; pmax 20 ; noac True ; naive False ; formes F1 F2  ; tranche 0-194100
+hits (v >= 4) : 6 ; duree 2.0 s

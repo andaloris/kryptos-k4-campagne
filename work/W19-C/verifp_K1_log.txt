@@ -1,0 +1,11 @@
+ensemble ../W15-R/route.txt : lues 14760, distinctes 14760
+ensemble ../W15-R/rail.txt : lues 4506, distinctes 4506
+ensemble ../W15-R/rot.txt : lues 34002, distinctes 34002
+ensemble ../W15-R/rot.txt [rot1_] : lues 280, distinctes 280
+ensemble ../W15-R/rot.txt [rot2_] : lues 33722, distinctes 33722
+rall (route, rail, rot dedoublonnes sur la permutation entiere, ordre de lecture des fichiers) : 52988
+mots distincts 132 (>= 9 lettres : 22) ; permutations MC distinctes 468 (grandes 88, petites 380)
+lot K1 textes 4 fils 3 job -1 from 0 to 2147483647 bfrom 0 bto 2147483647
+debut job 0 K1:mc x mc (au moins un mot >= 9) t=1.0s
+fin job 0 t=3.0s
+systemes coherents au total (tous textes) : 7 ; duree 3.0s

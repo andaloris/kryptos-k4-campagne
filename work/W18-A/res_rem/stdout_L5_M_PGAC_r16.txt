@@ -1,0 +1,10 @@
+lot L5_M_PGAC_r16 (M) PG,AC jeu sans couple 16
+flux : 575 x 96 ; cellules 441600 ; testables 286642 ; mortes 283976 ; duree 0.2 s
+K4 coherent 131312 (dont testables 2666, v>=6 testables 0) ; melanges coherents min-moy-max 127350-130587.8-133840 ; rang K4 7/21
+rang equitable leave-one-out : K4 2666, melanges 844-1863.6-3582 ; rang 4/21
+histogramme v (K4 coherent TESTABLE) : 0:1536 1:1112 2:18
+histogramme v (K4 coherent, toutes) : 0:130182 1:1112 2:18
+histogramme v (melanges coherents testables LOO, somme) : 0:17914 1:19076 2:278 3:4
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 2666 ; meilleur score K4 aucun
+coherentes par texte : 131312 129346 131886 132342 130556 130498 131522 129638 127350 132304 131134 130856 131218 127612 130864 131372 128816 130180 130258 130164 133840

@@ -1,0 +1,5 @@
+12:36:24 debut G1
+12:40:24 fin G1
+12:40:24 debut G2
+12:41:21 fin G2
+12:41:21 TOUT FINI

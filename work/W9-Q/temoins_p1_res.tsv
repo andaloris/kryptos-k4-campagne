@@ -1,0 +1,17 @@
+QI_D_std_p8_0	type0	p8	res=1	noeuds=0
+QI_D_std_p13_0	type0	p13	res=1	noeuds=0
+QI_D_std_p26_0	type0	p26	res=1	noeuds=0
+QI_S_KRY_p11_0	type1	p11	res=1	noeuds=0
+QI_S_KRY_p19_0	type1	p19	res=1	noeuds=0
+QII_D_std_p12_0	type2	p12	res=1	noeuds=0
+QII_D_std_p23_0	type2	p23	res=1	noeuds=0
+QII_S_KRY_p16_0	type3	p16	res=1	noeuds=0
+QII_S_KRY_p22_0	type3	p22	res=1	noeuds=0
+QIII_D_x_p8_0	type4	p8	res=1	noeuds=178
+QIII_D_x_p11_0	type4	p11	res=1	noeuds=17
+QIII_D_x_p13_0	type4	p13	res=1	noeuds=61
+QIII_D_x_p20_0	type4	p20	res=1	noeuds=14
+QIII_S_x_p8_0	type5	p8	res=1	noeuds=12
+QIII_S_x_p12_0	type5	p12	res=1	noeuds=15
+QIII_S_x_p16_0	type5	p16	res=1	noeuds=12
+QIII_S_x_p24_0	type5	p24	res=1	noeuds=17

@@ -1,0 +1,5 @@
+TB5_1	NON TESTABLE (v attendu 5)	absent des hits (normal)
+TB5_2	RETROUVE	v attendu 6 v solveur 6 lettres fixees 26 erreurs 0 (24 connues justes : 11/11)
+TB5_3	RETROUVE	v attendu 9 v solveur 9 lettres fixees 24 erreurs 0 (24 connues justes : 20/20)
+TB5_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B5 : testables 2, retrouves 2, non testables 2

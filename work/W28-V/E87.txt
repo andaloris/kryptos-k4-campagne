@@ -1,0 +1,68 @@
+E87 (W28-A, 19/12 and 26/12) SCOPE CLOSURES a5 and a6 of E84. No consistent system at 6 checks or more.
+    FREE mask (26!) + two aligned stages. Part 1: ONE KNOWN LETTER WRONG, i.e. the 24 one-letter-removed crib
+    sets, for the free-mask lots that never had them (base set = regression). Part 2: the missing ORDERS of mask
+    + ciphertext autokey, base set. K4 against 20 shuffles. On the removed sets a cell counts as new only if it
+    is consistent on a removed set and not on the base set; distinct cells are counted once over the 24 sets.
+    Text-free table first: 6 checks are reachable in every lot (no lot without power a priori).
+    Part 1 (25 sets).
+    Mask + key period 1-7 + Gromark stream (E70 part 1; 24,761,184 cells per text and set): K4 7,838 distinct
+    consistent cells (126 on the base set + 7,712 new), at most 3 checks; shuffles at most 4.
+    Mask + key period 1-7 + sculpture window (E50 lot 2; 1,952,160 cells): K4 984 (16 + 968), at most 3 checks;
+    shuffles at most 4.
+    E59 C3 (mask, window, autokey; 13,386,240 cells): K4 4,207,204 (3,725,091 + 482,113), at most 3 checks;
+    shuffles at most 4.
+    E59 C5 (mask + two windows of K1-K3; 17,131,320 cells): no consistent cell on any set, K4 or shuffle: DEAD,
+    also with one letter wrong.
+    E59 C4 (key, autokey, mask; autokey, key, mask as a necessary test; autokey, mask, key period 1-3), only the
+    cells with 4 structural checks or more (cost gate): K4 consistent in none (2,794 and 7,193 cell x set tests);
+    three shuffles have one cell at 4 checks on some sets. Below 4 structural checks: not decided.
+    Part 2 (base set; the first lot also on the 24 removed sets).
+    Order mask, autokey, window (new equations; 13,386,240 cells): K4 3,744,741 consistent on the base set,
+    4,210,277 distinct with the removed sets (465,536 new), at most 3 checks; shuffles at most 4.
+    Order window, mask, autokey: same equations as E62 "window then autokey" (shown on 20,000 random systems,
+    not recomputed; E62 had the removed sets).
+    Autokey FIRST (key = its own output), mask in the middle, last stage y; only the cells with 4 structural
+    checks or more are decided. y = progressive key (480,000 cells; 87,920 decided for K4): K4 0, shuffles 0.
+    y = autokey, which is also the order autokey, mask, autokey (73,728; 1,742): K4 0, shuffles 0. y = window
+    (13,386,240; 2,209,139): K4 0; one shuffle has one cell at 4 checks. y = Gromark (169,790,976; 28,811,822):
+    K4 0 (one cell left unresolved by the budget is inconsistent with a larger budget); shuffles 7 cells at 4
+    checks and 3 at 5.
+    Two autokeys then mask (37,056 cells; the exchange of the two autokeys gives the same equations): K4 34,753
+    cells counted consistent (7,053 unresolved, all with 0-1 check), at most 1 check; the 92 K4 cells that carry
+    6 structural checks or more are all inconsistent.
+    Verdict: no alert, no candidate. Nothing at 6 checks or more for K4 or for any shuffle in any lot; C5 DEAD;
+    every K4 cell with 4 structural checks or more in C4 and in the autokey-first lots is inconsistent; the rest
+    NOT DISCRIMINATING (K4 at most 3 checks, shuffles at most 4-5).
+    Reading (sub-agent): Gromark and window lots, best K4 cell -6.58 (threshold -5.2); C3 and mask, autokey,
+    window on the base set: at most 13 and 10 readable windows of 4 letters (30 required). Not read: C4, part 2
+    where the mask is not fixed, the new cells of C3.
+    Observation, not a criterion: in the Gromark lot K4 has fewer consistent cells than each of the 20 shuffles
+    on 24 of the 25 sets. It is the fact already noted in E70 on the base set (repeated cipher letters at the
+    crib positions), seen again on sets that share 23 of 24 letters: one event, not 24.
+    Limit found on the witnesses: in the lots where the mask acts on the plaintext letter (C3, C5, mask-autokey-
+    window), a wrong letter on a crib letter that occurs once (H, B, I, K) is invisible unless the true letter
+    is one of the 12 other known letters; and a wrong letter can leave the true system consistent on two sets
+    (the one that removes it and the one that removes the letter it collides with).
+    Controls (sub-agent): plan dated 19/12 14:08 before any computation; work paused 19/12 14:47 at the user's
+    request, resumed 26/12 by a second sub-agent with a dated amendment before recomputing. Regression on the
+    base set identical to W21-B, E50 lot 2 and W17-C (C3, C5, C4). 64 planted witnesses found of 64 (54 + 10
+    with one wrong letter added on resume), replayed with the final programs. Gromark lot of 19/12 kept after
+    sets 0, 17, 22 (drawn at random) were recomputed identical; window, C3, C5, mask-autokey-window redone
+    identical; C4 redone in full; the rest of part 2 computed on 26/12.
+    Main session (separate programs, work/W28-V/):
+    verif_mv_j.js (my wave-21 recount extended to the removed sets; 8 planted wrong-letter witnesses found on
+    the set that removes the wrong letter, all 8 inconsistent on the base set): Gromark and window lots, 25 sets
+    x 21 texts: 1,050 lines of counts identical; the K4 consistent cells identical one by one (18,728 and 2,793
+    cell x set entries).
+    verif_dlots.js (6 wrong-letter witnesses found, 5 inconsistent on the base set, the 6th has its wrong letter
+    on B, see the limit above): C3, mask-autokey-window and C5, 25 sets x 21 texts: 3,445 lines of counts
+    identical; same distinct and new cells for K4.
+    verif_acm.js (own signed union-find and exact solver; 6 witnesses found, one of them at 2 checks with the
+    threshold lowered, confirmed by a brute-force solver written apart): autokey first with y = autokey and
+    y = window, 21 texts: numbers of decided cells, maximum checks and consistent cells identical (the single
+    shuffle cell at 4 checks is the same one). By-product, main session only: for y = autokey every cell
+    decided: K4 58,688 consistent, at most 1 check; shuffles at most 2.
+    Read, not recounted: C4; autokey first with y = progressive key and y = Gromark; two autokeys then mask; the
+    equivalence shown by simulation; the readings.
+    Not done: {autokey, Gromark} of E62 on the removed sets (hour scale); the cells below 4 structural checks in
+    C4 and in the autokey-first lots with y = progressive key, window, Gromark; two letters wrong.

@@ -1,0 +1,25 @@
+E75 (W23-C, 19/12) TWO FREE periodic keys + PROGRESSIVE STEP + ONE enumerated stream, same tableau:
+    d[i] = k1[i mod p1] + k2[i mod p2] + d*floor(i/q) + s*t[i]. The 250 couples of E57 (2 <= p1 <= p2 <= 26,
+    lcm > 24), q = p1 or p2, d 1-25, s = +/-1, std/KRYPTOS, forms c-p and c+p. Stream t: C1 ciphertext autokey
+    (lag 1-96); C2 plaintext autokey; C3 no stream but TWO steps (d1 on p1, d2 on p2); C4 sculpture window
+    (17,430); C5 Gromark (221,082). Exact test (cycle constraints), testable at 6 checks or more, K4 against 20
+    shuffles. Systems per text: 1.4e6, 1.9e5, 3.3e5, 9.1e8, 1.2e10 (each d counted, even when equivalent).
+    C1, C2, C3: no coherent system at 6 checks or more, K4 or shuffles (K4 maximum 3, 3, 2). C4: K4 none (maximum
+    5); 3 shuffles of 20 have 1 to 3. C5: K4 has 6 (two systems, each in 3 equivalent values of d; 3 at 7 checks),
+    shuffles 0-9, mean 1.6, one of them reaches 7 (4 systems; the agent's sheet says six shuffles, its own
+    analysis file and my count say one); readings -7.1 to -8.2, noise. No alert.
+    DEAD for C1-C4 in the testable scope; C5 NOT DISCRIMINATING (about 2 systems expected by chance per text).
+    Controls: regression (d = 0, or no stream) identical to E57 A1-A4, C4 identical cell by cell to the naive
+    sweep of E53; the agent's 20 witnesses found. Main session (work/W23-V/verif_w23c.js, separate code): the five
+    lots identical on K4 + 20 shuffles at every level the agent lists (330 values; it does not list level 1 for
+    C4 and C5); my 5 witnesses (separate encryptor w23c_temoins.js) found.
+    Curiosity, not retained: at 2 checks in C4 (untestable level, couples of large periods) K4 has 97,499
+    coherent systems against 48,637-91,397 for the 20 shuffles. Over 400 permutations of K4 (main session), 5
+    reach it. Split by flux, the excess is in KRYPTOS c-p alone (49,170 against a median of 13,118 and a maximum
+    of 72,217; 2 permutations of 400 reach it), about 0.09 after correction for the 12 flux-level cells looked
+    at; levels 3 to 5 are in the norm. The counts are heavy-tailed: one coincidence is multiplied by equivalent
+    windows and equivalent d. Do not build on it.
+    Also outside the criterion: on two letter-removed sets (1 and 17) K4 reaches 7 checks in C5 where no shuffle
+    does; the reading is noise (-8.15).
+    Not covered: mask + progressive key + keyword ({G,M,V}), a step on a third period. The main session
+    recounted the base set only.

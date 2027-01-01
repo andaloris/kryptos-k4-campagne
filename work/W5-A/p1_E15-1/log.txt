@@ -1,0 +1,6 @@
+chiffre=UIHIIAWNNJNJOFFVFVJZSPSXIQPQQJMVXWXYXFERNRHCSHHHDEDEDWFRALEAHDRRBDSHMYOVXMNSPNKJXUMPOHCESVMYMBWWH cribs=24 fils=2
+  reprise w16_d0_m0 : 3360/3360 taches deja faites
+FINI w=16 sens=0 mode=0 taches=3360 noeuds=0 compatibles=0 secondes=0.0
+  reprise w16_d1_m0 : 3359/3360 taches deja faites
+FINI w=16 sens=1 mode=0 taches=3360 noeuds=5906645 compatibles=1440 secondes=0.7
+TOUT FINI

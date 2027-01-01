@@ -1,0 +1,10 @@
+D_a_94713_r2_L1	D	vexp=11	vu=11	RETROUVE flux#210562	0.5 s ; lecture 59 lettres dont 0 fausses, unique=False, note -6.50 (11 fenetres)
+D_a_07_r1_L12	D	vexp=2	vu=2	RETROUVE flux#7	0.7 s ; lecture 61 lettres dont 8 fausses, unique=False, note -6.06 (12 fenetres)
+D_a_5082_r2_L5	D	vexp=7	vu=7	RETROUVE flux#12261	0.5 s ; lecture 61 lettres dont 0 fausses, unique=False, note -6.69 (13 fenetres)
+D_b_94713_r2_L1	D	vexp=11	vu=11	RETROUVE flux#210562	0.7 s ; lecture 67 lettres dont 0 fausses, unique=False, note -7.49 (9 fenetres)
+D_b_07_r1_L12	D	vexp=2	vu=2	RETROUVE flux#7	0.7 s ; lecture 66 lettres dont 16 fausses, unique=False, note -6.57 (13 fenetres)
+D_b_5082_r2_L5	D	vexp=7	vu=7	RETROUVE flux#12261	0.6 s ; lecture 59 lettres dont 0 fausses, unique=False, note -6.59 (10 fenetres)
+D_c_94713_r2_L1	D	vexp=7	vu=7	RETROUVE flux#210562	0.6 s ; lecture 68 lettres dont 0 fausses, unique=False, note -6.79 (12 fenetres)
+D_c_07_r1_L12	D	vexp=1	vu=1	RETROUVE flux#7	0.6 s ; lecture 64 lettres dont 30 fausses, unique=False, note -6.78 (6 fenetres)
+D_c_5082_r2_L5	D	vexp=6	vu=6	RETROUVE flux#12261	0.6 s ; lecture 66 lettres dont 0 fausses, unique=False, note -7.46 (11 fenetres)
+temoins 9 ; retrouves 9

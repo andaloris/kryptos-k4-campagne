@@ -1,0 +1,2 @@
+verif_w25b_p2.js delta 1 lot AGG -- 19/12/2026 11:39:39 ; jeux de lags 70, configurations (jeux de lags x classes de g) 418 ; flux Gromark nul : indice 0
+K4 : requetes 1478593072, systemes coherents a 4 verifications ou plus 971955 [4:788080 5:179985 6:3885 8:1 9:4] (217 s)

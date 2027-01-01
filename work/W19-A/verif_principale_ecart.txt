@@ -1,0 +1,8 @@
+Cellules en ecart, rejouees par une troisieme recherche -- 18/12/2026 23:24:24
+K4 A1|trif|9|4|dec|L41|s+|STD : 33 egalites, 19 lettres contraintes, 26 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 16 noeuds, 0 s ; verif_principale : morte
+K4 A1|trif|12|4|dec|L63|s-|KA : 31 egalites, 18 lettres contraintes, 22 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 16 noeuds, 0 s ; verif_principale : morte
+K4 A1|trif|18|9|enc|L41|s-|STD : 34 egalites, 19 lettres contraintes, 24 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 46 noeuds, 0 s ; verif_principale : morte
+M01 A1|trif|18|10|dec|L49|s+|KA : 33 egalites, 21 lettres contraintes, 23 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 16 noeuds, 0 s ; verif_principale : morte
+M02 A1|trif|12|4|dec|L43|s-|KA : 33 egalites, 19 lettres contraintes, 26 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 46 noeuds, 0 s ; verif_principale : morte
+M02 A1|trif|12|5|dec|L48|s-|KA : 33 egalites, 20 lettres contraintes, 26 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 16 noeuds, 0 s ; verif_principale : morte
+M02 A1|trif|12|11|dec|L54|s-|STD : 33 egalites, 19 lettres contraintes, 24 lettres requises ; troisieme recherche : MORTE (arbre epuise) en 46 noeuds, 0 s ; verif_principale : morte

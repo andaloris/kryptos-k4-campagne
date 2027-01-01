@@ -1,0 +1,10 @@
+12:28:24 debut B3 21 textes 324 variantes
+12:28:25 taches 20/192 t=1 s
+12:28:26 taches 40/192 t=1 s
+12:28:26 taches 60/192 t=1 s
+12:28:26 taches 80/192 t=2 s
+12:28:27 taches 100/192 t=2 s
+12:28:27 taches 120/192 t=2 s
+12:28:27 taches 140/192 t=2 s
+12:28:27 taches 160/192 t=2 s
+12:28:27 taches 180/192 t=3 s

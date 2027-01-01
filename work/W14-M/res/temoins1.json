@@ -1,0 +1,122 @@
+[
+ {
+  "nom": "T1 M,V,AC std p5 L7 cote clair",
+  "ct": "HFIOABDUHILSIFJBLLASQSQXVIKSUFBKLMQRXJVUAZUIPJSPDODNIJPBVFOHXNKBFLVWJBKXLOCGKIPRLNVTBCUOPKXETYUMT",
+  "cell": {
+   "p": 5,
+   "L": 7,
+   "A": 0,
+   "sg": 0,
+   "side": 0
+  },
+  "ok": true,
+  "testable": true,
+  "checks": 7,
+  "checksS": 7
+ },
+ {
+  "nom": "T2 V,M,AC KRYPTOS p11 L33 cote chiffre",
+  "ct": "XOLRYEPASLBXOSOKYAXEXLFIYYCGZHWVLRHVWZEUYSEDCSIPKZCVVAGHKNQDQMMLCGAKIHVCEKMYTJMSOMXYOYMLOUTBAWFFR",
+  "cell": {
+   "p": 11,
+   "L": 33,
+   "A": 1,
+   "sg": 1,
+   "side": 1
+  },
+  "ok": true,
+  "testable": false,
+  "checks": 0,
+  "checksS": 0
+ },
+ {
+  "nom": "T3 M,AC,V (autocle au milieu) std p8 L20",
+  "ct": "FRZCJDRISCEKQLZWDBMBTXKHAUBMFOINZSJYQNQNPKCYPXILMCAYFPTUUABNPXXFPRDIJCHMZRCAQRFMSWTMMVZAAKSMZOYLR",
+  "cell": {
+   "p": 8,
+   "L": 20,
+   "A": 0,
+   "sg": 0,
+   "side": 0
+  },
+  "ok": true,
+  "testable": true,
+  "checks": 4,
+  "checksS": 4
+ },
+ {
+  "nom": "T4 bord : M,V,AC KRYPTOS p12 L=24 (autocle forme Beaufort)",
+  "ct": "YJBVSVSXMXNIUCRLSMEVLULFAMRCBGIBBJVOMLITZYDSDRONJATFOMAWMFQGTIWNMXWLAGUVISHQDWJOMUFBEZOQGQNJMGZBS",
+  "cell": {
+   "p": 12,
+   "L": 24,
+   "A": 1,
+   "sg": 0,
+   "side": 0
+  },
+  "ok": true,
+  "testable": true,
+  "checks": 1,
+  "checksS": 1
+ },
+ {
+  "nom": "T5 lettre connue fausse (pos 28) M,V,AC std p3 L2",
+  "ct": "CABTFNLKKQOBJSSHOOXDWYEVFHMSTDOLLMTZZQIBVABEMZAGQKPLZUAZZFDMEWDEBTDQQCVJHWOYXJCXOACWJUYPIOBTAIEGN",
+  "cell": {
+   "p": 3,
+   "L": 2,
+   "A": 0,
+   "sg": 0,
+   "side": 0
+  },
+  "ok": true,
+  "testable": true,
+  "checks": -1,
+  "checksS": 8
+ },
+ {
+  "nom": "T6 V,M,AC std p2 L60 cote chiffre",
+  "ct": "PVFXSJUHUXXQJTXHRKOSAQSXTCLAHIHYNVMKZDSOYBGBPLMKMUHLRNOQVUWSPKQIDBYLCWBAQBKZCZZLKLFWDMFGHXSEOEZCK",
+  "cell": {
+   "p": 2,
+   "L": 60,
+   "A": 0,
+   "sg": 0,
+   "side": 1
+  },
+  "ok": true,
+  "testable": true,
+  "checks": 3,
+  "checksS": 3
+ },
+ {
+  "nom": "T7 M,AC,V KRYPTOS p12 L1",
+  "ct": "MTAWHQSFEXBUFXSZMWKOHRVTGBZREZDJBHLGVBEJQRGSEJOAPNCUUKVVBUCJZAYPQDBGVPOKDCMRQMFFXJWSJZGIEJPBMEUBD",
+  "cell": {
+   "p": 12,
+   "L": 1,
+   "A": 1,
+   "sg": 0,
+   "side": 0
+  },
+  "ok": true,
+  "testable": true,
+  "checks": 2,
+  "checksS": 2
+ },
+ {
+  "nom": "T8 M,V,AC KRYPTOS p9 L96 (hors portee : aucune arete)",
+  "ct": "SDDPDEYAXBDVXNDMGLTJUSQOCIWDRWNVARQDLAUVDYZTHDZULIZTCLKUJUXLNQAOWYJGYDAFMREFPFGKBNYCUFNOLAKXHWHRM",
+  "cell": {
+   "p": 9,
+   "L": 96,
+   "A": 1,
+   "sg": 0,
+   "side": 0
+  },
+  "ok": true,
+  "testable": false,
+  "checks": 0,
+  "checksS": 0
+ }
+]

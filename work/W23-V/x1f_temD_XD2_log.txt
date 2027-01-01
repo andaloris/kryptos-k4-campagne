@@ -1,0 +1,3 @@
+verif_x1f.js lot Dc textes 0-0 de work/W23-V/x1f_tem_XD2.txt -- 19/12/2026 05:25:48
+XD2 (30 s) : cellules avec arete 1768656, coherentes 2 [1:1 6:1]
+non resolues (plafond du retour arriere) : 0 ; duree 30 s

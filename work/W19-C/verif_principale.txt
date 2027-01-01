@@ -1,0 +1,46 @@
+Recomptage W19-C par la session principale -- 18/12/2026 23:11:38
+
+1. Familles reconstruites ici : routes 14760, rail 4506, rotations 34002 (simples 280, doubles 33722), reunion 52988, reunion moins rotations simples 52708
+   mots 132 ; colonnes a mot-cle : 528 engendrees, 468 distinctes (grandes 88, petites 380) ; colonnes de w5c distinctes 194100
+   (sous-agent : 14 760 / 4 506 / 34 002 / 280 / 33 722 / 52 988 ; 132 mots, 528 engendrees, 468 distinctes, 88 grandes, 380 petites ; w5c 194 100)
+   mes colonnes a mot-cle de 8 lettres au plus presentes telles quelles dans w5c.txt : 440 sur 440
+
+2. Tableau sans texte (systemes = couples x 4 flux, par periode et par v), compare a struct_<lot>_struct.tsv :
+   K1 : 74624 couples, 4775936 systemes ; lignes (periode, v) identiques 96, ecarts 0
+   K2 : 49596768 couples, 3174193152 systemes ; lignes (periode, v) identiques 106, ecarts 0
+   K3 : 371178756 couples, 23755440384 systemes ; lignes (periode, v) identiques 104, ecarts 0
+   K4a : 29594880 couples, 1894072320 systemes ; lignes (periode, v) identiques 106, ecarts 0
+   K4b : 303902664 couples, 19449770496 systemes ; lignes (periode, v) identiques 106, ecarts 0
+
+3. Jeu de test du sous-agent (lettres A/B, textes X1-X4), lot K1 entier (74624 couples) : 126 systemes coherents ici ; lignes (texte, flux, periode, v) identiques a vf_K1_cnt.tsv : 46, ecarts 0 ; 8 s
+
+4. Regression, identite x w5c et w5c x identite (388200 couples) : systemes coherents par texte (K4 puis M01-M20) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 14 s
+
+5. Les cinq lots entiers, K4 + 20 melanges + mes 4 temoins du lot :
+   K1 : 74624 couples ; couples-periodes coherents par texte, K4 puis M01-M20 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 16 s
+      temoin VP_K1_1 (mc grande x mc, p=16, flux 0) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K1_2 (mc petite x mc grande, p=5, flux 1) : retrouve ; couples-periodes coherents pour ce texte : 3
+      temoin VP_K1_3 (mc grande x mc, p=11, flux 2) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K1_4 (mc petite x mc grande, p=8, flux 3) : retrouve ; couples-periodes coherents pour ce texte : 2
+   K2 : 49596768 couples ; couples-periodes coherents par texte, K4 puis M01-M20 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 71 s
+      temoin VP_K2_1 (mc x rall, p=16, flux 1) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K2_2 (rall x mc, p=5, flux 2) : retrouve ; couples-periodes coherents pour ce texte : 3
+      temoin VP_K2_3 (mc x rall, p=11, flux 3) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K2_4 (rall x mc, p=8, flux 0) : retrouve ; couples-periodes coherents pour ce texte : 2
+   K3 : 371178756 couples ; couples-periodes coherents par texte, K4 puis M01-M20 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 456 s
+      temoin VP_K3_1 (rail x rail, p=16, flux 2) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K3_2 (rail x route, p=5, flux 3) : retrouve ; couples-periodes coherents pour ce texte : 3
+      temoin VP_K3_3 (route x rail, p=11, flux 0) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K3_4 (route x route, p=8, flux 1) : retrouve ; couples-periodes coherents pour ce texte : 8
+   K4a : 29594880 couples ; couples-periodes coherents par texte, K4 puis M01-M20 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 487 s
+      temoin VP_K4a_1 (rot1 x rall, p=16, flux 3) : retrouve ; couples-periodes coherents pour ce texte : 10
+      temoin VP_K4a_2 ((rall moins rot1) x rot1, p=5, flux 0) : retrouve ; couples-periodes coherents pour ce texte : 6
+      temoin VP_K4a_3 (rot1 x rall, p=11, flux 1) : retrouve ; couples-periodes coherents pour ce texte : 2
+      temoin VP_K4a_4 ((rall moins rot1) x rot1, p=8, flux 2) : retrouve ; couples-periodes coherents pour ce texte : 4
+   K4b : 303902664 couples ; couples-periodes coherents par texte, K4 puis M01-M20 : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ; 803 s
+      temoin VP_K4b_1 (rail x rot2, p=16, flux 0) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K4b_2 (rot2 x rail, p=5, flux 1) : retrouve ; couples-periodes coherents pour ce texte : 3
+      temoin VP_K4b_3 (rail x rot2, p=11, flux 2) : retrouve ; couples-periodes coherents pour ce texte : 1
+      temoin VP_K4b_4 (rot2 x rail, p=8, flux 3) : retrouve ; couples-periodes coherents pour ce texte : 2
+
+Bilan : 754347692 couples ; K4 : 0 systeme(s) coherent(s) ; 20 melanges : 0 au total ; mes temoins retrouves : 20 sur 20 ; duree 803 s

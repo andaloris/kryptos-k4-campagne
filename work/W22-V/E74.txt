@@ -1,0 +1,17 @@
+E74 (W22-B, 19/12) ONE LETTER LOST OR ADDED between the cribs (class D1: delta +1 a letter omitted in the
+    engraving, g 34-63; delta -1 a letter in excess, g 34-62), applied to the AUTOKEY systems: one free periodic
+    key (p 1-20) + two enumerated streams among ciphertext autokey (read on the TRUE ciphertext), plaintext
+    autokey, sculpture window, Gromark. Lots B1-B5 of E58 ({AC,AC}, {AC,RK}, {AC,AP}, {AP,AP}, {AP,RK}), G1 and G2
+    of E60 ({AC,GR}, {AP,GR}), A1 and A2 of E57, each with the scope of the original lot. Std/KRYPTOS, forms c-p
+    and c+p, exact test, K4 against 20 shuffles, 5.8e10 systems per text.
+    No K4 system at 8 checks or more. At 6 checks or more K4 has one system in {AC,RK} at delta -1 (3 shuffles of
+    20 have as many or more) and, in {AC,GR} at delta -1, one at 6 (shuffles 0-10, mean 2.5) and one at 7 (one
+    shuffle has one too); their readings after the cribs are noise. Nothing elsewhere. No alert. DEAD in the scope.
+    Controls: regression at delta 0 identical to the original lots (9 lots, K4 + 20 shuffles); the agent's 56
+    witnesses found. Main session (work/W22-V/verif_d1_ac.js, separate code written before the agent returned):
+    B1-B5 identical for both deltas on K4 + 20 shuffles (762 values) once the configurations over g are
+    deduplicated on the engraved indices read (the agent's convention; deduplicating on the letters read gives
+    fewer systems and the same verdict); my 11 witnesses found by my code and by the agent's program.
+    Not recounted by the main session: G1, G2 (same program and shift machinery as B1-B5), A1, A2.
+    Not covered: the autokey lots of E62 (free mask + two streams) under the shift, letter-removed sets combined
+    with the shift, crossed-lag A2 (untestable), two letters lost.

@@ -1,0 +1,4 @@
+03:10:01 texte TW01 fini t=2 s
+03:10:04 texte TW02 fini t=4 s
+03:10:06 texte TW03 fini t=6 s
+03:10:08 texte TW04 fini t=8 s

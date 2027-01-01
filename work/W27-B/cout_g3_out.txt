@@ -1,0 +1,1 @@
+cout G3 : une cellule (324 variantes) : 2190240000 recherches en 5.3 s (node, 1 fil) ; survivants factices 140390900 ; 40 cellules : 4 min par texte (1 fil), x21 textes : 1.2 h (1 fil), 0.4 h a 3 fils (hors verification des survivants)

@@ -1,0 +1,15 @@
+﻿E44-T1 QIII-S p13 VORDERSEITE/2 : RETROUVE
+E44-T2 QIV-D p8 DEERWEEDS/1 + GRABENRAND/1 : RETROUVE
+E31A-A1 EAST|NORTHEAST L12 std/KRY C+P : RETROUVE
+E31A-A2 EASTNORTHEAST L5 std/std C-P : RETROUVE
+E39-T1b meme tableau STD Beaufort p5 + Vig p43 : RETROUVE (T1 p4/p44 degenere, retrouve aussi)
+E39-T2 STD Variante p7 puis KRY Vig p10 : RETROUVE
+E31B-B1 w9 L7 haut-bas KRY/KRY C+P : RETROUVE (ordre exact, c=17)
+E31B-B2 w12 L16 bas-haut KRY/std C-P : RETROUVE (ordre exact parmi 172800 ordres equivalents)
+E43-T1 QII-KRY autocle chiffree lag69 ind7 construction2 : HORS PORTEE REELLE (liste W9-L = construction 1 seulement) ; supplement S1 meme systeme construction1 : RETROUVE
+E43-T2 QI-std progressive p24 d25 : RETROUVE (coherent, npar=2 : d et d+13 confondus, clair note avec d=12 seulement)
+E37-T1 {G,N} p8 : HORS PORTEE TESTABLE (lfp 3,2 < 4, choix du temoin) ; remplace par T1b
+E37-T1b {G,N} p5 d25 KRY/std Beau : RETROUVE
+E37-T2 {V,W} p6 + W L12 KRY/KRY Beau : RETROUVE
+E42-T1 Wheatstone exterieur RATSUCHEND, interieur libre : RETROUVE (seul systeme coherent)
+E42-T2 Wheatstone exterieur KRYPTOS, interieur libre : RETROUVE (seul systeme coherent au jeu de base)

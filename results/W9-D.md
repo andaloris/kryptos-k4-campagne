@@ -1,0 +1,8 @@
+# W9-D : deux cles dont un mot du dictionnaire (D1) ; tableaux a alphabet mot-cle, cle non periodique (D2)
+**Hypothese** D1 : mot (814 315, phase libre) + cle libre de periode 1-26. D2 : alphabets mot-cle, 5 dispositions, autocle clair (a), autocle chiffre (b), cle progressive (c).
+**Portee exacte (corrigee apres l'audit W10-V)** D1 : 7,77e6 mot-phases x 32 configurations x 26 periodes, une lettre fausse toleree. D2 : 654 267 alphabets "mot puis reste A-Z" (construction 1) ET 610 589 alphabets de construction 2 (W9-Q) ; a) retards 1-9, 34-48 ; b) 1-69 ; c) p 1-24, d 1-25 avec les DEUX pas d et d+13 notes (corrige) ; d) autocle claire dont la lettre de cle est lue dans l'alphabet du chiffre (QI, QII ; ajoute). Non teste : D1 p2 25-26 ; retards 10-12, 30-33, 49-52 ; D2b > 69.
+**Essais** D1 ~1,4e11 systemes x 21 textes ; D2 par texte et construction : 2,3e8, 6,3e8, 3,9e9.
+**Temoins** D1 7/7 ; D2 9/9 ; temoins de l'auditeur T1, S2, T2 retrouves (T2 avec le bon clair).
+**Meilleur resultat contre le hasard** Coincidences 24/24, K4 contre moyenne des 20 melanges : D1 11/14 ; D2a 22/32 (c1), 23/27 (c2) ; D2b 16/8 (c1), 7/9 (c2) ; D2c 4/21 (c1), 8/11 (c2) ; D2d 149/21 (c1, melanges jusqu'a 174), 26/11 (c2, max 28) : rangs 2 a 17 sur 21, jamais hors du bruit. Meilleurs clairs K4 : -6,2 a -7,4 ; -4,4 a -5,3 pour D2a/d sur 34-36 lettres, score tire des cribs (melanges -4,65). Rien de lisible.
+**Verdict** DEAD in scope (D1, D2 a, b, c, d aux retards et periodes testables, deux constructions).
+**Suite (speculative)** D2 avec un alphabet different de chaque cote, les deux pris dans la liste, sur l'autocle chiffree seule.

@@ -1,0 +1,18 @@
+verif_w23c.js lots C4,C5 -- 19/12/2026 05:09:24
+C4 : systemes par texte 913332000, testables (6 verifications ou plus) 383460000 (2 s)
+    K4 par nombre de verifications : 1:6074042 2:97499 3:5307 4:99 5:5 ; niveau maximal K4 5, melanges 6 ; coherents a 6 ou plus : K4 0, melanges 0 0 0 0 0 3 0 0 0 0 0 0 0 1 0 0 3 0 0 0
+    comparaison a work/W23-C/res/k4_C4_comptes.tsv (jeu 0) : lignes identiques 84, ecarts 21
+    ECART texte 0 verifications 1 : ici 6074042, sous-agent 0
+    ECART texte 1 verifications 1 : ici 6564777, sous-agent 0
+    ECART texte 2 verifications 1 : ici 6737993, sous-agent 0
+    ECART texte 3 verifications 1 : ici 6485239, sous-agent 0
+    ECART texte 4 verifications 1 : ici 6718318, sous-agent 0
+C5 : systemes par texte 11584696800, testables (6 verifications ou plus) 4863804000 (15 s)
+    K4 par nombre de verifications : 1:84383029 2:775354 3:98226 4:1499 5:189 6:3 7:3 ; niveau maximal K4 7, melanges 7 ; coherents a 6 ou plus : K4 6, melanges 0 0 0 9 0 4 0 1 0 3 0 0 5 3 0 1 3 2 0 1
+    comparaison a work/W23-C/res/k4_C5_comptes.tsv (jeu 0) : lignes identiques 97, ecarts 21
+    ECART texte 0 verifications 1 : ici 84383029, sous-agent 0
+    ECART texte 1 verifications 1 : ici 82875151, sous-agent 0
+    ECART texte 2 verifications 1 : ici 81164300, sous-agent 0
+    ECART texte 3 verifications 1 : ici 82895961, sous-agent 0
+    ECART texte 4 verifications 1 : ici 76105777, sous-agent 0
+duree 15 s

@@ -1,0 +1,2 @@
+naif 91 solveur 91 ; manquants chez le solveur 0 ; en trop 0
+plantes retrouves par le naif : 20 sur 20

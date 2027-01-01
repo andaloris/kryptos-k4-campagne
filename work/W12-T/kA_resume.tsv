@@ -1,0 +1,22 @@
+texte	coh3_jeu0	coh3_tous_jeux	coh1_2_jeu0	meilleure_note_jeu0	meilleure_note_tous_jeux	description_meilleure_jeu0	description_meilleure_tous
+K4	169	5089	135371	-7.427	-6.885	ST B-std L=25 colonnes w=8 ordre=76152043 sens=0 direct	jeu17 ST V-kry L=33 colonnes w=8 ordre=17054632 sens=1 direct
+M01	232	6752	158922	-7.343	-6.919	ST B-kry L=32 colonnes w=8 ordre=53106742 sens=0 direct	jeu10 ST B-kry L=33 colonnes w=8 ordre=37064125 sens=1 direct
+M02	337	8436	153781	-7.386	-7.033	ST V-std L=25 colonnes w=8 ordre=14257306 sens=0 direct	jeu7 ST V-std L=25 colonnes w=8 ordre=14257306 sens=0 direct
+M03	222	6267	160777	-7.577	-6.784	ST B-kry L=25 colonnes w=8 ordre=54260173 sens=0 direct	jeu17 ST B-kry L=33 colonnes w=8 ordre=56237140 sens=1 inverse
+M04	295	7558	139505	-7.529	-6.469	TS B-kry L=26 colonnes w=8 ordre=76314250 sens=0 inverse	jeu16 ST V-std L=33 colonnes w=8 ordre=16743520 sens=1 inverse
+M05	242	6913	137308	-7.512	-6.586	ST V-kry L=32 colonnes w=7 ordre=0254631 sens=1 direct	jeu21 TS B-kry L=27 colonnes w=8 ordre=51346207 sens=0 direct
+M06	311	8405	139121	-7.000	-6.526	ST B-std L=32 colonnes w=8 ordre=45712063 sens=0 direct	jeu15 ST B-kry L=33 colonnes w=7 ordre=6240135 sens=1 direct
+M07	270	7727	154035	-7.299	-6.632	TS V-kry L=25 colonnes w=8 ordre=62750431 sens=0 inverse	jeu17 ST V-std L=33 colonnes w=8 ordre=37014562 sens=0 direct
+M08	200	5940	135621	-7.617	-6.867	ST V-std L=25 colonnes w=8 ordre=57013462 sens=0 direct	jeu16 ST B-kry L=33 colonnes w=8 ordre=03251647 sens=1 direct
+M09	188	5534	141219	-7.474	-7.041	ST V-kry L=32 colonnes w=7 ordre=3264150 sens=0 direct	jeu7 TS B-kry L=23 colonnes w=8 ordre=57134620 sens=0 direct
+M10	294	7619	171150	-7.381	-7.009	ST V-std L=32 colonnes w=6 ordre=051423 sens=0 direct	jeu4 TS V-std L=25 decimation a=94 b=61
+M11	489	11970	155297	-6.897	-6.639	ST V-kry L=32 colonnes w=8 ordre=31207465 sens=1 direct	jeu2 ST V-kry L=32 colonnes w=8 ordre=31207465 sens=1 direct
+M12	382	10004	133996	-7.527	-6.765	ST V-std L=32 colonnes w=8 ordre=57631204 sens=0 direct	jeu9 TS V-std L=23 colonnes w=8 ordre=03465217 sens=1 direct
+M13	118	4055	164896	-7.699	-7.104	ST B-kry L=25 colonnes w=8 ordre=07413562 sens=1 direct	jeu10 ST V-kry L=33 colonnes w=8 ordre=56701243 sens=0 direct
+M14	206	5642	158141	-7.178	-6.950	ST B-kry L=25 colonnes w=8 ordre=05271436 sens=1 direct	jeu11 ST B-kry L=33 colonnes w=7 ordre=0312564 sens=0 direct
+M15	258	6783	138739	-7.280	-6.941	TS B-std L=26 colonnes w=8 ordre=32574016 sens=1 direct	jeu9 TS B-kry L=28 colonnes w=8 ordre=26570143 sens=1 direct
+M16	173	5291	168908	-6.847	-6.663	TS V-kry L=26 colonnes w=8 ordre=64753120 sens=0 direct	jeu16 ST B-kry L=33 colonnes w=8 ordre=20415637 sens=1 direct
+M17	198	6203	155108	-6.739	-6.573	ST V-std L=32 colonnes w=7 ordre=5426130 sens=0 direct	jeu23 ST V-std L=32 colonnes w=7 ordre=5426130 sens=0 direct
+M18	437	10687	168940	-7.087	-6.718	ST B-std L=32 colonnes w=8 ordre=23617540 sens=0 direct	jeu17 ST V-kry L=25 colonnes w=7 ordre=3154206 sens=0 inverse
+M19	158	5000	126313	-7.472	-6.817	TS V-std L=25 colonnes w=8 ordre=43761502 sens=0 inverse	jeu5 TS V-kry L=28 colonnes w=8 ordre=31756402 sens=1 direct
+M20	348	8811	166840	-7.021	-6.594	ST B-std L=25 colonnes w=8 ordre=06743251 sens=0 direct	jeu10 ST B-std L=25 colonnes w=8 ordre=06743251 sens=0 direct

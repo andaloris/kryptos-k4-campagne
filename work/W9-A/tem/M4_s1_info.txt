@@ -1,0 +1,1 @@
+M4 | fragment 0/1 | structures_total 48 | structures_du_fragment 48 | testables_base 12 | testables_base_ou_delta 12 | echantillon_non_testables tous (samp = structures x alphabets non testables ou non coherentes) | histogramme_lfp_max(0..11+) 4,22,6,4,4,2,2,2,2,0,0,0 | chiffres 1 | alphabets 4 | duree_s 0

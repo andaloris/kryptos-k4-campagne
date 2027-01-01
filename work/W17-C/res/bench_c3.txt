@@ -1,0 +1,1 @@
+bench C3 (melanges seulement, 40 fenetres) : 0.1 s ; extrapolation 17430 fenetres x 21 textes sur 3 fils : 0.3 min

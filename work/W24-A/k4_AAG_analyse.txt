@@ -1,0 +1,11 @@
+LOT AAG : coherents par v (K4 | melanges min/moy/max | rang K4) ; attendu hasard v>=6 par texte (tableau) = 1.57
+v=4	968	803/1021.20/1393	14 sur 21
+v=5	39	19/37.50/64	6-9 (ex aequo 3) sur 21
+v=6	0	0/1.55/5	14-21 (ex aequo 7) sur 21
+v>=6 : K4 0 ; melanges 0/1.55/5 ; rang 14-21 (ex aequo 7) sur 21
+v>=4 : K4 1007 ; melanges 842/1060.25/1421 ; rang 13 sur 21
+v>=8 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ; v>=10 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ; v>=12 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Lecture directe (v>=6, >= 30 fenetres) : systemes lus K4 0, melanges 0 ; meilleur K4 aucun ; meilleur melange aucun
+Coherents de K4 a v>=6 : 0
+Aucune alerte.
+VERDICT AAG : MORT (K4 : aucun coherent testable)

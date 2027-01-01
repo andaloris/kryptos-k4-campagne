@@ -1,0 +1,16 @@
+w22a_resume.js work/W22-V/w22a_k4_cnt.tsv -- 19/12/2026 04:05:00
+lot : cellules coherentes a v verifications OU PLUS : K4 | melanges min-max (nombre de melanges >= K4)
+A1 : v>=0 54 | 43-53 (0/20) v>=1 0 | 0-2 (20/20) ; plus haut niveau K4 0, melanges 1
+A2 : v>=0 15211 | 15145-15292 (12/20) v>=1 93 | 75-116 (8/20) v>=2 3 | 0-7 (9/20) ; plus haut niveau K4 2, melanges 2
+A3 : v>=0 3241 | 3230-3295 (18/20) v>=1 23 | 8-26 (1/20) v>=2 0 | 0-1 (20/20) ; plus haut niveau K4 1, melanges 2
+A4 : v>=0 60564 | 53246-60100 (0/20) v>=1 320 | 180-992 (11/20) v>=2 6 | 0-26 (15/20) ; plus haut niveau K4 2, melanges 2
+A5 : v>=0 1749094 | 1706954-1807252 (11/20) v>=1 16710 | 8321-22679 (6/20) v>=2 274 | 139-855 (11/20) v>=3 0 | 0-6 (20/20) ; plus haut niveau K4 2, melanges 3
+B1 : v>=0 41 | 26-58 (16/20) v>=1 1 | 0-2 (9/20) ; plus haut niveau K4 1, melanges 1
+B3 : v>=0 3168 | 2670-3604 (14/20) v>=1 25 | 3-38 (5/20) v>=2 0 | 0-2 (20/20) ; plus haut niveau K4 1, melanges 2
+B4 : v>=0 46756 | 30234-66782 (16/20) v>=1 1010 | 118-2064 (3/20) v>=2 4 | 0-32 (8/20) ; plus haut niveau K4 2, melanges 2
+B5 : v>=0 1445620 | 959926-2107816 (16/20) v>=1 25464 | 1834-46165 (4/20) v>=2 981 | 0-1128 (1/20) v>=3 2 | 0-24 (7/20) ; plus haut niveau K4 3, melanges 3
+C1 : v>=0 41 | 26-58 (16/20) v>=1 1 | 0-2 (9/20) ; plus haut niveau K4 1, melanges 1
+C2 : v>=0 15401 | 15143-15410 (1/20) v>=1 94 | 71-103 (1/20) v>=2 0 | 0-4 (20/20) v>=3 0 | 0-1 (20/20) ; plus haut niveau K4 1, melanges 3
+C3 : v>=0 6731 | 6442-6758 (2/20) v>=1 28 | 25-44 (18/20) v>=2 0 | 0-2 (20/20) ; plus haut niveau K4 1, melanges 2
+C4 : v>=0 46624 | 39320-62626 (17/20) v>=1 942 | 138-1884 (3/20) v>=2 12 | 0-40 (5/20) ; plus haut niveau K4 2, melanges 2
+C5 : v>=0 1634569 | 1498997-1696050 (8/20) v>=1 20261 | 10108-27375 (10/20) v>=2 134 | 108-2387 (15/20) v>=3 0 | 0-7 (20/20) ; plus haut niveau K4 2, melanges 3

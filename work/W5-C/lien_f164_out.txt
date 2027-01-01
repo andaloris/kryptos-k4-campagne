@@ -1,0 +1,31 @@
+Lien entre C3 et F16.4, 14/12/2026 02:36:08
+Observe sur K4 : F13 = 10/13, F24 = 12/24, coincidences C+P = 22
+
+Hasard = lettres uniformes (200000 tirages)
+  correlation F13 / coincidences : -0.002 ; F24 / coincidences : -0.000
+  P(coincidences >= 22) = 4.77e-3 ; P(F13 >= 10) = 2.65e-4 ; P(F24 >= 12) = 1.35e-2
+  P(coincidences >= 22 sachant F13 >= 10) = 0.00e+0  (0 cas sur 53)
+  P(coincidences >= 22 sachant F24 >= 12) = 3.71e-3  (10 cas sur 2696)
+  P(les deux a la fois) = 0.00e+0 ; produit si independantes = 1.26e-6
+
+Hasard = melanges de K4 (200000 tirages)
+  correlation F13 / coincidences : -0.002 ; F24 / coincidences : 0.003
+  P(coincidences >= 22) = 4.91e-3 ; P(F13 >= 10) = 3.85e-4 ; P(F24 >= 12) = 1.66e-2
+  P(coincidences >= 22 sachant F13 >= 10) = 0.00e+0  (0 cas sur 77)
+  P(coincidences >= 22 sachant F24 >= 12) = 5.72e-3  (19 cas sur 3323)
+  P(les deux a la fois) = 0.00e+0 ; produit si independantes = 1.89e-6
+
+Lettres uniformes, 20000000 tirages (probabilites conditionnelles)
+  coincidences moyennes : 10.61 en general ; 11.03 quand F13 >= 10 (4895 cas)
+  P(coincidences >= 22) = 4.76e-3 en general ; 9.40e-3 quand F13 >= 10 (46 cas sur 4895)
+  F13 moyen : 3.50 en general ; 3.50 quand coincidences >= 22 (95264 cas)
+  P(les deux a la fois) = 2.30e-6 ; produit des deux = 1.17e-6
+
+Detail sur K4 (position, clair, chiffre, ecart C-P, valeur C+P) :
+  21 EF +1 J* |  22 AL +11 L  |  23 SR -1 J* |  24 TV +2 O* |  25 NQ +3 D* |  26 OQ +2 E*
+  27 RP -2 G* |  28 TR -2 K* |  29 HN +6 U  |  30 EG +2 K* |  31 AK +10 K  |  32 SS +0 K*
+  33 TS -1 L* |  63 BN +12 O  |  64 EY -6 C  |  65 RP -2 G* |  66 LV +10 G  |  67 IT +11 B 
+  68 NT +6 G  |  69 CM +10 O  |  70 LZ -12 K  |  71 OF -9 T  |  72 CP +13 R  |  73 KK +0 U*
+Coincidences C+P : 22 en tout ; 8 dans EASTNORTHEAST seul ; 4 dans BERLINCLOCK seul ; 10 entre les deux mots.
+Dont : 4 entre les 10 lettres a petit ecart de EASTNORTHEAST (celles de F16.4) ; 6 entre les 14 autres lettres ; 12 mixtes.
+Attendu au hasard entre 14 lettres : 3.5 ; entre 10 lettres : 1.7.

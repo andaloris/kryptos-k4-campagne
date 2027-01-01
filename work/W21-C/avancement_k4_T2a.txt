@@ -1,0 +1,22 @@
+03:07:20 debut prog 144 variantes 70 structures
+03:07:20 texte K4 fini t=0 s
+03:07:20 texte M01 fini t=0 s
+03:07:20 texte M02 fini t=0 s
+03:07:21 texte M03 fini t=0 s
+03:07:21 texte M04 fini t=1 s
+03:07:21 texte M05 fini t=1 s
+03:07:21 texte M06 fini t=1 s
+03:07:21 texte M07 fini t=1 s
+03:07:22 texte M08 fini t=1 s
+03:07:22 texte M09 fini t=2 s
+03:07:22 texte M10 fini t=2 s
+03:07:22 texte M11 fini t=2 s
+03:07:22 texte M12 fini t=2 s
+03:07:23 texte M13 fini t=2 s
+03:07:23 texte M14 fini t=3 s
+03:07:23 texte M15 fini t=3 s
+03:07:23 texte M16 fini t=3 s
+03:07:24 texte M17 fini t=3 s
+03:07:24 texte M18 fini t=3 s
+03:07:24 texte M19 fini t=4 s
+03:07:24 texte M20 fini t=4 s

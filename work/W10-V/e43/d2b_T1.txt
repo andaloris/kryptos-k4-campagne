@@ -1,0 +1,4 @@
+#D2 fam=b mode=base alphabets=[228177,230177)
+TEXT	T1	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+HIT	T1	famb	set0	kind0	rem-1	comb4	sgn-1	LP=69	par=18	npar=1	chk=4	alpha=GULBENKIAN:GULBENKIACDFHJMOPQRSTVWXYZ	fixed=28	nq=25	avg=-7,43	clair=.....................................................................CLOCKEDMMNCGMLVMAECDMEEPHXLZ
+#FIN

@@ -1,0 +1,84 @@
+== A3 jeu 25 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  K4 : systemes coherents testables (v >= 6) 0 ; niveau maximal K4 0, melanges 0 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 sans systeme coherent testable -> MORT
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 4, >= 30 fenetres hors mots connus) : K4 aucune ; meilleur melange aucune ; systemes lus (tous textes) 0
+  Critere ALERTE (b) lecture : non declenche
+
+== A3 jeu 26 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  K4 : systemes coherents testables (v >= 6) 0 ; niveau maximal K4 0, melanges 0 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 sans systeme coherent testable -> MORT
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 4, >= 30 fenetres hors mots connus) : K4 aucune ; meilleur melange aucune ; systemes lus (tous textes) 0
+  Critere ALERTE (b) lecture : non declenche
+
+== A4 jeu 25 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  K4 : systemes coherents testables (v >= 6) 0 ; niveau maximal K4 0, melanges 0 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 sans systeme coherent testable -> MORT
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 4, >= 30 fenetres hors mots connus) : K4 -7.71 (44 fenetres, couple (4,17) GR2_7850 flux 2 sg 1) ; meilleur melange -6.87 ; systemes lus (tous textes) 1584
+  Critere ALERTE (b) lecture : non declenche
+
+== A4 jeu 26 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  K4 : systemes coherents testables (v >= 6) 0 ; niveau maximal K4 0, melanges 0 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 sans systeme coherent testable -> MORT
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 4, >= 30 fenetres hors mots connus) : K4 -7.70 (43 fenetres, couple (8,13) GR2_42158 flux 1 sg 1) ; meilleur melange -7.07 ; systemes lus (tous textes) 1224
+  Critere ALERTE (b) lecture : non declenche
+
+== B6 jeu 25 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  v=7 : K4 0 | 0 / 0.1 / 2 | rang 3/21 | egaux 18
+  K4 : systemes coherents testables (v >= 6) 0 ; niveau maximal K4 0, melanges 7 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 sans systeme coherent testable -> MORT
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 6, >= 30 fenetres hors mots connus) : K4 aucune ; meilleur melange -8.05 ; systemes lus (tous textes) 3
+  Critere ALERTE (b) lecture : non declenche
+
+== B6 jeu 26 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  v=6 : K4 7 | 0 / 4.5 / 44 | rang 2/21 | egaux 1
+  K4 : systemes coherents testables (v >= 6) 7 ; niveau maximal K4 6, melanges 6 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 a des systemes testables mais jamais plus que le meilleur melange a un niveau -> MORT (pas plus que le hasard)
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 6, >= 30 fenetres hors mots connus) : K4 -7.45 (43 fenetres, std c-p RK+58 RK+6427 p18 fixees 67 connues justes 24/24) ; meilleur melange -7.29 ; systemes lus (tous textes) 97
+  Critere ALERTE (b) lecture : non declenche
+
+== G3 jeu 25 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  v=7 : K4 3 | 0 / 9.1 / 50 | rang 16/21 | egaux 2
+  v=8 : K4 0 | 0 / 0.3 / 3 | rang 5/21 | egaux 16
+  K4 : systemes coherents testables (v >= 6) 3 ; niveau maximal K4 7, melanges 8 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 a des systemes testables mais jamais plus que le meilleur melange a un niveau -> MORT (pas plus que le hasard)
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 6, >= 30 fenetres hors mots connus) : K4 -7.72 (44 fenetres, std c+p GR+141549 RK+10260 p17 fixees 68 connues justes 24/24) ; meilleur melange -7.15 ; systemes lus (tous textes) 191
+  Critere ALERTE (b) lecture : non declenche
+
+== G3 jeu 26 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  v=6 : K4 80 | 42 / 169.1 / 546 | rang 16/21 | egaux 0
+  v=7 : K4 2 | 1 / 5.5 / 18 | rang 16/21 | egaux 4
+  v=8 : K4 0 | 0 / 0.1 / 1 | rang 3/21 | egaux 18
+  K4 : systemes coherents testables (v >= 6) 82 ; niveau maximal K4 7, melanges 8 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 a des systemes testables mais jamais plus que le meilleur melange a un niveau -> MORT (pas plus que le hasard)
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 6, >= 30 fenetres hors mots connus) : K4 -7.44 (43 fenetres, KA c+p GR+2625 RK-4135 p18 fixees 67 connues justes 24/24) ; meilleur melange -6.83 ; systemes lus (tous textes) 3577
+  Critere ALERTE (b) lecture : non declenche
+
+== G4 jeu 25 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  v=7 : K4 5 | 3 / 31.9 / 135 | rang 19/21 | egaux 0
+  v=8 : K4 5 | 0 / 8.1 / 108 | rang 3/21 | egaux 1
+  v=9 : K4 0 | 0 / 0.1 / 1 | rang 2/21 | egaux 19
+  K4 : systemes coherents testables (v >= 6) 10 ; niveau maximal K4 8, melanges 9 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 a des systemes testables mais jamais plus que le meilleur melange a un niveau -> MORT (pas plus que le hasard)
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 6, >= 30 fenetres hors mots connus) : K4 -7.87 (44 fenetres, KA c-p GR+178747 GR-186439 p17 fixees 68 connues justes 24/24) ; meilleur melange -6.94 ; systemes lus (tous textes) 810
+  Critere ALERTE (b) lecture : non declenche
+
+== G4 jeu 26 : systemes coherents par niveau v >= 6, K4 | melanges min / moy / max | rang de K4 (1 + melanges strictement au-dessus) | melanges egaux
+  v=6 : K4 413 | 44 / 736.3 / 2414 | rang 14/21 | egaux 0
+  v=7 : K4 20 | 6 / 51.3 / 410 | rang 11/21 | egaux 1
+  v=8 : K4 0 | 0 / 3.6 / 20 | rang 14/21 | egaux 7
+  v=9 : K4 0 | 0 / 0.2 / 1 | rang 5/21 | egaux 16
+  K4 : systemes coherents testables (v >= 6) 433 ; niveau maximal K4 7, melanges 9 ; niveaux ou K4 depasse strictement tous les melanges : 0
+  Critere MORT : K4 a des systemes testables mais jamais plus que le meilleur melange a un niveau -> MORT (pas plus que le hasard)
+  Critere ALERTE (a) K4 >= 8 verifications la ou aucun melange n'atteint ce niveau ou plus : non
+  Lecture (systemes coherents a v >= 6, >= 30 fenetres hors mots connus) : K4 -6.90 (43 fenetres, std c+p GR+77726 GR+157930 p18 fixees 67 connues justes 24/24) ; meilleur melange -6.87 ; systemes lus (tous textes) 16262
+  Critere ALERTE (b) lecture : non declenche
+

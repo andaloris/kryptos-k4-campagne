@@ -1,0 +1,51 @@
+C1 jeu 25 : K4 niveau max 4 ; melanges niveau max 3-4 ; pas d'alerte de comptes ; lecture K4 meilleure aucune (>= 30 fenetres), meilleur melange -7.85
+   k=1 : K4 35829 ; melanges min 34573 moy 35429.9 max 36381 ; rang K4 (1 = plus haut) 4
+   k=2 : K4 3163 ; melanges min 2551 moy 3172.5 max 3471 ; rang K4 (1 = plus haut) 13
+   k=3 : K4 36 ; melanges min 15 moy 48.5 max 74 ; rang K4 (1 = plus haut) 16
+   k=4 : K4 1 ; melanges min 0 moy 4.0 max 30 ; rang K4 (1 = plus haut) 9
+C2 jeu 25 : K4 niveau max 2 ; melanges niveau max 2-4 ; pas d'alerte de comptes ; lecture K4 meilleure aucune (>= 30 fenetres), meilleur melange aucun
+   k=1 : K4 1560 ; melanges min 1450 moy 1645.0 max 1821 ; rang K4 (1 = plus haut) 16
+   k=2 : K4 48 ; melanges min 16 moy 52.9 max 88 ; rang K4 (1 = plus haut) 12
+   k=3 : K4 0 ; melanges min 0 moy 2.0 max 13 ; rang K4 (1 = plus haut) 9
+   k=4 : K4 0 ; melanges min 0 moy 0.1 max 1 ; rang K4 (1 = plus haut) 2
+C3 jeu 25 : K4 niveau max 2 ; melanges niveau max 1-2 ; pas d'alerte de comptes ; lecture K4 meilleure aucune (>= 30 fenetres), meilleur melange aucun
+   k=1 : K4 484 ; melanges min 292 moy 479.3 max 677 ; rang K4 (1 = plus haut) 10
+   k=2 : K4 48 ; melanges min 0 moy 61.6 max 220 ; rang K4 (1 = plus haut) 11
+C4 jeu 25 : K4 niveau max 4 ; melanges niveau max 4-7 ; pas d'alerte de comptes ; lecture K4 meilleure -7.61, meilleur melange -7.02
+   k=2 : K4 178301 ; melanges min 138952 moy 182553.1 max 392368 ; rang K4 (1 = plus haut) 11
+   k=3 : K4 1748 ; melanges min 1322 moy 1952.3 max 4630 ; rang K4 (1 = plus haut) 8
+   k=4 : K4 232 ; melanges min 157 moy 417.9 max 3854 ; rang K4 (1 = plus haut) 10
+   k=5 : K4 0 ; melanges min 0 moy 1.6 max 6 ; rang K4 (1 = plus haut) 11
+   k=7 : K4 0 ; melanges min 0 moy 0.1 max 1 ; rang K4 (1 = plus haut) 2
+C5 jeu 25 : K4 niveau max 5 ; melanges niveau max 5-6 ; pas d'alerte de comptes ; lecture K4 meilleure -7.11, meilleur melange -6.84
+   k=2 : K4 2671239 ; melanges min 1912720 moy 2331896.6 max 2760879 ; rang K4 (1 = plus haut) 3
+   k=3 : K4 26042 ; melanges min 19736 moy 28175.4 max 51914 ; rang K4 (1 = plus haut) 8
+   k=4 : K4 3821 ; melanges min 2555 moy 4436.1 max 12935 ; rang K4 (1 = plus haut) 12
+   k=5 : K4 40 ; melanges min 2 moy 29.8 max 128 ; rang K4 (1 = plus haut) 7
+   k=6 : K4 0 ; melanges min 0 moy 3.1 max 13 ; rang K4 (1 = plus haut) 14
+C1 jeu 26 : K4 niveau max 4 ; melanges niveau max 3-4 ; pas d'alerte de comptes ; lecture K4 meilleure aucune (>= 30 fenetres), meilleur melange -7.93
+   k=1 : K4 76892 ; melanges min 71230 moy 76375.9 max 84695 ; rang K4 (1 = plus haut) 10
+   k=2 : K4 3460 ; melanges min 2480 moy 3161.4 max 3876 ; rang K4 (1 = plus haut) 6
+   k=3 : K4 49 ; melanges min 37 moy 71.7 max 168 ; rang K4 (1 = plus haut) 16
+   k=4 : K4 2 ; melanges min 0 moy 3.1 max 15 ; rang K4 (1 = plus haut) 8
+C2 jeu 26 : K4 niveau max 2 ; melanges niveau max 2-4 ; pas d'alerte de comptes ; lecture K4 meilleure aucune (>= 30 fenetres), meilleur melange aucun
+   k=1 : K4 1740 ; melanges min 1454 moy 1732.7 max 1893 ; rang K4 (1 = plus haut) 9
+   k=2 : K4 9 ; melanges min 24 moy 51.4 max 89 ; rang K4 (1 = plus haut) 21
+   k=3 : K4 0 ; melanges min 0 moy 2.1 max 12 ; rang K4 (1 = plus haut) 10
+   k=4 : K4 0 ; melanges min 0 moy 0.1 max 1 ; rang K4 (1 = plus haut) 2
+C3 jeu 26 : K4 niveau max 2 ; melanges niveau max 1-2 ; pas d'alerte de comptes ; lecture K4 meilleure aucune (>= 30 fenetres), meilleur melange aucun
+   k=1 : K4 388 ; melanges min 196 moy 542.9 max 2789 ; rang K4 (1 = plus haut) 14
+   k=2 : K4 48 ; melanges min 0 moy 94.0 max 219 ; rang K4 (1 = plus haut) 13
+C4 jeu 26 : K4 niveau max 4 ; melanges niveau max 4-6 ; pas d'alerte de comptes ; lecture K4 meilleure -7.04, meilleur melange -7.26
+   k=2 : K4 249978 ; melanges min 187827 moy 255474.5 max 487876 ; rang K4 (1 = plus haut) 10
+   k=3 : K4 1318 ; melanges min 1013 moy 1668.3 max 4488 ; rang K4 (1 = plus haut) 16
+   k=4 : K4 141 ; melanges min 69 moy 322.6 max 2994 ; rang K4 (1 = plus haut) 13
+   k=5 : K4 0 ; melanges min 0 moy 2.9 max 13 ; rang K4 (1 = plus haut) 13
+   k=6 : K4 0 ; melanges min 0 moy 0.3 max 3 ; rang K4 (1 = plus haut) 3
+C5 jeu 26 : K4 niveau max 6 ; melanges niveau max 5-7 ; pas d'alerte de comptes ; lecture K4 meilleure -7.07, meilleur melange -6.67
+   k=2 : K4 3428030 ; melanges min 2990392 moy 3335533.7 max 3726986 ; rang K4 (1 = plus haut) 7
+   k=3 : K4 37564 ; melanges min 9230 moy 23767.6 max 59529 ; rang K4 (1 = plus haut) 5
+   k=4 : K4 2862 ; melanges min 1898 moy 2901.3 max 4227 ; rang K4 (1 = plus haut) 14
+   k=5 : K4 68 ; melanges min 9 moy 46.1 max 146 ; rang K4 (1 = plus haut) 4
+   k=6 : K4 3 ; melanges min 0 moy 4.2 max 18 ; rang K4 (1 = plus haut) 8
+   k=7 : K4 0 ; melanges min 0 moy 0.1 max 2 ; rang K4 (1 = plus haut) 2

@@ -1,0 +1,3 @@
+w22a_etalon.js -- 19/12/2026 04:08:11
+A1 : K4 54 cellules coherentes (attendu 54) ; 20 melanges de la campagne : min 43, mediane 50, max 53 ; atteignent ou depassent K4 : 0 sur 20 ; 2000 melanges tires : min 41, mediane 50, max 62 ; atteignent ou depassent K4 : 257 sur 2000
+A4 : K4 60564 cellules coherentes (attendu 60564) ; 20 melanges de la campagne : min 53246, mediane 57436, max 60100 ; atteignent ou depassent K4 : 0 sur 20 ; 2000 melanges tires : min 50048, mediane 57830, max 66620 ; atteignent ou depassent K4 : 198 sur 2000

@@ -1,0 +1,2 @@
+verif_w24c.js M_RKAC delta -1 -- 19/12/2026 06:11:29 ; configurations 404, flux 17430
+C4 : cellules 56333760, coherentes 4071008 [0:4061631 1:9085 2:281 3:10 9:1] (2 s)

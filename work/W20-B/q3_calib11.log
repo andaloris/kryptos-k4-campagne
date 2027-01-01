@@ -1,0 +1,2 @@
+lot Q3 mots=../W9-L/mots.txt nombre=4000 textes=M01,M02,M03,M04,M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18,M19,M20 stages=2,3
+secondes=254 ; unions-find=537600000 mortes avant recherche=537596016 recherches=3985 passes au 2e niveau (limite 20 000 puis 3 000 000 noeuds)=0 NON RESOLUS finaux=0

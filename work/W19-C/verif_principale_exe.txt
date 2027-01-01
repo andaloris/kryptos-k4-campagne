@@ -1,0 +1,24 @@
+Programme du sous-agent (w19c.exe) lance sur MES temoins, lots entiers -- 18/12/2026 23:16:24
+(une meme permutation porte parfois deux noms, un par fichier : la comparaison se fait sur la PERMUTATION que le nom designe, pas sur le nom)
+VP_K1_1 (mc grande x mc, p=16, flux 0) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K1_2 (mc petite x mc grande, p=5, flux 1) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 3 ; lecture exacte sur les lettres fixees : oui
+VP_K1_3 (mc grande x mc, p=11, flux 2) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K1_4 (mc petite x mc grande, p=8, flux 3) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+VP_K2_1 (mc x rall, p=16, flux 1) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K2_2 (rall x mc, p=5, flux 2) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 3 ; lecture exacte sur les lettres fixees : oui
+VP_K2_3 (mc x rall, p=11, flux 3) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K2_4 (rall x mc, p=8, flux 0) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+VP_K3_1 (rail x rail, p=16, flux 2) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K3_2 (rail x route, p=5, flux 3) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 3 ; lecture exacte sur les lettres fixees : oui
+VP_K3_3 (route x rail, p=11, flux 0) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K3_4 (route x route, p=8, flux 1) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 8 ; lecture exacte sur les lettres fixees : oui
+VP_K4a_1 (rot1 x rall, p=16, flux 3) : RETROUVE (memes permutations T1 et T2, sous un autre nom : route_w=45_mk=0_id=10_idx=0_direct#13576 / rot2_w1=45_s1=1_w2=46_s2=0_mk=0_inverse#16086) ; lignes pour ce texte : 10 ; lecture exacte sur les lettres fixees : oui
+VP_K4a_2 ((rall moins rot1) x rot1, p=5, flux 0) : RETROUVE (memes permutations T1 et T2, sous un autre nom : rot2_w1=32_s1=1_w2=9_s2=1_mk=0_direct#11071 / route_w=43_mk=1_id=10_idx=0_inverse#13092) ; lignes pour ce texte : 6 ; lecture exacte sur les lettres fixees : oui
+VP_K4a_3 (rot1 x rall, p=11, flux 1) : RETROUVE (memes permutations T1 et T2, sous un autre nom : route_w=27_mk=0_id=10_idx=0_inverse#7667 / rot2_w1=14_s1=1_w2=9_s2=0_mk=0_direct#4526) ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+VP_K4a_4 ((rall moins rot1) x rot1, p=8, flux 2) : RETROUVE (memes permutations T1 et T2, sous un autre nom : rot2_w1=30_s1=1_w2=14_s2=0_mk=0_inverse#10398 / route_w=36_mk=0_id=10_idx=0_direct#10650) ; lignes pour ce texte : 4 ; lecture exacte sur les lettres fixees : oui
+VP_K4b_1 (rail x rot2, p=16, flux 0) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K4b_2 (rot2 x rail, p=5, flux 1) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 3 ; lecture exacte sur les lettres fixees : oui
+VP_K4b_3 (rail x rot2, p=11, flux 2) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 1 ; lecture exacte sur les lettres fixees : oui
+VP_K4b_4 (rot2 x rail, p=8, flux 3) : RETROUVE (memes permutations T1 et T2, memes noms) ; lignes pour ce texte : 2 ; lecture exacte sur les lettres fixees : oui
+
+Bilan : 20 temoins retrouves sur 20 par le programme du sous-agent.

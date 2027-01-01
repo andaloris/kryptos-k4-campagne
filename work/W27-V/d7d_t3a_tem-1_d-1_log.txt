@@ -1,0 +1,6 @@
+verif_d7_t3a_d.js delta -1 textes=work/W27-V/d7d_t3a_temoins_d-1.txt ; fenetres 17430 ; verifications par periode : 1:23 2:22 3:21 4:20 5:19 6:18 7:17 8:16 9:15 10:14 11:13 12:12 13:11 14:10 15:9 16:8 17:7 18:8 19:10 20:11 -- 19/12/2026 13:14:34
+systemes par texte a 6 verifications ou plus : 656218584000
+U4 : 9 systemes coherents a 6 verifications ou plus (3 s)
+U5 : 5 systemes coherents a 6 verifications ou plus (5 s)
+U6 : 12 systemes coherents a 6 verifications ou plus (7 s)
+duree 7 s

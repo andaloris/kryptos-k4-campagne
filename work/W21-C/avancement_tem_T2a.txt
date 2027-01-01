@@ -1,0 +1,10 @@
+02:50:58 debut prog 144 variantes 70 structures
+02:50:58 texte TP01 fini t=0 s
+02:50:58 texte TP02 fini t=0 s
+02:50:59 texte TP03 fini t=0 s
+02:50:59 texte TP04 fini t=0 s
+02:51:31 debut prog 144 variantes 70 structures
+02:51:31 texte TP01 fini t=0 s
+02:51:31 texte TP02 fini t=0 s
+02:51:32 texte TP03 fini t=0 s
+02:51:32 texte TP04 fini t=1 s

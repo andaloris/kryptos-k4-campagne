@@ -1,0 +1,19 @@
+compare_w22a.js work/W22-V/w22a_gr_cnt.tsv -- 19/12/2026 04:22:09
+A1 : 3 textes, 3 valeurs (texte, verifications), identiques 3, ecarts 0
+A2 : 3 textes, 9 valeurs (texte, verifications), identiques 9, ecarts 0
+A3 : 3 textes, 6 valeurs (texte, verifications), identiques 6, ecarts 0
+A4 : 3 textes, 9 valeurs (texte, verifications), identiques 9, ecarts 0
+A5 : 3 textes, 10 valeurs (texte, verifications), identiques 10, ecarts 0
+B1 : 3 textes, 4 valeurs (texte, verifications), identiques 4, ecarts 0
+B3 : 3 textes, 7 valeurs (texte, verifications), identiques 7, ecarts 0
+B4 : 3 textes, 9 valeurs (texte, verifications), identiques 9, ecarts 0
+B5 : 3 textes, 11 valeurs (texte, verifications), identiques 11, ecarts 0
+C1 : 3 textes, 4 valeurs (texte, verifications), identiques 4, ecarts 0
+C2 : 3 textes, 6 valeurs (texte, verifications), identiques 6, ecarts 0
+C3 : 3 textes, 7 valeurs (texte, verifications), identiques 7, ecarts 0
+C4 : 3 textes, 9 valeurs (texte, verifications), identiques 9, ecarts 0
+C5 : 3 textes, 11 valeurs (texte, verifications), identiques 11, ecarts 0
+A6 : 3 textes, 12 valeurs (texte, verifications), identiques 12, ecarts 0
+B6 : 3 textes, 11 valeurs (texte, verifications), identiques 11, ecarts 0
+C6 : 3 textes, 12 valeurs (texte, verifications), identiques 12, ecarts 0
+total : 140 valeurs, ecarts 0

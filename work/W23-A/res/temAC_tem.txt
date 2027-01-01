@@ -1,0 +1,14 @@
+A_L1	A	vexp=11	vu=11	RETROUVE	0.1 s ; lecture 60 lettres dont 0 fausses, unique=False, note -6.20 (10 fenetres)
+A_L12	A	vexp=0	vu=0	RETROUVE	0.0 s
+A_L52	A	vexp=0	vu=0	RETROUVE	0.0 s ; lecture 4 lettres dont 0 fausses, unique=False, note -99.00 (0 fenetres)
+A_L7	A	vexp=5	vu=5	RETROUVE	0.0 s ; lecture 51 lettres dont 0 fausses, unique=False, note -5.80 (3 fenetres)
+A_L43	A	vexp=2	vu=2	RETROUVE	0.0 s ; lecture 23 lettres dont 0 fausses, unique=False, note -99.00 (0 fenetres)
+V_p8_L12	C	vexp=0	vu=0 v2=0	RETROUVE	0.0 s
+V_p1_L1	C	vexp=10	vu=10 v2=10	RETROUVE	0.0 s
+V_p5_L52	C	vexp=0	vu=0 v2=0	RETROUVE	0.0 s
+V_p8_L8	C	vexp=0	vu=0 v2=0	RETROUVE	0.0 s
+PG_p8_d25_L12	CPG	vexp=0	vu=0 v2=0	RETROUVE	0.3 s
+PG_p3_d7_L1	CPG	vexp=8	vu=8 v2=8	RETROUVE	0.3 s
+PG_p2_d13_L52	CPG	vexp=0	vu=0 v2=0	RETROUVE	0.3 s
+PG_p8_d3_L9	CPG	vexp=0	vu=0 v2=0	RETROUVE	0.3 s
+temoins 13 ; retrouves 13

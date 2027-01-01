@@ -1,0 +1,22 @@
+texte	variante	p	v	fenetre_A	fenetre_B
+U4	KSS cle@2 A=B B=W ek+	17	7	8907	327
+U4	SKS cle@2 A=B B=V ek-	18	7	8945	9583
+U5	SSK cle@2 A=W B=V ek+	18	7	100	12606
+U5	SSK cle@2 A=B B=V ek-	18	7	100	12606
+U5	SSK cle@2 A=W B=W ek+	18	7	100	12660
+U5	SSK cle@2 A=B B=W ek-	18	7	100	12660
+U5	SKS cle@2 A=B B=V ek+	18	7	12122	2189
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13041
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13066
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13091
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13116
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13141
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13166
+U5	SKS cle@2 A=B B=B ek-	17	7	3216	13191
+U5	SKK cle@2 A=V B=V ek-	17	7	7396	13438
+U5	SKK cle@2 A=V B=V ek-	17	7	14573	13438
+U5	SKK cle@2 A=V B=W ek-	17	7	7396	14124
+U5	SKK cle@2 A=V B=W ek-	17	7	14573	14124
+U5	SKK cle@2 A=V B=B ek+	17	7	7396	13438
+U5	SKK cle@2 A=V B=B ek+	17	7	14573	13438
+U6	KSS cle@2 A=W B=W ek-	17	7	967	15351

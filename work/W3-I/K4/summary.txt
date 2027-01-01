@@ -1,0 +1,8 @@
+FINI w=19 sens=0 mode=1 taches=1 noeuds=8770352 compatibles=0 secondes=1.1
+FINI w=19 sens=1 mode=1 taches=1 noeuds=8914170 compatibles=0 secondes=0.9
+FINI w=20 sens=0 mode=1 taches=1 noeuds=81286969 compatibles=0 secondes=8.9
+FINI w=20 sens=1 mode=1 taches=1 noeuds=79888781 compatibles=0 secondes=8.8
+FINI w=21 sens=0 mode=1 taches=1 noeuds=3896838045 compatibles=13063680000 secondes=467.2
+FINI w=21 sens=1 mode=1 taches=1 noeuds=3929635800 compatibles=0 secondes=553.6
+FINI w=22 sens=0 mode=1 taches=1 noeuds=7660430248 compatibles=0 secondes=736.5
+FINI w=22 sens=1 mode=1 taches=1 noeuds=7708389048 compatibles=0 secondes=778.3

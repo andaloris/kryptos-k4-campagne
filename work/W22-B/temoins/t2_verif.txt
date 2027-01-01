@@ -1,0 +1,90 @@
+TB1p0	RETROUVE	delta 1 g 34 v attendu 10 (testable) ; lettres fixees 36, erreurs de lecture 0
+TB1p1	RETROUVE	delta 1 g 63 v attendu 8 (testable) ; lettres fixees 46, erreurs de lecture 0
+TB1p2	RETROUVE	delta 1 g 45 v attendu 9 (testable) ; lettres fixees 46, erreurs de lecture 0
+TB1p3	RETROUVE	delta 1 g 50 v attendu 23 (testable) ; lettres fixees 66, erreurs de lecture 0
+BILAN B1 delta 1 : retrouves 4/4 ; testables 4/4
+TB2p0	RETROUVE	delta 1 g 34 v attendu 10 (testable) ; lettres fixees 52, erreurs de lecture 0
+TB2p1	RETROUVE	delta 1 g 63 v attendu 9 (testable) ; lettres fixees 54, erreurs de lecture 0
+TB2p2	RETROUVE	delta 1 g 45 v attendu 9 (testable) ; lettres fixees 46, erreurs de lecture 0
+TB2p3	RETROUVE	delta 1 g 50 v attendu 23 (testable) ; lettres fixees 64, erreurs de lecture 0
+BILAN B2 delta 1 : retrouves 4/4 ; testables 4/4
+TB3p0	RETROUVE	delta 1 g 34 v attendu 9 (testable) ; lettres fixees 24, erreurs de lecture 0
+TB3p1	RETROUVE	delta 1 g 63 v attendu 8 (testable) ; lettres fixees 24, erreurs de lecture 0
+TB3p2	RETROUVE	delta 1 g 45 v attendu 7 (testable) ; lettres fixees 24, erreurs de lecture 0
+TB3p3	RETROUVE	delta 1 g 50 v attendu 17 (testable) ; lettres fixees 47, erreurs de lecture 0
+BILAN B3 delta 1 : retrouves 4/4 ; testables 4/4
+TB4p0	RETROUVE	delta 1 g 34 v attendu 8 (testable) ; lettres fixees 24, erreurs de lecture 0
+TB4p1	RETROUVE	delta 1 g 63 v attendu 7 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB4p2	RETROUVE	delta 1 g 45 v attendu 6 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB4p3	RETROUVE	delta 1 g 50 v attendu 17 (testable) ; lettres fixees 47, erreurs de lecture 0
+BILAN B4 delta 1 : retrouves 4/4 ; testables 4/4
+TB5p0	RETROUVE	delta 1 g 34 v attendu 9 (testable) ; lettres fixees 24, erreurs de lecture 0
+TB5p1	RETROUVE	delta 1 g 63 v attendu 8 (testable) ; lettres fixees 24, erreurs de lecture 0
+TB5p2	RETROUVE	delta 1 g 45 v attendu 9 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB5p3	RETROUVE	delta 1 g 50 v attendu 17 (testable) ; lettres fixees 46, erreurs de lecture 0
+BILAN B5 delta 1 : retrouves 4/4 ; testables 4/4
+TG1p0	RETROUVE	delta 1 g 34 v attendu 10 (testable) ; lettres fixees 52, erreurs de lecture 0
+TG1p1	RETROUVE	delta 1 g 63 v attendu 9 (testable) ; lettres fixees 54, erreurs de lecture 0
+TG1p2	RETROUVE	delta 1 g 45 v attendu 10 (testable) ; lettres fixees 46, erreurs de lecture 0
+TG1p3	RETROUVE	delta 1 g 50 v attendu 23 (testable) ; lettres fixees 65, erreurs de lecture 0
+BILAN G1 delta 1 : retrouves 4/4 ; testables 4/4
+TG2p0	RETROUVE	delta 1 g 34 v attendu 9 (testable) ; lettres fixees 24, erreurs de lecture 0
+TG2p1	RETROUVE	delta 1 g 63 v attendu 8 (testable) ; lettres fixees 25, erreurs de lecture 0
+TG2p2	RETROUVE	delta 1 g 45 v attendu 8 (testable) ; lettres fixees 24, erreurs de lecture 0
+TG2p3	RETROUVE	delta 1 g 50 v attendu 17 (testable) ; lettres fixees 46, erreurs de lecture 0
+BILAN G2 delta 1 : retrouves 4/4 ; testables 4/4
+TA1p0	RETROUVE	delta 1 g 34 v attendu 11 (testable) ; lettres fixees 25, erreurs de lecture 0
+TA1p1	RETROUVE	delta 1 g 63 v attendu 10 (testable) ; lettres fixees 55, erreurs de lecture 0
+TA1p2	RETROUVE	delta 1 g 45 v attendu 10 (testable) ; lettres fixees 47, erreurs de lecture 0
+TA1p3	RETROUVE	delta 1 g 50 v attendu 10 (testable) ; lettres fixees 66, erreurs de lecture 0
+BILAN A1 delta 1 : retrouves 4/4 ; testables 4/4
+TA2p0	RETROUVE	delta 1 g 34 v attendu 10 (testable) ; lettres fixees 25, erreurs de lecture 0
+TA2p1	RETROUVE	delta 1 g 63 v attendu 1 (non testable) ; lettres fixees 25, erreurs de lecture 0
+TA2p2	RETROUVE	delta 1 g 45 v attendu 7 (testable) ; lettres fixees 28, erreurs de lecture 0
+TA2p3	RETROUVE	delta 1 g 50 v attendu 5 (non testable) ; lettres fixees 35, erreurs de lecture 0
+BILAN A2 delta 1 : retrouves 4/4 ; testables 2/2
+TB1m0	RETROUVE	delta -1 g 34 v attendu 10 (testable) ; lettres fixees 37, erreurs de lecture 0
+TB1m1	RETROUVE	delta -1 g 62 v attendu 9 (testable) ; lettres fixees 47, erreurs de lecture 0
+TB1m2	RETROUVE	delta -1 g 45 v attendu 12 (testable) ; lettres fixees 47, erreurs de lecture 0
+TB1m3	RETROUVE	delta -1 g 50 v attendu 23 (testable) ; lettres fixees 66, erreurs de lecture 0
+BILAN B1 delta -1 : retrouves 4/4 ; testables 4/4
+TB2m0	RETROUVE	delta -1 g 34 v attendu 11 (testable) ; lettres fixees 51, erreurs de lecture 0
+TB2m1	RETROUVE	delta -1 g 62 v attendu 9 (testable) ; lettres fixees 56, erreurs de lecture 1
+TB2m2	RETROUVE	delta -1 g 45 v attendu 12 (testable) ; lettres fixees 47, erreurs de lecture 0
+TB2m3	RETROUVE	delta -1 g 50 v attendu 23 (testable) ; lettres fixees 65, erreurs de lecture 0
+BILAN B2 delta -1 : retrouves 4/4 ; testables 4/4
+TB3m0	RETROUVE	delta -1 g 34 v attendu 10 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB3m1	RETROUVE	delta -1 g 62 v attendu 7 (testable) ; lettres fixees 27, erreurs de lecture 1
+TB3m2	RETROUVE	delta -1 g 45 v attendu 9 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB3m3	RETROUVE	delta -1 g 50 v attendu 17 (testable) ; lettres fixees 47, erreurs de lecture 0
+BILAN B3 delta -1 : retrouves 4/4 ; testables 4/4
+TB4m0	RETROUVE	delta -1 g 34 v attendu 9 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB4m1	RETROUVE	delta -1 g 62 v attendu 7 (testable) ; lettres fixees 27, erreurs de lecture 0
+TB4m2	RETROUVE	delta -1 g 45 v attendu 6 (testable) ; lettres fixees 27, erreurs de lecture 0
+TB4m3	RETROUVE	delta -1 g 50 v attendu 17 (testable) ; lettres fixees 47, erreurs de lecture 0
+BILAN B4 delta -1 : retrouves 4/4 ; testables 4/4
+TB5m0	RETROUVE	delta -1 g 34 v attendu 10 (testable) ; lettres fixees 25, erreurs de lecture 0
+TB5m1	RETROUVE	delta -1 g 62 v attendu 8 (testable) ; lettres fixees 26, erreurs de lecture 0
+TB5m2	RETROUVE	delta -1 g 45 v attendu 8 (testable) ; lettres fixees 27, erreurs de lecture 0
+TB5m3	RETROUVE	delta -1 g 50 v attendu 17 (testable) ; lettres fixees 47, erreurs de lecture 0
+BILAN B5 delta -1 : retrouves 4/4 ; testables 4/4
+TG1m0	RETROUVE	delta -1 g 34 v attendu 11 (testable) ; lettres fixees 51, erreurs de lecture 0
+TG1m1	RETROUVE	delta -1 g 62 v attendu 9 (testable) ; lettres fixees 56, erreurs de lecture 1
+TG1m2	RETROUVE	delta -1 g 45 v attendu 13 (testable) ; lettres fixees 47, erreurs de lecture 0
+TG1m3	RETROUVE	delta -1 g 50 v attendu 23 (testable) ; lettres fixees 66, erreurs de lecture 0
+BILAN G1 delta -1 : retrouves 4/4 ; testables 4/4
+TG2m0	RETROUVE	delta -1 g 34 v attendu 10 (testable) ; lettres fixees 25, erreurs de lecture 0
+TG2m1	RETROUVE	delta -1 g 62 v attendu 7 (testable) ; lettres fixees 27, erreurs de lecture 0
+TG2m2	RETROUVE	delta -1 g 45 v attendu 9 (testable) ; lettres fixees 25, erreurs de lecture 0
+TG2m3	RETROUVE	delta -1 g 50 v attendu 17 (testable) ; lettres fixees 47, erreurs de lecture 0
+BILAN G2 delta -1 : retrouves 4/4 ; testables 4/4
+TA1m0	RETROUVE	delta -1 g 34 v attendu 10 (testable) ; lettres fixees 28, erreurs de lecture 0
+TA1m1	RETROUVE	delta -1 g 62 v attendu 10 (testable) ; lettres fixees 56, erreurs de lecture 1
+TA1m2	RETROUVE	delta -1 g 45 v attendu 13 (testable) ; lettres fixees 47, erreurs de lecture 0
+TA1m3	RETROUVE	delta -1 g 50 v attendu 10 (testable) ; lettres fixees 66, erreurs de lecture 0
+BILAN A1 delta -1 : retrouves 4/4 ; testables 4/4
+TA2m0	RETROUVE	delta -1 g 34 v attendu 9 (testable) ; lettres fixees 27, erreurs de lecture 0
+TA2m1	RETROUVE	delta -1 g 62 v attendu 1 (non testable) ; lettres fixees 25, erreurs de lecture 0
+TA2m2	RETROUVE	delta -1 g 45 v attendu 5 (non testable) ; lettres fixees 30, erreurs de lecture 0
+TA2m3	RETROUVE	delta -1 g 50 v attendu 7 (testable) ; lettres fixees 24, erreurs de lecture 0
+BILAN A2 delta -1 : retrouves 4/4 ; testables 2/2

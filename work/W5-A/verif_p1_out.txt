@@ -1,0 +1,6 @@
+E15-1 w=16 sens=1 mode=T modele=0 p=16 : lignes de compatibles=1440, couvrant la vraie config=1  => SIGNALE
+E15-2 w=15 sens=1 mode=inv modele=1 p=16 : lignes de compatibles=12, couvrant la vraie config=1  => SIGNALE
+E15-3 w=12 sens=0 mode=T modele=1 p=15 : lignes de compatibles=1, couvrant la vraie config=1  => SIGNALE
+E18-1 w=17 sens=1 mode=T modele=0 p=16 : lignes de compatibles=44, couvrant la vraie config=1  => SIGNALE
+E18-2 w=17 sens=0 mode=inv modele=1 p=14 : lignes de compatibles=2, couvrant la vraie config=1  => SIGNALE
+E18-3 w=17 sens=0 mode=T modele=1 p=16 : lignes de compatibles=40, couvrant la vraie config=1  => SIGNALE

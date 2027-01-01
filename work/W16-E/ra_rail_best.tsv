@@ -1,0 +1,22 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+K4	0	-6.624	std-D p1=9 p2=24 h=0 rail_r=4_off=2_sens=1_inverse#19	-6.651	std-S p1=22 p2=10 h=0 rail_r=33_off=2_sens=0_direct#1986
+M01	0	-6.555	kry-S p1=17 p2=17 h=2 rail_r=48_off=9_sens=0_direct#4354	-6.862	kry-D p1=5 p2=26 h=0 rail_r=12_off=2_sens=0_direct#224
+M02	0	-6.303	std-S p1=14 p2=13 h=0 rail_r=16_off=7_sens=1_direct#446	-6.303	std-S p1=14 p2=13 h=0 rail_r=16_off=7_sens=1_direct#446
+M03	0	-6.480	kry-S p1=13 p2=15 h=0 rail_r=33_off=22_sens=1_direct#2068	-6.685	std-S p1=11 p2=18 h=0 rail_r=11_off=9_sens=1_inverse#215
+M04	0	-6.433	std-D p1=8 p2=21 h=0 rail_r=30_off=18_sens=1_inverse#1693	-6.736	std-D p1=23 p2=8 h=0 rail_r=8_off=2_sens=0_direct#88
+M05	0	-6.345	std-D p1=20 p2=12 h=0 rail_r=41_off=19_sens=1_inverse#3193	-6.282	std-D p1=20 p2=12 h=0 rail_r=41_off=19_sens=1_inverse#3193
+M06	0	-6.287	std-S p1=10 p2=22 h=0 rail_r=34_off=9_sens=0_inverse#2143	-6.410	kry-S p1=20 p2=11 h=1 rail_r=44_off=16_sens=1_direct#3672
+M07	0	-6.563	kry-S p1=12 p2=14 h=0 rail_r=28_off=13_sens=1_direct#1452	-6.720	kry-S p1=22 p2=10 h=0 rail_r=47_off=18_sens=0_inverse#4207
+M08	0	-6.467	kry-S p1=12 p2=21 h=0 rail_r=46_off=5_sens=0_inverse#3975	-6.624	std-D p1=21 p2=12 h=0 rail_r=40_off=2_sens=1_inverse#2969
+M09	0	-6.430	kry-D p1=5 p2=24 h=1 rail_r=24_off=20_sens=1_direct#1088	-6.413	std-D p1=21 p2=12 h=0 rail_r=15_off=13_sens=0_direct#412
+M10	0	-6.208	std-D p1=12 p2=14 h=0 rail_r=29_off=7_sens=1_direct#1536	-6.609	std-S p1=21 p2=12 h=0 rail_r=28_off=20_sens=1_inverse#1481
+M11	0	-6.184	kry-S p1=17 p2=9 h=0 rail_r=35_off=14_sens=0_direct#2294	-6.744	std-D p1=22 p2=10 h=0 rail_r=34_off=8_sens=0_direct#2138
+M12	0	-6.421	std-D p1=10 p2=17 h=1 rail_r=26_off=11_sens=0_inverse#1239	-6.749	std-D p1=22 p2=10 h=0 rail_r=25_off=10_sens=1_inverse#1141
+M13	0	-6.332	std-S p1=12 p2=19 h=0 rail_r=48_off=31_sens=1_inverse#4445	-6.453	std-S p1=12 p2=19 h=0 rail_r=48_off=31_sens=1_inverse#4445
+M14	0	-6.306	kry-S p1=6 p2=23 h=0 rail_r=8_off=3_sens=0_inverse#93	-6.646	std-D p1=21 p2=12 h=0 rail_r=47_off=17_sens=0_inverse#4203
+M15	0	-6.617	kry-S p1=9 p2=21 h=0 rail_r=37_off=3_sens=0_inverse#2527	-6.777	kry-S p1=14 p2=14 h=0 rail_r=43_off=32_sens=1_inverse#3569
+M16	0	-6.441	std-D p1=9 p2=23 h=0 rail_r=46_off=23_sens=1_direct#4048	-6.693	kry-D p1=22 p2=10 h=0 rail_r=46_off=17_sens=0_inverse#4023
+M17	0	-6.210	kry-D p1=5 p2=26 h=0 rail_r=36_off=11_sens=0_direct#2418	-6.680	std-S p1=20 p2=12 h=0 rail_r=36_off=16_sens=0_inverse#2439
+M18	0	-6.453	kry-S p1=15 p2=15 h=0 rail_r=7_off=1_sens=0_inverse#61	-6.699	kry-D p1=22 p2=10 h=0 rail_r=45_off=16_sens=1_inverse#3845
+M19	0	-6.526	kry-S p1=12 p2=15 h=1 rail_r=46_off=0_sens=0_inverse#3955	-6.631	std-S p1=23 p2=8 h=0 rail_r=46_off=8_sens=1_inverse#3989
+M20	0	-6.315	kry-S p1=6 p2=24 h=0 rail_r=42_off=22_sens=0_inverse#3363	-6.493	std-S p1=14 p2=13 h=0 rail_r=47_off=23_sens=1_inverse#4229

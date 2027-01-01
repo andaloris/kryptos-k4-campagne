@@ -1,0 +1,1 @@
+rk : cellules distinctes coherentes de K4 : 984 = jeu 0 16 (v max par cellule sur les 25 jeux : 0:10 1:6 ; absentes d'un jeu retire : 0) + nouvelles 968 (par nombre de jeux porteurs : 1:411 2:280 3:105 4:43 5:76 6:15 7:6 8:5 9:3 10:1 11:2 12:3 13:1 14:1 15:10 16:2 17:1 18:1 22:2 ; v : 0:805 1:155 2:5 3:3) ; a v >= 4 : 0

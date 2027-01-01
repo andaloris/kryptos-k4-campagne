@@ -1,0 +1,8 @@
+texte	flux	type	p	tableau	signe	verifs
+MV07	pt:K3|rev@70	d	7	0	0	1
+MV07	ct:K2@24	b	7	0	0	1
+MV07	tab:rows_full|rev@242	b	7	0	0	1
+MV07	tab:diag_body|rev@559	d	7	0	0	2
+MV07	tab:boustro_full|rev@148	b	7	0	1	1
+MV07	tab:rows_body|rev@325	d	7	0	1	1
+MV07	pt:K3@20	a	7	1	0	5

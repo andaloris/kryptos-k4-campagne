@@ -1,0 +1,5 @@
+R0 (masque puis autocle, sans troisieme etage) : textes compares 21, valeurs identiques 52, ecarts 0 ; K4 (verifications:cellules) 0:261 1:5 2:1
+A (autocle par le chiffre) : textes compares 21, valeurs identiques 42, ecarts 0 ; K4 (verifications:cellules) 1:727 2:52
+B place a (fenetre) : textes compares 4, valeurs identiques 12, ecarts 0 ; K4 (verifications:cellules) 1:169908 2:15351 5:1
+B place b (fenetre) : textes compares 4, valeurs identiques 9, ecarts 0 ; K4 (verifications:cellules) 1:168818 2:16039 5:1
+B place c (fenetre) : textes compares 4, valeurs identiques 16, ecarts 0 ; K4 (verifications:cellules) 1:161432 2:11603 3:223 4:2

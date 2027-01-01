@@ -1,0 +1,4 @@
+AAR_1	AAR a0c-p c=1 AC11-|AC5+|RK10+	v_attendu=23 (n=24)	RETROUVE : c 1/1 v 23/23 ; 14 coherents de ce flux pour ce texte
+AAR_2	AAR a1c+p c=0 AC2-|AC66+|RK2440-	v_attendu=7 (n=8)	RETROUVE : c 0/0 v 7/7 ; 8 coherents de ce flux pour ce texte
+AAR_3	AAR a0c+p c=25 AC30-|AC60-|RK3298+	v_attendu=10 (n=11)	RETROUVE : c 25/25 v 10/10 ; 3 coherents de ce flux pour ce texte
+AAR_4	AAR a1c-p c=13 AC1+|AC67+|RK17412-	v_attendu=6 (n=7)	RETROUVE : c 13/13 v 6/6 ; 3 coherents de ce flux pour ce texte

@@ -1,0 +1,10 @@
+lot L4_P_ACPG_r19 (P) AC,PG jeu sans couple 19
+flux : 96 x 575 ; cellules 441600 ; testables 301470 ; mortes 300088 ; duree 0.2 s
+K4 coherent 132994 (dont testables 1382, v>=6 testables 0) ; melanges coherents min-moy-max 129444-132646.0-135658 ; rang K4 11/21
+rang equitable leave-one-out : K4 1382, melanges 550-1482.0-2650 ; rang 12/21
+histogramme v (K4 coherent TESTABLE) : 1:1382
+histogramme v (K4 coherent, toutes) : 0:131608 1:1386
+histogramme v (melanges coherents testables LOO, somme) : 1:29636 2:4
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 1382 ; meilleur score K4 aucun
+coherentes par texte : 132994 130052 133288 133868 133810 130988 134770 133486 131502 133774 131998 133282 133448 129444 132982 133952 131256 131924 131926 131512 135658

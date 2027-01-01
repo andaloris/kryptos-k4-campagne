@@ -1,0 +1,1 @@
+M13 | fragment 1/3 | structures_total 608256 | structures_du_fragment 202752 | testables_base 102806 | testables_base_ou_delta 102806 | echantillon_non_testables 1/41 | histogramme_lfp_max(0..11+) 87314,6496,3576,2560,5662,4546,732,22642,6972,4564,2000,55688 | chiffres 2 | alphabets 4 | duree_s 34

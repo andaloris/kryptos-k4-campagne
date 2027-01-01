@@ -1,0 +1,31 @@
+P_AC    delta  1 : valeurs identiques 34, ecarts 0 ; K4 [0:103 1:1 2:1] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_ACAC  delta  1 : valeurs identiques 63, ecarts 0 ; K4 [0:89513 1:580 2:31] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_ACPG  delta  1 : valeurs identiques 64, ecarts 0 ; K4 [0:118246 1:878 2:392] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+P_ACRK  delta  1 : valeurs identiques 81, ecarts 0 ; K4 [0:3573149 1:29580 2:5531 3:4] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_ACGR  delta  1 : valeurs identiques 98, ecarts 0 ; K4 [0:45341549 1:452388 2:51674 3:96 4:1] ; cellules de K4 a 4 verifications ou plus : ici 1, sous-agent 1 identiques
+M_PGAC  delta  1 : valeurs identiques 67, ecarts 0 ; K4 [0:121770 1:1164 2:342 3:2] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+M_RKAC  delta  1 : valeurs identiques 89, ecarts 0 ; K4 [0:3764050 1:36806 2:3989 3:18 4:1] ; cellules de K4 a 4 verifications ou plus : ici 1, sous-agent 1 identiques
+M_GRAC  delta  1 : valeurs identiques 108, ecarts 0 ; K4 [0:48168209 1:362122 2:17669 3:608 4:10 5:1] ; cellules de K4 a 4 verifications ou plus : ici 11, sous-agent 11 identiques
+P_PG    delta  1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+P_RK    delta  1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_GR    delta  1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+C_PG    delta  1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+C_RK    delta  1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+C_GR    delta  1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_AC    delta -1 : valeurs identiques 29, ecarts 0 ; K4 [0:111 2:1] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_ACAC  delta -1 : valeurs identiques 63, ecarts 0 ; K4 [0:86160 1:277 2:18] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_ACPG  delta -1 : valeurs identiques 63, ecarts 0 ; K4 [0:133124 1:102 2:440] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+P_ACRK  delta -1 : valeurs identiques 78, ecarts 0 ; K4 [0:3852034 1:8234 2:4736] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_ACGR  delta -1 : valeurs identiques 98, ecarts 0 ; K4 [0:48878861 1:163748 2:44984 3:17] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+M_PGAC  delta -1 : valeurs identiques 67, ecarts 0 ; K4 [0:134594 1:234 2:426 3:6] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+M_RKAC  delta -1 : valeurs identiques 87, ecarts 0 ; K4 [0:3984596 1:18610 2:3573 3:4] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+M_GRAC  delta -1 : valeurs identiques 106, ecarts 0 ; K4 [0:50870888 1:221341 2:12765 3:550 4:13] ; cellules de K4 a 4 verifications ou plus : ici 13, sous-agent 13 identiques
+P_PG    delta -1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+P_RK    delta -1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+P_GR    delta -1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+C_PG    delta -1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 (etiquettes de cle progressive non comparees)
+C_RK    delta -1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+C_GR    delta -1 : valeurs identiques 0, ecarts 0 ; K4 [] ; cellules de K4 a 4 verifications ou plus : ici 0, sous-agent 0 identiques
+TOTAL : 28 lots-deltas compares, valeurs identiques 1195, ecarts 0 ; cellules de K4 a 4 verifications ou plus identiques 26, listes differentes 0
+M01:23 M02:41 M03:49 M04:11 M05:7 M06:15 M07:8 M08:25 M09:7 M10:40 M11:18 M12:26 M13:32 M14:31 M15:27 M16:24 M17:17 M18:14 M19:29 M20:28 
+mes comptes, 8 lots a autocle, deux deltas : K4 26 cellules a 4 verifications ou plus ; melanges qui font autant ou plus : 9 sur 20

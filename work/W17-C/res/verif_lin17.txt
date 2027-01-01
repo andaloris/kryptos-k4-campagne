@@ -1,0 +1,1 @@
+instances 1500, avec solution injective (brute) 753, non resolues 0, desaccords 0

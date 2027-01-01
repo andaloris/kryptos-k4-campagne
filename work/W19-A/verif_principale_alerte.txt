@@ -1,0 +1,13 @@
+Lecture de l'alerte A1 -- lignes lues (cellules ou au moins un texte est coherent) : 306153 ; statuts inconnus du sous-agent : 0
+Cellules a 8 egalites ou plus ou le texte focal est coherent et AUCUN des 20 autres : K4 976 ; melanges min 656, mediane 780, max 934 ; melanges >= K4 : 0/20
+  detail par texte (K4 puis M01-M20) : 976 707 823 775 787 829 865 706 780 733 816 722 855 669 812 711 832 721 934 656 754
+Idem avec AU PLUS UN des 20 autres : K4 3019 ; melanges min 2333, mediane 2616, max 2764 ; melanges >= K4 : 0/20
+  famille bif5 (aucun autre) : K4 379 ; melanges min 254, mediane 288, max 325 ; melanges >= K4 : 0/20
+  famille bif6 (aucun autre) : K4 247 ; melanges min 160, mediane 199, max 259 ; melanges >= K4 : 1/20
+  famille bif7 (aucun autre) : K4 239 ; melanges min 160, mediane 195, max 262 ; melanges >= K4 : 1/20
+  famille trif (aucun autre) : K4 111 ; melanges min 48, mediane 93, max 123 ; melanges >= K4 : 3/20
+  part des egalites E<25% (aucun autre) : K4 6 ; melanges min 0, mediane 0, max 6 ; melanges >= K4 : 3/20 | cellules listees 60877 ; cellules coherentes : K4 59082 ; melanges min 58182, mediane 58803, max 59498 ; melanges >= K4 : 6/20
+  part des egalites 25-50% (aucun autre) : K4 342 ; melanges min 250, mediane 311, max 376 ; melanges >= K4 : 4/20 | cellules listees 210404 ; cellules coherentes : K4 88437 ; melanges min 84400, mediane 88995, max 95387 ; melanges >= K4 : 11/20
+  part des egalites 50-75% (aucun autre) : K4 601 ; melanges min 327, mediane 437, max 570 ; melanges >= K4 : 0/20 | cellules listees 34457 ; cellules coherentes : K4 8446 ; melanges min 6969, mediane 7622, max 8908 ; melanges >= K4 : 2/20
+  part des egalites 75-99% (aucun autre) : K4 27 ; melanges min 5, mediane 14, max 41 ; melanges >= K4 : 5/20 | cellules listees 415 ; cellules coherentes : K4 30 ; melanges min 7, mediane 15, max 46 ; melanges >= K4 : 5/20
+  part des egalites complet (aucun autre) : K4 0 ; melanges min 0, mediane 0, max 0 ; melanges >= K4 : 20/20 | cellules listees 0 ; cellules coherentes : K4 0 ; melanges min 0, mediane 0, max 0 ; melanges >= K4 : 20/20

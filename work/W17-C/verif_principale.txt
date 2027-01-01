@@ -1,0 +1,24 @@
+Recomptage W17-C par la session principale -- 18/12/2026 20:47:54
+
+C1, temoins plantes par ce programme : 16 coherents sur 16 (attendu 16) ; les memes avec deux lettres chiffrees changees : 3 coherents (attendu peu ou zero)
+C1 : cellules 36, testables 28 (sous-agent 28), K4 coherent dans 0 (sous-agent 0) ; cellules identiques a c1_cellules.tsv (K4, nombre de melanges, testable) : 36, ecarts 0
+    (2,7) 4/4 testables, melanges 0 ; (2,9) 2/4 testables, melanges 4 ; (3,5) 4/4 testables, melanges 0 ; (3,7) 4/4 testables, melanges 1 ; (3,8) 4/4 testables, melanges 2 ; (4,5) 4/4 testables, melanges 1 ; (4,7) 2/4 testables, melanges 6 ; (5,6) 2/4 testables, melanges 9 ; (5,7) 2/4 testables, melanges 11
+    (C1 : 0 s)
+
+C2 mode 0 : cellules 36480, testables 18636, K4 coherent 17565 (dont testables 46)
+    sous-agent : testables 18636, K4 coherent 17565 (testables 46), melanges 17533 a 17568
+    cellules coherentes par melange : 17533 a 17568
+C2 mode 1 : cellules 36480, testables 9172, K4 coherent 27166 (dont testables 17)
+    sous-agent : testables 9172, K4 coherent 27166 (testables 17), melanges 27143 a 27184
+    cellules coherentes par melange : 27143 a 27184
+    (C2 : 1 s)
+
+Fenetres distinctes : 17430 (attendu 17430)
+C3 : cellules 13386240, testables 9568203, K4 coherent 3725091 (dont testables 12182)
+    sous-agent : cellules 13386240, testables 9568203, K4 coherent 3725091 (testables 12182), melanges 3695619 a 3755901
+    cellules coherentes par melange : 3695619 a 3755901
+    (C3 : 11 s)
+
+C5 : fenetres 2070 (sous-agent 2070), cellules 17131320 (sous-agent 17131320) ; cellules coherentes : K4 0, melanges 0 a 0 (sous-agent : 0 partout)
+
+Duree : 25 s

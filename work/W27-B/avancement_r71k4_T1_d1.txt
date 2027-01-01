@@ -1,0 +1,22 @@
+12:51:39 debut diff 21 textes 216 variantes 72 structures
+12:52:08 texte K4 fini t=29 s
+12:52:36 texte M01 fini t=57 s
+12:53:05 texte M02 fini t=86 s
+12:53:34 texte M03 fini t=115 s
+12:54:03 texte M04 fini t=143 s
+12:54:31 texte M05 fini t=172 s
+12:54:59 texte M06 fini t=200 s
+12:55:24 texte M07 fini t=225 s
+12:55:50 texte M08 fini t=251 s
+12:56:18 texte M09 fini t=279 s
+12:56:48 texte M10 fini t=308 s
+12:57:17 texte M11 fini t=338 s
+12:57:47 texte M12 fini t=367 s
+12:58:15 texte M13 fini t=396 s
+12:58:44 texte M14 fini t=425 s
+12:59:13 texte M15 fini t=454 s
+12:59:42 texte M16 fini t=483 s
+13:00:12 texte M17 fini t=513 s
+13:00:40 texte M18 fini t=541 s
+13:01:06 texte M19 fini t=567 s
+13:01:31 texte M20 fini t=592 s

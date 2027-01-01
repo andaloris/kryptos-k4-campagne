@@ -1,0 +1,7 @@
+work/W25-Va : dossier de la SESSION PRINCIPALE (19/12).
+Copie inchangee de work/W25-A/w25a.exe (programme du sous-agent W25-A), pour le lancer sur MES temoins sans rien
+ecrire dans son dossier. Commande (depuis ce dossier) :
+  ./w25a.exe run verifp_L1 ../W25-V/verif_w25a_temoins_L1.txt L1
+  ./w25a.exe run verifp_L2 ../W25-V/verif_w25a_temoins_L2.txt L2
+Sorties ici : verifp_<lot>_{cnt,hits,best}.tsv, verifp_<lot>_log.txt, avancement_verifp_<lot>.txt.
+Lecture des resultats : node work/W25-V/verif_w25a.js exe

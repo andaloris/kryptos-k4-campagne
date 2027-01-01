@@ -1,0 +1,5 @@
+Controle independant de W14-M (enumeration naive des cles), jeu de base -- 18/12/2026 17:48:20
+1. regression X = C, periodes 1 a 5 : 0 cellule coherente pour K4 sur 20 (attendu 0)
+2. lot 1, periodes 1 a 3 : cellules coherentes pour K4 : ici 672 (p1 216, p2 232, p3 224) ; sous-agent 672 (fiche : 216, 232, 224)
+   seulement ici : 0 ; seulement chez le sous-agent : 0
+3. repartition des cellules coherentes (p 1 a 3) : {"L 1-21 (24 lettres)":0,"L 22-33":0,"L 34-63 (bloc 2 seul)":10,"L 64-73":110,"L 74-96 (aucune lettre)":552}

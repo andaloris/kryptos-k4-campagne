@@ -1,0 +1,10 @@
+mel13	B6 F>Q p=3	F>Q a=KA s=1 ct:K2|rev@41 p=3	retrait	retrait:10	4.2
+mel13	B6 F>Q p=3	F>Q a=std s=1 ct:K3@10 p=3	retrait	retrait:16	4.2
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:cols_full@149 p=4	base	base	4.2
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:cols_full@176 p=4	base	base	4.2
+mel13	B6 Q>F p=9	Q>F a=std s=-1 tab:cols_full@365 p=9	delta	delta:-1	5.7
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:rows_body@9 p=4	retrait	retrait:10	4.2
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:rows_body@587 p=4	retrait	retrait:10	4.2
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:rows_body@616 p=4	retrait	retrait:10	4.2
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:rows_body@645 p=4	retrait	retrait:10	4.2
+mel13	B6 F>Q p=4	F>Q a=std s=-1 tab:rows_body@674 p=4	retrait	retrait:10	4.2

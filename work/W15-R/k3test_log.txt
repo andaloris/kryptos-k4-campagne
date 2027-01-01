@@ -1,0 +1,43 @@
+construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,0 s
+K3 : clair 336 lettres, chiffre 336 lettres
+  TROUVE chiffre->clair : rot2 w1=4 s1=0 w2=48 s2=0 mk=0
+  TROUVE chiffre->clair : rot2 w1=4 s1=1 w2=48 s2=1 mk=0
+  TROUVE chiffre->clair : rot2 w1=8 s1=0 w2=24 s2=0 mk=0
+  TROUVE chiffre->clair : rot2 w1=8 s1=1 w2=24 s2=1 mk=0
+  TROUVE chiffre->clair : rot2 w1=12 s1=0 w2=16 s2=0 mk=0
+  TROUVE chiffre->clair : rot2 w1=12 s1=1 w2=16 s2=1 mk=0
+  TROUVE clair->chiffre : rot2 w1=14 s1=0 w2=42 s2=0 mk=0
+  TROUVE clair->chiffre : rot2 w1=14 s1=1 w2=42 s2=1 mk=0
+  TROUVE chiffre->clair : rot2 w1=16 s1=0 w2=12 s2=0 mk=0
+  TROUVE chiffre->clair : rot2 w1=16 s1=1 w2=12 s2=1 mk=0
+  TROUVE clair->chiffre : rot2 w1=21 s1=0 w2=28 s2=0 mk=0
+  TROUVE clair->chiffre : rot2 w1=21 s1=1 w2=28 s2=1 mk=0
+  TROUVE chiffre->clair : rot2 w1=24 s1=0 w2=8 s2=0 mk=0
+  TROUVE chiffre->clair : rot2 w1=24 s1=1 w2=8 s2=1 mk=0
+  TROUVE clair->chiffre : rot2 w1=28 s1=0 w2=21 s2=0 mk=0
+  TROUVE clair->chiffre : rot2 w1=28 s1=1 w2=21 s2=1 mk=0
+  TROUVE clair->chiffre : rot2 w1=42 s1=0 w2=14 s2=0 mk=0
+  TROUVE clair->chiffre : rot2 w1=42 s1=1 w2=14 s2=1 mk=0
+  TROUVE chiffre->clair : rot2 w1=48 s1=0 w2=4 s2=0 mk=0
+  TROUVE chiffre->clair : rot2 w1=48 s1=1 w2=4 s2=1 mk=0
+  TROUVE chiffre->clair : rot2 w1=4 s1=0 w2=48 s2=0 mk=1
+  TROUVE chiffre->clair : rot2 w1=4 s1=1 w2=48 s2=1 mk=1
+  TROUVE chiffre->clair : rot2 w1=8 s1=0 w2=24 s2=0 mk=1
+  TROUVE chiffre->clair : rot2 w1=8 s1=1 w2=24 s2=1 mk=1
+  TROUVE chiffre->clair : rot2 w1=12 s1=0 w2=16 s2=0 mk=1
+  TROUVE chiffre->clair : rot2 w1=12 s1=1 w2=16 s2=1 mk=1
+  TROUVE clair->chiffre : rot2 w1=14 s1=0 w2=42 s2=0 mk=1
+  TROUVE clair->chiffre : rot2 w1=14 s1=1 w2=42 s2=1 mk=1
+  TROUVE chiffre->clair : rot2 w1=16 s1=0 w2=12 s2=0 mk=1
+  TROUVE chiffre->clair : rot2 w1=16 s1=1 w2=12 s2=1 mk=1
+  TROUVE clair->chiffre : rot2 w1=21 s1=0 w2=28 s2=0 mk=1
+  TROUVE clair->chiffre : rot2 w1=21 s1=1 w2=28 s2=1 mk=1
+  TROUVE chiffre->clair : rot2 w1=24 s1=0 w2=8 s2=0 mk=1
+  TROUVE chiffre->clair : rot2 w1=24 s1=1 w2=8 s2=1 mk=1
+  TROUVE clair->chiffre : rot2 w1=28 s1=0 w2=21 s2=0 mk=1
+  TROUVE clair->chiffre : rot2 w1=28 s1=1 w2=21 s2=1 mk=1
+  TROUVE clair->chiffre : rot2 w1=42 s1=0 w2=14 s2=0 mk=1
+  TROUVE clair->chiffre : rot2 w1=42 s1=1 w2=14 s2=1 mk=1
+  TROUVE chiffre->clair : rot2 w1=48 s1=0 w2=4 s2=0 mk=1
+  TROUVE chiffre->clair : rot2 w1=48 s1=1 w2=4 s2=1 mk=1
+K3 : 40 rotations trouvees (s=0 horaire, s=1 anti-horaire ; lecture = out[j] = in[L[j]])

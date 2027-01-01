@@ -1,0 +1,9 @@
+12:41:28 debut t1 delta -1
+12:50:49 fin t1 delta -1
+12:50:49 debut t3a delta -1
+12:51:39 fin t3a delta -1
+12:51:39 debut t1 delta 1
+13:01:31 fin t1 delta 1
+13:01:31 debut t3a delta 1
+13:02:18 fin t3a delta 1
+13:02:18 TOUT FINI

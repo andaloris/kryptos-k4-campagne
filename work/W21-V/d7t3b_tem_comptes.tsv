@@ -1,0 +1,17 @@
+texte	variante	v	systemes_coherents
+D7B1	KSS cle@1 A=B B=W ek+	15	1
+D7B1	KSS cle@1 A=B B=W ek+	7	1
+D7B1	KSS cle@1 A=B B=W ek+	9	1
+D7B1	KSS cle@1 A=V B=B ek+	15	1
+D7B1	KSS cle@1 A=V B=B ek+	7	1
+D7B1	KSS cle@1 A=V B=B ek+	9	1
+D7B2	SSK cle@3 A=B B=B ek-	11	1
+D7B2	SSK cle@3 A=V B=W ek-	11	1
+D7B2	SSK cle@3 A=W B=V ek-	11	1
+D7B3	KSK cle@3 A=B B=W ek+	11	2
+D7B3	KSK cle@3 A=B B=W ek+	12	2
+D7B3	KSK cle@3 A=B B=W ek+	16	2
+D7B3	KSK cle@3 A=B B=W ek+	20	2
+D7B3	KSK cle@3 A=B B=W ek+	7	2
+D7B3	KSK cle@3 A=B B=W ek+	8	2
+D7B4	SKS cle@1 A=W B=W ek-	11	1

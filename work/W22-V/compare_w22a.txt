@@ -1,0 +1,16 @@
+compare_w22a.js work/W22-V/w22a_k4_cnt.tsv -- 19/12/2026 04:22:09
+A1 : 21 textes, 28 valeurs (texte, verifications), identiques 28, ecarts 0
+A2 : 21 textes, 62 valeurs (texte, verifications), identiques 62, ecarts 0
+A3 : 21 textes, 43 valeurs (texte, verifications), identiques 43, ecarts 0
+A4 : 21 textes, 60 valeurs (texte, verifications), identiques 60, ecarts 0
+A5 : 21 textes, 69 valeurs (texte, verifications), identiques 69, ecarts 0
+B1 : 21 textes, 31 valeurs (texte, verifications), identiques 31, ecarts 0
+B3 : 21 textes, 44 valeurs (texte, verifications), identiques 44, ecarts 0
+B4 : 21 textes, 55 valeurs (texte, verifications), identiques 55, ecarts 0
+B5 : 21 textes, 72 valeurs (texte, verifications), identiques 72, ecarts 0
+C1 : 21 textes, 31 valeurs (texte, verifications), identiques 31, ecarts 0
+C2 : 21 textes, 56 valeurs (texte, verifications), identiques 56, ecarts 0
+C3 : 21 textes, 48 valeurs (texte, verifications), identiques 48, ecarts 0
+C4 : 21 textes, 61 valeurs (texte, verifications), identiques 61, ecarts 0
+C5 : 21 textes, 82 valeurs (texte, verifications), identiques 82, ecarts 0
+total : 742 valeurs, ecarts 0

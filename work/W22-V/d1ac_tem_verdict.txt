@@ -1,0 +1,13 @@
+d1ac_tem_verdict.js -- 19/12/2026 03:59:47
+DA01 B1 delta 1 g=40 p=5 : RETROUVE a 19 verifications ; systemes listes du temoin au bon decalage 10 ; sans decalage : plante absent, listes 0
+DA02 B1 delta -1 g=62 p=4 : RETROUVE a 11 verifications ; systemes listes du temoin au bon decalage 2 ; sans decalage : plante absent, listes 0
+DA03 B2 delta 1 g=63 p=6 : RETROUVE a 14 verifications ; systemes listes du temoin au bon decalage 6 ; sans decalage : plante absent, listes 0
+DA04 B2 delta -1 g=34 p=20 : RETROUVE a 11 verifications ; systemes listes du temoin au bon decalage 1 ; sans decalage : plante absent, listes 0
+DA05 B3 delta 1 g=50 p=3 : RETROUVE a 11 verifications ; systemes listes du temoin au bon decalage 5 ; sans decalage : plante absent, listes 0
+DA06 B3 delta -1 g=45 p=2 : RETROUVE a 9 verifications ; systemes listes du temoin au bon decalage 2 ; sans decalage : plante absent, listes 2
+DA07 B4 delta 1 g=37 p=4 : RETROUVE a 10 verifications ; systemes listes du temoin au bon decalage 2 ; sans decalage : plante absent, listes 0
+DA08 B4 delta -1 g=55 p=2 : RETROUVE a 8 verifications ; systemes listes du temoin au bon decalage 4 ; sans decalage : plante absent, listes 4
+DA09 B5 delta 1 g=34 p=3 : RETROUVE a 8 verifications ; systemes listes du temoin au bon decalage 1 ; sans decalage : plante absent, listes 1
+DA10 B5 delta -1 g=48 p=5 : RETROUVE a 7 verifications ; systemes listes du temoin au bon decalage 1 ; sans decalage : plante absent, listes 0
+DA11 B2 delta 1 g=47 p=7 : RETROUVE a 16 verifications ; systemes listes du temoin au bon decalage 2 ; sans decalage : plante absent, listes 0
+retrouves au bon decalage et absents sans decalage : 11 sur 11

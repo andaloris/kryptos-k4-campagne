@@ -1,0 +1,3 @@
+L1a rapide=bbc1e06d naif=bbc1e06d systemes_lignes=21 IDENTIQUE
+L1b rapide=e20f4583 naif=e20f4583 systemes_lignes=17 IDENTIQUE
+L2n rapide=15d829b9 naif=15d829b9 systemes_lignes=23 IDENTIQUE

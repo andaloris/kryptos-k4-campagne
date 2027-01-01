@@ -1,0 +1,8 @@
+resume gr_j20 (Sat Dec 19 2026 14:36:06 GMT+0100 (heure normale d’Europe centrale))
+flux 221082 (gr), jeu 20, textes ../W13-K/textes_nul.txt
+cellules par texte 24761184 ; testables 24760144 ; mortes 24759538 ; K4 coherent 606 (testables 606, v>=6 : 0)
+cellules coherentes : K4 606, melanges min-moy-max 851-2055.8-4442 ; rang K4 21/21 (1 + nb de melanges strictement plus coherents)
+histogramme v, K4 : v0:486 v1:111 v2:9
+histogramme v, melanges (somme) : v0:33233 v1:6858 v2:973 v3:48 v4:4
+ALERTES (K4 coherent v>=6, aucun melange) : 0
+lecture directe (>=30 fenetres) : K4 146 lectures, meilleure -6.81 (32 fenetres) ; meilleur melange -6.37 ; tranches ou le plafond de lectures a ete atteint : 0

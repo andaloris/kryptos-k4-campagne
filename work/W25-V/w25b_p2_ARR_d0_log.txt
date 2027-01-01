@@ -1,0 +1,3 @@
+verif_w25b_p2.js delta 0 lot ARR -- 19/12/2026 11:27:49 ; jeux de lags 69, configurations (jeux de lags x classes de g) 69
+K4 : requetes 19242720, systemes coherents a 4 verifications ou plus 1956 [4:1922 5:31 6:3] (3 s)
+M01 : requetes 19242720, systemes coherents a 4 verifications ou plus 4378 [4:4065 5:312 6:1] (5 s)

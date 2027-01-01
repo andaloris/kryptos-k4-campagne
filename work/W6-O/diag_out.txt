@@ -1,0 +1,23 @@
+W6-O diagnostics — 2026-12-14T02:09:50.593Z
+Témoin D1 w10o3 : planté w10o3 flux(p1c0+) -> RETROUVÉ : w10o3 flux(p1c0+) base c=11 ; systèmes c>=5 au total : 15
+Témoin D1 w23o0 : planté w23o0 flux(p1c1-) -> RETROUVÉ : w23o0 flux(p1c1-) base c=5 ; systèmes c>=5 au total : 6
+Témoin D1 w7o5 : planté w7o5 flux(p1c0+) -> RETROUVÉ : w7o5 flux(p1c0+) base c=12 ; systèmes c>=5 au total : 2
+
+=== D1 clé ligne + colonne : 1175 modèles x 8 flux = 9400 systèmes par variante ===
+base       essais=9400  K4: coh c>=4 0, c>=6 0, cmax 2 | mélanges(50): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 0.9 max 2 | p(c>=4)=1.00 p(cmax)=0.06
+bloc2-1    essais=9400  K4: coh c>=4 0, c>=6 0, cmax 2 | mélanges(50): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 0.9 max 2 | p(c>=4)=1.00 p(cmax)=0.14
+bloc2+1    essais=9400  K4: coh c>=4 0, c>=6 0, cmax 2 | mélanges(50): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 0.9 max 2 | p(c>=4)=1.00 p(cmax)=0.14
+une_fausse essais=9400  K4: coh c>=4 0, c>=6 0, cmax 2 | mélanges(50): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 1.3 max 3 | p(c>=4)=1.00 p(cmax)=0.29
+K4, systèmes à c>=5 : 0
+(8 s)
+Témoin D2 w13r1t0L7 : planté w13r1t0L7 flux(p0c0-) -> RETROUVÉ : w13r1t0L7 flux(p0c0-) base c=17 ; systèmes c>=5 au total : 3268
+Témoin D2 w31r2t1L10 : planté w31r2t1L10 flux(p0c0-) -> RETROUVÉ : w31r2t1L10 flux(p0c0-) base c=14 ; systèmes c>=5 au total : 686
+Témoin D2 w11r0t1L8 : planté w11r0t1L8 flux(p0c1+) -> RETROUVÉ : w11r0t1L8 flux(p0c1+) base c=16 ; systèmes c>=5 au total : 60
+
+=== D2 clé périodique écrite en colonnes (sandwich) : 19760 modèles x 8 flux = 158080 systèmes par variante ===
+base       essais=158080  K4: coh c>=4 0, c>=6 0, cmax 1 | mélanges(30): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 1.5 max 3 | p(c>=4)=1.00 p(cmax)=0.97
+bloc2-1    essais=158080  K4: coh c>=4 0, c>=6 0, cmax 1 | mélanges(30): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 1.5 max 2 | p(c>=4)=1.00 p(cmax)=1.00
+bloc2+1    essais=158080  K4: coh c>=4 0, c>=6 0, cmax 1 | mélanges(30): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 1.4 max 2 | p(c>=4)=1.00 p(cmax)=0.97
+une_fausse essais=158080  K4: coh c>=4 0, c>=6 0, cmax 1 | mélanges(30): c>=4 moy 0.0 max 0, c>=6 moy 0.0, cmax moy 2.0 max 3 | p(c>=4)=1.00 p(cmax)=1.00
+K4, systèmes à c>=5 : 0
+(87 s)

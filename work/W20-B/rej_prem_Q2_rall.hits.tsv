@@ -1,0 +1,6 @@
+texte	nom	structure	famille	statut
+Q2-1	rot2_w1=7_s1=0_w2=16_s2=0_mk=1_direct#18761	20|19|dec	bif6	coherent
+Q2-1	rot2_w1=7_s1=0_w2=16_s2=0_mk=1_direct#18761	20|19|dec	bif7	coherent
+Q2-2	route_w=24_mk=1_id=14_idx=0_inverse#6839	97|0|enc	bif6	coherent
+Q2-2	route_w=24_mk=1_id=14_idx=0_inverse#6839	97|0|enc	bif7	coherent
+Q2-3	rail_r=36_off=21_sens=0_inverse#2459	9|3|dec	trif	coherent

@@ -1,0 +1,3 @@
+mel16	B6 F>Q p=4	F>Q a=std s=-1 pt:K3@156 p=4	retrait	retrait:4	4.2
+mel16	B6 Q>F p=4	Q>F a=KA s=-1 ct:K123@385 p=4	delta	delta:-1	4.2
+mel16	B6 F>Q p=4	F>Q a=std s=-1 ct:K123|rev@616 p=4	retrait	retrait:8	4.2

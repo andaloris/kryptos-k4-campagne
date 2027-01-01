@@ -1,0 +1,1 @@
+R0 partie 2a : 25 jeux x 21 textes, 20475 comptes (jeu, texte, niveau) compares, 82075 systemes coherents au total, ecarts 0 -> IDENTIQUE a E57 A3

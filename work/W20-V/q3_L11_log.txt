@@ -1,0 +1,1 @@
+source=DICT:11-11:0:100000 mots=73014 (AARONOVITCH .. ZYSTOSKOPIE) textes=K4 tests=767696160 coherents(lignes)=8 non_resolus=0 temps_s=352.2 fils=3 fin=19/12/2026 02:22:04

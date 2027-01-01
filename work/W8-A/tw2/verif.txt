@@ -1,0 +1,25 @@
+A1a : RETROUVE (8 lignes aux parametres plantes, classes : base/base ; 5256 systemes coherents en tout) neff/lfp : neff=24 10.0
+A1b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:6 ; 5352 systemes coherents en tout) neff/lfp : neff=23 8.2
+A1c : RETROUVE (11 lignes aux parametres plantes, classes : base/base retrait/retrait:17 ; 5308 systemes coherents en tout) neff/lfp : neff=24 3.3
+A1d : RETROUVE (2 lignes aux parametres plantes, classes : base/base ; 10584 systemes coherents en tout) neff/lfp : neff=24 3.3
+A1h_25 : RETROUVE (11 lignes aux parametres plantes, classes : retrait/retrait:4,10 base/base retrait/retrait:18 retrait/retrait:16 ; 5269 systemes coherents en tout) neff/lfp : neff=23 3.1
+A1h_32 : RETROUVE (11 lignes aux parametres plantes, classes : retrait/retrait:5,11 base/base retrait/retrait:19 retrait/retrait:18 ; 5298 systemes coherents en tout) neff/lfp : neff=23 3.1
+A2a : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) neff/lfp : neff=24 34.0
+A2b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:9 ; 1 systemes coherents en tout) neff/lfp : neff=23 32.5
+A2c : RETROUVE (1 lignes aux parametres plantes, classes : delta/delta:+1 ; 1 systemes coherents en tout) neff/lfp : neff=24 34.0
+A3a : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 6 systemes coherents en tout) neff/lfp : neff=24 34.0
+A3b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:15 ; 11 systemes coherents en tout) neff/lfp : neff=22 31.1
+A4a : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 3 systemes coherents en tout) neff/lfp : verifs=20 28.3
+A4b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:19 ; 5 systemes coherents en tout) neff/lfp : verifs=17 24.1
+A4c : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 7 systemes coherents en tout) neff/lfp : verifs=18 25.5
+A4d : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:2,4 ; 3 systemes coherents en tout) neff/lfp : verifs=17 24.1
+A5a : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) neff/lfp : neff=24 34.0
+A5b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:21 ; 1 systemes coherents en tout) neff/lfp : neff=23 32.5
+A5c : RETROUVE (1 lignes aux parametres plantes, classes : delta/delta:-1 ; 4 systemes coherents en tout) neff/lfp : neff=24 34.0
+A6a : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 1 systemes coherents en tout) neff/lfp : neff=24 34.0
+A6b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:12 ; 1 systemes coherents en tout) neff/lfp : neff=23 32.5
+A7a : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 51 systemes coherents en tout) neff/lfp : neff=24 10.0
+A7b : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:3 ; 1 systemes coherents en tout) neff/lfp : neff=23 8.2
+A7c : RETROUVE (1 lignes aux parametres plantes, classes : base/base ; 8 systemes coherents en tout) neff/lfp : neff=24 10.0
+A7d : RETROUVE (1 lignes aux parametres plantes, classes : retrait/retrait:15 ; 1 systemes coherents en tout) neff/lfp : neff=23 8.2
+TEMOINS RETROUVES : 24/24

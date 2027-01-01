@@ -1,0 +1,6 @@
+distinct28 p2a K4 Sat Dec 26 2026 19:25:13 GMT+0100 (heure normale d’Europe centrale)
+cellules 13386240
+coherentes au jeu 0 (portees par les 25 jeux) : 3744741 ; histogramme v : 0:3721263 1:8199 2:15278 3:1
+nouvelles (coherentes seulement sur des jeux retires) : 465536 distinctes, dont portees par 1 jeu 141245, par 2 jeux 324291 ; histogramme du plus grand v : 0:352337 1:109177 2:4020 3:2
+nouvelles par jeu (1..24) : 0,0,0,0,0,0,0,0,0,6,3,15,18,1275,1219,847,41798,1352,2138,293208,57438,16805,340030,33675
+lecture directe des 3744741 cellules du jeu 0 : maximum de fenetres lues 10 ; cellules a >= 30 fenetres 0

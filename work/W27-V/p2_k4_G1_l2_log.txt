@@ -1,0 +1,3 @@
+verif_p2.js lot G1 ; textes 0-0 de work/W13-K/textes_nul.txt ; v >= 4 ; liste v >= 6 ; decalages 33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64 ; flux Gromark 221082 -- 19/12/2026 13:45:22
+K4 : systemes evalues 32090494464 ; coherents {"4":9638,"5":344,"6":19} (262 s)
+duree 262 s

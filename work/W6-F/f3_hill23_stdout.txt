@@ -1,0 +1,11 @@
+TEMOIN F3-H2a (faux, n=2 phase=1 std->KA affine) bon jeu 5 : RETROUVE ; sous la base : non trouve ; autres systemes coherents sous le bon jeu : 0
+TEMOIN F3-H2b (omise, n=2 phase=0 KA->std lineaire) bon jeu 26 : RETROUVE ; sous la base : non trouve ; autres systemes coherents sous le bon jeu : 1
+TEMOIN F3-H3a (faux, n=3 phase=2 std->std affine) bon jeu 17 : RETROUVE ; sous la base : non trouve ; autres systemes coherents sous le bon jeu : 0
+TEMOIN F3-H3b (omise, n=3 phase=1 KA->KA lineaire) bon jeu 26 : RETROUVE ; sous la base : non trouve ; autres systemes coherents sous le bon jeu : 1
+TEMOINS Hill 2/3 : 4/4
+systemes par chiffre : 1080 (27 jeux x 40)
+[tous les jeux] K4 : 0 coherents ; melanges (200) : moy 0.000, max 0, avec au moins un : 0 ; rang K4 201/201
+[base (0)] K4 : 0 coherents ; melanges (200) : moy 0.000, max 0, avec au moins un : 0 ; rang K4 201/201
+[retraits (1-24)] K4 : 0 coherents ; melanges (200) : moy 0.000, max 0, avec au moins un : 0 ; rang K4 201/201
+[decalages (25-26)] K4 : 0 coherents ; melanges (200) : moy 0.000, max 0, avec au moins un : 0 ; rang K4 201/201
+K4, systemes coherents : AUCUN

@@ -1,0 +1,21 @@
+E78 (W24-B, 19/12) PROGRESSIVE step d*floor(i/q) in place of the known stream of E70, and on a THIRD period in
+    the two-key model of E57. Lots: P1 free mask (26!) + free periodic key p 1-12 + step, the four mask places
+    of E70 (a-d), std/KRYPTOS, sign +/-, d 1-25: P1a q = p, P1b q 1-26. P2a two free keys (the 250 couples of
+    E57) + step, q 1-48 other than p1 and p2. P2b ONE free key p 1-20 + TWO steps (q1 < q2 <= 26, d1, d2 1-25).
+    K4 against 20 shuffles, 25 crib sets (agent); base set recounted by the main session.
+    P1, base set: K4 is consistent in NO cell for p 1-7 (four places), and in none for place a up to p 12: DEAD
+    there. For p 8-12 (places b, c, d) K4 is consistent in 1,224 cells of 124,800 (P1b), at 0-2 checks, fewer
+    than most shuffles (578-4,034, rank 14 of 21): hardly testable, NOT DISCRIMINATING. Over the 25 sets K4
+    has at most 2 checks (shuffles 3); best direct reading -6.78 (alert at -5.2).
+    P2a: 607,400 systems per text, 253,000 of them at 6 checks or more; K4 at most 3 checks (one system),
+    shuffles 4 at the base set and 5 over the 25 sets; nothing at 6 or more: DEAD.
+    P2b: 16,250,000 systems per text, 7 checks at least (p = 17); none consistent, K4 or shuffle: DEAD.
+    Regressions (agent): E70 identical on the Gromark catalogue; E57 A3 identical.
+    Main-session recount (work/W24-V/, separate programs, none of the agent's code): P1b identical on the base
+    set (294 values by text and level, 48 by place and period) once the mask injectivity is tested BETWEEN
+    components too (a first version, necessary test only, kept 10 more K4 cells, all at 0 checks); P1a
+    identical (21 texts); P2a identical (56 values) and E57 A3 found again (33 values); P2b zero everywhere.
+    9 planted witnesses of mine found: 4 in P1 (one per place, 9, 5, 6 and 1 checks; the agent's program finds
+    them at the same counts), 3 in P2a (13, 12, 7 checks), 2 in P2b (17, 11). Not recounted: the 24 other sets,
+    the Gromark regression. Not done: sets 25-26, three steps, two keys + two steps, p > 20 with two steps,
+    q > 48 (P2a) or > 26 (P1b).

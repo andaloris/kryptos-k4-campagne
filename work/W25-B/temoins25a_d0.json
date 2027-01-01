@@ -1,0 +1,107 @@
+[
+ {
+  "id": "RGG_1_d0",
+  "partie": 2,
+  "lot": "RGG",
+  "clair": 0,
+  "a": 0,
+  "f": 0,
+  "c": 5,
+  "delta": 0,
+  "g": 0,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "pt:K2eng",
+    "off": 10,
+    "sg": 1,
+    "win": "LYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTED"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": 1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "260",
+    "sg": -1,
+    "digits": "26028808664060066628464848608442602880866406006662846484860844260288086640600666284648486084426028"
+   }
+  ],
+  "chiffre": "ALGEBIIUZWFIWBLCZFNISYVFDARVARJGRDQOBBUTOGMJUEVQGTKNQDLLHRPZEXWKAUBNNNDAHQWKSFNKQNEDJXOMVABODZZDN"
+ },
+ {
+  "id": "RGG_2_d0",
+  "partie": 2,
+  "lot": "RGG",
+  "clair": 1,
+  "a": 1,
+  "f": 1,
+  "c": 0,
+  "delta": 0,
+  "g": 0,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "tab:rows_full",
+    "off": 400,
+    "sg": -1,
+    "win": "GHMFGHIJLMNQUVWXZKRYPTOSABCDEFGHINGHIJLMNQUVWXZKRYPTOSABCDEFGHIJLOHIJLMNQUVWXZKRYPTOSABCDEFGHIJLP"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "73",
+    "sg": -1,
+    "digits": "73033695493257291011235831459437077415617853819099875279651673033695493257291011235831459437077415"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "90851",
+    "sg": -1,
+    "digits": "90851983607196780535858833361669772564971036813949423336566911250237525027752942713698495723429576"
+   }
+  ],
+  "chiffre": "NUIHXLHUFHKVEPORJDYPQPRXCUOTRJNIXIZLKGCUBHLLBATQOIQJZTBMCQJHRNJQUFCDBICKJLHVIHAEMTUWZPCYGNZHTUWNG"
+ },
+ {
+  "id": "RGG_3_d0",
+  "partie": 2,
+  "lot": "RGG",
+  "clair": 2,
+  "a": 0,
+  "f": 1,
+  "c": 25,
+  "delta": 0,
+  "g": 0,
+  "streams": [
+   {
+    "type": "RK",
+    "nom": "ct:K2",
+    "off": 250,
+    "sg": 1,
+    "win": "TGPUAECNUVPDJMQCLQUMUNEDFQELZZVRRGKFFVOEEXBDMVPNFQXEZLGREDNQFMPNZGLFLPMRJQYALMGNUVPDXVKPDQUMEBEDM"
+   },
+   {
+    "type": "GR",
+    "rule": 1,
+    "primer": "4107",
+    "sg": -1,
+    "digits": "41075172689847721493532885063569815796265881369495334867243967253978265081589637590249263189497336"
+   },
+   {
+    "type": "GR",
+    "rule": 2,
+    "primer": "5555",
+    "sg": 1,
+    "digits": "55550505500500055550505500500055550505500500055550505500500055550505500500055550505500500055550505"
+   }
+  ],
+  "chiffre": "XFJEQLBIOXUZCAMADFWUFFGHDXUNCMPMVQQXCMMHELOINLZCAEUZBOSFPQOCMJYLRKSTAGVHYEZPCJDUITCFFFYOGAVDNDIIV"
+ }
+]

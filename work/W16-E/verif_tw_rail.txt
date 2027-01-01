@@ -1,0 +1,5 @@
+XL1	rail r=16 off=7 haut-bas inverse	fichier: rail_r=16_off=7_sens=0_inverse#445	p1=2 p2=30	kry VV	flux kry-D	h_independant=15 h_solveur=15	TESTABLE	trouve, fixees=29, erreurs de lecture=0
+XL2	rail r=4 off=0 haut-bas inverse	fichier: rail_r=4_off=0_sens=0_inverse#9	p1=41 p2=27	std WB	flux std-S	h_independant=11 h_solveur=11	TESTABLE	trouve, fixees=26, erreurs de lecture=0
+XL3	rail r=30 off=17 haut-bas	fichier: rail_r=30_off=17_sens=0_direct#1686	p1=47 p2=35	std VV	flux std-D	h_independant=0	non testable (h<6)	ABSENT des candidates >= 3 verifs
+XL4	rail r=16 off=7 haut-bas inverse	fichier: rail_r=16_off=7_sens=0_inverse#445	p1=35 p2=2	std BB	flux std-D	h_independant=5 h_solveur=5	non testable (h<6)	trouve, fixees=46, erreurs de lecture=0
+BILAN rail : 4 temoins ; testables (h>=6) 2 dont retrouves 2 ; retrouves tous niveaux 3

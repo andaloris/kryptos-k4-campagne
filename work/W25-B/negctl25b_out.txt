@@ -1,0 +1,22 @@
+P2a_2_13_q48_d25_f3_j26	attendu 10	retrouve par le solveur NON corrige : true
+P2a_4_7_q1_d1_f0_j26	attendu 14	retrouve par le solveur NON corrige : false
+P2a_7_11_q14_d13_f2_j26	attendu 7	retrouve par le solveur NON corrige : false
+P2a_9_12_q3_d5_f3_j26	attendu 6	retrouve par le solveur NON corrige : false
+P2b_p1_q1_26_d25_25_f3_j26	attendu 23	retrouve par le solveur NON corrige : false
+P2b_p20_q2_25_d1_24_f1_j26	attendu 10	retrouve par le solveur NON corrige : false
+P2b_p7_q7_14_d13_13_f2_j26	attendu 17	retrouve par le solveur NON corrige : false
+P2b_p12_q3_26_d25_1_f0_j26	attendu 12	retrouve par le solveur NON corrige : false
+P2b_p18_q1_2_d12_25_f3_j26	attendu 6	retrouve par le solveur NON corrige : false
+P2b_p5_q9_26_d2_3_f1_j26	attendu 19	retrouve par le solveur NON corrige : false
+P2a_2_13_q48_d25_f3_j25	attendu 10	retrouve par le solveur NON corrige : true
+P2a_4_7_q1_d1_f0_j25	attendu 14	retrouve par le solveur NON corrige : false
+P2a_7_11_q14_d13_f2_j25	attendu 7	retrouve par le solveur NON corrige : false
+P2a_12_13_q24_d7_f1_j25	attendu 2	retrouve par le solveur NON corrige : false
+P2a_9_12_q3_d5_f3_j25	attendu 8	retrouve par le solveur NON corrige : false
+P2b_p1_q1_26_d25_25_f3_j25	attendu 23	retrouve par le solveur NON corrige : false
+P2b_p20_q2_25_d1_24_f1_j25	attendu 11	retrouve par le solveur NON corrige : false
+P2b_p7_q7_14_d13_13_f2_j25	attendu 17	retrouve par le solveur NON corrige : false
+P2b_p12_q3_26_d25_1_f0_j25	attendu 12	retrouve par le solveur NON corrige : false
+P2b_p18_q1_2_d12_25_f3_j25	attendu 8	retrouve par le solveur NON corrige : false
+P2b_p5_q9_26_d2_3_f1_j25	attendu 19	retrouve par le solveur NON corrige : false
+TOTAL temoins testables 21 ; retrouves par le solveur non corrige 2

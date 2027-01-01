@@ -1,0 +1,11 @@
+verif_d1_ac.js delta -1 lots B1,B3,B2 textes work/W13-K/textes_nul.txt -- 19/12/2026 04:44:28
+B1 delta -1 : systemes (1 verification ou plus) K4 4659184, autres 4659184 a 4659184 ; a 6 ou plus K4 3062864 (12 s)
+    K4 par nombre de verifications : 1:11466 2:456 3:25 4:2 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B3 delta -1 : systemes (1 verification ou plus) K4 1620768, autres 1620768 a 1620768 ; a 6 ou plus K4 628480 (15 s)
+    K4 par nombre de verifications : 1:9636 2:222 3:6 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+B2 delta -1 : systemes (1 verification ou plus) K4 1944909120, autres 1944909120 a 1944909120 ; a 6 ou plus K4 1691128320 (17 s)
+    K4 par nombre de verifications : 1:1421228 2:99403 3:1597 4:105 5:5 6:1 ; coherents a 6 ou plus : 1
+    melanges, coherents a 6 ou plus : 0 a 6 (somme 8) ; 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 6 0 0 0 0
+Duree : 17 s

@@ -1,0 +1,14 @@
+temoins E75 a lettre perdue, verif_w23c_d.js -- 19/12/2026 13:29:42
+(colonnes : texte du fichier, verifications, systemes coherents ; lignes a 8 verifications ou plus seulement ; le temoin C3 est le texte 1, C4 le texte 2, C5 le texte 3 ; K4 est le texte 0)
+temoins plantes a delta 1, passes a delta 1, lot C3 : 1|8|24 ; 1|10|24 ; 1|14|25 ; 
+temoins plantes a delta 1, passes a delta 1, lot C4 : 1|8|124 ; 1|10|56 ; 1|14|28 ; 2|9|6 ; 2|10|3 ; 2|14|3 ; 
+temoins plantes a delta 1, passes a delta 1, lot C5 : 1|8|1032 ; 1|10|400 ; 1|14|200 ; 3|8|13 ; 3|10|13 ; 
+temoins plantes a delta 1, passes a delta 0, lot C3 : 
+temoins plantes a delta 1, passes a delta 0, lot C4 : 
+temoins plantes a delta 1, passes a delta 0, lot C5 : 
+temoins plantes a delta -1, passes a delta -1, lot C3 : 1|8|50 ; 1|10|23 ; 1|14|25 ; 
+temoins plantes a delta -1, passes a delta -1, lot C4 : 1|8|3496 ; 2|8|3 ; 2|10|2 ; 2|14|3 ; 
+temoins plantes a delta -1, passes a delta -1, lot C5 : 1|8|3984 ; 1|10|138 ; 1|14|46 ; 3|8|3 ; 3|10|2 ; 3|14|1 ; 
+temoins plantes a delta -1, passes a delta 0, lot C3 : 
+temoins plantes a delta -1, passes a delta 0, lot C4 : 
+temoins plantes a delta -1, passes a delta 0, lot C5 : 

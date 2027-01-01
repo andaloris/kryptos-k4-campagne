@@ -1,0 +1,6 @@
+02:50:31 debut diff 1 textes 1 variantes 1 structures
+02:50:31 texte TC05 fini t=0 s
+02:50:43 debut diff 1 textes 1 variantes 1 structures
+02:50:43 texte TC05 fini t=0 s
+02:50:51 debut diff 1 textes 1 variantes 1 structures
+02:50:51 texte TC05 fini t=0 s

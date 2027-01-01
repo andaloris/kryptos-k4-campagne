@@ -1,0 +1,10 @@
+texte	variante	cycles	nb_coherents
+TC01	SKS flux@1 V ea+ eb+	7	2
+TC01	SKS flux@1 V ea+ eb+	8	1
+TC01	SKS flux@1 V ea+ eb+	10	1
+TC01	SKS flux@1 V ea+ eb+	14	1
+TC02	KKS flux@1 V ea+ eb+	8	3
+TC02	KKS flux@2 V ea+ eb+	8	3
+TC02	KKS flux@2 B ea- eb+	8	3
+TC03	SKS flux@3 W ea+ eb-	7	1
+TC04	KSK flux@1 B ea+ eb-	7	1

@@ -1,0 +1,33 @@
+transpositions distinctes : 202376 (202793 nominales)
+textes : 42 (dont 4 trop courts), fenetres de 97 lettres distinctes : 17430
+TEMOIN E29-T1 : audit W11-V T1 (secret dans secrets_E29.txt)
+  chiffre AADKAGAWYUAZLMVGOJBIEJEAWKQJWVDZFOTLXMISDOPWMXFRLQFRMCFRJCVVVKEJSBHFNGWYTTWNFTPIBAALKCAIPQSRPAOPQ
+  temoin_E29-T1 : 40000/202376 transpositions, 3 s
+  temoin_E29-T1 : 80000/202376 transpositions, 7 s
+  temoin_E29-T1 : 120000/202376 transpositions, 10 s
+  temoin_E29-T1 : 160000/202376 transpositions, 14 s
+  temoin_E29-T1 : 200000/202376 transpositions, 17 s
+  temoin_E29-T1 : 202376/202376 transpositions, 17 s
+temoin_E29-T1 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 17 s
+  1re lettre juste : 1641365874 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:2071923(att 2315710,46) 4:80341(att 89065,79) 5:3487(att 3425,61) 6:341(att 131,75) 7:18(att 5,07) 8:10(att 0,19) 9:127(att 0,01) 10:6(att 0,00) 11:7(att 0,00) 12:5(att 0,00) 13:90(att 0,00) 14:3(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:4(att 0,00)
+  HISTOGRAMME temoin_E29-T1 : 0 1577726601 61482911 2071923 80341 3487 341 18 10 127 6 7 5 90 3 0 0 0 0 0 0 0 0 0 4
+  maximum : 24 lettres sur 24 ; passages 24/24 : 4
+  TROUVE : colonnes w=8 ordre=1,2,3,7,5,0,4,6 sens=0 T | Beau/KRY | cle indexee par clair | fenetre tab:cols_body|rev@536
+TEMOIN E29-T1 : RETROUVE (4 passage(s))
+TEMOIN E29-T2 : audit W11-V T2
+  chiffre UPZZWWMONXFGPDVZQAXBOIPLAKWLQTAHPNHTXCBUZEASMOSFLKDKWPCONNPCZHPLDWNWTAKYULNDTSKMESFLPWPQWPDCZACOY
+  temoin_E29-T2 : 40000/202376 transpositions, 3 s
+  temoin_E29-T2 : 80000/202376 transpositions, 6 s
+  temoin_E29-T2 : 120000/202376 transpositions, 9 s
+  temoin_E29-T2 : 160000/202376 transpositions, 13 s
+  temoin_E29-T2 : 200000/202376 transpositions, 16 s
+  temoin_E29-T2 : 202376/202376 transpositions, 16 s
+temoin_E29-T2 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 16 s
+  1re lettre juste : 1652949456 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:2983918(att 2315710,46) 4:109280(att 89065,79) 5:2271(att 3425,61) 6:1835(att 131,75) 7:42(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:1(att 0,00)
+  HISTOGRAMME temoin_E29-T2 : 0 1587796144 62055965 2983918 109280 2271 1835 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+  TROUVE : colonnes w=5 ordre=1,0,2,4,3 sens=0 T | Var/std | cle indexee par chiffre | fenetre morse:E_0123456|rev@6
+TEMOIN E29-T2 : RETROUVE (1 passage(s))
+TEMOINS : tous retrouves (2/2)

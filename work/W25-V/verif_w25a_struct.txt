@@ -1,0 +1,4 @@
+Tableau sans texte, session principale contre work/W25-A/str_<lot>_struct.tsv -- 19/12/2026 11:11:25
+familles : routes 14760, rotations doubles 33722
+L1 : 995473440 couples, 63710300160 systemes, v minimum 8 ; lignes (job, periode, v) identiques 207, ecarts 0
+L2 : 1137173284 couples, 72779090176 systemes, v minimum 8 ; lignes (job, periode, v) identiques 105, ecarts 0

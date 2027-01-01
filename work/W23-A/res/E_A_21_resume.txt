@@ -1,0 +1,8 @@
+lot A AC L2 1-96 ; duree 0.7 s ; 04:47:48
+place a : cellules testees 73728
+  cellules coherentes : K4 62380 ; melanges min 62085 max 62517 (M08)
+  v : K4 coherent (toutes) / K4 coherent en cellule testable (<= 1 melange) / K4 seul (0 melange) / melanges max
+   v=0 : 61747 / 10 / 1 / 61915
+   v=1 : 573 / 85 / 52 / 616
+   v=2 : 60 / 4 / 1 / 76
+  liste K4 (v >= 3) : 0 cellules

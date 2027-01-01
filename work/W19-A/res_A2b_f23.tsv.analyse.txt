@@ -1,0 +1,9 @@
+fichier res_A2b_f23.tsv ; cellules=3360 ; cellules avec au moins un texte coherent=2 ; cellules a >=2 melanges coherents=0 ; TESTABLES=3360
+K4 coherent : 0 cellules ; dont testables 0 ; dont testables avec v>=8 : 0
+K4 coherent, par nombre de melanges coherents dans la cellule : {} ; v>=8 seulement : {}
+ALERTES K4 (v>=8, aucun melange) : 0
+melanges : cellules coherentes min-max = 0-1 ; avec v>=8 min-max = 0-1
+puissance : alertes par melange (contre les 19 autres) : 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 ; moyenne 0.1 ; max 1 ; K4 : 0
+alertes par tranche de v (K4 | melanges moyenne, max) : 8-15: 0 | 0.0, 0 ; 16-23: 0 | 0.0, 0 ; 24-31: 0 | 0.0, 0 ; 32-47: 0 | 0.0, 0 ; 48-200: 0 | 0.1, 1
+alertes par famille (K4 | melanges moyenne, max) : trif: 0 | 0.1, 1
+K4 coherent total 0 vs melanges 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0

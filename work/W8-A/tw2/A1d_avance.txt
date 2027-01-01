@@ -1,0 +1,2 @@
+A1 A1d.txt fini en 2 s
+A1 A1d.txt fini en 1 s

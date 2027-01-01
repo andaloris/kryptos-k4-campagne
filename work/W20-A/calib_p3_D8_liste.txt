@@ -1,0 +1,2 @@
+DICT:8-8	P3A|T=kry|form=C-k|p=8|ph=0|sq=6	S01	BEASTISH	TYU.../ZCKQRF/.MX..A/JN..DE/HLSIWP/OG..B.
+DICT:8-8	P3B|T=std|form=k-P|p=8|ph=1|sq=6	S01	BRANDERS	ALWOC./TERSZB/DIM.X./GFPKQU/...VJ./....N.

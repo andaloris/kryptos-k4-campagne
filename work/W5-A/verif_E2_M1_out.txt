@@ -1,0 +1,1 @@
+E2-3 M1 alpha=STD p=48 L=None s=None : programme -> coherent=True injectif=True log10(1/FP)=0.0 ; autres parametres coherents testables : 0 / 96

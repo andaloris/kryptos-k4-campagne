@@ -1,0 +1,3 @@
+D_p1_g34_P_RKRK_0	P RK,RK	cellule trouvee True	melanges coherents dans la cellule 0	testable True	lettres relues 59 fausses 0	v(K4-texte) ok	retrouve True
+D_p1_g62_P_RKRK_1	P RK,RK	cellule trouvee True	melanges coherents dans la cellule 0	testable True	lettres relues 62 fausses 0	v(K4-texte) ok	retrouve True
+TOTAL temoins 2 retrouves 2 ; testables 2 dont retrouves 2

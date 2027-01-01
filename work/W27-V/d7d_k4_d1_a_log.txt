@@ -1,0 +1,9 @@
+verif_d7_d.js delta 1 run textes 0-6 de work/W13-K/textes_nul.txt ; flux RK 17430 (plage 0-17430) ; structures a effB >= 6 : 72 ; systemes par texte 271071360 -- 19/12/2026 13:10:12
+K4 : 3 systemes coherents {"6":3} (148 s)
+M01 : 0 systemes coherents {} (270 s)
+M02 : 0 systemes coherents {} (411 s)
+M03 : 0 systemes coherents {} (556 s)
+M04 : 0 systemes coherents {} (697 s)
+M05 : 0 systemes coherents {} (866 s)
+M06 : 0 systemes coherents {} (1029 s)
+duree 1029 s

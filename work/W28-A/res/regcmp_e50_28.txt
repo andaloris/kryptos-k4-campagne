@@ -1,0 +1,1 @@
+E50 lot 2 (melanges W6-F = textes_nul) : lignes (type,p) comparees 28 ; ecarts sur cellules, testables, min/moy/max des melanges : 0

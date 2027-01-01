@@ -1,0 +1,4 @@
+mel13	A4 AC>AP	AC:std Vig L2=64 AP:KA Var L1=6	retrait	retrait:20	verifs=3	4.2
+mel13	A4 AP>AC	AP:KA Vig L1=7 AC:KA Vig L2=68	retrait	retrait:13,20	verifs=3	4.2
+mel13	A4 AC>AP	AC:std Vig L2=25 AP:KA Vig L1=16	retrait	retrait:23	verifs=3	4.2
+mel13	A4 AP>AC	AP:std Beau L1=48 AC:KA Beau L2=51	retrait	retrait:1	verifs=3	4.2

@@ -1,0 +1,10 @@
+B_a_L1_w0	B	vexp=11	vu=11	RETROUVE flux#0	0.0 s ; lecture 64 lettres dont 0 fausses, unique=False, note -6.83 (7 fenetres)
+B_a_L12_w8715	B	vexp=2	vu=2	RETROUVE flux#8715	0.0 s ; lecture 60 lettres dont 18 fausses, unique=False, note -6.29 (6 fenetres)
+B_a_L52_w17429	B	vexp=0	vu=0	RETROUVE flux#17429	0.0 s ; lecture 5 lettres dont 1 fausses, unique=False, note -99.00 (0 fenetres)
+B_b_L1_w0	B	vexp=11	vu=11	RETROUVE flux#0	0.0 s ; lecture 59 lettres dont 0 fausses, unique=False, note -6.90 (7 fenetres)
+B_b_L12_w8715	B	vexp=2	vu=2	RETROUVE flux#8715	0.0 s ; lecture 57 lettres dont 20 fausses, unique=False, note -6.69 (6 fenetres)
+B_b_L52_w17429	B	vexp=0	vu=0	RETROUVE flux#17429	0.0 s ; lecture 4 lettres dont 0 fausses, unique=False, note -99.00 (0 fenetres)
+B_c_L1_w0	B	vexp=9	vu=9	RETROUVE flux#0	0.0 s ; lecture 64 lettres dont 0 fausses, unique=False, note -8.12 (9 fenetres)
+B_c_L12_w8715	B	vexp=2	vu=2	RETROUVE flux#8715	0.0 s ; lecture 56 lettres dont 7 fausses, unique=False, note -5.47 (5 fenetres)
+B_c_L52_w17429	B	vexp=0	vu=0	RETROUVE flux#17429	0.1 s ; lecture 3 lettres dont 0 fausses, unique=False, note -99.00 (0 fenetres)
+temoins 9 ; retrouves 9

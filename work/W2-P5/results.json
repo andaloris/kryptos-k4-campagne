@@ -1,0 +1,943 @@
+{
+ "LA": 282234,
+ "LB": 279999,
+ "alignments": 1124082,
+ "passage": {
+  "lenA": 1000,
+  "lenB": 1000,
+  "lev": 6,
+  "k3_common": [
+   "SLOWLYDESP",
+   "THEREMAINSOFPASSAGEDEBRISTHATENCUMBEREDTHELOWERPARTOFTHEDOORWAYW",
+   "VEDWITHTREMBLINGHANDSIMADEATINYBREACHINTHEUPPERLEFTHANDCORNER",
+   "ANDTHENWIDENINGTHEHOLEALITTLEIINSERTEDTHECANDLEANDPEEREDIN",
+   "THEHOTAIRESCAPINGFROMTHECHAMBERCAUS",
+   "EFLAMETOFLICKERBUTPRESENTLY",
+   "DETAILSOFTHEROOMWITHINEMERGED",
+   "FROMTHEMIST",
+   "CANYOUSEEANYTHING"
+  ],
+  "k3len": 335
+ },
+ "planted": [
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "std/Vig",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "std/Beau",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "std/Var",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "kry/Vig",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "kry/Beau",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "kry/Var",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=std,C=kry,K=std/Vig",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=std,C=kry,K=std/Beau",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=std,C=kry,K=std/Var",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=std,C=kry,K=kry/Vig",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=std,C=kry,K=kry/Beau",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=std,C=kry,K=kry/Var",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=kry,C=std,K=std/Vig",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=kry,C=std,K=std/Beau",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=kry,C=std,K=std/Var",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=kry,C=std,K=kry/Vig",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=kry,C=std,K=kry/Beau",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "fwd",
+   "variant": "P=kry,C=std,K=kry/Var",
+   "off": 137972,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "C",
+   "dir": "fwd",
+   "variant": "std/C-P",
+   "off": 137972,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "C",
+   "dir": "fwd",
+   "variant": "std/C+P",
+   "off": 137972,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "C",
+   "dir": "fwd",
+   "variant": "kry/C-P",
+   "off": 137972,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "C",
+   "dir": "fwd",
+   "variant": "kry/C+P",
+   "off": 137972,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "std/Vig",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "std/Beau",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "std/Var",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "kry/Vig",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "kry/Beau",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "kry/Var",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=std,C=kry,K=std/Vig",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=std,C=kry,K=std/Beau",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=std,C=kry,K=std/Var",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=std,C=kry,K=kry/Vig",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=std,C=kry,K=kry/Beau",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=std,C=kry,K=kry/Var",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=kry,C=std,K=std/Vig",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=kry,C=std,K=std/Beau",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=kry,C=std,K=std/Var",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=kry,C=std,K=kry/Vig",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=kry,C=std,K=kry/Beau",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "AB",
+   "dir": "rev",
+   "variant": "P=kry,C=std,K=kry/Var",
+   "off": 85474,
+   "found": true,
+   "hits24": 1
+  },
+  {
+   "kind": "C",
+   "dir": "rev",
+   "variant": "std/C-P",
+   "off": 85474,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "C",
+   "dir": "rev",
+   "variant": "std/C+P",
+   "off": 85474,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "C",
+   "dir": "rev",
+   "variant": "kry/C-P",
+   "off": 85474,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  },
+  {
+   "kind": "C",
+   "dir": "rev",
+   "variant": "kry/C+P",
+   "off": 85474,
+   "found": true,
+   "nCompat": 1,
+   "foundBij": true
+  }
+ ],
+ "nAB": 20233476,
+ "nC": 4496328,
+ "real": {
+  "bestOverall": [
+   [
+    "std/Vig",
+    7,
+    "A_fwd@15385,69016"
+   ],
+   [
+    "std/Beau",
+    8,
+    "A_rev@70073"
+   ],
+   [
+    "std/Var",
+    6,
+    "A_fwd@96445,161613,271216"
+   ],
+   [
+    "kry/Vig",
+    8,
+    "A_fwd@191341"
+   ],
+   [
+    "kry/Beau",
+    8,
+    "A_rev@229616"
+   ],
+   [
+    "kry/Var",
+    7,
+    "A_rev@21266"
+   ],
+   [
+    "P=std,C=kry,K=std/Vig",
+    8,
+    "A_fwd@271154"
+   ],
+   [
+    "P=std,C=kry,K=std/Beau",
+    8,
+    "A_rev@179964"
+   ],
+   [
+    "P=std,C=kry,K=std/Var",
+    8,
+    "A_rev@96731,212888,227852"
+   ],
+   [
+    "P=std,C=kry,K=kry/Vig",
+    7,
+    "A_rev@120515"
+   ],
+   [
+    "P=std,C=kry,K=kry/Beau",
+    7,
+    "A_rev@151516"
+   ],
+   [
+    "P=std,C=kry,K=kry/Var",
+    7,
+    "A_fwd@59107"
+   ],
+   [
+    "P=kry,C=std,K=std/Vig",
+    9,
+    "A_rev@234991"
+   ],
+   [
+    "P=kry,C=std,K=std/Beau",
+    6,
+    "A_rev@150108"
+   ],
+   [
+    "P=kry,C=std,K=std/Var",
+    7,
+    "A_fwd@64122,142253,202650"
+   ],
+   [
+    "P=kry,C=std,K=kry/Vig",
+    8,
+    "A_rev@85873,154800,185604"
+   ],
+   [
+    "P=kry,C=std,K=kry/Beau",
+    6,
+    "A_fwd@164028,167463"
+   ],
+   [
+    "P=kry,C=std,K=kry/Var",
+    7,
+    "A_fwd@36648,163172"
+   ]
+  ],
+  "maxAll": 9,
+  "hiScores": [
+   [
+    "A_rev",
+    "P=kry,C=std,K=std/Vig",
+    234991,
+    9
+   ],
+   [
+    "B_rev",
+    "P=kry,C=std,K=std/Vig",
+    234491,
+    9
+   ]
+  ],
+  "pMaxAll_binom": 1.4216558822183247e-7,
+  "bonferroni": 0.9436686590525813,
+  "histAB": [
+   8629658,
+   7359935,
+   3142050,
+   886326,
+   182168,
+   29172,
+   3722,
+   403,
+   40,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "expHist": [
+   7893513.488226427,
+   7577772.948697371,
+   3485775.5564007913,
+   1022494.1632108986,
+   214723.7742742888,
+   34355.803883886205,
+   4351.735158625586,
+   447.6070448872031,
+   38.04659881541228,
+   2.7055359157626504,
+   0.16233215494575898,
+   0.00826418243360228,
+   0.0003581145721227654,
+   0.000013222691893763645,
+   4.1557031666114325e-7,
+   1.108187511096382e-8,
+   2.4934218999668593e-10,
+   4.69350004699644e-12,
+   7.301000073105576e-14,
+   9.222315881817568e-16,
+   9.22231588181757e-18,
+   7.02652638614672e-20,
+   3.832650756080028e-22,
+   1.333095915158271e-24,
+   2.221826525263785e-27
+  ],
+  "C": [
+   {
+    "name": "std/C-P",
+    "compat": 0,
+    "compatBij": 0,
+    "minViol": 2,
+    "violHist": [
+     0,
+     0,
+     4,
+     14,
+     213,
+     1810,
+     11273,
+     46258,
+     126144,
+     232707,
+     284716,
+     235247,
+     128106,
+     45111
+    ]
+   },
+   {
+    "name": "std/C+P",
+    "compat": 0,
+    "compatBij": 0,
+    "minViol": 2,
+    "violHist": [
+     0,
+     0,
+     2,
+     43,
+     521,
+     4128,
+     21491,
+     72458,
+     169781,
+     263727,
+     276647,
+     192488,
+     89693,
+     27178
+    ]
+   },
+   {
+    "name": "kry/C-P",
+    "compat": 0,
+    "compatBij": 0,
+    "minViol": 2,
+    "violHist": [
+     0,
+     0,
+     2,
+     11,
+     127,
+     1357,
+     9219,
+     40576,
+     117615,
+     224746,
+     286701,
+     243883,
+     135855,
+     49733
+    ]
+   },
+   {
+    "name": "kry/C+P",
+    "compat": 0,
+    "compatBij": 0,
+    "minViol": 2,
+    "violHist": [
+     0,
+     0,
+     2,
+     12,
+     206,
+     1653,
+     10675,
+     44284,
+     121834,
+     228078,
+     284652,
+     238665,
+     132541,
+     48060
+    ]
+   }
+  ]
+ },
+ "shuf": [
+  {
+   "seed": 1,
+   "windows": 282138,
+   "bestAB": 8,
+   "compat": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "minViol": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "violHist": [
+    [
+     0,
+     0,
+     1,
+     4,
+     42,
+     504,
+     2775,
+     10781,
+     28792,
+     53388,
+     68334,
+     60589
+    ],
+    [
+     0,
+     0,
+     2,
+     14,
+     186,
+     1293,
+     5719,
+     18116,
+     41259,
+     63071,
+     67433,
+     49802
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     29,
+     346,
+     2188,
+     9191,
+     25819,
+     50699,
+     68166,
+     62842
+    ],
+    [
+     0,
+     0,
+     1,
+     4,
+     44,
+     453,
+     2523,
+     10162,
+     27270,
+     51960,
+     68245,
+     61419
+    ]
+   ]
+  },
+  {
+   "seed": 2,
+   "windows": 282138,
+   "bestAB": 9,
+   "compat": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "minViol": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "violHist": [
+    [
+     0,
+     0,
+     2,
+     6,
+     66,
+     519,
+     2831,
+     10601,
+     29240,
+     53435,
+     68904,
+     60297
+    ],
+    [
+     0,
+     0,
+     1,
+     14,
+     191,
+     1253,
+     5758,
+     18549,
+     40996,
+     63569,
+     67383,
+     49722
+    ],
+    [
+     0,
+     0,
+     1,
+     6,
+     35,
+     361,
+     2292,
+     9056,
+     26119,
+     50879,
+     68336,
+     62815
+    ],
+    [
+     0,
+     0,
+     0,
+     6,
+     43,
+     498,
+     2515,
+     9928,
+     27810,
+     52489,
+     68157,
+     61640
+    ]
+   ]
+  },
+  {
+   "seed": 3,
+   "windows": 282138,
+   "bestAB": 10,
+   "compat": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "minViol": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "violHist": [
+    [
+     0,
+     0,
+     0,
+     6,
+     57,
+     508,
+     2652,
+     10713,
+     28471,
+     53079,
+     68199,
+     60997
+    ],
+    [
+     0,
+     0,
+     0,
+     13,
+     161,
+     1165,
+     5645,
+     18149,
+     40414,
+     63094,
+     67600,
+     50275
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     32,
+     337,
+     2273,
+     9007,
+     25649,
+     49737,
+     68083,
+     63572
+    ],
+    [
+     0,
+     0,
+     0,
+     3,
+     31,
+     416,
+     2507,
+     9838,
+     27357,
+     51596,
+     68203,
+     61875
+    ]
+   ]
+  },
+  {
+   "seed": 4,
+   "windows": 282138,
+   "bestAB": 8,
+   "compat": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "minViol": [
+    3,
+    2,
+    3,
+    3
+   ],
+   "violHist": [
+    [
+     0,
+     0,
+     0,
+     4,
+     50,
+     477,
+     2862,
+     10932,
+     28835,
+     52926,
+     68556,
+     60841
+    ],
+    [
+     0,
+     0,
+     1,
+     16,
+     184,
+     1253,
+     5706,
+     18371,
+     40570,
+     63659,
+     67686,
+     49516
+    ],
+    [
+     0,
+     0,
+     0,
+     6,
+     47,
+     385,
+     2142,
+     9225,
+     25785,
+     50992,
+     67802,
+     62993
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     60,
+     431,
+     2659,
+     10030,
+     27478,
+     52139,
+     68002,
+     61627
+    ]
+   ]
+  }
+ ]
+}

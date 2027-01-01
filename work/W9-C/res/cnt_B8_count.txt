@@ -1,0 +1,1 @@
+B8 | {RK,W} | parametres 2112 | systemes_uniques 480 | testables(lfp>=4 base ou delta) 480 | non_testables 0 | parametres_testables 2112 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,0,0,0,0,480 | duree_s 1

@@ -1,0 +1,18 @@
+﻿Graphe : 5 composantes, 22 aretes d'arbre, 2 aretes hors arbre, 30 paires d'injectivite, vecteur P 8, vecteur C 9
+Alphabets : 58128 ; vecteurs P distincts 54972, C distincts 40262
+b=12 amorces=938141712 survivants_libres=423703 taux=4,52E-004 survivants_motcle_cumul=0 t=204s
+b=13 amorces=135954923 survivants_libres=61075 taux=4,49E-004 survivants_motcle_cumul=0 t=232s
+b=14 amorces=227044244 survivants_libres=94601 taux=4,17E-004 survivants_motcle_cumul=0 t=278s
+b=15 amorces=366126975 survivants_libres=163708 taux=4,47E-004 survivants_motcle_cumul=0 t=348s
+b=16 amorces=572662016 survivants_libres=257380 taux=4,49E-004 survivants_motcle_cumul=0 t=456s
+b=17 amorces=871969355 survivants_libres=393225 taux=4,51E-004 survivants_motcle_cumul=0 t=623s
+b=18 amorces=72025524 survivants_libres=34188 taux=4,75E-004 survivants_motcle_cumul=0 t=637s
+b=19 amorces=99318681 survivants_libres=44539 taux=4,48E-004 survivants_motcle_cumul=0 t=656s
+b=20 amorces=134736400 survivants_libres=62473 taux=4,64E-004 survivants_motcle_cumul=0 t=683s
+b=21 amorces=180108369 survivants_libres=82065 taux=4,56E-004 survivants_motcle_cumul=0 t=718s
+b=22 amorces=237557364 survivants_libres=109905 taux=4,63E-004 survivants_motcle_cumul=0 t=764s
+b=23 amorces=309529009 survivants_libres=138161 taux=4,46E-004 survivants_motcle_cumul=0 t=824s
+b=24 amorces=398822976 survivants_libres=182074 taux=4,57E-004 survivants_motcle_cumul=0 t=903s
+b=25 amorces=508625625 survivants_libres=225675 taux=4,44E-004 survivants_motcle_cumul=0 t=1012s
+b=26 amorces=642544084 survivants_libres=290172 taux=4,52E-004 survivants_motcle_cumul=0 t=1186s
+TOTAL amorces=5695167257 libres=2562944 motcle=0

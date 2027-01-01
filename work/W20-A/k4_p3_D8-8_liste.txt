@@ -1,0 +1,2 @@
+DICT:8-8	P3A|T=std|form=C-k|p=8|ph=1|sq=6	K4	MULTIPEL	HIZA../Y.SGTJ/E.MQ../CXB.D./VLKNWR/U..FO.
+DICT:8-8	P3A|T=std|form=k-C|p=8|ph=0|sq=6	K4	SPHERIER	ATX.RS/HV..P./E...U./YZN..I/CDWKFL/....OM

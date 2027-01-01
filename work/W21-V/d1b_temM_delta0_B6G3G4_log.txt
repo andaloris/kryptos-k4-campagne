@@ -1,0 +1,16 @@
+verif_d1_b.js delta=0 lots=B6,G3,G4 textes=work/W21-V/d1b_temoins_m1.txt -- 19/12/2026 02:44:08
+fenetres distinctes 17430 (attendu 17430) ; flux Gromark 222200 engendres, 221082 distincts (attendu 222200 et 221082)
+verifications par periode : 1:23 2:22 3:21 4:20 5:19 6:18 7:17 8:16 9:15 10:14 11:13 12:12 13:11 14:11 15:9 16:8 17:7 18:7 19:9 20:11
+B6 : systemes par texte a 1 verification ou plus 48605995200, a 6 ou plus 48605995200 (2 s)
+    temoin D1BM1 : rien
+    temoin D1BM2 : rien
+    temoin D1BM3 : rien
+G3 : systemes par texte a 1 verification ou plus 1233106963200, a 6 ou plus 1233106963200 (13 s)
+    temoin D1BM1 : 7:4
+    temoin D1BM2 : 7:9
+    temoin D1BM3 : 7:10
+G4 : systemes par texte a 1 verification ou plus 7820324742720, a 6 ou plus 7820324742720 (13 s)
+    temoin D1BM1 : 7:22
+    temoin D1BM2 : 7:25
+    temoin D1BM3 : 7:10 8:3
+Duree : 13 s

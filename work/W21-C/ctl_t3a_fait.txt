@@ -1,0 +1,1 @@
+t3a textes 1 variantes 108 fenetres 250 vmin 1 t=7 s ; CONTROLE naif 260439 contre rencontre au milieu 260439

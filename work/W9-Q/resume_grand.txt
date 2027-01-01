@@ -1,0 +1,23 @@
+Grande liste : chiffrés faits 21/21 (simple), 21/21 (QIV)
+flux	K4 coherents (>=4 verifs)	melanges moyenne (min-max)	rang K4	meilleur clair K4	melanges (min a max)
+QIII-D	20	129.5 (34-457)	21/21	-6.94	-7.03 a -6.10
+QIII-S	63	176.2 (48-844)	19/21	-7.06	-6.92 a -5.50
+QI-std-D	63	224.7 (8-1229)	16/21	-7.95	-7.34 a -5.27
+QI-std-S	348	146.3 (12-595)	3/21	-6.10	-7.50 a -5.39
+QI-KRY-D	278	226.8 (2-1749)	3/21	-5.97	-7.69 a -5.91
+QI-KRY-S	27	219.4 (27-1402)	20/21	-7.40	-7.77 a -5.43
+QII-std-D	195	293.7 (2-2020)	6/21	-6.69	-8.34 a -6.06
+QII-std-S	4	178.6 (0-1276)	16/21	-6.93	-99.00 a -5.95
+QII-KRY-D	4	138.2 (0-1456)	16/21	-7.34	-99.00 a -6.11
+QII-KRY-S	40	65.3 (0-369)	7/21	-6.77	-99.00 a -5.95
+QIV D >=6 verifs	K4 78368	melanges 37945.2 (1220-77356)	rang 1/21
+QIV D >=8 verifs	K4 61	melanges 84.3 (13-505)	rang 9/21
+QIV S >=6 verifs	K4 34849	melanges 40757.5 (1093-79462)	rang 15/21
+QIV S >=8 verifs	K4 38	melanges 100.8 (6-543)	rang 16/21
+QIV meilleur clair fixe (>= 8 verifs) : K4 -5.35 ; melanges -7.82 a -4.92
+K4, 5 meilleurs clairs fixes :
+  QI-KRY-D 48 5 0 4 WHITEWORM/1 -5.969 18 15 ...............MNKIRCEASTBORTHEAST.............................BERLINCLOCKALFALRPG...............
+  QI-KRY-D 48 5 0 4 WHITEHORN/1 -6.069 18 15 ...............NMKIRWEASTBORTHEAST.............................BERLINCLOCKALFALRPG...............
+  QI-std-S 49 17 0 4 VERSACHLICHEN/2 -6.100 12 15 ..............ZUN.VEFEASTNORTHEAST.............................BER.INCLOCKSDUDDOFQS..............
+  QI-std-S 49 16 0 4 VERSACHLICHEN/2 -6.310 13 15 ..............ZU.JVEFEASTNORTHEAST.............................BE.LINCLOCKSDUDDOFQS..............
+  QI-std-S 49 18 0 4 VERSACHLICHEN/2 -6.418 12 15 ..............ZUNJ.EFEASTNORTHEAST.............................BERL.NCLOCKSDUDDOFQS..............

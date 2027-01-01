@@ -1,0 +1,20 @@
+en-tete de D1_k4.tsv : flux_ou_p | tab_ou_d | ... | v | melanges_coherents
+K4, place c, cellules a 4 verifications ou plus, par (tableau, L, s, e, v) :
+  tableau 0 L=10 s=1 e=-1 v=4 : 1
+  tableau 0 L=8 s=1 e=-1 v=4 : 1
+  tableau 0 L=8 s=1 e=1 v=4 : 2
+  tableau 0 L=8 s=1 e=1 v=5 : 1
+  tableau 0 L=9 s=1 e=-1 v=4 : 51
+  tableau 0 L=9 s=1 e=-1 v=5 : 4
+  tableau 0 L=9 s=1 e=1 v=4 : 55
+  tableau 0 L=9 s=1 e=1 v=5 : 3
+  tableau 1 L=10 s=1 e=-1 v=4 : 1
+  tableau 1 L=10 s=1 e=1 v=4 : 1
+  tableau 1 L=9 s=1 e=-1 v=4 : 11
+  tableau 1 L=9 s=1 e=1 v=4 : 7
+calibrage 1 (permutations de K4), cellules a 4 ou plus : K4 138 ; 100 textes nuls : minimum 1, mediane 19, maximum 91 ; atteignent K4 : 0
+calibrage 1 (permutations de K4), cellules a exactement 3 : K4 1191 ; 100 textes nuls : minimum 125, mediane 490, maximum 1157 ; atteignent K4 : 0
+calibrage 1 (permutations de K4), cellules a exactement 5 : K4 8 ; 100 textes nuls : minimum 0, mediane 0, maximum 9 ; atteignent K4 : 1
+calibrage 2 (lettres chiffrees des cribs gardees), cellules a 4 ou plus : K4 138 ; 100 textes nuls : minimum 7, mediane 42, maximum 143 ; atteignent K4 : 1
+calibrage 2 (lettres chiffrees des cribs gardees), cellules a exactement 3 : K4 1191 ; 100 textes nuls : minimum 297, mediane 730, maximum 1600 ; atteignent K4 : 10
+calibrage 2 (lettres chiffrees des cribs gardees), cellules a exactement 5 : K4 8 ; 100 textes nuls : minimum 0, mediane 1, maximum 13 ; atteignent K4 : 7

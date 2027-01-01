@@ -1,0 +1,28 @@
+B1a (B1) RETROUVE attendu [G5+GR S-E+ std/KA base GR1_4713] ; 29 ligne(s) a ces alphabets, 1 conforme(s), lfp 25.5 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B1b (B1) RETROUVE attendu [G6+GR S+E- KA/std retrait:10 GR2_50826] ; 12841 ligne(s) a ces alphabets, 1 conforme(s), lfp 22.6 ; clair fixe, 1 lettre(s) differente(s) du clair de controle
+B1c (B1) RETROUVE attendu [G4+GR S-E+ std/std delta:1 GR1_936] ; 6420 ligne(s) a ces alphabets, 1 conforme(s), lfp 26.9 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B2a (B2) RETROUVE attendu [G5+RK S+E+ std/KA/KA base pt:K2cor@40] ; 7 ligne(s) a ces alphabets, 1 conforme(s), lfp 25.5 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B2b (B2) RETROUVE attendu [G7+RK S-E+ KA/KA/std retrait:16 pt:K3|rev@12] ; 10 ligne(s) a ces alphabets, 1 conforme(s), lfp 21.2 ; clair fixe, 1 lettre(s) differente(s) du clair de controle
+B2c (B2) RETROUVE attendu [G4+RK S-E+ std/std/std delta:-1 pt:K123cor|rev@100] ; 12 ligne(s) a ces alphabets, 1 conforme(s), lfp 26.9 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B6a (B6) RETROUVE attendu [W(L3,mots2,s9)+GR S+E+ std/KA base GR1_26] ; 28 ligne(s) a ces alphabets, 1 conforme(s), lfp 29.7
+B6b (B6) RETROUVE attendu [W(L2,mot1,s4)+GR S+E- KA/KA retrait:4 GR2_7133] ; 24 ligne(s) a ces alphabets, 1 conforme(s), lfp 29.7
+B6c (B6) RETROUVE attendu [W(L4,mots2,s6)+GR S+E+ std/std delta:1 GR1_81259] ; 7 ligne(s) a ces alphabets, 1 conforme(s), lfp 28.3
+B8a (B8) RETROUVE attendu [W(L3,mot1,s8)+RK S+E+ KA/std/std base pt:K2cor|rev@7] ; 20 ligne(s) a ces alphabets, 1 conforme(s), lfp 29.7
+B8b (B8) RETROUVE attendu [W(L2,mots2,s11)+RK S-E+ std/KA/KA retrait:18 ct:K2|rev@50] ; 32 ligne(s) a ces alphabets, 1 conforme(s), lfp 29.7
+B8c (B8) RETROUVE attendu [W(L5,mots2,s3)+RK S-E+ KA/KA/KA delta:-1 ct:K123@3] ; 6 ligne(s) a ces alphabets, 1 conforme(s), lfp 26.9
+B7a (B7) RETROUVE attendu [GRID(w6,o2)+GR S-E+ std/std base GR1_3940] ; 5158 ligne(s) a ces alphabets, 1 conforme(s), lfp 18.4
+B7b (B7) RETROUVE attendu [GRID(w5,o1)+GR S-E- KA/std retrait:8 GR2_627] ; 6299 ligne(s) a ces alphabets, 1 conforme(s), lfp 18.4
+B7c (B7) RETROUVE attendu [GRID(w4,o3)+GR S+E- std/KA delta:1 GR1_18557] ; 7956 ligne(s) a ces alphabets, 1 conforme(s), lfp 18.4
+B9a (B9) RETROUVE attendu [GRID(w5,o0)+RK S+E+ std/KA/KA base pt:K123eng@21] ; 168 ligne(s) a ces alphabets, 1 conforme(s), lfp 19.8
+B9b (B9) RETROUVE attendu [GRID(w6,o4)+RK S-E+ KA/KA/std retrait:1 pt:K2eng|rev@33] ; 1100 ligne(s) a ces alphabets, 1 conforme(s), lfp 18.4
+B9c (B9) RETROUVE attendu [GRID(w3,o1)+RK S-E+ std/std/std delta:-1 tab:diag_full@60] ; 553 ligne(s) a ces alphabets, 1 conforme(s), lfp 18.4
+B3a (B3) RETROUVE attendu [AP4>GR Vig,Vig std/KA base GR1_4713] ; 3882 ligne(s) a ces alphabets, 1 conforme(s), lfp 28.3 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B3b (B3) RETROUVE attendu [GR>AP5 Var,Beau KA/std retrait:10 GR2_38261] ; 6897 ligne(s) a ces alphabets, 1 conforme(s), lfp 25.5 ; clair fixe, 1 lettre(s) differente(s) du clair de controle
+B3c (B3) RETROUVE attendu [AP3>GR Var,Beau std/std delta:1 GR1_296] ; 2617 ligne(s) a ces alphabets, 1 conforme(s), lfp 29.7 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B4a (B4) RETROUVE attendu [RK>AP4 Vig,Vig KA/std/std base pt:K3@25] ; 195 ligne(s) a ces alphabets, 1 conforme(s), lfp 28.3 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B4b (B4) RETROUVE attendu [AP6>RK Var,Beau std/KA/KA retrait:17 pt:K123eng|rev@70] ; 69 ligne(s) a ces alphabets, 1 conforme(s), lfp 24.1 ; clair fixe, 1 lettre(s) differente(s) du clair de controle
+B4c (B4) RETROUVE attendu [AP5>RK Vig,Var KA/KA/KA delta:-1 ct:K3@9] ; 45 ligne(s) a ces alphabets, 1 conforme(s), lfp 26.9 ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B5a (B5) RETROUVE attendu [GR1_4713|GR2_905 std/KA base GR1_4713|GR2_905] ; 1 ligne(s) a ces alphabets, 1 conforme(s), lfp  ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+B5b (B5) RETROUVE attendu [GR2_3381|GR1_62790 KA/std retrait:6 GR2_3381|GR1_62790] ; 1 ligne(s) a ces alphabets, 1 conforme(s), lfp  ; clair fixe, 1 lettre(s) differente(s) du clair de controle
+B5c (B5) RETROUVE attendu [GR1_84|GR1_2773 std/std delta:1 GR1_84|GR1_2773] ; 1 ligne(s) a ces alphabets, 1 conforme(s), lfp  ; clair fixe, 0 lettre(s) differente(s) du clair de controle
+TEMOINS RETROUVES : 27/27

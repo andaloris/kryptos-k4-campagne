@@ -1,0 +1,10 @@
+debut nuls 10:11:56
+fin nuls 10:14:42
+debut controle b 10:14:52
+fin controle b 10:15:11
+debut familles 10:16:39
+fin familles 10:17:42
+debut diag R14 10:19:29
+fin diag R14 10:19:36
+debut diag R14 bis 10:21:52
+fin diag R14 bis 10:22:00

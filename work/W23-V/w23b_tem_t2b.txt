@@ -1,0 +1,11 @@
+verif_w23b.js lot t2b (m = 2, mode b) -- 19/12/2026 05:20:05
+permutations lues 53268, ecartees (signature deja dans W5-C) 0, groupes distincts 50462 ; cellules par texte 403696
+K4 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (1 s)
+V2A1 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (1 s)
+V2A2 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (1 s)
+V2B1 : cellules 403696, coherentes 1, equations par cellule au minimum 23 ; rail_r=28_off=25_sens=1_direct#1500 pa=kry ac=std ph=1 (1 s)
+V2B2 : cellules 403696, coherentes 1, equations par cellule au minimum 23 ; route_w=31_mk=0_id=6_idx=0_direct#9000 pa=std ac=std ph=0 (1 s)
+V3A1 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (2 s)
+V3A2 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (2 s)
+V3B1 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (2 s)
+V3B2 : cellules 403696, coherentes 0, equations par cellule au minimum 23 (2 s)

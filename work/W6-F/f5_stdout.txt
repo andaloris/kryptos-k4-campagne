@@ -1,0 +1,6 @@
+TEMOIN G-1 (faux, R1 L=5 amorce 64592 STD cote clair signe 1) bon jeu 15 : RETROUVE ; sous la base : non trouve ; autres coherents (bon jeu + base) : 1
+TEMOIN G-2 (omise, R2 L=5 amorce 74307 KRY cote chiffre signe -1) bon jeu 26 : RETROUVE ; sous la base : non trouve ; autres coherents (bon jeu + base) : 1
+TEMOIN G-3 (ajoutee, R1 L=4 amorce 3988 KRY cote clair signe 1) bon jeu 25 : RETROUVE ; sous la base : non trouve ; autres coherents (bon jeu + base) : 1
+TEMOIN G-4 (faux, R2 L=6 amorce 743642 STD cote chiffre signe 1) bon jeu 21 : RETROUVE ; sous la base : non trouve ; autres coherents (bon jeu + base) : 3
+TEMOIN G-5 (faux, R1 L=5 amorce 01770 KRY cote chiffre signe -1) bon jeu 4 : RETROUVE ; sous la base : non trouve ; autres coherents (bon jeu + base) : 1
+TEMOINS Gromark : 5/5

@@ -1,0 +1,5 @@
+# K4 coherents v>=4 (v=4 limite a 200000 lignes, depassement 0)
+M01	a0c+p	c=22	v=4	n=5	AC27+|AC33+|AC70+@g34
+M01	a0c+p	c=22	v=4	n=5	AC27+|AC34+|AC70+@g41
+M01	a0c+p	c=22	v=4	n=5	AC28+|AC34+|AC70+@g47
+K4	a1c+p	c=24	v=4	n=5	AC23-|AC27-|AC69+@g44

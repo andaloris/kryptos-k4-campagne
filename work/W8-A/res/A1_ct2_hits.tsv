@@ -1,0 +1,3 @@
+mel2	A1 N>AC stricte	a_AC=KA Vig a_N=std Vig L=42	retrait	retrait:13,0	neff=10	4.1
+mel2	A1 N>AC arc10	a_AC=KA Vig a_N=KA Beau L=28	retrait	retrait:17	neff=16	5.3
+mel2	A1 N>AC arc10	a_AC=KA Beau a_N=KA Vig L=28	retrait	retrait:17	neff=16	5.3

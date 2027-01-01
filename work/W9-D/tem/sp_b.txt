@@ -1,0 +1,26 @@
+#D2 fam=b mode=base alphabets=[0,2000)
+TEXT	K4	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel1	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel2	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel3	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel4	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel5	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel6	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel7	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel8	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel9	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+TEXT	mel10	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel11	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel12	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel13	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel14	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel15	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel16	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+TEXT	mel17	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel18	exact_distinct=0	one_error_distinct=1	non_testable=0	bug=0
+TEXT	mel19	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+TEXT	mel20	exact_distinct=0	one_error_distinct=0	non_testable=0	bug=0
+HIT	mel9	famb	set0	kind1	rem19	comb4	sgn-1	LP=68	par=8	npar=1	chk=4	alpha=ABFETZEN:ABFETZNCDGHIJKLMOPQRSUVWXY	fixed=29	nq=26	avg=-7,31	clair=....................................................................NFLOCKJTLWALFBVVDECEZEOJWSFES
+HIT	mel16	famb	set0	kind1	rem23	comb0	sgn-1	LP=68	par=20	npar=1	chk=4	alpha=ABGESPECKT:ABGESPCKTDFHIJLMNOQRUVWXYZ	fixed=29	nq=26	avg=-7,62	clair=....................................................................NCLOCTIZMLKELZAKNSWOPUPGHHBFU
+HIT	mel18	famb	set0	kind1	rem19	comb3	sgn-1	LP=68	par=2	npar=1	chk=4	alpha=ABIOTICALLY:ABIOTCLYDEFGHJKMNPQRSUVWXZ	fixed=29	nq=26	avg=-7,91	clair=....................................................................NFLOCKMOWQRGPJXCBEPCGRLMYBCIH
+#FIN

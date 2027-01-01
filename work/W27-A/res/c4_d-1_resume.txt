@@ -1,0 +1,36 @@
+c4 resume delta -1 (base : jeu de 24 lettres ; testable = au plus 1 melange sur 20 coherent dans la cellule)
+
+== O1
+ p	cellules	testables	mortes	K4_coh	K4_coh_test	K4_v>=6	K4_v>=6_test	K4_alerte	rang_K4	mel_min-moy-max
+ 1	1616	1124	1123	236	1	0	0	0	19/21	125-272.6-391
+ 2	1616	1035	1035	345	0	0	0	0	18/21	159-373.4-496
+ 3	1616	978	978	440	0	0	0	0	14/21	363-468.3-572
+ 4	1616	894	893	556	1	0	0	0	11/21	228-542.4-698
+ 5	1616	837	834	601	3	0	0	0	17/21	477-642.5-724
+ 6	1616	435	428	751	7	0	0	0	12/21	673-767.0-1065
+ 7	1616	126	125	937	1	0	0	0	15/21	727-1010.5-1339
+ 8	1616	26	26	1305	0	0	0	0	7/21	1056-1256.0-1459
+ 9	1616	5	5	1434	0	0	0	0	9/21	1085-1367.7-1551
+ 10	1616	0	0	1430	0	0	0	0	15/21	1326-1462.0-1585
+ 11	1616	0	0	1515	0	0	0	0	14/21	1380-1529.3-1584
+ 12	1616	0	0	1578	0	0	0	0	6/21	1448-1538.3-1606
+ alertes (K4 v>=8, 0 melange) : aucune
+
+== O3 (toutes cles)
+ p	cellules	testables	mortes	K4_coh	K4_coh_test	K4_v>=6	K4_v>=6_test	K4_alerte	rang_K4	mel_min-moy-max
+ 1	1616	1174	1172	184	2	0	0	0	20/21	135-227.1-361
+ 2	1616	965	949	513	16	0	0	0	3/21	293-414.4-563
+ 3	1616	856	854	643	2	0	0	0	5/21	537-608.4-699
+ alertes (K4 v>=8, 0 melange) : aucune
+
+== O3 (systemes v>=6 seulement)
+ p	cellules	testables	mortes	K4_coh	K4_coh_test	K4_v>=6	K4_v>=6_test	K4_alerte	rang_K4	mel_min-moy-max
+ 1	1616	1616	1616	0	0	0	0	0	1/21	0-0.0-0
+ 2	1616	1616	1616	0	0	0	0	0	1/21	0-0.0-0
+ 3	1616	1616	1616	0	0	0	0	0	1/21	0-0.0-0
+ alertes (K4 v>=8, 0 melange) : aucune
+
+cellules O1 coherentes mais non resolues (injectivite non decidee, budget 13^d13 > 400000), total sur 21 textes : 176503
+
+v maximal O1 : K4 1 ; melanges 1 1 1 1 1 1 1 0 1 1 1 2 1 1 1 1 1 1 1 1
+v maximal O3 (meilleur v sur les cles) : K4 2 ; melanges 3 2 2 3 2 2 2 2 2 2 3 2 2 2 2 2 3 2 3 2

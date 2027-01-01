@@ -1,0 +1,5 @@
+TG4_1	RETROUVE	v attendu 7 v solveur 7 p 17 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+TG4_2	RETROUVE	v attendu 7 v solveur 7 p 18 lettres fixees 91 erreurs 0 (24 connues justes : 24/24)
+TG4_3	RETROUVE	v attendu 11 v solveur 11 p 20 lettres fixees 65 erreurs 0 (24 connues justes : 24/24)
+TG4_4	RETROUVE	v attendu 23 v solveur 23 p 1 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+BILAN G4 : testables 4, retrouves 4, non testables 0

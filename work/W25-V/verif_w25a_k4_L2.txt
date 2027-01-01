@@ -1,0 +1,7 @@
+Lot L2 ENTIER, session principale : K4, 5 melanges (M01-M05) et mes 4 temoins -- 19/12/2026 11:21:45
+1137173284 couples ; couples-periodes coherents par texte (K4 M01 M02 M03 M04 M05 VP_L2_1 VP_L2_2 VP_L2_3 VP_L2_4) : 0 0 0 0 0 0 2 32 6 2 ; 516 s
+  temoin VP_L2_1 (rot2 x rot2, p=16, flux 2, ai=0, bi=33721) : retrouve ; couples-periodes coherents pour ce texte : 2
+  temoin VP_L2_2 (rot2 x rot2, p=1, flux 3, ai=33721, bi=0) : retrouve ; couples-periodes coherents pour ce texte : 32
+  temoin VP_L2_3 (rot2 x rot2, p=5, flux 0, ai=9230, bi=6572) : retrouve ; couples-periodes coherents pour ce texte : 6
+  temoin VP_L2_4 (rot2 x rot2, p=13, flux 1, ai=26578, bi=38) : retrouve ; couples-periodes coherents pour ce texte : 2
+Bilan L2 : K4 0 ; melanges 0 ; temoins retrouves 4 sur 4 ; duree 516 s

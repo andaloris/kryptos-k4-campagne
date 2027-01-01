@@ -1,0 +1,9 @@
+debut 20:32:18
+regressions finies 20:32:19
+B1 fini 20:32:21
+B3 fini 20:32:22
+B4 fini 20:32:24
+B2 fini 20:36:26
+B5 fini 20:37:44
+B6 fini 20:38:41
+FINI

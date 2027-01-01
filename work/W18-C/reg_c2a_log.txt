@@ -1,0 +1,4 @@
+c2.exe run reg_c2a textes_nul.txt perm=ident pmin=1 pmax=12  2026-12-18T21:35:46
+identite seule
+groupes distincts : 1
+cellules K4 coherentes : 0 ; duree 1.0 s

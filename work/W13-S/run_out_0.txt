@@ -1,0 +1,1 @@
+part 0 fini : 653 jeux, 1509912 essais, 72680 coherents, 4761 lectures, 2 s

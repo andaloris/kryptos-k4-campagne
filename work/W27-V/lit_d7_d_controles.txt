@@ -1,0 +1,102 @@
+== regression de la lecture : systeme de la vague 21 (E71 : 97 lettres fixees, note -8,17)
+lit_d7_d.js : delta 0 ; texte K4 ; fenetre 4786 ; v 218 (tableaux KKS, flux a l etage 1, forme Vigenere, ea -1, eb 1) ; periodes 11 et 7
+composantes : 24 lettres, 18 rangs, 7 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 11 sur 11 et 7 sur 7
+lecture hors zone 34-62 (indices vrais) : NQWURSFOCAJLKFOZTZCZDEASTNORTHEASTYLYQLOSBZIRVOPIJQXQIUCNPOWHXWBERLINCLOCKEQEXJZVVIDWGBQFOYGPFOGI
+  lettres lues 97 ; fenetres notees 76 ; note -8.17
+== temoins plantes (lecture comparee au clair vrai)
+lit_d7_d.js : delta 1 ; texte T1 ; fenetre 777 ; v 41 (tableaux SSK, flux a l etage 1, forme Variante, ea 1, eb -1) ; periodes 2 et 13
+composantes : 24 lettres, 15 rangs, 10 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 2 sur 2 et 13 sur 13
+lecture hors zone 34-62 (indices vrais) : INTHECENTEROFTHISCITYEASTNORTHEAST..............................BERLINCLOCKAREHEARDACROSSTHESQUAR.
+  lettres lues 67 ; fenetres notees 43 ; note -4.09
+zone 34-62 lue pour chaque place g de la lettre (30 places), de la meilleure note a la moins bonne :
+  g 45 ; fenetres 72 ; note -4.39 ; INTHECENTEROFTHISCITYEASTNORTHEASTHREFKISSFAD_THAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUAR.
+  g 44 ; fenetres 72 ; note -4.43 ; INTHECENTEROFTHISCITYEASTNORTHEASTHREFKISSFA_QTHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUAR.
+  g 46 ; fenetres 72 ; note -4.44 ; INTHECENTEROFTHISCITYEASTNORTHEASTHREFKISSFADL_HAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUAR.
+  g 37 ; fenetres 72 ; note -4.45 ; INTHECENTEROFTHISCITYEASTNORTHEASTHRE_ROTESRAQTHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUAR.
+  g 38 ; fenetres 72 ; note -4.47 ; INTHECENTEROFTHISCITYEASTNORTHEASTHREF_OTESRAQTHAUSCHIMESFROMTHEBERLINCLOCKAREHEARDACROSSTHESQUAR.
+  ... moins bonne : g 63 note -5.51
+comparaison au clair attendu : 67 lettres justes, 0 fausses
+lit_d7_d.js : delta 1 ; texte T2 ; fenetre 17429 ; v 203 (tableaux KSK, flux a l etage 2, forme Beaufort, ea -1, eb -1) ; periodes 5 et 6
+composantes : 24 lettres, 11 rangs, 14 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 5 sur 5 et 6 sur 6
+lecture hors zone 34-62 (indices vrais) : THEMESSAGEWASHIDDENINEASTNORTHEAST..............................BERLINCLOCKANDTHEWINDCARRIEDITAWA.
+  lettres lues 67 ; fenetres notees 43 ; note -4.02
+zone 34-62 lue pour chaque place g de la lettre (30 places), de la meilleure note a la moins bonne :
+  g 63 ; fenetres 72 ; note -4.21 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOQNEWALLWHEREWEMETI_BERLINCLOCKANDTHEWINDCARRIEDITAWA.
+  g 62 ; fenetres 72 ; note -4.28 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOQNEWALLWHEREWEMET_JBERLINCLOCKANDTHEWINDCARRIEDITAWA.
+  g 61 ; fenetres 72 ; note -4.34 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOQNEWALLWHEREWEME_UJBERLINCLOCKANDTHEWINDCARRIEDITAWA.
+  g 60 ; fenetres 72 ; note -4.39 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOQNEWALLWHEREWEM_GUJBERLINCLOCKANDTHEWINDCARRIEDITAWA.
+  g 59 ; fenetres 72 ; note -4.44 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOQNEWALLWHEREWE_GGUJBERLINCLOCKANDTHEWINDCARRIEDITAWA.
+  ... moins bonne : g 34 note -5.90
+comparaison au clair attendu : 67 lettres justes, 0 fausses
+lit_d7_d.js : delta 1 ; texte T3 ; fenetre 5078 ; v 134 (tableaux SKK, flux a l etage 3, forme Vigenere, ea -1, eb 1) ; periodes 10 et 8
+composantes : 10 lettres, 7 rangs, 4 cycles, 1 depart(s) survivant(s) | 10 lettres, 7 rangs, 4 cycles, 1 depart(s) survivant(s) | 2 lettres, 2 rangs, 1 cycles, 4 depart(s) survivant(s) | 2 lettres, 2 rangs, 1 cycles, 2 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 8 sur 10 et 6 sur 8
+lecture hors zone 34-62 (indices vrais) : WEK..WT..PL..EWEL....EASTNO..HEAST..............................BER..NCLOCK....ELLS..NG..TO..RTOW.
+  lettres lues 43 ; fenetres notees 3 ; note -4.35
+zone 34-62 lue pour chaque place g de la lettre (30 places), de la meilleure note a la moins bonne :
+  g 43 ; fenetres 9 ; note -4.33 ; WEK..WT..PL..EWEL....EASTNO..HEASTO....QUIE_.TA..AG..YTHE....RATBER..NCLOCK....ELLS..NG..TO..RTOW.
+  g 44 ; fenetres 9 ; note -4.33 ; WEK..WT..PL..EWEL....EASTNO..HEASTO....QUIE._TA..AG..YTHE....RATBER..NCLOCK....ELLS..NG..TO..RTOW.
+  g 45 ; fenetres 9 ; note -4.33 ; WEK..WT..PL..EWEL....EASTNO..HEASTO....QUIE.._A..AG..YTHE....RATBER..NCLOCK....ELLS..NG..TO..RTOW.
+  g 46 ; fenetres 9 ; note -4.33 ; WEK..WT..PL..EWEL....EASTNO..HEASTO....QUIE..Q_..AG..YTHE....RATBER..NCLOCK....ELLS..NG..TO..RTOW.
+  g 47 ; fenetres 9 ; note -4.33 ; WEK..WT..PL..EWEL....EASTNO..HEASTO....QUIE..QI_.AG..YTHE....RATBER..NCLOCK....ELLS..NG..TO..RTOW.
+  ... moins bonne : g 60 note -4.96
+comparaison au clair attendu : 43 lettres justes, 0 fausses
+lit_d7_d.js : delta 1 ; texte T4 ; fenetre 9001 ; v 232 (tableaux KKS, flux a l etage 2, forme Variante, ea 1, eb 1) ; periodes 5 et 6
+composantes : 24 lettres, 11 rangs, 14 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 5 sur 5 et 6 sur 6
+lecture hors zone 34-62 (indices vrais) : THEWATCHMANSLEPTBYTHEEASTNORTHEAST..............................BERLINCLOCKWHILETHESTARSTURNEDOVE.
+  lettres lues 67 ; fenetres notees 43 ; note -4.12
+zone 34-62 lue pour chaque place g de la lettre (30 places), de la meilleure note a la moins bonne :
+  g 52 ; fenetres 72 ; note -4.26 ; THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATQBURNED_LLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVE.
+  g 53 ; fenetres 72 ; note -4.28 ; THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATQBURNEDD_LTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVE.
+  g 51 ; fenetres 72 ; note -4.33 ; THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATQBURNE_DLLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVE.
+  g 54 ; fenetres 72 ; note -4.36 ; THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATQBURNEDDT_THENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVE.
+  g 50 ; fenetres 72 ; note -4.40 ; THEWATCHMANSLEPTBYTHEEASTNORTHEASTOLDFIRETHATQBURN_YDLLTHENIGHTSBERLINCLOCKWHILETHESTARSTURNEDOVE.
+  ... moins bonne : g 34 note -5.19
+comparaison au clair attendu : 67 lettres justes, 0 fausses
+lit_d7_d.js : delta -1 ; texte T5 ; fenetre 0 ; v 177 (tableaux KSS, flux a l etage 3, forme Beaufort, ea 1, eb -1) ; periodes 2 et 13
+composantes : 24 lettres, 15 rangs, 10 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 2 sur 2 et 13 sur 13
+lecture hors zone 34-62 (indices vrais) : SHESTUDIEDTHEMAPSONCEEASTNORTHEAST............................BERLINCLOCKOLDHARBORWHEREHESLEPTIN
+  lettres lues 68 ; fenetres notees 44 ; note -4.42
+zone 34-62 lue pour chaque place g de la lettre (29 places), de la meilleure note a la moins bonne :
+  g 34 ; fenetres 75 ; note -4.15 ; SHESTUDIEDTHEMAPSONCEEASTNORTHEASTANDMARKEDTHROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+  g 35 ; fenetres 75 ; note -4.38 ; SHESTUDIEDTHEMAPSONCEEASTNORTHEASTNNDMARKEDTHROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+  g 38 ; fenetres 75 ; note -4.44 ; SHESTUDIEDTHEMAPSONCEEASTNORTHEASTNFRDARKEDTHROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+  g 36 ; fenetres 75 ; note -4.44 ; SHESTUDIEDTHEMAPSONCEEASTNORTHEASTNFDMARKEDTHROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+  g 37 ; fenetres 75 ; note -4.45 ; SHESTUDIEDTHEMAPSONCEEASTNORTHEASTNFRMARKEDTHROUTETHATLEDTOTHEBERLINCLOCKOLDHARBORWHEREHESLEPTIN
+  ... moins bonne : g 62 note -5.94
+comparaison au clair attendu : 68 lettres justes, 0 fausses
+lit_d7_d.js : delta -1 ; texte T6 ; fenetre 12345 ; v 75 (tableaux SKS, flux a l etage 1, forme Vigenere, ea -1, eb -1) ; periodes 21 et 4
+composantes : 12 lettres, 9 rangs, 4 cycles, 1 depart(s) survivant(s) | 12 lettres, 9 rangs, 4 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 14 sur 21 et 4 sur 4
+lecture hors zone 34-62 (indices vrais) : INTHECENTEROF.......YEASTNORTHEAST............................BERLINCLOCKARE.......ROSSTHESQUARE
+  lettres lues 54 ; fenetres notees 24 ; note -4.03
+zone 34-62 lue pour chaque place g de la lettre (29 places), de la meilleure note a la moins bonne :
+  g 55 ; fenetres 35 ; note -4.47 ; INTHECENTEROF.......YEASTNORTHEAST.......ESRAHAUSCHIMES.......BERLINCLOCKARE.......ROSSTHESQUARE
+  g 56 ; fenetres 35 ; note -4.47 ; INTHECENTEROF.......YEASTNORTHEAST.......ESRAHAUSCHIMES.......BERLINCLOCKARE.......ROSSTHESQUARE
+  g 57 ; fenetres 35 ; note -4.47 ; INTHECENTEROF.......YEASTNORTHEAST.......ESRAHAUSCHIMES.......BERLINCLOCKARE.......ROSSTHESQUARE
+  g 58 ; fenetres 35 ; note -4.47 ; INTHECENTEROF.......YEASTNORTHEAST.......ESRAHAUSCHIMES.......BERLINCLOCKARE.......ROSSTHESQUARE
+  g 59 ; fenetres 35 ; note -4.47 ; INTHECENTEROF.......YEASTNORTHEAST.......ESRAHAUSCHIMES.......BERLINCLOCKARE.......ROSSTHESQUARE
+  ... moins bonne : g 44 note -5.38
+comparaison au clair attendu : 54 lettres justes, 0 fausses
+lit_d7_d.js : delta -1 ; texte T7 ; fenetre 4786 ; v 234 (tableaux KKS, flux a l etage 2, forme Variante, ea -1, eb 1) ; periodes 10 et 8
+composantes : 10 lettres, 7 rangs, 4 cycles, 1 depart(s) survivant(s) | 8 lettres, 5 rangs, 4 cycles, 1 depart(s) survivant(s) | 2 lettres, 2 rangs, 1 cycles, 1 depart(s) survivant(s) | 2 lettres, 2 rangs, 1 cycles, 1 depart(s) survivant(s) | 2 lettres, 2 rangs, 1 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 10 sur 10 et 8 sur 8
+lecture hors zone 34-62 (indices vrais) : THEMESSAGEWASHIDDENINEASTNORTHEAST............................BERLINCLOCKANDTHEWINDCARRIEDITAWAY
+  lettres lues 68 ; fenetres notees 44 ; note -4.01
+zone 34-62 lue pour chaque place g de la lettre (29 places), de la meilleure note a la moins bonne :
+  g 50 ; fenetres 75 ; note -4.07 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY
+  g 48 ; fenetres 75 ; note -4.19 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOEWATCWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY
+  g 51 ; fenetres 75 ; note -4.19 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOEWALLNHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY
+  g 52 ; fenetres 75 ; note -4.22 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOEWALLNCEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY
+  g 53 ; fenetres 75 ; note -4.26 ; THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTOEWALLNCHREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY
+  ... moins bonne : g 34 note -4.95
+comparaison au clair attendu : 68 lettres justes, 0 fausses
+lit_d7_d.js : delta -1 ; texte T8 ; fenetre 16000 ; v 44 (tableaux SSK, flux a l etage 1, forme Beaufort, ea 1, eb 1) ; periodes 21 et 4
+composantes : 12 lettres, 9 rangs, 4 cycles, 1 depart(s) survivant(s) | 12 lettres, 9 rangs, 4 cycles, 1 depart(s) survivant(s) ; systeme COHERENT ; rangs fixes : 14 sur 21 et 4 sur 4
+lecture hors zone 34-62 (indices vrais) : WEKNEWTHEPLAC.......OEASTNORTHEAST............................BERLINCLOCKTHE.......NGOUTOVERTOWN
+  lettres lues 54 ; fenetres notees 24 ; note -4.10
+zone 34-62 lue pour chaque place g de la lettre (29 places), de la meilleure note a la moins bonne :
+  g 44 ; fenetres 35 ; note -4.54 ; WEKNEWTHEPLAC.......OEASTNORTHEAST.......BEDVLLAGEBYTHE.......BERLINCLOCKTHE.......NGOUTOVERTOWN
+  g 34 ; fenetres 35 ; note -4.61 ; WEKNEWTHEPLAC.......OEASTNORTHEAST.......IETVLLAGEBYTHE.......BERLINCLOCKTHE.......NGOUTOVERTOWN
+  g 35 ; fenetres 35 ; note -4.61 ; WEKNEWTHEPLAC.......OEASTNORTHEAST.......IETVLLAGEBYTHE.......BERLINCLOCKTHE.......NGOUTOVERTOWN
+  g 36 ; fenetres 35 ; note -4.61 ; WEKNEWTHEPLAC.......OEASTNORTHEAST.......IETVLLAGEBYTHE.......BERLINCLOCKTHE.......NGOUTOVERTOWN
+  g 37 ; fenetres 35 ; note -4.61 ; WEKNEWTHEPLAC.......OEASTNORTHEAST.......IETVLLAGEBYTHE.......BERLINCLOCKTHE.......NGOUTOVERTOWN
+  ... moins bonne : g 62 note -5.53
+comparaison au clair attendu : 54 lettres justes, 0 fausses

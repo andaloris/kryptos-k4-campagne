@@ -1,0 +1,8 @@
+c4_struct Fri Dec 18 2026 20:23:25 GMT+0100 (heure normale d’Europe centrale)
+O1 K4 : cellules 2304, v max 8, v>=1 347, v>=3 117, v>=6 31
+  melanges : v max 5-12, v>=3 43-133, v>=6 0-62
+O3 K4 : cellules 269952, v max 13, v>=1 115778, v>=3 53245, v>=6 13161
+  melanges : v max 11-14, v>=3 53617-71105, v>=6 11739-27490
+O1 K4 meilleure cellule {"v":8,"p":1,"L":1,"s":1,"n":24} ; cellules v>=6 : 31
+O3 K4 meilleure cellule {"v":13,"p":3,"L":1,"s":1,"A":1,"k":"0,14,16","n":24} ; cellules v>=6 : 13161
+

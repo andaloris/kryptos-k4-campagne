@@ -1,0 +1,108 @@
+transpositions distinctes : 202376 (202793 nominales)
+textes : 42 (dont 4 trop courts), fenetres de 97 lettres distinctes : 17430
+TEMOIN T1 : cle = clair K3 direct decalage 100, Beau/KRY, indexee par le chiffre, colonnes w=7 ordre 3,0,5,1,6,2,4 sens bas-haut, T
+  chiffre QOLBKWTCGKIRORFSVQZMCGRTJWHQPRFPUWDVZAVGZPDCVHZBVKHWQMILNOKDFCIKAHLCNNOAVJSNDWNXEKEHIVTFKNVZBMQYB
+  temoin_T1 : 40000/202376 transpositions, 2 s
+  temoin_T1 : 80000/202376 transpositions, 5 s
+  temoin_T1 : 120000/202376 transpositions, 7 s
+  temoin_T1 : 160000/202376 transpositions, 10 s
+  temoin_T1 : 200000/202376 transpositions, 12 s
+  temoin_T1 : 202376/202376 transpositions, 12 s
+temoin_T1 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 12 s
+  1re lettre juste : 1629125560 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:2100854(att 2315710,46) 4:74732(att 89065,79) 5:2314(att 3425,61) 6:51(att 131,75) 7:2(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:1(att 0,00)
+  HISTOGRAMME temoin_T1 : 0 1565052373 61895233 2100854 74732 2314 51 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+  TROUVE : colonnes w=7 ordre=3,0,5,1,6,2,4 sens=1 T | Beau/KRY | cle indexee par chiffre | fenetre pt:K3@100
+TEMOIN T1 : RETROUVE (1 passage(s))
+TEMOIN T2 : cle = chiffre K123 inverse decalage 300, Vig/std, indexee par le clair, rotation w=11 sens 0, inverse
+  chiffre AVBVEYIRPERAWYSNRIIAXHEWLWBNXXPDFKPJQPBPXTDGEUHAEFAXKDFJNILOOYOETFARMYVPIHUJDGPVHFSSYFTNVWXYUZJNR
+  temoin_T2 : 40000/202376 transpositions, 2 s
+  temoin_T2 : 80000/202376 transpositions, 5 s
+  temoin_T2 : 120000/202376 transpositions, 7 s
+  temoin_T2 : 160000/202376 transpositions, 10 s
+  temoin_T2 : 200000/202376 transpositions, 12 s
+  temoin_T2 : 202376/202376 transpositions, 12 s
+temoin_T2 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 12 s
+  1re lettre juste : 1633634784 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:3261255(att 2315710,46) 4:73809(att 89065,79) 5:2174(att 3425,61) 6:184(att 131,75) 7:1(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:2(att 0,00)
+  HISTOGRAMME temoin_T2 : 0 1570044241 60253118 3261255 73809 2174 184 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2
+  maximum : 24 lettres sur 24 ; passages 24/24 : 2
+  TROUVE : rotation w=11 s=0 inverse | Vig/std | cle indexee par clair | fenetre ct:K123|rev@300
+TEMOIN T2 : RETROUVE (2 passage(s))
+TEMOIN T3 : cle = tableau rows_full decalage 400, Var/KRY, indexee par le chiffre, colonnes w=8 ordre 5,2,7,0,3,6,1,4 sens haut-bas, inverse
+  chiffre MFQQMRZHRIEIEWHUYRGFPKPZXPSONYXGIUNTZUDFMLHIHEMHOOFYROBPMLNKAOTLJOHFOGLGDFIBCFLPFSPGUQWPWJQLWJNDM
+  temoin_T3 : 40000/202376 transpositions, 2 s
+  temoin_T3 : 80000/202376 transpositions, 5 s
+  temoin_T3 : 120000/202376 transpositions, 7 s
+  temoin_T3 : 160000/202376 transpositions, 9 s
+  temoin_T3 : 200000/202376 transpositions, 12 s
+  temoin_T3 : 202376/202376 transpositions, 12 s
+temoin_T3 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 12 s
+  1re lettre juste : 1609657593 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:3160326(att 2315710,46) 4:121072(att 89065,79) 5:3763(att 3425,61) 6:1835(att 131,75) 7:1200(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:552(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:36(att 0,00) 24:12(att 0,00)
+  HISTOGRAMME temoin_T3 : 0 1541328247 65040550 3160326 121072 3763 1835 1200 0 0 0 0 0 552 0 0 0 0 0 0 0 0 0 36 12
+  maximum : 24 lettres sur 24 ; passages 24/24 : 12
+  TROUVE : colonnes w=8 ordre=5,2,7,0,3,6,1,4 sens=0 inverse | Var/KRY | cle indexee par chiffre | fenetre tab:rows_full@400
+TEMOIN T3 : RETROUVE (12 passage(s))
+TEMOIN T4 : cle = morse E_0123456 decalage 5, Vig/std, indexee par le clair, colonnes w=4 ordre 2,0,3,1, T
+  chiffre TIVCJDHIYILLFIQIWOMVIMWOBPXNKCZEAFMTBETLIPGQVPIJISRSQEAREVSZSVXQFCSVYUJAEHAIGKIRLGBEXSQILVKOVWCVC
+  temoin_T4 : 40000/202376 transpositions, 2 s
+  temoin_T4 : 80000/202376 transpositions, 5 s
+  temoin_T4 : 120000/202376 transpositions, 8 s
+  temoin_T4 : 160000/202376 transpositions, 10 s
+  temoin_T4 : 200000/202376 transpositions, 13 s
+  temoin_T4 : 202376/202376 transpositions, 13 s
+temoin_T4 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1644471384 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:1819063(att 2315710,46) 4:51530(att 89065,79) 5:2106(att 3425,61) 6:36(att 131,75) 7:1(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:1(att 0,00)
+  HISTOGRAMME temoin_T4 : 0 1573931241 68667406 1819063 51530 2106 36 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+  TROUVE : colonnes w=4 ordre=2,0,3,1 sens=0 T | Vig/std | cle indexee par clair | fenetre morse:E_0123456@5
+TEMOIN T4 : RETROUVE (1 passage(s))
+TEMOIN T5 : cle = clair K2 corrige inverse decalage 150, Beau/std, indexee par le clair, rotation w=13 sens 1, T
+  chiffre OUXHKEHTLISTWHNZFTPWJAECJMGIETCIOBBNYLMWCUYOZZEKXRGEBCZLJHIODCLXTHVHZMBANJGTEUOXUNPNLGPEGLZIPZKOV
+  temoin_T5 : 40000/202376 transpositions, 2 s
+  temoin_T5 : 80000/202376 transpositions, 5 s
+  temoin_T5 : 120000/202376 transpositions, 7 s
+  temoin_T5 : 160000/202376 transpositions, 10 s
+  temoin_T5 : 200000/202376 transpositions, 12 s
+  temoin_T5 : 202376/202376 transpositions, 13 s
+temoin_T5 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1630241286 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:1681254(att 2315710,46) 4:82073(att 89065,79) 5:2233(att 3425,61) 6:171(att 131,75) 7:2(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:1(att 0,00)
+  HISTOGRAMME temoin_T5 : 0 1573431152 55044400 1681254 82073 2233 171 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+  TROUVE : rotation w=13 s=1 T | Beau/std | cle indexee par clair | fenetre pt:K2eng|rev@149
+TEMOIN T5 : RETROUVE (1 passage(s))
+TEMOIN T6 : cle = chiffre K2 direct decalage 77, Var/KRY, indexee par le chiffre, colonnes w=6 ordre 4,1,5,0,3,2 sens bas-haut, T
+  chiffre QQEZJBIQULRCHZAFNSJISRTEPWVBEHIEEWRQVKHDLRIKOBPQFKWEDSFIEENEXZXEPXMDSFHDBONKFWRRTDEONCHFRUSQYOUKQ
+  temoin_T6 : 40000/202376 transpositions, 2 s
+  temoin_T6 : 80000/202376 transpositions, 5 s
+  temoin_T6 : 120000/202376 transpositions, 7 s
+  temoin_T6 : 160000/202376 transpositions, 10 s
+  temoin_T6 : 200000/202376 transpositions, 13 s
+  temoin_T6 : 202376/202376 transpositions, 13 s
+temoin_T6 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1631967785 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:1907863(att 2315710,46) 4:82262(att 89065,79) 5:2861(att 3425,61) 6:53(att 131,75) 7:2(att 5,07) 8:0(att 0,19) 9:0(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:0(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:0(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:1(att 0,00)
+  HISTOGRAMME temoin_T6 : 0 1572631850 57342893 1907863 82262 2861 53 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+  maximum : 24 lettres sur 24 ; passages 24/24 : 1
+  TROUVE : colonnes w=6 ordre=4,1,5,0,3,2 sens=1 T | Var/KRY | cle indexee par chiffre | fenetre ct:K2@77
+TEMOIN T6 : RETROUVE (1 passage(s))
+TEMOIN T7 : cle = tableau cols_body inverse decalage 321, Beau/std, indexee par le chiffre, rotation w=20 sens 1, inverse
+  chiffre LISHRHUACZFKDDQLHSEZMMCZSOZECZYHYRHPDRSDNFUJHEBSZKBMNHAWRAGGGSHDZCVSRGNMNZPDSEBMLGZHVJLOPJGIXJUDN
+  temoin_T7 : 40000/202376 transpositions, 2 s
+  temoin_T7 : 80000/202376 transpositions, 5 s
+  temoin_T7 : 120000/202376 transpositions, 7 s
+  temoin_T7 : 160000/202376 transpositions, 10 s
+  temoin_T7 : 200000/202376 transpositions, 13 s
+  temoin_T7 : 202376/202376 transpositions, 13 s
+temoin_T7 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1613471671 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:2126910(att 2315710,46) 4:131581(att 89065,79) 5:1564(att 3425,61) 6:68(att 131,75) 7:2(att 5,07) 8:0(att 0,19) 9:1(att 0,01) 10:0(att 0,00) 11:0(att 0,00) 12:0(att 0,00) 13:0(att 0,00) 14:1(att 0,00) 15:0(att 0,00) 16:0(att 0,00) 17:0(att 0,00) 18:0(att 0,00) 19:1(att 0,00) 20:0(att 0,00) 21:0(att 0,00) 22:0(att 0,00) 23:0(att 0,00) 24:2(att 0,00)
+  HISTOGRAMME temoin_T7 : 0 1555368721 55842820 2126910 131581 1564 68 2 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 2
+  maximum : 24 lettres sur 24 ; passages 24/24 : 2
+  TROUVE : rotation w=20 s=1 inverse | Beau/std | cle indexee par chiffre | fenetre tab:cols_body|rev@321
+TEMOIN T7 : RETROUVE (2 passage(s))
+TEMOINS : tous retrouves (7/7)

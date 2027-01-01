@@ -1,0 +1,10 @@
+W21-A tableau sans texte, lots A3 et A4 (E57), jeux 0, 25, 26 ; N_v = systemes a v verifications ; attendu = somme N_v 26^-v (v >= 6) par texte
+jeu 0 (base, delta 0) : couples par nombre de verifications v : 0:118 1:25 2:6 3:19 4:7 5:20 6:7 7:13 8:7 9:7 10:5 11:9 12:4 13:1 14:2
+  A3 : systemes (v>=1) 2.6200e+4 ; systemes (v>=6) 1.1000e+4 ; attendu hasard par texte (v>=6) 4.863e-6 ; systemes par v : 1:4900 2:1200 3:3700 4:1400 5:4000 6:1400 7:2600 8:1400 9:1400 10:1000 11:1800 12:800 13:200 14:400
+  A4 : systemes (v>=1) 2.3346e+8 ; systemes (v>=6) 9.7276e+7 ; attendu hasard par texte (v>=6) 4.300e-2 ; systemes par v : 1:44216400 2:10611936 3:33604464 4:12380592 5:35373120 6:12380592 7:22992528 8:12380592 9:12380592 10:8843280 11:15917904 12:7074624 13:1768656 14:3537312
+jeu 25 (bloc 2 indice -1 (lettre en trop dans la gravure), delta -1) : couples par nombre de verifications v : 0:134 1:5 2:19 3:6 4:24 5:5 6:13 7:4 8:15 9:3 10:10 11:5 12:4 13:1 14:2
+  A3 : systemes (v>=1) 2.3100e+4 ; systemes (v>=6) 1.1400e+4 ; attendu hasard par texte (v>=6) 8.531e-6 ; systemes par v : 1:1000 2:3700 3:1200 4:4800 5:1000 6:2600 7:800 8:3000 9:600 10:2000 11:1000 12:800 13:200 14:400
+  A4 : systemes (v>=1) 2.0516e+8 ; systemes (v>=6) 1.0081e+8 ; attendu hasard par texte (v>=6) 7.544e-2 ; systemes par v : 1:8843280 2:33604464 3:10611936 4:42447744 5:8843280 6:22992528 7:7074624 8:26529840 9:5305968 10:17686560 11:8843280 12:7074624 13:1768656 14:3537312
+jeu 26 (bloc 2 indice +1 (lettre omise dans la gravure), delta 1) : couples par nombre de verifications v : 0:125 1:6 2:26 3:5 4:16 5:9 6:22 7:4 8:10 9:6 10:7 11:7 12:4 13:1 14:2
+  A3 : systemes (v>=1) 2.4800e+4 ; systemes (v>=6) 1.2600e+4 ; attendu hasard par texte (v>=6) 1.435e-5 ; systemes par v : 1:1200 2:5100 3:1000 4:3100 5:1800 6:4400 7:800 8:2000 9:1200 10:1400 11:1400 12:800 13:200 14:400
+  A4 : systemes (v>=1) 2.2108e+8 ; systemes (v>=6) 1.1143e+8 ; attendu hasard par texte (v>=6) 1.269e-1 ; systemes par v : 1:10611936 2:45985056 3:8843280 4:28298496 5:15917904 6:38910432 7:7074624 8:17686560 9:10611936 10:12380592 11:12380592 12:7074624 13:1768656 14:3537312

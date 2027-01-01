@@ -1,0 +1,22 @@
+T1b.txt	T1	pt:K123eng@48	V>X	std	Vig	KA	Beau	24	5.7	retrait:2,21		
+T1b.txt	T1	pt:K123cor@48	V>X	std	Vig	KA	Beau	24	5.7	retrait:2,21		
+T1b.txt	T1	pt:K123cor@356	X>V	std	Var	KA	Beau	24	5.7	retrait:2,21		
+T1b.txt	T1	ct:K3|rev@20	V>X	std	Var	KA	Beau	11	17.0	retrait:16	-4.233	THEMESSAGEISHIDDENFAREASTNORTHEASTOFTHEOLDTOWERWHEREWEMETATNOONBERUINCLOCKSTRUCKMIDNIGHTONTHEWALL
+T1b.txt	T1	ct:K3|rev@20	V>X	std	Var	KA	Beau	22	11.3	retrait:1,16		
+T1b.txt	T1	ct:K3|rev@72	X>V	std	Beau	KA	Vig	24	5.7	retrait:0,19		
+T1b.txt	T1	ct:K123|rev@20	V>X	std	Var	KA	Beau	11	17.0	retrait:16	-4.233	THEMESSAGEISHIDDENFAREASTNORTHEASTOFTHEOLDTOWERWHEREWEMETATNOONBERUINCLOCKSTRUCKMIDNIGHTONTHEWALL
+T1b.txt	T1	ct:K123|rev@20	V>X	std	Var	KA	Beau	22	11.3	retrait:1,16		
+T1b.txt	T1	ct:K123|rev@72	X>V	std	Beau	KA	Vig	24	5.7	retrait:0,19		
+T1b.txt	T1	tab:cols_full@96	X>V	std	Vig	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:cols_full@96	V>X	std	Vig	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:cols_full@96	V>X	std	Beau	std	Beau	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:anti_full@408	X>V	KA	Vig	std	Beau	24	5.7	retrait:3,22		
+T1b.txt	T1	tab:boustro_full@138	X>V	KA	Beau	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:boustro_full|rev@349	X>V	KA	Var	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:boustro_full|rev@636	X>V	KA	Beau	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:cols_body@602	V>X	std	Vig	KA	Vig	24	5.7	retrait:2,21		
+T1b.txt	T1	tab:cols_body|rev@550	X>V	std	Vig	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:cols_body|rev@550	V>X	std	Vig	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:cols_body|rev@550	V>X	std	Beau	std	Beau	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:boustro_body@73	X>V	KA	Beau	std	Vig	24	5.7	retrait:4,23		
+T1b.txt	T1	tab:boustro_body|rev@615	X>V	KA	Beau	std	Vig	24	5.7	retrait:4,23		

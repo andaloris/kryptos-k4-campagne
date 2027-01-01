@@ -1,0 +1,25 @@
+Recomptage W18-C lot C1 par la session principale -- 18/12/2026 21:45:26
+
+Textes du sous-agent (textes_nul.txt) identiques a ceux de W13-K : oui
+Tranche 0 : 50000 permutations distinctes prises dans les 50110 premieres lignes de w5c.txt ; systemes par texte et par forme : 768000000 (permutation, L, s, flux, p)
+Calcul : 62 s
+
+Correspondance des flux (ici : 0 std c-p, 1 std c+p, 2 KRYPTOS c-p, 3 KRYPTOS c+p -> sous-agent) : 0 1 2 3 ; correspondances sans ecart : 1 sur 24
+Comparaison a k4_c1_0_cnt.tsv pour K4, M01, M02 (texte, forme, flux, p, v) : 2338 lignes non nulles identiques, 0 ecart(s), 0 ligne(s) du sous-agent absente(s) ici
+  K4 F1 : systemes coherents par niveau v=1.. : 814882 30182 1164 49 ; niveau maximal 4
+  K4 F2 : systemes coherents par niveau v=1.. : 2284528 78922 2503 117 ; niveau maximal 4
+  K4 F3 : systemes coherents par niveau v=1.. : 2746420 81817 2372 129 26 ; niveau maximal 5
+  M01 F1 : systemes coherents par niveau v=1.. : 813544 28039 1244 22 ; niveau maximal 4
+  M01 F2 : systemes coherents par niveau v=1.. : 2274757 78430 2492 63 ; niveau maximal 4
+  M01 F3 : systemes coherents par niveau v=1.. : 2685653 86696 3169 37 3 ; niveau maximal 5
+  M02 F1 : systemes coherents par niveau v=1.. : 807746 27699 1105 43 1 ; niveau maximal 5
+  M02 F2 : systemes coherents par niveau v=1.. : 2279060 75725 2727 52 1 ; niveau maximal 5
+  M02 F3 : systemes coherents par niveau v=1.. : 2694489 82360 3012 167 1 ; niveau maximal 5
+
+Lecture des 5 tranches du sous-agent (247 088 permutations), systemes coherents par forme et niveau : K4 | melanges min, moyenne, max | melanges >= K4
+  textes : 21 (K4 + 20 melanges)
+  F1 : v=3 : 5615 | 5136, 6008.80, 6890 | 15/20 ; v=4 : 209 | 110, 205.95, 547 | 4/20 ; v=5 : 3 | 2, 10.05, 64 | 17/20
+  F2 : v=3 : 13326 | 9855, 12904.00, 16307 | 7/20 ; v=4 : 578 | 163, 480.85, 952 | 5/20 ; v=5 : 27 | 1, 14.05, 61 | 4/20 ; v=6 : 0 | 0, 0.35, 2 | 20/20
+  F3 : v=3 : 15490 | 10892, 14544.45, 17798 | 5/20 ; v=4 : 348 | 245, 630.20, 1598 | 13/20 ; v=5 : 64 | 2, 18.85, 127 | 2/20 ; v=6 : 0 | 0, 0.05, 1 | 20/20 ; v=7 : 0 | 0, 0.10, 2 | 20/20
+
+Duree : 62 s

@@ -1,0 +1,6 @@
+distinct28 c3 K4 Sat Dec 26 2026 19:25:00 GMT+0100 (heure normale d’Europe centrale)
+cellules 13386240
+coherentes au jeu 0 (portees par les 25 jeux) : 3725091 ; histogramme v : 0:3712583 1:8225 2:4283
+nouvelles (coherentes seulement sur des jeux retires) : 482113 distinctes, dont portees par 1 jeu 135959, par 2 jeux 346154 ; histogramme du plus grand v : 0:375857 1:103330 2:2923 3:3
+nouvelles par jeu (1..24) : 0,0,0,0,0,0,0,0,0,4,17,16,40,646,465,659,34111,1143,1539,320285,54226,25780,356815,32521
+lecture directe des 3725091 cellules du jeu 0 : maximum de fenetres lues 13 ; cellules a >= 30 fenetres 0

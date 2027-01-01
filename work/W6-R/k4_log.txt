@@ -1,0 +1,13 @@
+transpositions distinctes : 202376 (202793 nominales)
+textes : 42 (dont 4 trop courts), fenetres de 97 lettres distinctes : 17430
+  K4 : 40000/202376 transpositions, 2 s
+  K4 : 80000/202376 transpositions, 5 s
+  K4 : 120000/202376 transpositions, 7 s
+  K4 : 160000/202376 transpositions, 10 s
+  K4 : 200000/202376 transpositions, 13 s
+  K4 : 202376/202376 transpositions, 13 s
+K4 : 202376 transpositions x 12 formes/modes x 17430 fenetres = 4,233E+010 configurations, 13 s
+  1re lettre juste : 1636247073 (attendu naif 1,628E+009)
+  lettres justes d'affilee exactement n -> nombre de configurations : 3:1571663(att 2315710,46) 4:52606(att 89065,79) 5:1982(att 3425,61) 6:33(att 131,75)
+  HISTOGRAMME K4 : 0 1572734122 61886667 1571663 52606 1982 33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  maximum : 6 lettres sur 24 ; passages 24/24 : 0

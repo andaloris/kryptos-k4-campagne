@@ -1,0 +1,6 @@
+PASSAGE r71k4_T1_d-1 : niveau max observe 6
+niveau	K4	melanges min..max, moyenne, nb de melanges >= K4
+6	0	0..4, moy 0.2, 20/20 >= K4
+meilleure lecture K4 -99 ; meilleur melange -7.601 -> pas d'alerte lecture
+verdict comptes : pas d'alerte
+lignes K4 (coherents a niveau >= seuil, avec lecture) : 0

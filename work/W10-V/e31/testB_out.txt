@@ -1,0 +1,3 @@
+14:40:40 B1 base0 noeuds=569245350 38 s
+14:41:09 B2 base0 noeuds=333700070 29 s
+FINI

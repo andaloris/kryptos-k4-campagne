@@ -1,0 +1,192 @@
+lot	job	p	v	systemes
+K4a:rot1 x rall	0	1	23	59346560
+K4a:rot1 x rall	0	2	22	59346560
+K4a:rot1 x rall	0	3	21	58922656
+K4a:rot1 x rall	0	3	22	423904
+K4a:rot1 x rall	0	4	20	58922656
+K4a:rot1 x rall	0	4	21	423904
+K4a:rot1 x rall	0	5	19	54259712
+K4a:rot1 x rall	0	5	20	1695616
+K4a:rot1 x rall	0	5	21	847808
+K4a:rot1 x rall	0	5	22	2543424
+K4a:rot1 x rall	0	6	18	56379232
+K4a:rot1 x rall	0	6	19	2543424
+K4a:rot1 x rall	0	6	20	423904
+K4a:rot1 x rall	0	7	17	54259712
+K4a:rot1 x rall	0	7	18	1695616
+K4a:rot1 x rall	0	7	19	1695616
+K4a:rot1 x rall	0	7	20	847808
+K4a:rot1 x rall	0	7	21	847808
+K4a:rot1 x rall	0	8	16	52564096
+K4a:rot1 x rall	0	8	17	5086848
+K4a:rot1 x rall	0	8	18	1695616
+K4a:rot1 x rall	0	9	15	47901152
+K4a:rot1 x rall	0	9	16	6782464
+K4a:rot1 x rall	0	9	17	847808
+K4a:rot1 x rall	0	9	18	2119520
+K4a:rot1 x rall	0	9	19	423904
+K4a:rot1 x rall	0	9	20	1271712
+K4a:rot1 x rall	0	10	14	44086016
+K4a:rot1 x rall	0	10	15	3815136
+K4a:rot1 x rall	0	10	16	4662944
+K4a:rot1 x rall	0	10	17	2543424
+K4a:rot1 x rall	0	10	19	847808
+K4a:rot1 x rall	0	10	20	3391232
+K4a:rot1 x rall	0	11	13	40270880
+K4a:rot1 x rall	0	11	14	8478080
+K4a:rot1 x rall	0	11	15	2967328
+K4a:rot1 x rall	0	11	16	3391232
+K4a:rot1 x rall	0	11	17	1695616
+K4a:rot1 x rall	0	11	18	847808
+K4a:rot1 x rall	0	11	19	847808
+K4a:rot1 x rall	0	11	20	847808
+K4a:rot1 x rall	0	12	12	29673280
+K4a:rot1 x rall	0	12	13	10597600
+K4a:rot1 x rall	0	12	14	9325888
+K4a:rot1 x rall	0	12	15	5510752
+K4a:rot1 x rall	0	12	16	847808
+K4a:rot1 x rall	0	12	17	2967328
+K4a:rot1 x rall	0	12	18	423904
+K4a:rot1 x rall	0	13	11	30944992
+K4a:rot1 x rall	0	13	12	10597600
+K4a:rot1 x rall	0	13	13	8478080
+K4a:rot1 x rall	0	13	14	4239040
+K4a:rot1 x rall	0	13	15	1271712
+K4a:rot1 x rall	0	13	16	2119520
+K4a:rot1 x rall	0	13	17	847808
+K4a:rot1 x rall	0	13	19	847808
+K4a:rot1 x rall	0	14	10	33488416
+K4a:rot1 x rall	0	14	11	7206368
+K4a:rot1 x rall	0	14	12	6782464
+K4a:rot1 x rall	0	14	13	2967328
+K4a:rot1 x rall	0	14	14	2543424
+K4a:rot1 x rall	0	14	15	2967328
+K4a:rot1 x rall	0	14	16	1695616
+K4a:rot1 x rall	0	14	17	847808
+K4a:rot1 x rall	0	14	20	847808
+K4a:rot1 x rall	0	15	9	16532256
+K4a:rot1 x rall	0	15	10	10173696
+K4a:rot1 x rall	0	15	11	8054176
+K4a:rot1 x rall	0	15	12	9325888
+K4a:rot1 x rall	0	15	13	2967328
+K4a:rot1 x rall	0	15	14	3815136
+K4a:rot1 x rall	0	15	15	2543424
+K4a:rot1 x rall	0	15	16	847808
+K4a:rot1 x rall	0	15	17	847808
+K4a:rot1 x rall	0	15	18	3391232
+K4a:rot1 x rall	0	15	19	847808
+K4a:rot1 x rall	0	16	8	19075680
+K4a:rot1 x rall	0	16	9	9325888
+K4a:rot1 x rall	0	16	10	9325888
+K4a:rot1 x rall	0	16	11	8901984
+K4a:rot1 x rall	0	16	12	5510752
+K4a:rot1 x rall	0	16	13	4662944
+K4a:rot1 x rall	0	16	14	847808
+K4a:rot1 x rall	0	16	15	847808
+K4a:rot1 x rall	0	16	16	847808
+K4a:(rall moins rot1) x rot1	1	1	23	59032960
+K4a:(rall moins rot1) x rot1	1	2	22	58664480
+K4a:(rall moins rot1) x rot1	1	2	23	368480
+K4a:(rall moins rot1) x rot1	1	3	21	58082080
+K4a:(rall moins rot1) x rot1	1	3	22	903840
+K4a:(rall moins rot1) x rot1	1	3	23	47040
+K4a:(rall moins rot1) x rot1	1	4	20	57041600
+K4a:(rall moins rot1) x rot1	1	4	21	1430240
+K4a:(rall moins rot1) x rot1	1	4	22	561120
+K4a:(rall moins rot1) x rot1	1	5	19	55824160
+K4a:(rall moins rot1) x rot1	1	5	20	2358720
+K4a:(rall moins rot1) x rot1	1	5	21	563360
+K4a:(rall moins rot1) x rot1	1	5	22	286720
+K4a:(rall moins rot1) x rot1	1	6	18	50597120
+K4a:(rall moins rot1) x rot1	1	6	19	4931360
+K4a:(rall moins rot1) x rot1	1	6	20	2718240
+K4a:(rall moins rot1) x rot1	1	6	21	692160
+K4a:(rall moins rot1) x rot1	1	6	22	94080
+K4a:(rall moins rot1) x rot1	1	7	17	53273920
+K4a:(rall moins rot1) x rot1	1	7	18	3840480
+K4a:(rall moins rot1) x rot1	1	7	19	1254400
+K4a:(rall moins rot1) x rot1	1	7	20	426720
+K4a:(rall moins rot1) x rot1	1	7	21	201600
+K4a:(rall moins rot1) x rot1	1	7	22	35840
+K4a:(rall moins rot1) x rot1	1	8	16	47610080
+K4a:(rall moins rot1) x rot1	1	8	17	6707680
+K4a:(rall moins rot1) x rot1	1	8	18	3013920
+K4a:(rall moins rot1) x rot1	1	8	19	726880
+K4a:(rall moins rot1) x rot1	1	8	20	896000
+K4a:(rall moins rot1) x rot1	1	8	21	78400
+K4a:(rall moins rot1) x rot1	1	9	15	43513120
+K4a:(rall moins rot1) x rot1	1	9	16	8794240
+K4a:(rall moins rot1) x rot1	1	9	17	3735200
+K4a:(rall moins rot1) x rot1	1	9	18	1848000
+K4a:(rall moins rot1) x rot1	1	9	19	680960
+K4a:(rall moins rot1) x rot1	1	9	20	409920
+K4a:(rall moins rot1) x rot1	1	9	21	51520
+K4a:(rall moins rot1) x rot1	1	10	14	39233600
+K4a:(rall moins rot1) x rot1	1	10	15	10109120
+K4a:(rall moins rot1) x rot1	1	10	16	4780160
+K4a:(rall moins rot1) x rot1	1	10	17	2539040
+K4a:(rall moins rot1) x rot1	1	10	18	1102080
+K4a:(rall moins rot1) x rot1	1	10	19	874720
+K4a:(rall moins rot1) x rot1	1	10	20	394240
+K4a:(rall moins rot1) x rot1	1	11	13	37805600
+K4a:(rall moins rot1) x rot1	1	11	14	11692800
+K4a:(rall moins rot1) x rot1	1	11	15	5359200
+K4a:(rall moins rot1) x rot1	1	11	16	2422560
+K4a:(rall moins rot1) x rot1	1	11	17	899360
+K4a:(rall moins rot1) x rot1	1	11	18	492800
+K4a:(rall moins rot1) x rot1	1	11	19	239680
+K4a:(rall moins rot1) x rot1	1	11	20	120960
+K4a:(rall moins rot1) x rot1	1	12	12	25363520
+K4a:(rall moins rot1) x rot1	1	12	13	11818240
+K4a:(rall moins rot1) x rot1	1	12	14	8918560
+K4a:(rall moins rot1) x rot1	1	12	15	4811520
+K4a:(rall moins rot1) x rot1	1	12	16	4224640
+K4a:(rall moins rot1) x rot1	1	12	17	1938720
+K4a:(rall moins rot1) x rot1	1	12	18	1391040
+K4a:(rall moins rot1) x rot1	1	12	19	333760
+K4a:(rall moins rot1) x rot1	1	12	20	232960
+K4a:(rall moins rot1) x rot1	1	13	11	25514720
+K4a:(rall moins rot1) x rot1	1	13	12	14913920
+K4a:(rall moins rot1) x rot1	1	13	13	9154880
+K4a:(rall moins rot1) x rot1	1	13	14	5029920
+K4a:(rall moins rot1) x rot1	1	13	15	2356480
+K4a:(rall moins rot1) x rot1	1	13	16	1030400
+K4a:(rall moins rot1) x rot1	1	13	17	581280
+K4a:(rall moins rot1) x rot1	1	13	18	300160
+K4a:(rall moins rot1) x rot1	1	13	19	104160
+K4a:(rall moins rot1) x rot1	1	13	20	47040
+K4a:(rall moins rot1) x rot1	1	14	10	19113920
+K4a:(rall moins rot1) x rot1	1	14	11	15106560
+K4a:(rall moins rot1) x rot1	1	14	12	10563840
+K4a:(rall moins rot1) x rot1	1	14	13	6127520
+K4a:(rall moins rot1) x rot1	1	14	14	3420480
+K4a:(rall moins rot1) x rot1	1	14	15	2018240
+K4a:(rall moins rot1) x rot1	1	14	16	1095360
+K4a:(rall moins rot1) x rot1	1	14	17	948640
+K4a:(rall moins rot1) x rot1	1	14	18	360640
+K4a:(rall moins rot1) x rot1	1	14	19	154560
+K4a:(rall moins rot1) x rot1	1	14	20	123200
+K4a:(rall moins rot1) x rot1	1	15	9	12897920
+K4a:(rall moins rot1) x rot1	1	15	10	11709600
+K4a:(rall moins rot1) x rot1	1	15	11	11839520
+K4a:(rall moins rot1) x rot1	1	15	12	8772960
+K4a:(rall moins rot1) x rot1	1	15	13	5358080
+K4a:(rall moins rot1) x rot1	1	15	14	3469760
+K4a:(rall moins rot1) x rot1	1	15	15	2274720
+K4a:(rall moins rot1) x rot1	1	15	16	1228640
+K4a:(rall moins rot1) x rot1	1	15	17	751520
+K4a:(rall moins rot1) x rot1	1	15	18	573440
+K4a:(rall moins rot1) x rot1	1	15	19	125440
+K4a:(rall moins rot1) x rot1	1	15	20	31360
+K4a:(rall moins rot1) x rot1	1	16	8	10819200
+K4a:(rall moins rot1) x rot1	1	16	9	10142720
+K4a:(rall moins rot1) x rot1	1	16	10	11458720
+K4a:(rall moins rot1) x rot1	1	16	11	10237920
+K4a:(rall moins rot1) x rot1	1	16	12	6704320
+K4a:(rall moins rot1) x rot1	1	16	13	4210080
+K4a:(rall moins rot1) x rot1	1	16	14	2110080
+K4a:(rall moins rot1) x rot1	1	16	15	1352960
+K4a:(rall moins rot1) x rot1	1	16	16	1234240
+K4a:(rall moins rot1) x rot1	1	16	17	388640
+K4a:(rall moins rot1) x rot1	1	16	18	249760
+K4a:(rall moins rot1) x rot1	1	16	19	124320

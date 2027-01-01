@@ -1,0 +1,2 @@
+verif_w24a2.js AGG -- 19/12/2026 06:17:07 ; flux Gromark nul : indice 0
+V6 : requetes 244073976, systemes coherents a 4 verifications ou plus 575048 [4:518702 5:52798 6:3420 7:120 8:8] (23 s)

@@ -1,0 +1,4 @@
+XT1	rot2 w1=3 horaire w2=11 horaire inverse	fichier: rot2_w1=3_s1=0_w2=11_s2=0_mk=0_inverse#593	p1=2 p2=33	kry BV	flux kry-S	h_independant=14 h_solveur=14	TESTABLE	trouve, fixees=27, erreurs de lecture=0
+XT2	rot2 w1=14 horaire w2=7 horaire	fichier: rot2_w1=14_s1=0_w2=7_s2=0_mk=0_direct#4331	p1=42 p2=42	std VW	flux std-D	h_independant=11 h_solveur=11	TESTABLE	trouve, fixees=26, erreurs de lecture=0
+XT3	rot2 w1=20 horaire w2=11 horaire	fichier: rot2_w1=20_s1=0_w2=11_s2=0_mk=0_direct#6517	p1=50 p2=52	kry VV	flux kry-D	h_independant=0	non testable (h<6)	ABSENT des candidates >= 3 verifs
+BILAN rot : 3 temoins ; testables (h>=6) 2 dont retrouves 2 ; retrouves tous niveaux 2

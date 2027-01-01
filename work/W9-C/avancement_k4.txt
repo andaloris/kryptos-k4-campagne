@@ -1,0 +1,9 @@
+@res/B1_avance.txt 96 B1 {G,GR} K4 + 20 melanges
+@res/B2_avance.txt 96 B2 {G,RK} K4 + 20 melanges
+@res/B3_avance.txt 1026 B3 {AP,GR} K4 + 20 melanges
+@res/B4_avance.txt 1026 B4 {AP,RK} K4 + 20 melanges
+@res/B5_avance.txt 84 B5 {GR,GR} K4 + 20 melanges
+@res/B6_avance.txt 480 B6 {GR,W} K4 + 20 melanges
+@res/B7_avance.txt 1088 B7 {GR,GRID} K4 + 20 melanges
+@res/B8_avance.txt 480 B8 {RK,W} K4 + 20 melanges
+@res/B9_avance.txt 1088 B9 {RK,GRID} K4 + 20 melanges

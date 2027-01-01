@@ -1,0 +1,4 @@
+W3B1	0	h4b	pa=kry ac=std ph=2 T[2414]=route_w=10_mk=0_id=16_idx=0_direct#2414 (x2)	n=24	r2=11	r13=12	v=12.213	dUniq=0	nwin=0	score=NA	
+W3B2	0	h4b	pa=std ac=kry ph=1 T[14979]=rail_r=12_off=0_sens=1_inverse#219 (x1)	n=24	r2=12	r13=12	v=12.000	dUniq=1	nwin=72	score=-3.994	THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDI?AWAY
+W3B4	0	h4b	pa=std ac=std ph=1 T[29501]=rot2_w1=30_s1=0_w2=20_s2=1_mk=0_direct#10235 (x1)	n=24	r2=11	r13=11	v=13.000	dUniq=0	nwin=0	score=NA	
+W3B5	0	h4b	pa=kry ac=std ph=2 T[19158]=rail_r=48_off=20_sens=0_direct#4398 (x1)	n=21	r2=10	r13=12	v=9.425	dUniq=0	nwin=0	score=NA	

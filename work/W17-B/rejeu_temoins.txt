@@ -1,0 +1,40 @@
+TB1_1	RETROUVE	v attendu 11 v solveur 11 lettres fixees 55 erreurs 0 (24 connues justes : 24/24)
+TB1_2	RETROUVE	v attendu 8 v solveur 8 lettres fixees 70 erreurs 0 (24 connues justes : 11/11)
+TB1_3	RETROUVE	v attendu 6 v solveur 6 lettres fixees 76 erreurs 0 (24 connues justes : 12/12)
+TB1_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B1 : testables 3, retrouves 3, non testables 1
+TB2_1	RETROUVE	v attendu 7 v solveur 7 lettres fixees 96 erreurs 0 (24 connues justes : 24/24)
+TB2_2	RETROUVE	v attendu 7 v solveur 7 lettres fixees 72 erreurs 0 (24 connues justes : 24/24)
+TB2_3	RETROUVE	v attendu 6 v solveur 6 lettres fixees 50 erreurs 0 (24 connues justes : 11/11)
+TB2_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B2 : testables 3, retrouves 3, non testables 1
+TB3_1	RETROUVE	v attendu 8 v solveur 8 lettres fixees 76 erreurs 0 (24 connues justes : 22/22)
+TB3_2	RETROUVE	v attendu 6 v solveur 6 lettres fixees 26 erreurs 0 (24 connues justes : 11/11)
+TB3_3	NON TESTABLE (v attendu 5)	absent des hits (normal)
+TB3_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B3 : testables 2, retrouves 2, non testables 2
+TB4_1	RETROUVE	v attendu 12 v solveur 12 lettres fixees 76 erreurs 0 (24 connues justes : 22/22)
+TB4_2	NON TESTABLE (v attendu 2)	absent des hits (normal)
+TB4_3	RETROUVE	v attendu 6 v solveur 6 lettres fixees 25 erreurs 0 (24 connues justes : 11/11)
+TB4_4	RETROUVE	v attendu 6 v solveur 6 lettres fixees 25 erreurs 0 (24 connues justes : 10/10)
+TB4_5	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B4 : testables 3, retrouves 3, non testables 2
+TB5_1	NON TESTABLE (v attendu 5)	absent des hits (normal)
+TB5_2	RETROUVE	v attendu 6 v solveur 6 lettres fixees 26 erreurs 0 (24 connues justes : 11/11)
+TB5_3	RETROUVE	v attendu 9 v solveur 9 lettres fixees 24 erreurs 0 (24 connues justes : 20/20)
+TB5_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN B5 : testables 2, retrouves 2, non testables 2
+TB6_1	RETROUVE	v attendu 7 v solveur 7 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+TB6_2	RETROUVE	v attendu 7 v solveur 7 lettres fixees 91 erreurs 0 (24 connues justes : 24/24)
+TB6_3	RETROUVE	v attendu 11 v solveur 11 lettres fixees 65 erreurs 0 (24 connues justes : 24/24)
+TB6_4	RETROUVE	v attendu 23 v solveur 23 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+BILAN B6 : testables 4, retrouves 4, non testables 0
+TR0_1	RETROUVE	v attendu 14 v solveur 14 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+TR0_2	RETROUVE	v attendu 7 v solveur 7 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+BILAN R0 : testables 2, retrouves 2, non testables 0
+TR1_1	RETROUVE	v attendu 12 v solveur 12 lettres fixees 97 erreurs 0 (24 connues justes : 24/24)
+TR1_2	NON TESTABLE (v attendu 5)	absent des hits (normal)
+BILAN R1 : testables 1, retrouves 1, non testables 1
+TR2_1	RETROUVE	v attendu 23 v solveur 23 lettres fixees 90 erreurs 0 (24 connues justes : 24/24)
+TR2_2	RETROUVE	v attendu 23 v solveur 23 lettres fixees 82 erreurs 0 (24 connues justes : 24/24)
+BILAN R2 : testables 2, retrouves 2, non testables 0

@@ -1,0 +1,84 @@
+Reclassement A1 (W20-C) ; base : W13-C/triplets_compte.txt ; table d'état dans ce script.
+Plausibilité 2 : couvertes 24 classes (105 triplets) ; en partie 3 (18) ; vides avec QG 30 (115) ; vides sans QG 13 (72).
+Plausibilité 1 : 81 classes (325 triplets), aucune couverte depuis W13-C.
+
+== couvertes ==
+{AC,AC,M} (3 ordres) : E59 C2
+{AC,AC,V} (3 ordres) : E58 B1
+{AC,AP,V} (6 ordres) : E58 B3
+{AC,GR,M} (6 ordres) : E62 (avec AC : v <= 4, peu discriminant)
+{AC,GR,V} (6 ordres) : E60 G1
+{AC,M,RK} (6 ordres) : E59 C3 (un ordre), E62 (3 places du masque ; v <= 4)
+{AC,M,V} (6 ordres) : E50 lot 1 + E59 C4 (ordre AC,M,V seulement p 1-3 ; faible p >= 5, L > 25)
+{AC,RK,V} (6 ordres) : E58 B2
+{AC,V,V} (3 ordres) : E57 A1
+{AP,AP,V} (3 ordres) : E58 B4
+{AP,GR,V} (6 ordres) : E60 G2
+{AP,RK,V} (6 ordres) : E58 B5
+{AP,V,V} (3 ordres) : E57 A2 (lags 1-5 seulement testables)
+{G,V,V} (3 ordres) : E57 A3 (q = p1 ou p2)
+{GR,GR,M} (3 ordres) : E62
+{GR,GR,V} (3 ordres) : E60 G4
+{GR,M,RK} (6 ordres) : E62
+{GR,RK,V} (6 ordres) : E60 G3
+{GR,V,V} (3 ordres) : E57 A4
+{M,RK,RK} (3 ordres) : E59 C5 + E62
+{M,RK,V} (6 ordres) : E50 lot 2 (p 1-7)
+{M,V,V} (3 ordres) : E20 (ppcm <= 12) + E59 C1 (9 couples, p1+p2 <= 12)
+{RK,RK,V} (3 ordres) : E58 B6
+{RK,V,V} (3 ordres) : E53 (55 couples testables)
+
+== en partie ==
+{AC,G,M} (6 ordres) : E62 flux progressif énuméré (575 formes) ; G à base libre : vide
+{G,GR,M} (6 ordres) : E62 idem
+{G,M,RK} (6 ordres) : E62 idem
+
+== vides sans QG ==
+{AC,AP,M} u=14 c=10 lfp=-7.8 (6)
+{AC,G,V} u=7 c=17 lfp=-15.5 (6)
+{AP,AP,M} u=14 c=10 lfp=-7.8 (3)
+{AP,G,M} u=16 c=8 lfp=-4.2 (6)
+{AP,G,V} u=9 c=15 lfp=-12.7 (6)
+{AP,GR,M} u=12 c=12 lfp=-7.3 (6)
+{AP,M,RK} u=12 c=12 lfp=-8.4 (6)
+{AP,M,V} u=15 c=9 lfp=-7 (6)
+{G,G,V} u=11 c=13 lfp=-9.1 (3)
+{G,GR,V} u=7 c=17 lfp=-12.2 (6)
+{G,M,V} u=17 c=7 lfp=-3.4 (6)
+{G,RK,V} u=7 c=17 lfp=-13.3 (6)
+{GR,M,V} u=13 c=11 lfp=-6.5 (6)
+
+== vides avec QG ==
+{AC,AC,QG} u=7 c=17 lfp=-11.9 (3)
+{AC,AP,QG} u=7 c=17 lfp=-11.9 (5)
+{AC,G,QG} u=9 c=15 lfp=-8.3 (6)
+{AC,GR,QG} u=5 c=19 lfp=-11.5 (6)
+{AC,M,QG} u=15 c=9 lfp=-2.6 (6)
+{AC,QG,QG} u=8 c=16 lfp=-6.7 (1)
+{AC,QG,RK} u=5 c=19 lfp=-12.6 (6)
+{AC,QG,V} u=8 c=16 lfp=-11.1 (2)
+{AP,AP,QG} u=7 c=17 lfp=-11.9 (3)
+{AP,G,QG} u=9 c=15 lfp=-8.3 (6)
+{AP,GR,QG} u=5 c=19 lfp=-11.5 (6)
+{AP,M,QG} u=15 c=9 lfp=-2.6 (6)
+{AP,QG,QG} u=8 c=16 lfp=-6.7 (1)
+{AP,QG,RK} u=5 c=19 lfp=-12.6 (6)
+{AP,QG,V} u=8 c=16 lfp=-11.1 (2)
+{G,G,QG} u=11 c=13 lfp=-4.7 (3)
+{G,GR,QG} u=7 c=17 lfp=-7.8 (6)
+{G,QG,QG} u=10 c=14 lfp=-3.1 (1)
+{G,QG,RK} u=7 c=17 lfp=-8.9 (6)
+{G,QG,V} u=10 c=14 lfp=-7.5 (2)
+{GR,GR,QG} u=3 c=21 lfp=-11 (3)
+{GR,M,QG} u=13 c=11 lfp=-2.1 (6)
+{GR,QG,QG} u=6 c=18 lfp=-6.2 (1)
+{GR,QG,RK} u=3 c=21 lfp=-12.1 (6)
+{GR,QG,V} u=6 c=18 lfp=-10.6 (2)
+{M,QG,RK} u=13 c=11 lfp=-3.2 (6)
+{M,QG,V} u=16 c=8 lfp=-1.8 (2)
+{QG,QG,RK} u=6 c=18 lfp=-7.3 (1)
+{QG,RK,RK} u=3 c=21 lfp=-13.2 (3)
+{QG,RK,V} u=6 c=18 lfp=-11.7 (2)
+
+== plausibilité 1 (vides) ==
+{AC,AC,AC} {AC,AC,AP} {AC,AC,G} {AC,AC,GR} {AC,AC,GRID} {AC,AC,N} {AC,AC,RK} {AC,AC,W} {AC,AP,AP} {AC,AP,G} {AC,AP,GR} {AC,AP,RK} {AC,AP,W} {AC,G,G} {AC,G,GR} {AC,G,RK} {AC,G,W} {AC,GR,GR} {AC,GR,RK} {AC,GR,W} {AC,M,W} {AC,N,RK} {AC,QG,W} {AC,RK,RK} {AC,RK,W} {AC,V,W} {AC,W,W} {AP,AP,AP} {AP,AP,G} {AP,AP,GR} {AP,AP,RK} {AP,AP,W} {AP,G,G} {AP,G,GR} {AP,G,RK} {AP,G,W} {AP,GR,GR} {AP,GR,RK} {AP,GR,W} {AP,M,W} {AP,QG,W} {AP,RK,RK} {AP,RK,W} {AP,V,W} {AP,W,W} {G,G,G} {G,G,GR} {G,G,RK} {G,G,W} {G,GR,GR} {G,GR,RK} {G,GR,W} {G,M,W} {G,QG,W} {G,RK,RK} {G,RK,W} {G,V,W} {G,W,W} {GR,GR,GR} {GR,GR,RK} {GR,GR,W} {GR,M,W} {GR,QG,W} {GR,RK,RK} {GR,RK,W} {GR,V,W} {GR,W,W} {M,QG,W} {M,RK,W} {M,V,W} {M,W,W} {QG,QG,W} {QG,RK,W} {QG,V,W} {QG,W,W} {RK,RK,RK} {RK,RK,W} {RK,V,W} {RK,W,W} {V,V,W} {V,W,W}

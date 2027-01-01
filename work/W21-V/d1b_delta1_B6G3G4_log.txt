@@ -1,0 +1,16 @@
+verif_d1_b.js delta=1 lots=B6,G3,G4 textes=work/W13-K/textes_nul.txt -- 19/12/2026 02:46:13
+fenetres distinctes 17430 (attendu 17430) ; flux Gromark 222200 engendres, 221082 distincts (attendu 222200 et 221082)
+verifications par periode : 1:23 2:22 3:21 4:20 5:19 6:18 7:17 8:16 9:15 10:14 11:13 12:12 13:11 14:11 15:9 16:8 17:7 18:6 19:8 20:10
+B6 : systemes par texte a 1 verification ou plus 48605995200, a 6 ou plus 48605995200 (5 s)
+    K4 par nombre de verifications : 6:7
+    a 6 ou plus : K4 7 ; melanges 4,1,0,4,0,6,6,4,4,0,2,44,1,2,1,1,2,0,1,7
+    a 8 ou plus : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G3 : systemes par texte a 1 verification ou plus 1233106963200, a 6 ou plus 1233106963200 (94 s)
+    K4 par nombre de verifications : 6:80 7:2
+    a 6 ou plus : K4 82 ; melanges 189,82,74,126,99,206,557,51,142,155,79,63,129,96,182,423,364,138,245,95
+    a 8 ou plus : K4 0 ; melanges 0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+G4 : systemes par texte a 1 verification ou plus 7820324742720, a 6 ou plus 7820324742720 (94 s)
+    K4 par nombre de verifications : 6:413 7:20
+    a 6 ou plus : K4 433 ; melanges 532,1105,466,2435,1507,326,1186,193,1722,928,2346,523,533,119,62,504,365,187,289,501
+    a 8 ou plus : K4 0 ; melanges 4,3,1,2,2,0,20,0,0,1,3,0,1,0,8,12,3,1,5,11
+Duree : 94 s

@@ -1,0 +1,12 @@
+LOT (AC, M, AC) : textes recomptes 21
+  moi   : cellules par texte 73728 ; cellules a v structurel >= vmin : K4 1742, melanges min-moy-max 1679-1771-1917 ; v structurel max K4 12, melanges max 13
+  agent : cellules par texte 73728 ; cellules a v structurel >= vmin : K4 1742, melanges min-moy-max 1679-1771-1917 ; v structurel max K4 12, melanges max 13
+  ligne de resume IDENTIQUE
+  cellules coherentes a v >= 4 (texte, v, nombre) : moi [] ; agent [] : IDENTIQUE
+  non resolues chez moi : 0
+LOT (AC, M, RK) : textes recomptes 21
+  moi   : cellules par texte 13386240 ; cellules a v structurel >= vmin : K4 2209139, melanges min-moy-max 2046476-2155024-2235015 ; v structurel max K4 14, melanges max 15
+  agent : cellules par texte 13386240 ; cellules a v structurel >= vmin : K4 2209139, melanges min-moy-max 2046476-2155024-2235015 ; v structurel max K4 14, melanges max 15
+  ligne de resume IDENTIQUE
+  cellules coherentes a v >= 4 (texte, v, nombre) : moi [M14 4 1] ; agent [M14 4 1] : IDENTIQUE
+  non resolues chez moi : 0

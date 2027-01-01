@@ -1,0 +1,22 @@
+verif_d1_ac.js delta 0 lots B1,B3,B4,B2,B5 textes work/W13-K/textes_nul.txt -- 19/12/2026 03:58:21
+B1 delta 0 : systemes (1 verification ou plus) K4 443232, autres 443232 a 443232 ; a 6 ou plus K4 257408 (0 s)
+    K4 par nombre de verifications : 1:1521 2:53 3:4 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    comparaison a work/W17-B/k4_B1_cnt.tsv (jeu 0) : histogrammes identiques 21 textes sur 21, ecarts 0 ; premiere colonne du fichier pour K4 : 443232
+B3 delta 0 : systemes (1 verification ou plus) K4 243648, autres 243648 a 243648 ; a 6 ou plus K4 82704 (1 s)
+    K4 par nombre de verifications : 1:1679 2:52 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    comparaison a work/W17-B/k4_B3_cnt.tsv (jeu 0) : histogrammes identiques 21 textes sur 21, ecarts 0 ; premiere colonne du fichier pour K4 : 243648
+B4 delta 0 : systemes (1 verification ou plus) K4 30096, autres 30096 a 30096 ; a 6 ou plus K4 6000 (1 s)
+    K4 par nombre de verifications : 1:267 2:12 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    comparaison a work/W17-B/k4_B4_cnt.tsv (jeu 0) : histogrammes identiques 21 textes sur 21, ecarts 0 ; premiere colonne du fichier pour K4 : 30096
+B2 delta 0 : systemes (1 verification ou plus) K4 279716640, autres 279716640 a 279716640 ; a 6 ou plus K4 207207840 (2 s)
+    K4 par nombre de verifications : 1:612760 2:28431 3:383 4:14 5:1 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    comparaison a work/W17-B/k4_B2_cnt.tsv (jeu 0) : histogrammes identiques 21 textes sur 21, ecarts 0 ; premiere colonne du fichier pour K4 : 279716640
+B5 delta 0 : systemes (1 verification ou plus) K4 80875200, autres 80875200 a 80875200 ; a 6 ou plus K4 34302240 (2 s)
+    K4 par nombre de verifications : 1:435531 2:51843 3:258 4:8 5:1 ; coherents a 6 ou plus : 0
+    melanges, coherents a 6 ou plus : 0 a 0 (somme 0) ; 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    comparaison a work/W17-B/k4_B5_cnt.tsv (jeu 0) : histogrammes identiques 21 textes sur 21, ecarts 0 ; premiere colonne du fichier pour K4 : 80875200
+Duree : 2 s

@@ -1,0 +1,5 @@
+LOT A delta 1 : 444 classes, 42624 cellules par texte, 895104 essais, 0.3 s
+v maximal : K4 2 ; melanges 1 1 1 2 1 1 1 1 1 2 1 1 2 1 1 2 1 2 2 1 ; melanges avec v max >= celui de K4 : 6
+cellules a v >= 6 : K4 0 ; melanges 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+K4 coherent a v >= 4 : 0 ; K4 coherent et <= 1 melange coherent : 208
+verdict critere v : NON DISCRIMINANT (K4 coherent seulement sous 6 verifications, v max 2)

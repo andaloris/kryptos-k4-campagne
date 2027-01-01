@@ -1,0 +1,10 @@
+w21t1  note=-405.6  incoh=0  quad=-4.192  cle juste 14/16 (connues 15)  lettres justes 37/97  -> DETECTE
+w21t2  note=-390.5  incoh=0  quad=-3.968  cle juste 15/16 (connues 15)  lettres justes 38/97  -> DETECTE
+w21t3  note=-409.3  incoh=0  quad=-4.113  cle juste 13/16 (connues 13)  lettres justes 55/97  -> DETECTE
+w21t4  note=-392.0  incoh=0  quad=-3.954  cle juste 14/16 (connues 14)  lettres justes 43/97  -> DETECTE
+w21t5  note=-387.5  incoh=1  quad=-3.995  cle juste 16/16 (connues 16)  lettres justes 28/97  -> MANQUE
+w25t1  note=-400.8  incoh=0  quad=-4.036  cle juste 14/16 (connues 14)  lettres justes 38/97  -> DETECTE
+w25t2  note=-408.8  incoh=0  quad=-4.126  cle juste 12/16 (connues 14)  lettres justes 33/97  -> MANQUE
+w25t3  note=-408.1  incoh=0  quad=-4.070  cle juste 13/16 (connues 13)  lettres justes 28/97  -> DETECTE
+w25t4  note=-397.4  incoh=0  quad=-4.021  cle juste 14/16 (connues 15)  lettres justes 36/97  -> DETECTE
+w25t5  note=-407.2  incoh=0  quad=-3.920  cle juste 13/16 (connues 13)  lettres justes 32/97  -> DETECTE

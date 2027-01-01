@@ -1,0 +1,4 @@
+A1 : attendu par hasard, systemes coherents a >= 6 verifications, par texte et jeu de base : 5.45e-6
+A2 : attendu par hasard, systemes coherents a >= 6 verifications, par texte et jeu de base : 1.09e-6
+A3 : attendu par hasard, systemes coherents a >= 6 verifications, par texte et jeu de base : 4.86e-6
+A4 : attendu par hasard, systemes coherents a >= 6 verifications, par texte et jeu de base : 4.30e-2

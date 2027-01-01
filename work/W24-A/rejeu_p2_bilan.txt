@@ -1,0 +1,12 @@
+AA retrouves 4/4 ; anomalies 0 ; non testables 0
+AR retrouves 3/4 ; anomalies 0 ; non testables 1
+RR retrouves 3/3 ; anomalies 0 ; non testables 0
+AG retrouves 4/4 ; anomalies 0 ; non testables 0
+AAA retrouves 5/5 ; anomalies 0 ; non testables 0
+AAR retrouves 4/4 ; anomalies 0 ; non testables 0
+ARR retrouves 4/4 ; anomalies 0 ; non testables 0
+RRR retrouves 3/3 ; anomalies 0 ; non testables 0
+AAG retrouves 4/4 ; anomalies 0 ; non testables 0
+ARG retrouves 4/4 ; anomalies 0 ; non testables 0
+RRG retrouves 3/3 ; anomalies 0 ; non testables 0
+AGG retrouves 4/4 ; anomalies 0 ; non testables 0

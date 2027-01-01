@@ -1,0 +1,18 @@
+Recomptage W19-B par la session principale -- 18/12/2026 22:47:45
+
+Validation 1, carres 3x3 contre la force brute : 390 verdicts identiques, 0 ecart(s) ; instances coherentes 196 sur 390
+Validation 2, temoins plantes 5x5 et 6x6 (11 digrammes, carre au hasard) : 600 coherents sur 600 ; 10 s
+
+Appels du solveur : 1585949 ; non resolus (budget 3000000 noeuds) : 0 ; 31 s
+
+run_b1.tsv : 1536 cellules x 21 textes ; valeurs identiques 32256, ecarts 0, non comparees (non resolu d'un cote) 0, cellules absentes ici 0
+  cellules coherentes par texte (K4 puis M01-M20) : 624 656 631 605 640 612 637 609 615 627 621 644 621 601 634 622 657 601 631 634 633
+  K4 coherent : 624 cellules, dont 240 avec L <= 72
+run_b2.tsv : 48 cellules x 21 textes ; valeurs identiques 1008, ecarts 0, non comparees (non resolu d'un cote) 0, cellules absentes ici 0
+  cellules coherentes par texte (K4 puis M01-M20) : 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+  cellules ou K4 a au moins une cle coherente : aucune
+run_b3.tsv : 24 cellules x 21 textes ; valeurs identiques 503, ecarts 0, non comparees (non resolu d'un cote) 1, cellules absentes ici 0
+  cellules coherentes par texte (K4 puis M01-M20) : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+  cellules ou K4 a au moins une cle coherente : aucune
+
+Duree : 31 s

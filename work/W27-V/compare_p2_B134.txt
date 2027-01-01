@@ -1,0 +1,10 @@
+lot B1 : textes compares K4 M01 M02 M04 M05 M06 M07 M08 M09 M10 M12 M14 M16 M17 M19 M03 M11 M13 M15 M18 M20
+  comptes (texte, v) : 17 identiques, 0 ecarts
+  K4 : v4:3
+  systemes de K4 a v >= 4 : 3 communs, 0 chez l agent seulement, 0 chez moi seulement ; lectures sans desaccord 3, avec desaccord 0
+lot B3 : textes compares M01 M02 M03 M05 M06 M07 M08 M09 M10 M11 M12 M13 M14 M15 M16 M17 M18 M19 K4 M04 M20
+  comptes (texte, v) : 19 identiques, 0 ecarts
+lot B4 : textes compares K4 M19 M01 M02 M03 M04 M05 M06 M07 M08 M09 M10 M11 M12 M13 M14 M15 M16 M17 M18 M20
+  comptes (texte, v) : 2 identiques, 0 ecarts
+  K4 : v4:4
+  systemes de K4 a v >= 4 : 4 communs, 0 chez l agent seulement, 0 chez moi seulement ; lectures sans desaccord 4, avec desaccord 0

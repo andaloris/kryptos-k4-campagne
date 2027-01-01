@@ -1,0 +1,6 @@
+corpus_lettres=6779972
+mode=r14_clair_nt
+N=2000000
+tirages_tous_uneparite_melange=2000000 749698 1194171
+fS3_tous_uneparite_melange=319023 313775 4289
+JB_tous_uneparite_melange=12334 12243 77

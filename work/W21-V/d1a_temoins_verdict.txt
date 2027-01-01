@@ -1,0 +1,1 @@
+temoins D1 (verif_d1_a.js) : 6 sur 6 retrouves a leur nombre plein de verifications au bon decalage (D1P01 13, D1P02 12, D1P03 12, D1M01 14, D1M02 14, D1M03 10) ; au mauvais decalage : rien au-dessus de 8 (couples dont les deux blocs se decouplent). 19/12/2026 02:40

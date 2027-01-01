@@ -1,0 +1,13 @@
+T01 periodes 3,5,7 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 26 ; meilleure lecture hors mots connus -4.14
+T02 periodes 4,7,9 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 5 ; meilleure lecture hors mots connus -3.96
+T03 periodes 2,3,5,7 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 24 ; meilleure lecture hors mots connus -4.09
+T04 periodes 3,5,7,8 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 3 ; meilleure lecture hors mots connus -3.95
+T05 periodes 2,7,19 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 1 ; meilleure lecture hors mots connus -7.72
+T06 periodes 2,3,7,13 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 1 ; meilleure lecture hors mots connus -7.89
+T07 periodes 3,5,11 jeu attendu 9 : testable true ; systemes force>=4 coherents sur ce jeu 4 ; sur la base 0 ; meilleure lecture hors mots connus -3.96
+T08 periodes 3,4,5,7 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 10 ; meilleure lecture hors mots connus -4.18
+T09 periodes 8,15,23 jeu attendu 0 : testable false ; systemes force>=4 coherents sur ce jeu 0 ; meilleure lecture hors mots connus -7.71
+T10 periodes 2,3,5,11 jeu attendu 18 : testable true ; systemes force>=4 coherents sur ce jeu 3 ; sur la base 0 ; meilleure lecture hors mots connus -3.97
+T11 periodes 9,14,25 jeu attendu 0 : testable false ; systemes force>=4 coherents sur ce jeu 0 ; meilleure lecture hors mots connus -7.31
+T12 periodes 10,14,21 jeu attendu 0 : testable true ; systemes force>=4 coherents sur ce jeu 4 ; meilleure lecture hors mots connus -7.55
+chemin de campagne : 10 temoins retrouves sur 10 testables

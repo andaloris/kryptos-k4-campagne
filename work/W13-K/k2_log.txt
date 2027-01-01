@@ -1,0 +1,18 @@
+194240 transpositions engendrees, 112624 groupes, textes 21, periodes 2-26
+jeu 10 fini, 70390000 structures, t=57 s
+jeu 11 fini, 70390000 structures, t=113 s
+jeu 12 fini, 70390000 structures, t=170 s
+jeu 13 fini, 70390000 structures, t=229 s
+jeu 14 fini, 70390000 structures, t=286 s
+jeu 15 fini, 70390000 structures, t=343 s
+jeu 16 fini, 70390000 structures, t=400 s
+jeu 17 fini, 70390000 structures, t=457 s
+jeu 18 fini, 70390000 structures, t=514 s
+jeu 19 fini, 70390000 structures, t=570 s
+jeu 20 fini, 70390000 structures, t=628 s
+jeu 21 fini, 70390000 structures, t=684 s
+jeu 22 fini, 70390000 structures, t=741 s
+jeu 23 fini, 70390000 structures, t=798 s
+jeu 24 fini, 70390000 structures, t=855 s
+jeu 25 fini, 70390000 structures, t=908 s
+jeu 26 fini, 70390000 structures, t=965 s

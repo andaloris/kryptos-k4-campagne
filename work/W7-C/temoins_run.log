@@ -1,0 +1,18 @@
+T1a : RETROUVE (1 lignes aux parametres plantes ; 15 systemes coherents en tout sur ce chiffre) ex : pt:K2cor@50 X>V KA Beau std Vig 9 21.2 base -4.213
+T1b : RETROUVE (1 lignes aux parametres plantes ; 22 systemes coherents en tout sur ce chiffre) ex : ct:K3|rev@20 V>X std Var KA Beau 11 17.0 retrait:16 -4.233
+T1c : RETROUVE (1 lignes aux parametres plantes ; 42 systemes coherents en tout sur ce chiffre) ex : tab:rows_full@400 X>V std Vig KA Vig 7 24.1 delta:+1 -4.213
+T3a : RETROUVE (1 lignes aux parametres plantes ; 44 systemes coherents en tout sur ce chiffre) ex : tab:rows_full@300 M>X KA Var   0 15.6 base 
+T3b : RETROUVE (1 lignes aux parametres plantes ; 3 systemes coherents en tout sur ce chiffre) ex : pt:K3@100 X>M std Vig   0 12.7 retrait:1,16 
+T5a : RETROUVE (1 lignes aux parametres plantes ; 64 systemes coherents en tout sur ce chiffre) ex : GR31415 X>V std Vig KA Vig 7 24.1 base -4.213
+T5b : RETROUVE (1 lignes aux parametres plantes ; 24 systemes coherents en tout sur ce chiffre) ex : GR271 V>X KA Var std Beau 12 15.6 retrait:9,16 -4.310
+T2a : RETROUVE (1 lignes aux parametres plantes ; 50264 systemes coherents en tout sur ce chiffre) ex : V>AC std KA Vig Beau 13 8 per eq=24 22.6 base 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24 -4.200
+T2b : RETROUVE (1 lignes aux parametres plantes ; 50211 systemes coherents en tout sur ce chiffre) ex : AC>V KA KA b=-1 h=1 5 6 prog sol=26 eq=23 24.1 retrait 16,21 -4.552
+T4a : RETROUVE (1 lignes aux parametres plantes ; 6556 systemes coherents en tout sur ce chiffre) ex : AP>V std s=-1 h=-1 4 5 sol=1 eq=20 21.2 base 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24 -4.213
+T4b : ECHEC (1 lignes aux parametres plantes ; 6555 systemes coherents en tout sur ce chiffre) ex : V>AP KA s=1 h=-1 17 10 sol=17576 eq=7 0.0 base 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,26 
+T6a : RETROUVE (1 lignes aux parametres plantes ; 4637 systemes coherents en tout sur ce chiffre) ex : M>GRID std 9 4 libres2=5 libres13=5 nv=27 2.8 base tous 
+T6b : ECHEC (1 lignes aux parametres plantes ; 4599 systemes coherents en tout sur ce chiffre) ex : GRID>M KA 17 0 libres2=13 libres13=13 nv=37 0.0 base tous 
+T6c : ECHEC (2 lignes aux parametres plantes ; 9154 systemes coherents en tout sur ce chiffre) ex : M>GRID KA 6 2 libres2=3 libres13=3 nv=25 2.8 retrait 5,7,11,16,19,25 
+T7a : RETROUVE (1 lignes aux parametres plantes ; 348 systemes coherents en tout sur ce chiffre) ex : std Vig 3 KA Beau 11 n=24 34.0 base 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24 -4.196
+T7b : RETROUVE (1 lignes aux parametres plantes ; 374 systemes coherents en tout sur ce chiffre) ex : KA Var 20 std Vig 7 n=17 24.1 retrait 16,23 -4.733
+TEMOINS RETROUVES : 13/16
+

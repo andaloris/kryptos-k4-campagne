@@ -1,0 +1,6 @@
+03:46:18 debut diff 5 textes 216 variantes 70 structures
+03:47:19 texte D7T1 fini t=60 s
+03:48:17 texte D7T2 fini t=118 s
+03:49:53 texte D7T3 fini t=215 s
+03:52:05 texte D7T4 fini t=346 s
+03:53:28 texte D7T5 fini t=430 s

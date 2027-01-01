@@ -1,0 +1,5 @@
+mode=nu
+N=100000000
+tirages_tous_uneparite_melange=100000000 17 93605273
+fS3_tous_uneparite_melange=476947 12 368702
+JB_tous_uneparite_melange=5969 0 4203

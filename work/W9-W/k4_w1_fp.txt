@@ -1,0 +1,5 @@
+FP analytique (hasard uniforme, indicateur de faux positifs) par variante libre : N0free, N1passfree, INVfree
+N0free FP0(24/24)=5,394E-005  FP1(une erreur, majorant, sur 1/25 des anneaux mis a l'echelle)=1,452E-002
+N1passfree FP0(24/24)=5,545E-005  FP1(une erreur, majorant, sur 1/25 des anneaux mis a l'echelle)=1,476E-002
+INVfree FP0(24/24)=1,957E-004  FP1(une erreur, majorant, sur 1/25 des anneaux mis a l'echelle)=4,912E-002
+variantes a I fixe : FP0 ~ nsystemes x 26^-22 = 1,943E-025 par I (anneaux 2616894)

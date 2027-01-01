@@ -1,0 +1,13 @@
+02:06:47 debut p1 MC
+02:06:47 fin p1 MC (code 0)
+02:06:47 debut p2 MC
+02:06:47 fin p2 MC (code 0)
+02:06:47 debut p1 RALL
+02:06:50 fin p1 RALL (code 0)
+02:06:50 debut p2 RALL
+02:07:41 fin p2 RALL (code 0)
+02:07:41 debut p1 W5C
+02:07:48 fin p1 W5C (code 0)
+02:07:48 debut p2 W5C
+02:12:27 fin p2 W5C (code 0)
+02:12:27 FINI

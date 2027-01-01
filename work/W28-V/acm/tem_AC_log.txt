@@ -1,0 +1,4 @@
+verif_acm.js AC textes 0-2 de work/W28-V/acm_temoins_AC.txt ; VMIN 4 -- 26/12/2026 19:41:12
+N1 : cellules 73728 ; a v >= 4 : 1795 ; v max 12 ; coherentes a v >= 4 : 1 (non resolues 0) ; 10:1 (0 s)
+N2 : cellules 73728 ; a v >= 4 : 1632 ; v max 12 ; coherentes a v >= 4 : 1 (non resolues 0) ; 9:1 (0 s)
+N3 : cellules 73728 ; a v >= 4 : 1838 ; v max 12 ; coherentes a v >= 4 : 1 (non resolues 0) ; 6:1 (0 s)

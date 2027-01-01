@@ -1,0 +1,31 @@
+﻿construction de l'ensemble E6 ... 84183 permutations (avec inverses), 0,0 s
+K4 : balayage termine en 13 s, mysz. motifs=552211
+  a-decimation       brut      9215  distinctes(avec inverses)      9215  dont E6     9215  nouvelles         0  compat nouvelles 0  compat E6 0
+  b-palissade        brut      2256  distinctes(avec inverses)      4508  dont E6     4508  nouvelles         0  compat nouvelles 0  compat E6 0
+  c-routes           brut      9024  distinctes(avec inverses)     15049  dont E6      862  nouvelles     14187  compat nouvelles 0  compat E6 0
+  d-double-rotation  brut      8836  distinctes(avec inverses)     16890  dont E6    16890  nouvelles         0  compat nouvelles 0  compat E6 0
+  e-Myszkowski       brut   1104422  distinctes(avec inverses)   2208620  dont E6        8  nouvelles   2208612  compat nouvelles 9  compat E6 0
+  f-AMSCO            brut    184928  distinctes(avec inverses)    369648  dont E6        0  nouvelles    369648  compat nouvelles 0  compat E6 0
+  TOTAL              brut   1318681  distinctes   2623930  dont E6    31483  nouvelles   2592447  compat nouvelles 9  compat E6 0
+  configurations testees (nouvelles) = 2592447 x 128 = 331833216
+  compat par p : 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0 15:0 16:9 
+  compatibles decodes : 9 ; meilleure note nouvelles = -5,101 ; meilleure note E6 = -99,000 ; CANDIDATS (24/24 et > -5.2) = 2
+  -5.101 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELcxERYMESynGES inconnus=4 connues=24/24 clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROMEKLTGMHGATSHURXAKWRKBPIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.185 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELyzERYMESdnGES inconnus=4 connues=24/24 clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROVMHFCKLMITNHOMQIBGRBETBAHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.256 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELyeERYMESpqGES inconnus=4 connues=24/24 clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROIHYLBNXQRRTBNXRTOKNRHQONHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.829 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELXxERtMESSsGEc inconnus=4 connues=24/24 clair=INMHDCONGEEOITRIJCTTWEASTNORTHEASTFROOAEGGHLSLTGHOLHBKMATLDSSHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.851 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELXxERgMESSnGEz inconnus=4 connues=24/24 clair=INMHDCONGEEOITRIJCTTWEASTNORTHEASTFROMEKLTGMHGATSWVTIQWALBGKIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.968 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELXeERlMESSqGEg inconnus=4 connues=24/24 clair=INMHDCONGEEOITRIJCTTWEASTNORTHEASTFROEKMNBRUUVLHNNXRTOKNRHQONHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -6.231 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELfVERvMESoVGEg inconnus=4 connues=24/24 clair=INUHCCPNIEAOETUIFCJTOEASTNORTHEASTFROLEXOTMRXDBPSKUTKPVEVSHMXHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -6.294 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELcVERlMESjVGEg inconnus=4 connues=24/24 clair=INUHCCPNIEAOETUIFCJTOEASTNORTHEASTFROEKMNBRUUVLHNYUIXUKERHBLIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -6.364 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELhVERgMESzVGEz inconnus=4 connues=24/24 clair=INUHCCPNIEAOETUIFCJTOEASTNORTHEASTFROEKXPTOQSWGKQWVTIQWALBGKIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -- meilleures parmi les nouvelles :
+  -5.101 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELcxERYMESynGES inconnus=4 connues=24/24 clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROMEKLTGMHGATSHURXAKWRKBPIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.185 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELyzERYMESdnGES inconnus=4 connues=24/24 clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROVMHFCKLMITNHOMQIBGRBETBAHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.256 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELyeERYMESpqGES inconnus=4 connues=24/24 clair=INTHECENTEROFTHISCITYEASTNORTHEASTFROIHYLBNXQRRTBNXRTOKNRHQONHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.829 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELXxERtMESSsGEc inconnus=4 connues=24/24 clair=INMHDCONGEEOITRIJCTTWEASTNORTHEASTFROOAEGGHLSLTGHOLHBKMATLDSSHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.851 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELXxERgMESSnGEz inconnus=4 connues=24/24 clair=INMHDCONGEEOITRIJCTTWEASTNORTHEASTFROMEKLTGMHGATSWVTIQWALBGKIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -5.968 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELXeERlMESSqGEg inconnus=4 connues=24/24 clair=INMHDCONGEEOITRIJCTTWEASTNORTHEASTFROEKMNBRUUVLHNNXRTOKNRHQONHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -6.231 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELfVERvMESoVGEg inconnus=4 connues=24/24 clair=INUHCCPNIEAOETUIFCJTOEASTNORTHEASTFROLEXOTMRXDBPSKUTKPVEVSHMXHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -6.294 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELcVERlMESjVGEg inconnus=4 connues=24/24 clair=INUHCCPNIEAOETUIFCJTOEASTNORTHEASTFROEKMNBRUUVLHNYUIXUKERHBLIHEBERLINCLOCKAREHEARDACROSSTHESQUARE
+  -6.364 [nouv] fam=e-Myszkowski KRYPTOS C+P transpo-puis-subst p=16 cle=DELhVERgMESzVGEz inconnus=4 connues=24/24 clair=INUHCCPNIEAOETUIFCJTOEASTNORTHEASTFROEKXPTOQSWGKQWVTIQWALBGKIHEBERLINCLOCKAREHEARDACROSSTHESQUARE

@@ -1,0 +1,11 @@
+verif_d1_a.js delta=-1 -- 19/12/2026 02:40:48
+A3 : systemes essayes par texte 23100, dont testables (6 verifications ou plus) 11400
+    K4 par nombre de verifications : 1:36 2:4
+    niveau maximal : K4 2, melanges 1,2,2,2,2,2,2,2,2,1,2,2,2,2,2,2,1,2,2,2
+    coherents a 6 verifications ou plus : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A4 : flux Gromark engendres 222200, distincts sur 97 termes 221082 (attendu 222200 et 221082)
+A4 : systemes essayes par texte 205164096, dont testables (6 verifications ou plus) 100813392
+    K4 par nombre de verifications : 1:283751 2:37968 3:412 4:72 5:3
+    niveau maximal : K4 5, melanges 4,4,4,4,5,4,4,5,5,4,5,4,4,4,4,4,4,4,4,5
+    coherents a 6 verifications ou plus : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Duree : 21 s

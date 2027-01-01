@@ -1,0 +1,6 @@
+B1	RETROUVE	QIII-D	ST	L=19	DAMPLY/2	colonnes w=7 ordre=2506314 sens=0 direct	verifs=9 note=-4.216 nq=42 fixees=75 rivaux=0
+B2	RETROUVE	QI-kry-S	TS	L=20	LURKS/1	colonnes w=7 ordre=0426153 sens=1 direct	verifs=11 note=-99.000 nq=7 fixees=62 rivaux=0
+B3	RETROUVE	QII-std-D	ST	L=21	SUBLIMITY/2	colonnes w=7 ordre=5310642 sens=0 inverse	verifs=11 note=-4.254 nq=32 fixees=65 rivaux=1
+B4	RETROUVE	QIII-S	TS	L=14	CLEVERLY/1	colonnes w=7 ordre=6035241 sens=1 inverse	verifs=16 note=-4.137 nq=32 fixees=56 rivaux=0
+B5	RETROUVE	QII-kry-S	ST	L=7	WATERCRESS/2	colonnes w=7 ordre=4613025 sens=0 direct	verifs=17 note=-4.110 nq=76 fixees=97 rivaux=0
+Retrouves : 5 / 5

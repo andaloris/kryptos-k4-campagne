@@ -1,0 +1,17 @@
+texte	variante	effB	nb_coherents
+TA01	SKS flux@3 V ea+ eb+	6	2
+TA01	SKS flux@3 V ea+ eb+	7	1
+TA01	SKS flux@3 V ea+ eb+	8	1
+TA01	SKS flux@3 V ea+ eb+	13	1
+TA02	KKS flux@3 B ea+ eb-	7	4
+TA02	KKS flux@3 B ea+ eb-	9	2
+TA02	KKS flux@3 B ea+ eb-	13	2
+TA02	KKS flux@3 B ea- eb+	7	4
+TA02	KKS flux@3 B ea- eb+	9	2
+TA02	KKS flux@3 B ea- eb+	13	2
+TA03	SSK flux@3 W ea+ eb-	6	4
+TA03	SSK flux@3 W ea+ eb-	7	2
+TA03	SSK flux@3 W ea+ eb-	12	2
+TA03	SSK flux@3 W ea- eb+	6	4
+TA03	SSK flux@3 W ea- eb+	7	2
+TA03	SSK flux@3 W ea- eb+	12	2

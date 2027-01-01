@@ -1,0 +1,4 @@
+AGG_1	AGG a0c-p c=12 AC3+|GR1_4107+|GR2_260-	v_attendu=23 (n=24)	RETROUVE : c 12/12 v 23/23 ; 56164 coherents de ce flux pour ce texte
+AGG_2	AGG a1c+p c=0 AC66-|GR1_73-|GR1_90851-	v_attendu=7 (n=8)	RETROUVE : c 0/0 v 7/7 ; 5216 coherents de ce flux pour ce texte
+AGG_3	AGG a0c+p c=25 AC21+|GR1_4107-|GR2_5555+	v_attendu=23 (n=24)	RETROUVE : c 25/25 v 23/23 ; 15542 coherents de ce flux pour ce texte
+AGG_4	AGG a1c-p c=1 AC40-|GR1_12345+|GR1_73+	v_attendu=10 (n=11)	RETROUVE : c 1/1 v 10/10 ; 10340 coherents de ce flux pour ce texte

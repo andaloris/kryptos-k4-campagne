@@ -1,0 +1,12 @@
+== lot P2a : systemes par texte et par jeu 607400
+jeu 0 : verifs | K4 | melanges min-moy-max
+  v1 | 3886 | 4022-4483.5-5054
+  v2 | 87 | 6-48.2-104
+  v3 | 1 | 0-1.6-13
+  v4 | 0 | 0-0.1-1
+K4 : niveau maximum atteint (25 jeux) 3 ; melanges : 5 ; K4 a >= 6 : aucun
+jeu 0, systemes coherents toutes verifs : K4 3974, melanges 4088-4533.4-5085 ; a >= 4 verifs : K4 0, melanges 0-1
+== lot P2b : systemes par texte et par jeu 16250000
+jeu 0 : verifs | K4 | melanges min-moy-max
+K4 : niveau maximum atteint (25 jeux) 0 ; melanges : 0 ; K4 a >= 6 : aucun
+jeu 0, systemes coherents toutes verifs : K4 0, melanges 0-0.0-0 ; a >= 4 verifs : K4 0, melanges 0-0

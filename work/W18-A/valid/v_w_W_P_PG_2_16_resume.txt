@@ -1,0 +1,10 @@
+lot v_w_W_P_PG_2_16 (P) PG jeu base
+flux : 30 ; cellules 120 ; testables 120 ; mortes 118 ; duree 0.0 s
+K4 coherent 2 (dont testables 2, v>=6 testables 2) ; melanges coherents min-moy-max 0-0.0-0 ; rang K4 1/21
+rang equitable leave-one-out : K4 2, melanges 0-0.0-0 ; rang 1/21
+histogramme v (K4 coherent TESTABLE) : 7:2
+histogramme v (K4 coherent, toutes) : 7:2
+histogramme v (melanges coherents testables LOO, somme) : 
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 2 ; meilleur score K4 aucun
+coherentes par texte : 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

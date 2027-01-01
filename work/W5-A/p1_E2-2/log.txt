@@ -1,0 +1,4 @@
+chiffre=QOWIEWLASZTSYOTFZFMMXTYNWXSTLIXIQBNAKHTFQGVYMHQIWWCXJQEHHJCNIBMRSHDQQFTSVBQBHHTGFDSVQALVZSQQVYIJE cribs=24 fils=2
+FINI w=1 sens=0 mode=0 taches=1 noeuds=1 compatibles=2 secondes=0.0
+FINI w=1 sens=1 mode=0 taches=1 noeuds=1 compatibles=0 secondes=0.0
+TOUT FINI

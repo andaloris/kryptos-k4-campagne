@@ -1,0 +1,11 @@
+B : 20160 transpositions w7, 13200 groupes, 56792 alphabets, periodes 7,14,19,20,21
+B M11 fait ; entrees 132000 sans verif 0 ; coh3=181 best=-7,52
+B M12 fait ; entrees 132000 sans verif 0 ; coh3=188 best=-7,41
+B M13 fait ; entrees 132000 sans verif 0 ; coh3=178 best=-7,33
+B M14 fait ; entrees 132000 sans verif 0 ; coh3=75 best=-7,52
+B M15 fait ; entrees 132000 sans verif 0 ; coh3=133 best=-7,53
+B M16 fait ; entrees 132000 sans verif 0 ; coh3=184 best=-7,46
+B M17 fait ; entrees 132000 sans verif 0 ; coh3=187 best=-7,45
+B M18 fait ; entrees 132000 sans verif 0 ; coh3=169 best=-7,38
+B M19 fait ; entrees 132000 sans verif 0 ; coh3=932 best=-7,37
+B M20 fait ; entrees 132000 sans verif 0 ; coh3=147 best=-7,49

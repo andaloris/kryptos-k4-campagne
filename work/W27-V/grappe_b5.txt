@@ -1,0 +1,17 @@
+grappe_b5.js : 113 systemes de K4 a 5 verifications ou plus dans la liste de l agent
+  AP5 p9 v5 : 96 systemes, 32 fenetres : 6000-6003, 7429-7432, 13350-13355, 13919-13924, 14036-14041, 14605-14610
+  AP5 p8 v6 : 1 systemes, 1 fenetres : 3845
+  AP5 p10 v6 : 1 systemes, 1 fenetres : 3845
+  AP5 p20 v6 : 1 systemes, 1 fenetres : 3845
+  AP6 p20 v5 : 1 systemes, 1 fenetres : 9456
+  AP1 p17 v5 : 2 systemes, 1 fenetres : 647
+  AP35 p1 v5 : 1 systemes, 1 fenetres : 1678
+  AP39 p5 v5 : 1 systemes, 1 fenetres : 369
+  AP45 p3 v5 : 1 systemes, 1 fenetres : 1088
+  AP46 p2 v5 : 4 systemes, 1 fenetres : 1347
+  AP8 p3 v5 : 1 systemes, 1 fenetres : 868
+  AP6 p8 v5 : 1 systemes, 1 fenetres : 9456
+  AP6 p10 v5 : 1 systemes, 1 fenetres : 9456
+  AP9 p1 v5 : 1 systemes, 1 fenetres : 10227
+plus grande plage (AP5 p9 v5) : la fenetre 6000 commence a la lettre 52 du texte « tab:diag_full » (867 lettres) :
+  SIQLNUWZRPOAJPJMQVXKYTSBKOILNUWZRPOACLNHJMQVXKYTSBDMMGILNUWZRPOACENLFHJMQVXKYTSBDFOKEGILNUWZRPOAC

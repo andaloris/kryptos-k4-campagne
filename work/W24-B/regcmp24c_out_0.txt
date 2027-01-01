@@ -1,0 +1,2 @@
+jeu 0 : 0 systemes coherents (21 textes, tous niveaux), ecarts 0 (scan2b : 0.7 s)
+R0 partie 2b (verification croisee scan2b vs prep(p,1)) : jeux 0 ; 0 systemes coherents compares ; ecarts 0 -> IDENTIQUE

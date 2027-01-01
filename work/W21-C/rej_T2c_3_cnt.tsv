@@ -1,0 +1,13 @@
+texte	variante	effB	nb_coherents
+TG03	SSK flux@1 V ea+ eb+	6	2
+TG03	SSK flux@1 V ea+ eb+	7	1
+TG03	SSK flux@1 V ea+ eb+	8	1
+TG03	SSK flux@1 V ea+ eb+	13	1
+TG03	SSK flux@2 V ea+ eb+	6	2
+TG03	SSK flux@2 V ea+ eb+	7	1
+TG03	SSK flux@2 V ea+ eb+	8	1
+TG03	SSK flux@2 V ea+ eb+	13	1
+TG03	SSK flux@2 B ea- eb+	6	2
+TG03	SSK flux@2 B ea- eb+	7	1
+TG03	SSK flux@2 B ea- eb+	8	1
+TG03	SSK flux@2 B ea- eb+	13	1

@@ -1,0 +1,4 @@
+c1.exe run val_naive textes_3.txt perm=ident naive  2026-12-18T21:03:18
+permutations : lues 1, distinctes 1
+textes 3 ; L 1-96 ; pmax 20 ; noac False ; naive True ; formes F1 F2 F3 ; tranche 0-1
+hits (v >= 6) : 0 ; duree 2.0 s

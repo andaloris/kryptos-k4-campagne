@@ -1,0 +1,14 @@
+# K4 coherents v>=4 (v=4 limite a 200000 lignes, depassement 0)
+AAA_1_dp1	a0c-p	c=3	v=21	n=22	AC5+|AC9-|AC15+@g55
+AAA_3_dp1	a0c+p	c=25	v=8	n=9	AC30+|AC45+|AC66-@g34
+AAA_3_dp1	a0c+p	c=25	v=7	n=8	AC30+|AC45+|AC66-@g36
+AAA_3_dp1	a0c+p	c=25	v=7	n=8	AC31+|AC45+|AC66-@g43
+AAA_3_dp1	a0c+p	c=25	v=8	n=9	AC31+|AC45+|AC66-@g44
+AAA_2_dp1	a1c+p	c=0	v=20	n=21	AC1-|AC2-|AC3-@g63
+AAA_4_dp1	a1c-p	c=9	v=7	n=8	AC10+|AC50-|AC67+@g34
+AAA_4_dp1	a1c-p	c=9	v=6	n=7	AC10+|AC50-|AC67+@g57
+AAA_4_dp1	a1c-p	c=9	v=6	n=7	AC11+|AC50-|AC67+@g63
+AAA_3_dp1	a1c-p	c=23	v=4	n=5	AC26-|AC27-|AC68+@g43
+AAA_2_dp1	a1c+p	c=3	v=4	n=5	AC9-|AC30+|AC69-@g62
+AAA_2_dp1	a1c+p	c=2	v=4	n=5	AC22+|AC60+|AC69+@g51
+AAA_3_dp1	a1c-p	c=19	v=4	n=5	AC16+|AC28+|AC69-@g42

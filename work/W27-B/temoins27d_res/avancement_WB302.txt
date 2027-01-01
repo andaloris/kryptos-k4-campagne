@@ -1,0 +1,20 @@
+12:26:33 debut B3 1 textes 324 variantes
+12:26:33 taches 20/192 t=0 s
+12:26:33 taches 40/192 t=0 s
+12:26:33 taches 60/192 t=0 s
+12:26:33 taches 80/192 t=0 s
+12:26:33 taches 100/192 t=0 s
+12:26:33 taches 120/192 t=0 s
+12:26:33 taches 140/192 t=0 s
+12:26:33 taches 160/192 t=0 s
+12:26:33 taches 180/192 t=0 s
+13:03:46 debut B3 1 textes 324 variantes
+13:03:46 taches 20/192 t=0 s
+13:03:46 taches 40/192 t=0 s
+13:03:46 taches 60/192 t=0 s
+13:03:46 taches 80/192 t=0 s
+13:03:46 taches 100/192 t=0 s
+13:03:46 taches 120/192 t=0 s
+13:03:46 taches 140/192 t=0 s
+13:03:46 taches 160/192 t=0 s
+13:03:46 taches 180/192 t=0 s

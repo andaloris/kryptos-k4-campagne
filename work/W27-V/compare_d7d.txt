@@ -1,0 +1,5 @@
+compare_d7d.js -- 19/12/2026 13:29:24
+T1 delta 1 : textes 21 ; valeurs non nulles 3 identiques, 0 ecarts ; K4 3 systemes ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T1 delta -1 : textes 7 ; valeurs non nulles 1 identiques, 0 ecarts ; K4 0 systemes ; melanges 0,0,0,0,0,4
+T3a delta 1 : textes 21 ; valeurs non nulles 649 identiques, 0 ecarts ; K4 38 systemes ; melanges 45,73,388,44,182,57,114,85,104,114,77,37,236,41,747,394,77,44,174,89
+T3a delta -1 : textes 21 ; valeurs non nulles 32 identiques, 0 ecarts ; K4 1 systemes ; melanges 1,0,0,1,1,0,1,1,5,2,0,21,3,6,2,2,0,3,0,1

@@ -1,0 +1,3 @@
+verif_d7_d.js delta 1 run textes 1-1 de work/W27-V/d7d_temoins_d1.txt ; flux RK 17430 (plage 17229-17430) ; structures a effB >= 6 : 72 ; systemes par texte 271071360 -- 19/12/2026 13:09:21
+T2 : 5 systemes coherents {"6":2,"7":1,"8":1,"13":1} (2 s)
+duree 2 s

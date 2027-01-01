@@ -1,0 +1,1 @@
+@runK4\double_results_a.txt 4608 configurations sur K4

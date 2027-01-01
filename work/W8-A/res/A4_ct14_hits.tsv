@@ -1,0 +1,9 @@
+mel14	A4 AP>AC	AP:std Beau L1=3 AC:std Var L2=70	retrait	retrait:19,22	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Beau L1=8 AC:std Beau L2=69	base	base	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Var L1=8 AC:std Vig L2=69	base	base	verifs=3	4.2
+mel14	A4 AC>AP	AC:std Vig L2=27 AP:KA Beau L1=14	retrait	retrait:11,23	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Vig L1=24 AC:std Beau L2=23	retrait	retrait:2	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Vig L1=33 AC:KA Beau L2=28	retrait	retrait:9,13	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Beau L1=49 AC:std Var L2=7	retrait	retrait:0,13,20	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Beau L1=49 AC:std Beau L2=63	retrait	retrait:3,23	verifs=3	4.2
+mel14	A4 AP>AC	AP:std Var L1=49 AC:std Vig L2=63	retrait	retrait:3,23	verifs=3	4.2

@@ -1,0 +1,68 @@
+TABLEAU SANS TEXTE W28-A (aucun texte lu). Jeux 0 (base, 24 couples) et 1-24 (23 couples).
+
+A. P1-i (GR 221 082 flux) et P1-ii (RK 17 430 fenetres), type a : v_max = (n - lettres claires distinctes) - p + 1, n = 23 ou 24 aretes, tous flux, tous signes, tous tableaux.
+jeu	n	lettres_distinctes	v_max p=1..7
+0	24	13	11 10 9 8 7 6 5
+1	23	13	10 9 8 7 6 5 4
+2	23	13	10 9 8 7 6 5 4
+3	23	13	10 9 8 7 6 5 4
+4	23	13	10 9 8 7 6 5 4
+5	23	13	10 9 8 7 6 5 4
+6	23	13	10 9 8 7 6 5 4
+7	23	13	10 9 8 7 6 5 4
+8	23	13	10 9 8 7 6 5 4
+9	23	12	11 10 9 8 7 6 5
+10	23	13	10 9 8 7 6 5 4
+11	23	13	10 9 8 7 6 5 4
+12	23	13	10 9 8 7 6 5 4
+13	23	13	10 9 8 7 6 5 4
+14	23	12	11 10 9 8 7 6 5
+15	23	13	10 9 8 7 6 5 4
+16	23	13	10 9 8 7 6 5 4
+17	23	13	10 9 8 7 6 5 4
+18	23	12	11 10 9 8 7 6 5
+19	23	13	10 9 8 7 6 5 4
+20	23	13	10 9 8 7 6 5 4
+21	23	13	10 9 8 7 6 5 4
+22	23	13	10 9 8 7 6 5 4
+23	23	13	10 9 8 7 6 5 4
+24	23	12	11 10 9 8 7 6 5
+
+Cellules du type a (par texte et par jeu) dont v_max >= 6 : flux x (nombre de p de 1 a 7 avec v_max >= 6) x 4 ; les types b, c, d : v_max lu par cellule (depend du texte et du flux) : borne structurelle seulement (c : n - lettres chiffrees distinctes - p + 1).
+jeu 0 : p testables (v_max >= 6) = 6 -> GR 5305968 cellules, RK 418320 cellules
+jeu 1 : p testables (v_max >= 6) = 5 -> GR 4421640 cellules, RK 348600 cellules
+jeu 5 : p testables (v_max >= 6) = 5 -> GR 4421640 cellules, RK 348600 cellules
+somme sur les 24 jeux retires (hors jeu 0) : GR 109656672 cellules type a testables ; RK 8645280
+Attendu par hasard : nombre de cellules du type a COHERENTES A v_max par texte aleatoire, somme des 24 jeux : GR 4.06e+1, RK 3.20e+0 (jeu 0 : GR 7.74e-2, RK 6.10e-3).
+
+B. Lots a fonction injective (P1-iii C3 : D = C + s1 C_{L} + s2 t ; P2-a : D = (1 + sigma1 S^L)(C + sigma2 t) ; P1-iv C5 : D = C + s1 t1 + s2 t2) : v = positions utilisees - lettres claires distinctes parmi elles, FONCTION DE L ET DU JEU seulement.
+P1-iii et P2-a : 17 430 x 96 x 8 = 13 386 240 cellules par texte et par jeu, v_max(L, jeu) ci-dessous ; P1-iv : 17 131 320 cellules, v_max = n - lettres distinctes.
+jeu	L_max_testable (v_max>=6)	valeurs v_max par L (L=1,10,21,22,25,30,33,34,40,63,64,73,74)
+0	26	11 11 11 10 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 11)
+1	26	10 10 10 10 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+2	26	10 10 10 9 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+3	26	10 10 10 9 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+4	26	10 10 10 9 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+5	26	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+6	25	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+7	25	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+8	25	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+9	26	11 11 11 10 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 11)
+10	25	10 10 10 9 6 2 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+11	26	10 10 10 9 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+12	26	10 10 10 9 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+13	25	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+14	26	11 11 11 10 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 11)
+15	25	10 10 10 9 6 2 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+16	25	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+17	25	10 10 10 9 6 2 1 1 1 1 1 0 0	(P1-iv : v_max 10)
+18	26	11 11 11 10 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 11)
+19	26	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+20	25	10 10 10 9 6 2 1 1 1 1 1 0 0	(P1-iv : v_max 10)
+21	25	10 10 10 9 6 2 1 1 1 1 1 0 0	(P1-iv : v_max 10)
+22	25	10 10 10 9 6 3 2 2 2 2 2 0 0	(P1-iv : v_max 10)
+23	25	10 10 10 9 6 2 1 1 1 1 1 0 0	(P1-iv : v_max 10)
+24	26	11 11 11 10 7 3 2 2 2 2 2 0 0	(P1-iv : v_max 11)
+Cellules P1-iii / P2-a dont v_max >= 6 : jeu 0 : 3625440 ; somme des 24 jeux retires : 85337280 (L de 1 a la valeur L_max_testable, dans les jeux ou elle est atteinte).
+Attendu par hasard (somme 26^-v_max) du nombre de cellules coherentes a v_max, par texte aleatoire : P1-iii/P2-a jeu 0 : 3.79e+6 (dont la contribution v>=6 est negligeable : seule la queue a v_max faible domine) ; 24 jeux : 9.25e+7 ; P1-iv 24 jeux (v_max constant) : 2.45e-6 cellules coherentes a v_max.
+Attendu par hasard de cellules P1-iii/P2-a coherentes a v_max >= 6 (somme des 24 jeux retires, un texte aleatoire) : 1.22e-2

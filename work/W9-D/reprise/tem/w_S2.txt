@@ -1,0 +1,4 @@
+#D2 fam=d mode=base alphabets=[133600,133800)
+TEXT	S2	exact_distinct=1	one_error_distinct=0	non_testable=0	bug=0
+HIT	S2	famd	set0	kind0	rem-1	comb1	sgn1	LP=5	par=0	npar=1	chk=13	alpha=DEVILSHIP:DEVILSHPABCFGJKMNOQRTUWXYZ	fixed=97	nq=94	avg=-4,04	clair=THEMESSAGEWASHIDDENINEASTNORTHEASTOFTHEOLDSTONEWALLWHEREWEMETINBERLINCLOCKANDTHEWINDCARRIEDITAWAY
+#FIN

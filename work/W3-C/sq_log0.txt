@@ -1,0 +1,45 @@
+﻿phase 0 : lettres chiffrees distinctes 1er rang 24, 2e rang 21 (cases 5x5 = 25)
+phase 1 : lettres chiffrees distinctes 1er rang 21, 2e rang 24 (cases 5x5 = 25)
+REEL ('2H', 'xy', 0, 5) UNSAT noeuds=3 classes=20 (const 0)
+REEL ('2H', 'xy', 0, 6) UNSAT noeuds=3 classes=20 (const 0)
+REEL ('2H', 'xy', 1, 5) UNSAT noeuds=2 classes=22 (const 0)
+REEL ('2H', 'xy', 1, 6) UNSAT noeuds=2 classes=22 (const 0)
+REEL ('2H', 'yx', 0, 5) UNSAT noeuds=1 classes=19 (const 0)
+REEL ('2H', 'yx', 0, 6) UNSAT noeuds=1 classes=19 (const 0)
+REEL ('2H', 'yx', 1, 5) UNSAT noeuds=1 classes=18 (const 0)
+REEL ('2H', 'yx', 1, 6) UNSAT noeuds=2 classes=18 (const 0)
+REEL ('2V', 'xy', 0, 5) UNSAT noeuds=1 classes=19 (const 0)
+REEL ('2V', 'xy', 0, 6) UNSAT noeuds=1 classes=19 (const 0)
+REEL ('2V', 'xy', 1, 5) UNSAT noeuds=1 classes=18 (const 0)
+REEL ('2V', 'xy', 1, 6) UNSAT noeuds=2 classes=18 (const 0)
+REEL ('2V', 'yx', 0, 5) UNSAT noeuds=3 classes=20 (const 0)
+REEL ('2V', 'yx', 0, 6) UNSAT noeuds=3 classes=20 (const 0)
+REEL ('2V', 'yx', 1, 5) UNSAT noeuds=2 classes=22 (const 0)
+REEL ('2V', 'yx', 1, 6) UNSAT noeuds=2 classes=22 (const 0)
+REEL ('4std', 'xy', 0, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4std', 'xy', 0, 6) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4std', 'xy', 1, 5) UNSAT conflit de constantes [0, 1, 2, 3]
+REEL ('4std', 'xy', 1, 6) UNSAT conflit de constantes [0, 1, 2, 3, 5]
+REEL ('4std', 'yx', 0, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4std', 'yx', 0, 6) UNSAT conflit de constantes [0, 1, 2, 4, 5]
+REEL ('4std', 'yx', 1, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4std', 'yx', 1, 6) UNSAT conflit de constantes [0, 1, 2, 3, 4, 5]
+REEL ('4KA', 'xy', 0, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4KA', 'xy', 0, 6) UNSAT conflit de constantes [0, 1, 2, 3, 5]
+REEL ('4KA', 'xy', 1, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4KA', 'xy', 1, 6) UNSAT conflit de constantes [0, 1, 2, 3]
+REEL ('4KA', 'yx', 0, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4KA', 'yx', 0, 6) UNSAT conflit de constantes [4, 5]
+REEL ('4KA', 'yx', 1, 5) UNSAT conflit de constantes [0, 1, 2, 3, 4]
+REEL ('4KA', 'yx', 1, 6) UNSAT conflit de constantes [0, 1, 2]
+REEL ('4free', 'xy', 0, 5) SAT noeuds=34 classes=33 (const 0)
+REEL ('4free', 'xy', 0, 6) SAT noeuds=34 classes=33 (const 0)
+REEL ('4free', 'xy', 1, 5) UNSAT noeuds=2 classes=33 (const 0)
+REEL ('4free', 'xy', 1, 6) UNSAT noeuds=2 classes=33 (const 0)
+REEL ('4free', 'yx', 0, 5) SAT noeuds=86 classes=33 (const 0)
+REEL ('4free', 'yx', 0, 6) SAT noeuds=34 classes=33 (const 0)
+REEL ('4free', 'yx', 1, 5) UNSAT noeuds=2 classes=33 (const 0)
+REEL ('4free', 'yx', 1, 6) UNSAT noeuds=2 classes=33 (const 0)
+statuts reels: Counter({'UNSAT': 36, 'SAT': 4})
+TEMOINS: variante vraie SAT 120/120 ; equations satisfaites par les tables plantees 120/120 ; autres variantes SAT 1029/4680 (UNKNOWN 5) t=60
+HASARD (chiffre melange, 0 permutations): {} t=60

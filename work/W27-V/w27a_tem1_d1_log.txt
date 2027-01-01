@@ -1,0 +1,5 @@
+verif_w27a_naif.js delta 1 ; classes 444 ; cellules par texte (p 1-3) 10656 -- 19/12/2026 13:39:40
+A1 : cellules coherentes (p 1-3) 713 (8 s)
+A2 : cellules coherentes (p 1-3) 725 (16 s)
+A3 : cellules coherentes (p 1-3) 719 (25 s)
+duree 25 s

@@ -1,0 +1,1 @@
+@ztest_avancement.txt 5 paquets de 10000 anneaux (43622 anneaux, 8 textes)

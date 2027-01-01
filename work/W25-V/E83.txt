@@ -1,0 +1,40 @@
+E83 (W25-B, 19/12) LOST OR ADDED LETTER (class D1) on what wave 24 had left, and the RGG lot of E80.
+    True index x = pos (21-33), pos + delta (63-73): delta +1 = a letter omitted at true index g 34-63, delta -1 =
+    an extra letter at engraved index g 34-62. Everything that depends on position is read at the true index; a
+    ciphertext autokey reads the true ciphertext (a reading that falls on the omitted letter removes that
+    equation; the g values that give the same sources count as one system).
+    P1 (crib sets 25 and 26 on the lots of E78: mask + key + progressive step P1a, P1b; two keys + step on a
+    third period P2a; one key + two steps P2b): K4 at most 1 check in P1 (shuffles 2-3), 2 in P2a (shuffles 4),
+    nothing in P2b (K4 or shuffle): DEAD.
+    P2 (three known streams of E80, with delta; systems per text 2e7 for AAA to 3.3e14 for AGG, RRR 2.8e13, RRG
+    1.1e15), at 6 checks or more, delta +1 / -1: AAA, AAR, RRR, RRG nothing for K4; feedback key F1-F5 and
+    autokey R0 no non-degenerate consistent cell: DEAD. AAG K4 4 / 2 (shuffles 1-12 / 1-14); ARR 3 / 3 (0-37);
+    ARG 188 / 189 (rank 14 of 21); AGG 3,890 / 3,887 (rank 7 of 21): every level K4 reaches is reached by a
+    shuffle: NOT DISCRIMINATING. Best K4 systems: 10 checks (AGG, delta -1, lag 34: the 11 letters of
+    BERLINCLOCK) and 9 checks (AGG, delta +1, 4 systems, lags 35-39); the shuffles reach 10.
+    P3 (RGG of E80: one sculpture window + two Gromark streams, base set, 23 checks, 1.4e16 systems per text):
+    K4 and 5 shuffles, 0 system: DEAD (expected 4e-17).
+    Agent's controls: witnesses 46 (P1) + 110 (P2) + 3 (RGG), every testable one found with the expected number
+    of checks (the 8 not found had fewer than 4); regression at delta 0 identical to E78 and E80.
+    Main session (work/W25-V/, separate programs, none of the agent's code): P1 lots P1b, P2a, P2b recounted
+    for both sets on the 21 texts: identical (P1b 294 values by text and level and 48 by place and period, per
+    set; P2a 49 and 51 values; P2b 0 of 16,250,000 systems per text). P2: my program checked at delta 0 against
+    my wave-24 counts (101 values identical), then delta +1 and -1: AAA, AAR, AAG, ARR on the 21 texts; ARG on
+    the 21 texts (delta -1) and 3 texts (delta +1); AGG on K4 + 6 shuffles (delta -1) and K4 (delta +1): 493
+    values by text and level, all identical. NOT recounted: P1a, RRR, RRG, F1-F5, R0, RGG.
+    Two remarks of the main session.
+    (1) REDUNDANCY. When the autokey lag is 40 + delta or more, every source read lies before the zone 34-63 and
+    the lost letter only renumbers: the system is the delta-0 system with lag L - delta and streams shifted by
+    one (a shifted Gromark stream is a Gromark stream; a shifted window is a window, except at a text edge).
+    Checked on K4 at 6 checks or more (work/W25-V/reindex_w25b.txt): ARR 3 of 3 at both deltas; ARG 188 of 188
+    (+1), 188 of 189 (-1); AGG 3,886 of 3,890 (+1), 3,886 of 3,887 (-1) are the E80 systems re-indexed. For
+    the one-autokey lots, what E83 adds to E80 is only lags below 40 + delta (K4: the 5 AGG systems at 9-10
+    checks) and the systems that use both cribs (none consistent).
+    (2) READING. Every K4 system at 6 checks or more of AAG, ARR, ARG, AGG, both deltas, was deciphered by me on
+    engraved letters 63-96 (work/W25-V/lit_w25b_p2_*.txt): the known letters come back right in all of them;
+    letters 74-96 are unreadable (best quadgram score -6.56 in AGG, -7.2 or worse elsewhere; English is near
+    -4.2). The 10-check system reads QXAFWSXOLPEWATVFMBZQDAU after BERLINCLOCK.
+    Reserve: the agent's plan.md was rewritten at its amendment (file created 10:30:01; its text says 10:08:07;
+    first programs 10:08:56, first K4 passes 10:14:45): the hour of its declaration rests on its text and on my
+    own declaration in JOURNAL.md (10:02). Limits: 5 shuffles only in P3; the agent's direct-reading criterion
+    (30 windows) never applies (22 at most). Do not redo.

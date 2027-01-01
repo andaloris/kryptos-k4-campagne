@@ -1,0 +1,16 @@
+@res/B1_avance.txt 21 B1 {M,W} K4 + 20 melanges
+@res/B2_avance.txt 21 B2 {M,QG} K4 + 20 melanges
+@res/B3_avance.txt 21 B3 {Q,G} K4 + 20 melanges
+@res/B4_avance.txt 21 B4 Q>AC K4 + 20 melanges
+@res/B5_avance.txt 21 B5 {Q,GR} K4 + 20 melanges
+@res/B6_avance.txt 21 B6 {Q,RK} K4 + 20 melanges
+@res/B7_avance.txt 21 B7 G>M K4 + 20 melanges
+@res/B8_avance.txt 21 B8 AP>M K4 + 20 melanges
+@res/B9_avance.txt 21 B9 AC>M K4 + 20 melanges
+@res/B10_avance.txt 21 B10 {G,QG} K4 + 20 melanges
+@res/B11_avance.txt 21 B11 AP>QG K4 + 20 melanges
+@res/B12a_avance.txt 21 B12a QG>AC K4 + 20 melanges
+@res/B12b_avance.txt 21 B12b AC>QG K4 + 20 melanges
+@res/B13_avance.txt 21 B13 {GR,QG} K4 + 20 melanges
+@res/B14_avance.txt 21 B14 {RK,QG} K4 + 20 melanges
+@res/B15_avance.txt 21 B15 {QG,N} K4 + 20 melanges

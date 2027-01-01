@@ -1,0 +1,22 @@
+02:56:12 debut eq 21 textes 8 variantes 132 structures
+02:56:15 texte K4 fini t=3 s
+02:56:19 texte M01 fini t=6 s
+02:56:21 texte M02 fini t=9 s
+02:56:24 texte M03 fini t=11 s
+02:56:27 texte M04 fini t=14 s
+02:56:30 texte M05 fini t=17 s
+02:56:33 texte M06 fini t=20 s
+02:56:36 texte M07 fini t=23 s
+02:56:38 texte M08 fini t=25 s
+02:56:41 texte M09 fini t=28 s
+02:56:43 texte M10 fini t=30 s
+02:56:45 texte M11 fini t=32 s
+02:56:48 texte M12 fini t=35 s
+02:56:50 texte M13 fini t=37 s
+02:56:52 texte M14 fini t=39 s
+02:56:55 texte M15 fini t=42 s
+02:56:57 texte M16 fini t=44 s
+02:56:59 texte M17 fini t=46 s
+02:57:01 texte M18 fini t=48 s
+02:57:04 texte M19 fini t=51 s
+02:57:06 texte M20 fini t=53 s

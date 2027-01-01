@@ -1,0 +1,20 @@
+B5 fragment 0 code 0 debut 22:54:30 fin 22:55:04
+B7 fragment 1 code 0 debut 22:54:30 fin 23:19:31
+B7 fragment 2 code 0 debut 22:55:04 fin 23:19:35
+B7 fragment 0 code 0 debut 22:54:30 fin 23:19:59
+B9 fragment 0 code 0 debut 23:19:31 fin 23:23:44
+B9 fragment 1 code 0 debut 23:19:35 fin 23:23:45
+B9 fragment 2 code 0 debut 23:19:59 fin 23:23:59
+B3 fragment 1 code 0 debut 23:23:45 fin 23:38:21
+B3 fragment 0 code 0 debut 23:23:44 fin 23:38:32
+B3 fragment 2 code 0 debut 23:23:59 fin 23:38:35
+B4 fragment 0 code 0 debut 23:38:21 fin 23:41:54
+B4 fragment 1 code 0 debut 23:38:32 fin 23:42:01
+B6 fragment 0 code 0 debut 23:38:35 fin 23:50:36
+B8 fragment 0 code 0 debut 23:50:36 fin 23:53:02
+B6 fragment 1 code 0 debut 23:41:54 fin 23:53:44
+B6 fragment 2 code 0 debut 23:42:01 fin 23:53:49
+B2 fragment 0 code 0 debut 23:53:49 fin 23:55:02
+B8 fragment 1 code 0 debut 23:53:02 fin 23:56:06
+B1 fragment 0 code 0 debut 23:53:44 fin 00:04:32
+TOUT FINI 00:04:32

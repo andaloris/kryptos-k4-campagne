@@ -1,0 +1,9 @@
+TABLEAU SANS TEXTE (W27-A) 19/12/2026 12:11:30
+delta	classes(L,g)	max_par_L	g_enumeres	LOT_A_cellules	A_cote_clair_testables(v>=6)	A_cote_clair_attendu_hasard(somme 26^-v, v>=6)	A_cote_chiffre_testables(borne v<=n-rangs>=6)	B_O1O2_cellules	B_O1O2_possibles(n-rangs>=6)	B_O3_cellules	B_O3_possibles(n-1>=6)
+0	96	1	1	9216	564	3.50e-7	2144	4608	2144	1152	804
+1	444	13	30	42624	5084	3.56e-6	16996	21312	16996	5328	4992
+-1	404	12	29	38784	5448	3.45e-6	15888	19392	15888	4848	4488
+
+Notes : cote clair : v = aretes - noeuds - rangs + composantes calcule sur les positions/lettres connues seulement (ne depend d'aucun texte). Cote chiffre et lot B : borne
+superieure v <= n - (rangs touches) (rang >= rangs touches, colonnes de cle independantes) ; O3 : v <= n - 1. Le v reel depend des lettres chiffrees (cote chiffre, lot B) : mesure au passage.
+Cellules par classe : lot A 96 = p12 x A2 x sg2 x cote2 ; lot B O1/O2 48 = p12 x s2 x A2 ; O3 12 = p3 x s2 x A2.

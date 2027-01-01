@@ -1,0 +1,14 @@
+W21-C TABLEAU SANS TEXTE (jeu de base, 24 lettres connues aux positions 21-33 et 63-73). Aucun texte, K4 ni melange, n'est lu.
+Couples de periodes : 250 (p1<=p2, 2..26, ppcm>24) ; ordonnes : 498 (250 x 2 moins les 2 couples p1=p2). effB = somme sur les composantes a cycles de (cycles - 1).
+T1 : structures ordonnees par effB : 0:308 1:30 2:26 3:24 4:14 5:24 6:16 7:20 8:10 9:8 10:4 11:8 12:2 13:4
+T1 : structures ordonnees par cycles (E53 verifs) : 0:250 1:12 2:51 3:10 4:31 5:18 6:44 7:8 8:20 9:12 10:14 11:14 12:8 13:2 14:4
+T1 : structures testables (effB>=6) : 72 ; variantes par fenetre : 216 (6 triples de tableaux x 3 places du flux x 3 formes x 4 signes de cles) ; fenetres : 17430
+T1 : systemes par texte : 271,071,360 ; attendu par hasard par texte (somme 26^-effB) : 0.205
+T1 : attendu par niveau effB (par texte) : 6:0.195 7:0.00937 8:0.00018 9:5.55E-06 10:1.07E-07 11:8.21E-09 12:7.89E-11 13:6.07E-12
+T2a progressive (flux = d*floor(i/q), d 1-25, q = pa ou pb ; formes V et B seulement (W redonne les memes systemes avec 26-d) ; 6 triples x 3 places x 2 formes x 4 signes = 144) : systemes par texte 518,400 ; attendu par hasard 0.000391
+T2b autocle par le chiffre, DERNIER etage, L 1-96 (72 variantes : 6 triples x 3 formes x 4 signes) : systemes par texte 122,976 ; attendu par hasard 9.99E-05 ; L avec au moins une structure testable : 28 ; (L:structures) 1:72 2:72 3:72 4:72 5:72 6:72 7:72 8:72 9:72 10:72 11:72 12:72 13:72 14:72 15:72 16:72 17:72 18:72 19:72 20:72 21:72 22:62 23:44 24:34 25:28 26:18 27:6 28:4 
+T2c Gromark : 221 082 flux x 216 variantes x 72 structures = 3,438,267,264 systemes par texte ; attendu par hasard 2.59
+T3a cle au milieu, deux fenetres (108 variantes : 6 triples x 3 x 3 formes x 2 signes de la cle ; fenetres x fenetres = 303,804,900) : v par periode : p1:v23 p2:v22 p3:v21 p4:v20 p5:v19 p6:v18 p7:v17 p8:v16 p9:v15 p10:v14 p11:v13 p12:v12 p13:v11 p14:v11 p15:v9 p16:v8 p17:v7 p18:v6 p19:v8 p20:v10 
+T3a : systemes testables (v>=6) par texte 656,218,584,000 ; attendu par hasard 111
+T3a' fenetre puis autocle par le chiffre en dernier etage (108 variantes) : cellules (L, p) testables 744, systemes par texte 1,400,535,360 ; attendu par hasard 0.486
+T3b cle en position 1 ou 3, deux fenetres de K1 a K3 (2 070, 216 variantes : 2 places x 6 triples x 9 formes x 2 signes) : systemes testables par texte 18,510,768,000 ; attendu par hasard 3.12

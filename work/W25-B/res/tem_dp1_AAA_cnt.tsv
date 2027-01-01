@@ -1,0 +1,13 @@
+texte	v	systemes_coherents
+AAA_1_dp1	21	1
+AAA_2_dp1	4	2
+AAA_2_dp1	20	1
+AAA_3_dp1	4	2
+AAA_3_dp1	7	2
+AAA_3_dp1	8	2
+AAA_4_dp1	6	2
+AAA_4_dp1	7	1
+AAA_1_dp1	total_v>=4	1
+AAA_2_dp1	total_v>=4	3
+AAA_3_dp1	total_v>=4	6
+AAA_4_dp1	total_v>=4	3

@@ -1,0 +1,8 @@
+x1f_tem_verdict.js lots Ba,Bb,Bc -- 19/12/2026 04:36:46
+XB1 lot Ba tableau 0 L=4 s=1 flux pt:K2eng@30 e=1 : RETROUVE a 8 verifications ; cellules listees pour ce temoin : 2
+XB2 lot Ba tableau 1 L=11 s=-1 flux ct:K3@120 e=-1 : ABSENT de la liste a 3 verifications ou plus ; cellules listees pour ce temoin : 0
+XB3 lot Bb tableau 1 L=2 s=-1 flux pt:K3@77 e=1 : RETROUVE a 10 verifications ; cellules listees pour ce temoin : 1
+XB4 lot Bb tableau 0 L=9 s=1 flux ct:K2@5 e=-1 : RETROUVE a 5 verifications ; cellules listees pour ce temoin : 1
+XB5 lot Bc tableau 0 L=1 s=1 flux ct:K2@200 e=-1 : RETROUVE a 8 verifications ; cellules listees pour ce temoin : 393
+XB6 lot Bc tableau 1 L=5 s=-1 flux tab:rows_full@0 e=1 : RETROUVE a 3 verifications ; cellules listees pour ce temoin : 959
+MANQUE 1 temoin(s)

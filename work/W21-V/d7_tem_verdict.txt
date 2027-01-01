@@ -1,0 +1,7 @@
+d7_tem_verdict.js -- 19/12/2026 03:21:58
+D7T1 fenetre 604 v=72 (3,10) : RETROUVE (effB 11) ; systemes coherents du temoin : 3 [604,72,3,10,11 | 604,72,3,20,8 | 604,72,6,10,8]
+D7T2 fenetre 1609 v=237 (13,2) : RETROUVE (effB 9) ; systemes coherents du temoin : 8 [1609,223,13,2,9 | 1609,223,13,4,7 | 1609,225,13,2,9 | 1609,225,13,4,7 | 1609,231,13,2,9 | 1609,231,13,4,7 | 1609,237,13,2,9 | 1609,237,13,4,7]
+D7T3 fenetre 10 v=66 (2,15) : RETROUVE (effB 7) ; systemes coherents du temoin : 4 [10,65,2,15,7 | 10,65,15,2,7 | 10,66,2,15,7 | 10,66,15,2,7]
+D7T4 fenetre 120 v=195 (7,11) : RETROUVE (effB 6) ; systemes coherents du temoin : 1 [120,195,7,11,6]
+D7T5 fenetre 2300 v=152 (8,10) : RETROUVE (effB 6) ; systemes coherents du temoin : 14 [2300,92,3,20,8 | 2300,152,3,20,8 | 2300,152,20,3,8 | 2300,152,8,10,6 | 2300,152,10,8,6 | 2300,155,3,20,8 | 2300,155,20,3,8 | 2300,155,8,10,6]
+retrouves : 5 sur 5

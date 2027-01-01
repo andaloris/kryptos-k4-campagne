@@ -1,0 +1,3 @@
+# lot R3 pmax 24 ; systemes = (alphabet, forme, flux, signes, p) avec v >= 1 ; v = verifications ; v0 = plus petit v tel que la somme des N_v' 26^-v' pour v' >= v soit < 0,1 par texte
+jeu 0	systemes(v>=1) 4.2448E+007	systemes(v>=6) 4.0679E+007	attendu hasard par texte (v>=6) 6.701E-004	v0 6	histogramme v:nb 5:1.77E+006 7:5.31E+006 8:1.77E+006 9:5.31E+006 11:7.07E+006 12:1.77E+006 13:1.77E+006 14:1.77E+006 15:1.77E+006 16:1.77E+006 17:1.77E+006 18:1.77E+006 19:1.77E+006 20:1.77E+006 21:1.77E+006 22:1.77E+006 23:1.77E+006
+#  attendu par v (N_v*26^-v) : 5:1.49E-001 7:6.61E-004 8:8.47E-006 9:9.77E-007 11:1.93E-009 12:1.85E-011 13:7.13E-013 14:2.74E-014 15:1.05E-015 16:4.06E-017 17:1.56E-018 18:6.00E-020 19:2.31E-021 20:8.88E-023 21:3.41E-024 22:1.31E-025 23:5.05E-027

@@ -1,0 +1,14 @@
+B1 a fini
+B1 b fini
+B1 c fini
+B1 d fini
+B1 e fini
+B1 f fini
+B1 g fini
+B2 a fini
+B2 b fini
+B2 c fini
+B2 d fini
+B2 e fini
+B2 f fini
+B2 g fini

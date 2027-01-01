@@ -1,0 +1,339 @@
+=== jeu 0 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:45] | v>=4: K4 0, melanges 0-8, rang 6/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:41] | v>=4: K4 0, melanges 0-8, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/23 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/23 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 5 avec lecture, meilleure -7.92
+=== jeu 1 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:8] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:37] | v>=4: K4 0, melanges 0-6, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:59] | v>=4: K4 0, melanges 0-6, rang 10/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 22/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 14/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 5 avec lecture, meilleure -8.15
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.97
+=== jeu 2 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:49 4:4] | v>=4: K4 4, melanges 0-8, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:62] | v>=4: K4 0, melanges 0-10, rang 12/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 14/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 4, meilleure hors connus -8.42 (q16 v4 nW53 nOut35 orig/G/B/mir/dr-2/dc-5) ; melanges: 4 avec lecture, meilleure -8.22
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 8 avec lecture, meilleure -8.05
+=== jeu 3 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:45] | v>=4: K4 0, melanges 0-8, rang 6/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:43] | v>=4: K4 0, melanges 0-10, rang 10/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:12] | v>=4: K4 12, melanges 0-24, rang 10/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/D/A/dir/dr-16/dc1 flux {ap:0,ac:0,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 2 avec lecture, meilleure -7.88
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.71
+=== jeu 4 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:8] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:41] | v>=4: K4 0, melanges 0-10, rang 10/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:38] | v>=4: K4 0, melanges 0-8, rang 11/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:8] | v>=4: K4 8, melanges 0-26, rang 15/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 14/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 5 avec lecture, meilleure -7.13
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 5 avec lecture, meilleure -7.71
+=== jeu 5 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:12] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:41] | v>=4: K4 0, melanges 0-10, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:32] | v>=4: K4 0, melanges 0-8, rang 17/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/B/dir/dr-4/dc-1 flux {ap:1,ac:0,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/mir/dr-25/dc-2 flux {ap:1,ac:1,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.76
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 10 avec lecture, meilleure -8.00
+=== jeu 6 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-4, rang 3/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:31] | v>=4: K4 0, melanges 0-8, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:35] | v>=4: K4 0, melanges 0-8, rang 11/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/B/dir/dr-4/dc-1 flux {ap:1,ac:0,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/mir/dr-25/dc-2 flux {ap:1,ac:1,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.84
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -7.55
+=== jeu 7 : K4 + 30 melanges ===
+B4 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-2, rang 3/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:30] | v>=4: K4 0, melanges 0-8, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:23] | v>=4: K4 0, melanges 0-4, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.95
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 1 avec lecture, meilleure -7.88
+=== jeu 8 : K4 + 30 melanges ===
+B4 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:40] | v>=4: K4 0, melanges 0-8, rang 6/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:26] | v>=4: K4 0, melanges 0-16, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-30, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 2 avec lecture, meilleure -8.07
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 1 avec lecture, meilleure -8.83
+=== jeu 9 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:12] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:29] | v>=4: K4 0, melanges 0-4, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:20] | v>=4: K4 0, melanges 0-8, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 16/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 2 avec lecture, meilleure -8.30
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -8.30
+=== jeu 10 : K4 + 30 melanges ===
+B4 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:43] | v>=4: K4 0, melanges 0-12, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:32] | v>=4: K4 0, melanges 0-8, rang 12/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 20/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -7.82
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 7 avec lecture, meilleure -7.92
+=== jeu 11 : K4 + 30 melanges ===
+B4 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:47] | v>=4: K4 0, melanges 0-8, rang 6/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:35] | v>=4: K4 0, melanges 0-8, rang 10/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 20/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.94
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.85
+=== jeu 12 : K4 + 30 melanges ===
+B4 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:45] | v>=4: K4 0, melanges 0-6, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:37] | v>=4: K4 0, melanges 0-8, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-30, rang 24/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 2-26, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/mir/dr-25/dc-2 flux {ap:1,ac:1,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -8.06
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 5 avec lecture, meilleure -8.27
+=== jeu 13 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [] | v>=4: K4 0, melanges 0-4, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:43] | v>=4: K4 0, melanges 0-8, rang 10/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:56] | v>=4: K4 0, melanges 0-8, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-24, rang 21/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:10] | v>=4: K4 10, melanges 0-24, rang 14/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/mir/dr-25/dc-2 flux {ap:1,ac:1,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.98
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -8.17
+=== jeu 14 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:16] | v>=4: K4 0, melanges 0-4, rang 5/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:26] | v>=4: K4 0, melanges 0-8, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:8] | v>=4: K4 8, melanges 0-32, rang 15/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:4] | v>=4: K4 4, melanges 0-24, rang 25/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 2 avec lecture, meilleure -8.19
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -7.87
+=== jeu 15 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-4, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:27] | v>=4: K4 0, melanges 0-8, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:29] | v>=4: K4 0, melanges 0-8, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:8] | v>=4: K4 8, melanges 0-30, rang 18/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 18/31 | v>=6: K4 0, melanges 0-2, rang 4/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/B/dir/dr-4/dc-1 flux {ap:1,ac:0,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -7.41
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 4 avec lecture, meilleure -8.29
+=== jeu 16 : K4 + 30 melanges ===
+B4 cl0 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:6] | v>=4: K4 0, melanges 0-8, rang 5/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:11] | v>=4: K4 0, melanges 0-6, rang 14/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:12 6:2] | v>=4: K4 14, melanges 0-30, rang 10/31 | v>=6: K4 2, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:9] | v>=4: K4 9, melanges 0-28, rang 15/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/23 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/23 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 2 avec lecture, meilleure -7.98
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 7 avec lecture, meilleure -8.20
+=== jeu 17 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:53] | v>=4: K4 0, melanges 0-8, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:45] | v>=4: K4 0, melanges 0-12, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [] | v>=4: K4 0, melanges 0-29, rang 25/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:4] | v>=4: K4 4, melanges 0-24, rang 18/31 | v>=6: K4 0, melanges 0-4, rang 3/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/23 (orig/G/B/dir/dr-4/dc-1 flux {ap:1,ac:0,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/mir/dr-25/dc-2 flux {ap:1,ac:1,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 5 avec lecture, meilleure -7.92
+=== jeu 18 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:51] | v>=4: K4 0, melanges 0-12, rang 4/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:50] | v>=4: K4 0, melanges 0-4, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-22, rang 19/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-24, rang 11/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 2 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.92
+=== jeu 19 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-4, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:52] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:55] | v>=4: K4 0, melanges 0-8, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:37] | v>=4: K4 0, melanges 0-18, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [] | v>=4: K4 0, melanges 0-22, rang 28/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:4] | v>=4: K4 4, melanges 0-20, rang 18/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/D/A/dir/dr-16/dc1 flux {ap:0,ac:0,f:0,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.85
+=== jeu 20 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:49] | v>=4: K4 0, melanges 0-12, rang 8/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:65] | v>=4: K4 0, melanges 0-8, rang 12/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [] | v>=4: K4 0, melanges 0-18, rang 28/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:4] | v>=4: K4 4, melanges 0-30, rang 23/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/B/dir/dr-4/dc-1 flux {ap:1,ac:0,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 10 avec lecture, meilleure -7.46
+=== jeu 21 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:51 4:4] | v>=4: K4 4, melanges 0-8, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:53] | v>=4: K4 0, melanges 0-10, rang 11/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-42, rang 25/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-40, rang 15/31 | v>=6: K4 0, melanges 0-4, rang 2/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/20 (flip/G/A/mir/dr-17/dc1 flux {ap:0,ac:0,f:0,ka:0}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 4, meilleure hors connus -8.56 (q16 v4 nW53 nOut35 orig/G/B/mir/dr-2/dc-5) ; melanges: 3 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 9 avec lecture, meilleure -7.92
+=== jeu 22 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:43] | v>=4: K4 0, melanges 0-8, rang 5/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:41] | v>=4: K4 0, melanges 0-6, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 22/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-26, rang 13/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 3 avec lecture, meilleure -7.79
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.30
+=== jeu 23 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:42] | v>=4: K4 0, melanges 0-10, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:41] | v>=4: K4 0, melanges 0-4, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:6] | v>=4: K4 6, melanges 0-26, rang 19/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:8] | v>=4: K4 8, melanges 0-30, rang 15/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-7 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 6 avec lecture, meilleure -7.62
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 7 avec lecture, meilleure -7.91
+=== jeu 24 : K4 + 30 melanges ===
+B4 cl0 K4 par v [3:2] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B4 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31 | injectif K4: []
+B5 cl0 K4 par v [3:4] | v>=4: K4 0, melanges 0-2, rang 2/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B5 cl1 K4 par v [] | v>=4: K4 0, melanges 0-0, rang 1/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl0 K4 par v [3:48 5:4] | v>=4: K4 4, melanges 0-48, rang 3/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:41 5:4] | v>=4: K4 4, melanges 0-50, rang 3/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl0 K4 par v [4:4] | v>=4: K4 4, melanges 0-28, rang 19/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B7 cl1 K4 par v [4:4] | v>=4: K4 4, melanges 0-26, rang 18/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur 6/22 (orig/G/Tbot/dir/dr0/dc1 flux {ap:0,ac:1,f:2,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-9 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur 6/22 (flip/G/Ttop/dir/dr-21/dc1 flux {ap:0,ac:0,f:1,ka:1}) ; n(h>=10) K4 0 ; melanges meilleur 5-8 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 4, meilleure hors connus -8.26 (q2 v5 nW39 nOut31 orig/G/B/dir/dr0/dc15) ; melanges: 5 avec lecture, meilleure -7.90
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 10 avec lecture, meilleure -8.08
+=== jeu 25 : K4 + 30 melanges ===
+B6 cl0 K4 par v [3:17] | v>=4: K4 0, melanges 0-8, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:45] | v>=4: K4 0, melanges 0-12, rang 9/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur -1/undefined (undefined flux undefined) ; n(h>=10) K4 0 ; melanges meilleur -1--1 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur -1/undefined (undefined flux undefined) ; n(h>=10) K4 0 ; melanges meilleur -1--1 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 0 avec lecture, meilleure -
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 0 avec lecture, meilleure -
+=== jeu 26 : K4 + 30 melanges ===
+B6 cl0 K4 par v [3:23] | v>=4: K4 0, melanges 0-12, rang 10/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+B6 cl1 K4 par v [3:30 4:2] | v>=4: K4 2, melanges 0-10, rang 7/31 | v>=6: K4 0, melanges 0-0, rang 1/31 | v>=8: K4 0, melanges 0-0, rang 1/31
+E33 cl0 K4 meilleur -1/undefined (undefined flux undefined) ; n(h>=10) K4 0 ; melanges meilleur -1--1 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+E33 cl1 K4 meilleur -1/undefined (undefined flux undefined) ; n(h>=10) K4 0 ; melanges meilleur -1--1 ; n(h>=10) melanges max 0 ; coherents a cov>=6: 0
+B6 lecture cl0 : K4 lectures 0, meilleure hors connus - ; melanges: 0 avec lecture, meilleure -
+B6 lecture cl1 : K4 lectures 0, meilleure hors connus - ; melanges: 0 avec lecture, meilleure -

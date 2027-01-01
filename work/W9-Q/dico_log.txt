@@ -1,0 +1,8 @@
+
+real	4m12.497s
+user	0m0.000s
+sys	0m0.015s
+
+real	1m45.837s
+user	0m0.015s
+sys	0m0.000s

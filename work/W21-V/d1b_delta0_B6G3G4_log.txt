@@ -1,0 +1,19 @@
+verif_d1_b.js delta=0 lots=B6,G3,G4 textes=work/W13-K/textes_nul.txt -- 19/12/2026 02:44:43
+fenetres distinctes 17430 (attendu 17430) ; flux Gromark 222200 engendres, 221082 distincts (attendu 222200 et 221082)
+verifications par periode : 1:23 2:22 3:21 4:20 5:19 6:18 7:17 8:16 9:15 10:14 11:13 12:12 13:11 14:11 15:9 16:8 17:7 18:7 19:9 20:11
+B6 : systemes par texte a 1 verification ou plus 48605995200, a 6 ou plus 48605995200 (4 s)
+    K4 par nombre de verifications : aucun systeme coherent
+    a 6 ou plus : K4 0 ; melanges 0,0,0,0,0,0,0,0,2,0,0,1,0,0,0,0,1,0,0,1
+    a 8 ou plus : K4 0 ; melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+    regression delta = 0 contre work/W17-B/k4_B6_cnt.tsv : histogrammes identiques 21 textes sur 21, ecarts 0
+G3 : systemes par texte a 1 verification ou plus 1233106963200, a 6 ou plus 1233106963200 (89 s)
+    K4 par nombre de verifications : 7:6
+    a 6 ou plus : K4 6 ; melanges 8,5,5,12,6,7,5,16,11,14,5,11,46,5,4,6,3,4,8,8
+    a 8 ou plus : K4 0 ; melanges 0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+    regression delta = 0 contre work/W18-B/k4_G3_cnt.tsv : histogrammes identiques 21 textes sur 21, ecarts 0
+G4 : systemes par texte a 1 verification ou plus 7820324742720, a 6 ou plus 7820324742720 (89 s)
+    K4 par nombre de verifications : 7:12
+    a 6 ou plus : K4 12 ; melanges 109,23,29,40,123,27,41,89,59,60,13,111,64,109,53,6,29,47,14,197
+    a 8 ou plus : K4 0 ; melanges 0,1,0,0,0,0,1,0,2,0,0,3,0,0,0,1,7,10,0,0
+    regression delta = 0 contre work/W18-B/k4_G4_cnt.tsv : histogrammes identiques 21 textes sur 21, ecarts 0
+Duree : 89 s

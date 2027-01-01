@@ -1,0 +1,73 @@
+== M1 {V,G} : structures 1152 (balayees 1152), testables lfp>=4 : base 676, base ou delta 704
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 0.1 [0-2] ; rang K4 2 (ex aequo 19) ; melanges avec au moins une : 1/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 1678/1792 = 93.6 % ; melanges 93.1 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M2 {V,W} : structures 25344 (balayees 25344), testables lfp>=4 : base 21746, base ou delta 23458
+   coincidences distinctes testables : K4 6 (base 0, retrait 6, delta 0) ; melanges moy 1.1 [0-10] ; rang K4 3 (ex aequo 0) ; melanges avec au moins une : 5/20
+   (base seule) K4 0 ; melanges moy 0.4 [0-8]
+   non testables (evaluations) : coherents K4 3416/3772 = 90.6 % ; melanges 90.6 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M3 {V,GRID} : structures 56400 (balayees 56400), testables lfp>=4 : base 14974, base ou delta 16954
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 4.1 [0-60] ; rang K4 12 (ex aequo 9) ; melanges avec au moins une : 11/20
+   (base seule) K4 0 ; melanges moy 0.3 [0-2]
+   non testables (evaluations) : coherents K4 38842/39424 = 98.5 % ; melanges 98.2 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M4 {V,N} : structures 48 (balayees 48), testables lfp>=4 : base 12, base ou delta 12
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 0.0 [0-0] ; rang K4 1 (ex aequo 20) ; melanges avec au moins une : 0/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 33/192 = 17.2 % ; melanges 20.9 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M5 {G,G} : structures 600 (balayees 600), testables lfp>=4 : base 362, base ou delta 376
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 0.1 [0-1] ; rang K4 2 (ex aequo 19) ; melanges avec au moins une : 1/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 842/896 = 94.0 % ; melanges 93.7 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M6 {G,W} : structures 25344 (balayees 25344), testables lfp>=4 : base 20168, base ou delta 22258
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 3.0 [0-22] ; rang K4 10 (ex aequo 11) ; melanges avec au moins une : 9/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 5236/6172 = 84.8 % ; melanges 85.3 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M7 {G,N} : structures 1200 (balayees 1200), testables lfp>=4 : base 300, base ou delta 300
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 0.0 [0-0] ; rang K4 1 (ex aequo 20) ; melanges avec au moins une : 0/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 974/4800 = 20.3 % ; melanges 20.7 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M8 {G,AP} : structures 27648 (balayees 27648), testables lfp>=4 : base 4588, base ou delta 5230
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 1.7 [0-7] ; rang K4 12 (ex aequo 9) ; melanges avec au moins une : 11/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 42269/42848 = 98.6 % ; melanges 98.7 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges -7.52 a -7.06 (5 avec un clair fixe)
+== M9 {AP,AP} : structures 41616 (balayees 41616), testables lfp>=4 : base 2125, base ou delta 2125
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 0.3 [0-2] ; rang K4 6 (ex aequo 15) ; melanges avec au moins une : 5/20
+   (base seule) K4 0 ; melanges moy 0.0 [0-0]
+   non testables (evaluations) : coherents K4 52190/52604 = 99.2 % ; melanges 99.2 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M10 {AP,W} : structures 608256 (balayees 608256), testables lfp>=4 : base 150916, base ou delta 150916
+   coincidences distinctes testables : K4 39 (base 0, retrait 39, delta 0) ; melanges moy 13.8 [0-88] ; rang K4 2 (ex aequo 0) ; melanges avec au moins une : 15/20
+   (base seule) K4 0 ; melanges moy 1.9 [0-20]
+   non testables (evaluations) : coherents K4 42779/44620 = 95.9 % ; melanges 95.9 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M11 {AP,GRID} : structures 1353600 (balayees 1353600), testables lfp>=4 : base 73582, base ou delta 105134
+   coincidences distinctes testables : K4 9 (base 0, retrait 5, delta 4) ; melanges moy 25.0 [0-112] ; rang K4 8 (ex aequo 0) ; melanges avec au moins une : 17/20
+   (base seule) K4 0 ; melanges moy 1.8 [0-16]
+   non testables (evaluations) : coherents K4 54674/54824 = 99.7 % ; melanges 99.7 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M12 {AP,N} : structures 1728 (balayees 1728), testables lfp>=4 : base 144, base ou delta 144
+   coincidences distinctes testables : K4 0 (base 0, retrait 0, delta 0) ; melanges moy 0.2 [0-2] ; rang K4 4 (ex aequo 17) ; melanges avec au moins une : 3/20
+   (base seule) K4 0 ; melanges moy 0.1 [0-1]
+   non testables (evaluations) : coherents K4 4661/6912 = 67.4 % ; melanges 68.5 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M13 {AC,W} : structures 608256 (balayees 608256), testables lfp>=4 : base 320594, base ou delta 320594
+   coincidences distinctes testables : K4 3 (base 0, retrait 3, delta 0) ; melanges moy 12.3 [1-40] ; rang K4 20 (ex aequo 0) ; melanges avec au moins une : 20/20
+   (base seule) K4 0 ; melanges moy 2.4 [0-24]
+   non testables (evaluations) : coherents K4 26462/28100 = 94.2 % ; melanges 94.2 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+== M14 {AC,GRID} : structures 1353600 (balayees 1353600), testables lfp>=4 : base 334208, base ou delta 368310
+   coincidences distinctes testables : K4 26 (base 0, retrait 22, delta 4) ; melanges moy 88.4 [5-388] ; rang K4 14 (ex aequo 0) ; melanges avec au moins une : 20/20
+   (base seule) K4 0 ; melanges moy 2.7 [0-9]
+   non testables (evaluations) : coherents K4 43086/43344 = 99.4 % ; melanges 99.4 % en moyenne
+   meilleur clair fixe : K4 aucun ; melanges aucun
+
+ALERTES K4 (clair fixe, note >= -5,2) : 0
+

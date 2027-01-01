@@ -1,0 +1,1 @@
+auto-test noyau contre enumeration naive : 6000 instances, accords 6000, desaccords 0, dont coherentes (naif) 1190

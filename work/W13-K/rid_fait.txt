@@ -1,0 +1,1 @@
+jeu 0 fini, systemes (structures) 2601, structures avec >= 30 fenetres lisibles 341, lignes de candidates non ecrites (plafond) 0, t=0 s

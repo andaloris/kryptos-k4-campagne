@@ -1,0 +1,26 @@
+== r_h2c (h2c) : textes 21, jeux 25 ==
+-- jeu de base (0)
+   cellules                       K4 = 4   melanges : moyenne 4.00 [4, 4]   rang K4 1/21 (ex aequo avec 20)
+   testables (v>=6)               K4 = 0   melanges : moyenne 0.30 [0, 4]   rang K4 3/21 (ex aequo avec 18)
+   coherentes lineaires           K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- jeux 1-24 (une lettre retiree)
+   cellules                       K4 = 96   melanges : moyenne 96.00 [96, 96]   rang K4 1/21 (ex aequo avec 20)
+   testables (v>=6)               K4 = 0   melanges : moyenne 1.20 [0, 20]   rang K4 3/21 (ex aequo avec 18)
+   coherentes lineaires           K4 = 0   melanges : moyenne 0.70 [0, 10]   rang K4 3/21 (ex aequo avec 18)
+   coherentes lin. testables      K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coherentes inversibles         K4 = 0   melanges : moyenne 0.70 [0, 10]   rang K4 3/21 (ex aequo avec 18)
+   coh. inversibles testables     K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+   coh. inversibles v>=8          K4 = 0   melanges : moyenne 0.00 [0, 0]   rang K4 1/21 (ex aequo avec 20)
+-- par groupe, jeu de base : cellules / testables / coherentes inversibles (K4) | melanges : somme des coherentes inversibles
+   h2c pa=std ph=0 1 / 0 / 0 | 0
+   h2c pa=std ph=1 1 / 0 / 0 | 0
+   h2c pa=kry ph=0 1 / 0 / 0 | 0
+   h2c pa=kry ph=1 1 / 0 / 0 | 0
+-- candidats coherents inversibles : K4 0, melanges 168
+   v maximal : K4 NaN, melanges 1.92   (jeu de base : K4 NaN, melanges NaN)
+   lecture (>= 30 fenetres hors mots connus) : K4 0 systemes, meilleure note NaN ; melanges 0, meilleure note NaN
+-- ALERTE (a) K4 a v>=8 (jeu de base) : 0 systemes, melanges 0 -> non ; (b) lecture > -5,2 et > melanges + 0,3 : non

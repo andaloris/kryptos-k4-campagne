@@ -1,0 +1,3 @@
+﻿statuts reels: Counter({'UNSAT': 36, 'SAT': 4})
+TEMOINS: variante vraie SAT 120/120 ; equations satisfaites par les tables plantees 120/120 ; autres variantes SAT 1029/4680 (UNKNOWN 5) t=57
+HASARD (chiffre melange, 100 permutations): {('2H', 'UNSAT'): 795, ('2V', 'UNSAT'): 795, ('4std', 'UNSAT'): 800, ('4KA', 'UNSAT'): 800, ('4free', 'SAT'): 566, ('4free', 'UNSAT'): 224, ('2H', 'SAT'): 5, ('2V', 'SAT'): 5, ('4free', 'UNKNOWN'): 10} t=161

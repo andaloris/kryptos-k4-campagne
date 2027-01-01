@@ -1,0 +1,1 @@
+B1 {G,GR} | fragment 0/1 | parametres 96 | systemes_uniques 96 | testables 96 | du_fragment 96+0 | flux 221082 (avant fusion 222200) | combinaisons_alphabets 4 | chiffres 21 | essais_testables_fragment 5348415744 | echantillon_flux 1/736 | seuil_corrige 9.95 structures_au_dessus 84 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,4,4,4,8,76 | duree_s 644

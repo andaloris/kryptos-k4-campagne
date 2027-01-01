@@ -1,0 +1,5 @@
+jeu 0 P1a : cellules coherentes par texte (recomptage direct) K4 34, melanges 94,84,66,72,154,90,158,76,54,22,74,34,40,88,46,64,78,28,98,26 -> IDENTIQUE aux fichiers de la passe
+jeu 0 P1b : cellules coherentes par texte (recomptage direct) K4 1224, melanges 2830,2476,2120,2278,3436,2122,4034,2248,1044,660,2064,792,1062,2086,1130,1842,2254,980,2970,578 -> IDENTIQUE aux fichiers de la passe
+jeu 7 P1a : cellules coherentes par texte (recomptage direct) K4 64, melanges 124,106,82,92,186,112,190,118,74,40,120,40,64,144,72,122,104,84,162,32 -> IDENTIQUE aux fichiers de la passe
+jeu 7 P1b : cellules coherentes par texte (recomptage direct) K4 2324, melanges 3772,3090,2752,2884,4504,2744,4998,3520,1550,1292,3228,1198,1520,4194,1818,2962,3210,2264,4672,754 -> IDENTIQUE aux fichiers de la passe
+recomptage24 : tout identique

@@ -1,0 +1,22 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+K4	0	-5.886	std-S p1=29 p2=11 h=0 colonnes_w=8_ordre=72360541_sens=1_inverse#181207	-6.144	kry-D p1=22 p2=10 h=0 decimation_a=96_b=31#9246
+M01	0	-6.005	kry-D p1=11 p2=15 h=0 colonnes_w=8_ordre=61504273_sens=0_direct#158772	-6.025	kry-D p1=20 p2=12 h=0 colonnes_w=7_ordre=6314052_sens=1_inverse#31671
+M02	0	-5.869	kry-S p1=9 p2=20 h=0 colonnes_w=8_ordre=40651723_sens=1_direct#115826	-6.131	std-D p1=31 p2=3 h=0 colonnes_w=8_ordre=45360271_sens=1_inverse#126863
+M03	0	-6.053	std-D p1=22 p2=10 h=0 colonnes_w=8_ordre=70562413_sens=0_inverse#176425	-5.955	std-D p1=22 p2=10 h=0 colonnes_w=8_ordre=70562413_sens=0_inverse#176425
+M04	0	-5.962	kry-D p1=17 p2=12 h=0 colonnes_w=8_ordre=46735012_sens=0_direct#130760	-6.066	kry-S p1=20 p2=12 h=0 colonnes_w=7_ordre=5462301_sens=1_inverse#29571
+M05	0	-5.950	std-S p1=32 p2=4 h=0 colonnes_w=7_ordre=3420516_sens=0_direct#23080	-6.297	std-D p1=22 p2=10 h=0 colonnes_w=8_ordre=15620734_sens=1_inverse#66675
+M06	0	-6.086	kry-D p1=7 p2=30 h=0 colonnes_w=7_ordre=1243605_sens=0_inverse#16393	-6.229	std-D p1=22 p2=10 h=0 colonnes_w=7_ordre=1563240_sens=1_direct#18046
+M07	0	-5.752	kry-S p1=5 p2=31 h=0 colonnes_w=8_ordre=45062731_sens=1_inverse#125455	-6.418	std-S p1=31 p2=3 h=0 colonnes_w=8_ordre=12457603_sens=0_inverse#57241
+M08	0	-5.967	kry-D p1=4 p2=27 h=0 colonnes_w=8_ordre=35671240_sens=1_direct#107302	-6.312	kry-D p1=4 p2=27 h=0 colonnes_w=8_ordre=35671240_sens=1_direct#107302
+M09	0	-6.039	std-S p1=17 p2=12 h=0 colonnes_w=8_ordre=10746325_sens=1_direct#55794	-6.238	kry-S p1=22 p2=10 h=0 colonnes_w=8_ordre=40137625_sens=1_inverse#113787
+M10	0	-5.903	kry-D p1=29 p2=3 h=0 colonnes_w=8_ordre=23415067_sens=1_inverse#80123	-6.391	std-D p1=5 p2=21 h=0 colonnes_w=5_ordre=40123_sens=1_inverse#9827
+M11	0	-5.862	std-S p1=17 p2=12 h=0 colonnes_w=8_ordre=21046375_sens=1_direct#76310	-6.126	std-D p1=23 p2=8 h=0 colonnes_w=8_ordre=35024716_sens=0_direct#105096
+M12	0	-5.775	std-D p1=32 p2=8 h=0 colonnes_w=8_ordre=73046521_sens=0_direct#183004	-6.350	std-S p1=24 p2=6 h=0 decimation_a=40_b=70#3853
+M13	0	-6.028	kry-D p1=32 p2=8 h=0 colonnes_w=8_ordre=15326074_sens=1_direct#65750	-6.323	std-S p1=22 p2=10 h=0 decimation_a=59_b=16#5642
+M14	0	-6.049	kry-D p1=32 p2=8 h=0 colonnes_w=8_ordre=61452307_sens=1_direct#158562	-6.199	std-S p1=16 p2=12 h=0 colonnes_w=8_ordre=26471305_sens=1_inverse#89539
+M15	0	-6.140	std-D p1=8 p2=22 h=0 colonnes_w=8_ordre=46210753_sens=0_direct#129076	-6.063	std-D p1=8 p2=22 h=0 colonnes_w=8_ordre=46210753_sens=0_direct#129076
+M16	0	-5.879	std-S p1=5 p2=30 h=0 colonnes_w=8_ordre=02134567_sens=1_inverse#35843	-6.199	std-S p1=30 p2=2 h=0 colonnes_w=8_ordre=62731540_sens=1_direct#162318
+M17	0	-5.942	std-D p1=5 p2=31 h=0 colonnes_w=8_ordre=34670521_sens=1_inverse#104407	-6.315	kry-D p1=22 p2=10 h=0 colonnes_w=8_ordre=14725306_sens=1_inverse#64315
+M18	0	-5.603	std-S p1=26 p2=3 h=0 colonnes_w=8_ordre=73061425_sens=1_inverse#183115	-5.635	std-S p1=26 p2=3 h=0 colonnes_w=8_ordre=73061425_sens=1_inverse#183115
+M19	0	-6.084	std-D p1=6 p2=27 h=1 decimation_a=2_b=28#125	-6.015	std-S p1=22 p2=10 h=0 colonnes_w=8_ordre=37402561_sens=0_inverse#112197
+M20	0	-5.890	kry-S p1=26 p2=3 h=0 colonnes_w=8_ordre=63274510_sens=0_direct#163972	-6.059	kry-S p1=22 p2=10 h=0 colonnes_w=8_ordre=07264315_sens=1_inverse#51163

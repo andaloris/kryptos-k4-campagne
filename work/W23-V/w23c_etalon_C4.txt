@@ -1,0 +1,5 @@
+niveau 2 : K4 97499 ; 400 permutations min 44702 mediane 59858 max 122987 ; atteignent K4 : 5 sur 400
+niveau 3 : K4 5307 ; 400 permutations min 3411 mediane 5420 max 86675 ; atteignent K4 : 211 sur 400
+niveau 4 : K4 99 ; 400 permutations min 21 mediane 74 max 5053 ; atteignent K4 : 86 sur 400
+niveau 5 : K4 5 ; 400 permutations min 0 mediane 4 max 256 ; atteignent K4 : 192 sur 400
+6 verifications ou plus : K4 0 ; permutations qui en ont 17 sur 400, maximum 3

@@ -1,0 +1,15 @@
+E64 (W19-B, 18/12) PLAYFAIR + ONE aligned stage (class A3 of the W13-C map). Square 6x6 with free cells, or 5x5 when
+    Playfair is NOT the last stage (new: E14 excluded 5x5 only because the final ciphertext has 26 letters); digraph
+    phase 0 or 1; right/down rules (left/up equivalent by flipping the square). B1 ciphertext autokey after Playfair
+    (lag 1-96, sign +-1, 2 tableaux); B2 periodic key p 1-3 after (26^p keys, C-k and k-C); B3 periodic key p 1-3
+    before (6x6 only). EXACT test on the fully known crib digraphs (11 per phase at most): 1,608 cells, 1.27e6 exact
+    solver calls for K4 and 20 shuffles. B2, B3: K4 has NO consistent key in any cell (shuffles 0-1 cell each). B1:
+    at 8 digraphs or more (440 cells) K4 consistent in NONE (shuffles 0-2 cells each); K4 consistent in 5 cells with
+    5-7 digraphs where at most one shuffle is (lags 28, 30, 63), but each shuffle taken in turn as the focal text
+    gets 0-12 such cells (median 5; 16 of 20 >= K4). 392 cells (lag over 71 or 72) have no digraph: untestable.
+    Playfair alone dead again (regression). Witnesses 12/12 + 2; solver against brute force on 3x3 squares, 1,500
+    instances, no difference. Recounted by the main session with a solver written separately on another principle
+    (branching on the row/column/rectangle case of each digraph; validated on 390 instances against brute force
+    and 600 planted squares): the 1,608 cells x 21 texts identical (33,767 values, 0 discrepancy; the one call the
+    agent left unresolved, on a shuffle, is proved inconsistent). DEAD in scope. Not covered: period above 3;
+    plaintext autokey; partly known digraphs; no reading (the square is never determined).

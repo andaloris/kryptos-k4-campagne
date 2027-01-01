@@ -1,0 +1,4 @@
+regress nu28 (melanges M01-M20, jeu de base, K4 non lu) Sat Dec 19 2026 14:17:09 GMT+0100 (heure normale d’Europe centrale)
+(1) (AC,M,y=0) = O3 p=1 de W17-C : cellules comparees 7680 ; ecarts 0
+(2) filtre consistent26 contre lin26.decide (sans injectivite) : 300000 systemes tires (coherents 189705) ; desaccords 0
+(3) E59 C2b mode 1 (melanges) : cellules 36480 ; testables 9172 ; melanges coherents min-moy-max 27143-27155-27184 (origine W17-C c2_resume « B mode1 » : 36480 ; 9172 ; 27143-27155-27184)

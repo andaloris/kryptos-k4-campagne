@@ -1,0 +1,8 @@
+C2a	p=3 tableau 0 cote clair index i cle vig	TESTABLE	RETROUVE verifications=9 melanges_coherents=0 placements=1 fenetres=38 lettres fixees 86 fausses 0
+C2b	p=5 tableau 1 cote chiffre index T cle beau	TESTABLE	RETROUVE verifications=5 melanges_coherents=0 placements=1 fenetres=13 lettres fixees 69 fausses 0
+C2c	p=8 tableau 0 cote clair index i cle var	TESTABLE	RETROUVE verifications=4 melanges_coherents=0 placements=1 fenetres=28 lettres fixees 82 fausses 0
+C2d	p=10 tableau 1 cote chiffre index i cle var	TESTABLE	RETROUVE verifications=1 melanges_coherents=1 placements=11 fenetres=6 lettres fixees 56 fausses 0
+C2e	p=2 tableau 0 cote chiffre index T cle vig	TESTABLE	RETROUVE verifications=8 melanges_coherents=0 placements=1 fenetres=12 lettres fixees 69 fausses 0
+C2f	p=6 tableau 1 cote clair index T cle beau	TESTABLE	RETROUVE verifications=6 melanges_coherents=0 placements=1 fenetres=38 lettres fixees 86 fausses 0
+C2g	p=9 tableau 0 cote chiffre index i cle beau	TESTABLE	RETROUVE verifications=5 melanges_coherents=0 placements=10 fenetres=2 lettres fixees 54 fausses 0
+bilan : retrouves 7 sur 7 ; testables 7 dont retrouves 7

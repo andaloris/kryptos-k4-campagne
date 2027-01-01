@@ -1,0 +1,5 @@
+AAA_1	AAA a0c-p c=2 AC15+|AC4+|AC9-	v_attendu=23 (n=24)	RETROUVE : c 2/2 v 23/23 ; 1 coherents de ce flux pour ce texte
+AAA_2	AAA a1c+p c=0 AC1-|AC2-|AC3-	v_attendu=23 (n=24)	RETROUVE : c 0/0 v 23/23 ; 1 coherents de ce flux pour ce texte
+AAA_3	AAA a0c+p c=14 AC30+|AC45+|AC66-	v_attendu=7 (n=8)	RETROUVE : c 14/14 v 7/7 ; 1 coherents de ce flux pour ce texte
+AAA_4	AAA a1c-p c=25 AC10+|AC50-|AC67+	v_attendu=6 (n=7)	RETROUVE : c 25/25 v 6/6 ; 1 coherents de ce flux pour ce texte
+AAA_5	AAA a0c-p c=6 AC20+|AC5+|AC69-	v_attendu=4 (n=5)	RETROUVE : c 6/6 v 4/4 ; 1 coherents de ce flux pour ce texte

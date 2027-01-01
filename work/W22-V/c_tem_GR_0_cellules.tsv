@@ -1,0 +1,9 @@
+texte	flux	type	p	tableau	signe
+MV01	5:70413:R2	a	7	0	0
+MV01	5:70413:R2	a	7	0	1
+MV02	3:358:R1	b	6	1	0
+MV02	3:358:R1	b	6	1	1
+MV03	2:29:R2	c	7	1	0
+MV03	2:29:R2	c	7	1	1
+MV04	4:6021:R1	d	5	0	0
+MV04	4:6021:R1	d	5	0	1

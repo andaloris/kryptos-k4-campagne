@@ -1,0 +1,1 @@
+mode=p3 source=DICT:6-6 mots=70651 faits=70651 nonfaits=0 textes=21 appels_solveur=4901369 noeuds=11048236521 appels_non_resolus=12 temps_s=544.7 fils=3 budget=60000000 par_longueur(faits/total)=6:70651/70651 

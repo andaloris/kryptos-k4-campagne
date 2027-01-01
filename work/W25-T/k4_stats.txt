@@ -1,0 +1,4 @@
+# W25-T contrôle (a) : statistiques de K4 (2026-12-19 10:11:40)
+A=5 B=11 ioc=0.0361 d=6 S1=0.00106 S2=11 S3=22 S3max=22 S4=2 S4b=1 S5=2 S6=1 C2=13 PAR=4
+bits K4 = 8191
+table S1 (q=7) : T7[6][5] = 0.00106

@@ -1,0 +1,19 @@
+B1 a: K4 coherent=false (strict false) ; melanges coherents 2/200 (strict 0/200) ; groupes K4 coherents 0
+B1 b: K4 coherent=true (strict true) ; melanges coherents 153/200 (strict 153/200) ; groupes K4 coherents 1
+   b|p6 nc=99 details=1  melanges 150/200
+B1 c: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B1 d: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B1 e: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+   fenetres K4: {"SS-":{"w":14,"dist":9},"SS+":{"w":18,"dist":8},"SK-":{"w":18,"dist":10},"SK+":{"w":20,"dist":10},"KS-":{"w":20,"dist":11},"KS+":{"w":19,"dist":10},"KK-":{"w":22,"dist":10},"KK+":{"w":17,"dist":10}}
+B1 f: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B1 g: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B2 a: K4 coherent=false (strict false) ; melanges coherents 2/200 (strict 0/200) ; groupes K4 coherents 0
+B2 b: K4 coherent=true (strict true) ; melanges coherents 195/200 (strict 195/200) ; groupes K4 coherents 2
+   b|p5 nc=99 details=1  melanges 157/200
+   b|p6 nc=99 details=1  melanges 170/200
+B2 c: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B2 d: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B2 e: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+   fenetres K4: {"SS-":{"w":21,"dist":10},"SS+":{"w":20,"dist":8},"SK-":{"w":17,"dist":9},"SK+":{"w":21,"dist":8},"KS-":{"w":15,"dist":9},"KS+":{"w":17,"dist":7},"KK-":{"w":21,"dist":10},"KK+":{"w":19,"dist":9}}
+B2 f: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0
+B2 g: K4 coherent=false (strict false) ; melanges coherents 0/200 (strict 0/200) ; groupes K4 coherents 0

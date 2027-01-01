@@ -1,0 +1,1 @@
+B2 | {G,RK} | parametres 96 | systemes_uniques 96 | testables(lfp>=4 base ou delta) 96 | non_testables 0 | parametres_testables 96 | histogramme_lfp_max(0..11+) 0,0,0,0,0,0,0,4,4,4,8,76 | duree_s 0

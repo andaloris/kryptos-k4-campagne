@@ -1,0 +1,12 @@
+A : 194240 transpositions engendrees, 112624 groupes (lignes restreintes x classe)
+A A1 fait ; coh3 jeu0=205 tous=6221 best0=-4,22 bestAll=-4,14
+A A2 fait ; coh3 jeu0=165 tous=4834 best0=-7,61 bestAll=-7,01
+A A3 fait ; coh3 jeu0=266 tous=7143 best0=-7,35 bestAll=-6,93
+A A4 fait ; coh3 jeu0=234 tous=6263 best0=-7,28 bestAll=-6,92
+A A5 fait ; coh3 jeu0=554 tous=13101 best0=-6,80 bestAll=-6,64
+A A6 fait ; coh3 jeu0=239 tous=6778 best0=-7,49 bestAll=-4,72
+A A7 fait ; coh3 jeu0=186 tous=5442 best0=-7,66 bestAll=-7,04
+A A8 fait ; coh3 jeu0=221 tous=6099 best0=-4,35 bestAll=-4,24
+A A9 fait ; coh3 jeu0=115 tous=3719 best0=-3,87 bestAll=-3,81
+A A10 fait ; coh3 jeu0=255 tous=7368 best0=-7,11 bestAll=-6,51
+A A11 fait ; coh3 jeu0=244 tous=6790 best0=-6,83 bestAll=-6,21

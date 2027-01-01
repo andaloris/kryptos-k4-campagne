@@ -1,0 +1,30 @@
+bfeb0f3058e88bbf972a3d50bbb520fe *work/W24-A/w24a.exe
+debut 06:05:29
+P1 comptes identiques
+AA comptes identiques (06:05:33)
+AR comptes identiques (06:05:34)
+RR comptes identiques (06:05:34)
+AG comptes identiques (06:05:35)
+AAA comptes identiques (06:05:36)
+AAR comptes identiques (06:05:36)
+ARR comptes identiques (06:05:37)
+RRR comptes identiques (06:07:00)
+AAG comptes identiques (06:07:02)
+ARG comptes identiques (06:07:05)
+RRG comptes identiques (06:08:39)
+AGG comptes identiques (06:08:59)
+temoins P1 : retrouves 23/24, non testables 1, anomalies 0
+temoins AA : retrouves 4/4, non testables 0, anomalies 0
+temoins AR : retrouves 3/4, non testables 1, anomalies 0
+temoins RR : retrouves 3/3, non testables 0, anomalies 0
+temoins AG : retrouves 4/4, non testables 0, anomalies 0
+temoins AAA : retrouves 5/5, non testables 0, anomalies 0
+temoins AAR : retrouves 4/4, non testables 0, anomalies 0
+temoins ARR : retrouves 4/4, non testables 0, anomalies 0
+temoins RRR : retrouves 3/3, non testables 0, anomalies 0
+temoins AAG : retrouves 4/4, non testables 0, anomalies 0
+temoins ARG : retrouves 4/4, non testables 0, anomalies 0
+temoins RRG : retrouves 3/3, non testables 0, anomalies 0
+temoins AGG : retrouves 4/4, non testables 0, anomalies 0
+fin 06:09:49
+FINI

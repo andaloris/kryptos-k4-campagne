@@ -1,0 +1,8 @@
+h1	pa=std ac=std ph=0 P=1	24	6	6	18.000	0	0
+h1	pa=std ac=std ph=1 P=1	24	6	6	18.000	0	0
+h1	pa=std ac=kry ph=0 P=1	24	6	6	18.000	0	0
+h1	pa=std ac=kry ph=1 P=1	24	6	6	18.000	0	0
+h1	pa=kry ac=std ph=0 P=1	24	6	6	18.000	0	0
+h1	pa=kry ac=std ph=1 P=1	24	6	6	18.000	0	0
+h1	pa=kry ac=kry ph=0 P=1	24	6	6	18.000	0	0
+h1	pa=kry ac=kry ph=1 P=1	24	6	6	18.000	0	0

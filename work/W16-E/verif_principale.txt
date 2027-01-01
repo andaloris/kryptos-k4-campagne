@@ -1,0 +1,44 @@
+Recomptage W16-E par la session principale -- 18/12/2026 20:05:54
+Textes recomptes : 21 sur 21 ; durees des 7 fils : 304, 187, 192, 185, 188, 184, 191 s
+Familles relues : route 14760 permutations, 12608 groupes ; rail 4506 permutations, 4270 groupes ; rot 34002 permutations, 33940 groupes ; w5c 194240 permutations, 112624 groupes
+
+== Comparaison ligne a ligne avec le sous-agent (texte, flux, h), jeu de base ==
+route : passe 2-26 identiques 380, ecarts 0 ; passe 2-52 identiques 408, ecarts 0
+rail : passe 2-26 identiques 372, ecarts 0 ; passe 2-52 identiques 380, ecarts 0
+rot : passe 2-26 identiques 420, ecarts 0 ; passe 2-52 identiques 434, ecarts 0
+w5c : passe 2-26 identiques 20, ecarts 0 ; passe 2-52 identiques 21, ecarts 0
+
+== Couples NOUVEAUX, trois familles, tous flux : K4 contre les 20 melanges (recompte ici) ==
+trois familles, h >= 3 : K4 899 ; melanges 793 a 970 (moyenne 859.8) ; melanges >= K4 : 4 sur 20
+trois familles, h >= 4 : K4 29 ; melanges 10 a 34 (moyenne 20.3) ; melanges >= K4 : 1 sur 20
+trois familles, h >= 5 : K4 3 ; melanges 0 a 3 (moyenne 0.7) ; melanges >= K4 : 1 sur 20 ; detail des melanges : 0 1 1 0 1 2 0 1 1 0 2 0 0 0 0 0 1 0 0 3
+trois familles, h >= 6 : K4 0 ; melanges 0 a 0 (moyenne 0.0) ; melanges >= K4 : 20 sur 20
+route, h >= 3 : K4 263 ; melanges 190 a 362 (moyenne 227.4) ; melanges >= K4 : 3 sur 20
+route, h >= 4 : K4 9 ; melanges 0 a 7 (moyenne 4.3) ; melanges >= K4 : 0 sur 20
+route, h >= 5 : K4 1 ; melanges 0 a 1 (moyenne 0.1) ; melanges >= K4 : 3 sur 20
+route, h >= 6 : K4 0 ; melanges 0 a 0 (moyenne 0.0) ; melanges >= K4 : 20 sur 20
+rail, h >= 3 : K4 66 ; melanges 39 a 112 (moyenne 69.5) ; melanges >= K4 : 13 sur 20
+rail, h >= 4 : K4 1 ; melanges 0 a 7 (moyenne 2.3) ; melanges >= K4 : 18 sur 20
+rail, h >= 5 : K4 0 ; melanges 0 a 0 (moyenne 0.0) ; melanges >= K4 : 20 sur 20
+rail, h >= 6 : K4 0 ; melanges 0 a 0 (moyenne 0.0) ; melanges >= K4 : 20 sur 20
+rot, h >= 3 : K4 570 ; melanges 509 a 621 (moyenne 562.9) ; melanges >= K4 : 6 sur 20
+rot, h >= 4 : K4 19 ; melanges 6 a 27 (moyenne 13.7) ; melanges >= K4 : 2 sur 20
+rot, h >= 5 : K4 2 ; melanges 0 a 2 (moyenne 0.5) ; melanges >= K4 : 3 sur 20
+rot, h >= 6 : K4 0 ; melanges 0 a 0 (moyenne 0.0) ; melanges >= K4 : 20 sur 20
+structures nouvelles : 100416368, dont a h >= 6 : 3286440 (3.3 %)
+
+== K4 : systemes coherents a h >= 5, couples anciens et nouveaux ==
+NOUVEAU route std-S p1=2 p2=50 h=5 route_w=7_mk=0_id=21_idx=0_inverse#1453
+NOUVEAU rot std-S p1=41 p2=15 h=5 rot2_w1=20_s1=0_w2=48_s2=1_mk=0_inverse#6668
+NOUVEAU rot kry-D p1=5 p2=43 h=5 rot2_w1=34_s1=0_w2=3_s2=1_mk=1_inverse#28453
+
+== K4 : systemes de la route #1453 a h >= 4 ==
+NOUVEAU std-S p1=2 p2=50 h=5
+ANCIEN  std-S p1=19 p2=10 h=4
+NOUVEAU std-S p1=19 p2=50 h=4
+NOUVEAU std-S p1=38 p2=10 h=4
+NOUVEAU std-S p1=38 p2=50 h=4
+K4 sans la route #1453 (connue avant le calcul), h >= 4 : 25 ; melanges >= ce nombre : 5 sur 20
+K4 sans la route #1453 (connue avant le calcul), h >= 5 : 2 ; melanges >= ce nombre : 3 sur 20
+
+== K4, famille W5-C, couples nouveaux : h=3 : 1851 ; h=4 : 45 ; h=5 : 1 ; h=6 : 0 ; h=7 : 0  (sous-agent : h=4 45 ; h=5 1 ; rien au-dessus)

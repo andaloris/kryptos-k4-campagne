@@ -1,0 +1,29 @@
+E68 (W20-B, 18-19/12) BIFID or TRIFID + ONE TRANSPOSITION, and BIFID or TRIFID + a periodic key GIVEN BY A WORD
+    (class A3 of the map). F as in E66: bifid on a 6x6 or 7x7 square, or trifid 3x3x3 (5x5 only when F is not
+    the last stage); period 2-20 with every block offset, or whole message; F or its inverse (420 structures per
+    family). EXACT test with every crib equality present (48 or 72); new solver, no unresolved call anywhere.
+    T among the same 247,556 permutations as E67.
+    Q1 plaintext, F, T and Q2 plaintext, T, F (4.2e8 tests per text): K4 consistent NOWHERE. The 20 shuffles:
+    nowhere either (21 texts on routes, rail fences, rotations, keyword columnars and the W5-C columns of width 7
+    or less; width 8 on K4 and 5 shuffles only).
+    Q3 key = a word (rank of its letters in the std or KRYPTOS tableau), after F (C-k, k-C) or before F (P+k, k-P):
+    the 132 thematic words: K4 nothing (one line in all for the 20 shuffles); the first 12,000 four-letter words
+    of the dictionary: K4 nothing, shuffles 0-2 lines each. Then K4 ALONE on the 749,544 dictionary words of 4-15
+    letters (5.0e9 tests): 17 consistent cells on 16 words (MRTD, BUTIC, CRINK, SOLEA, AIRMANSHIP, CANNABINOL,
+    SUPERNALLY, AEROBACTERS twice, BAREINNAHME, FRACHTBRIEF, CYLINDROPHIS, FRUCTESCENCE, POLYHISTORIC,
+    POKALFINALIST, MITTELSCHEITEL, UNERSCHWINGLICH), none thematic: 2.3e-5 per word, against 3.3e-5 per word and
+    per text for the shuffles (18 cells in 539,042 word-texts: samples of 4-letter and 11-letter words). By stage,
+    counted afterwards: K4 5 cells with the key after F and 12 before, shuffle samples 1 and 17; given the sample
+    sizes this is no excess (p about 0.2). The squares returned satisfy every equality; a consistent cell has no
+    unique square, so nothing can be read from it (the agent's readings, -7.0 to -8.5, prove nothing either way).
+    Witnesses 20/20 with the final program; brute-force check on 65,000 instances, no disagreement; strings of
+    1-3 letters identical to E66 (length 3 on 7 texts).
+    Main session, solver written separately (the one of E66): Q1 and Q2 recounted whole for K4 (nothing) and on
+    routes and keywords for two shuffles (nothing); the agent's program finds the 8 witnesses planted by the main
+    session (8/8). Q3: thematic words for the 21 texts, the 34 words where the agent reports a consistency for the
+    21 texts (47 lines on both sides), every 11-letter word for K4 (73,014 words, 8 lines on both sides) and the
+    12,000 four-letter words for the 21 texts: identical line by line.
+    DEAD in scope for Q1 and Q2. Q3: no thematic word, and dictionary words give what chance gives; a single true
+    word hidden among the 17 could only be told apart by searching the free cells of its square for English: NOT
+    DONE. Not covered: width 8 on 15 shuffles; words above 15 letters; the dictionary on shuffles beyond
+    the samples; double transposition; free keys of period 4+.

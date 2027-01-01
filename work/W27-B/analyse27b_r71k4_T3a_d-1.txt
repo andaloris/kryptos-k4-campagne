@@ -1,0 +1,9 @@
+PASSAGE r71k4_T3a_d-1 : niveau max observe 8
+niveau	K4	melanges min..max, moyenne, nb de melanges >= K4
+6	0	0..0, moy 0.0, 20/20 >= K4
+7	1	0..21, moy 2.5, 14/20 >= K4
+8	0	0..1, moy 0.1, 20/20 >= K4
+meilleure lecture K4 -8.256 ; meilleur melange -7.658 -> pas d'alerte lecture
+verdict comptes : pas d'alerte
+lignes K4 (coherents a niveau >= seuil, avec lecture) : 1
+  K4 | SKS cle@2 A=B B=W ek+ | 17 | 7 | 6287/9287 | 68 | 44 | -8.256 | JWRXXKICKKDDDSWAFDCPNEASTNORTHEAST............................BERLINCLOCKGBCMMCTIBJQEJQFPQRPLCUS. | JWRXXKICKKDDDSWAFDCPNEASTNORTHEAST............................BERLINCLOCKGBCMMCTIBJQEJQFPQRPLCUS.

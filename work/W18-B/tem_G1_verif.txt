@@ -1,0 +1,5 @@
+TG1_1	RETROUVE	v attendu 11 v solveur 11 p 20 lettres fixees 61 erreurs 0 (24 connues justes : 24/24)
+TG1_2	RETROUVE	v attendu 7 v solveur 7 p 17 lettres fixees 96 erreurs 0 (24 connues justes : 24/24)
+TG1_3	RETROUVE	v attendu 6 v solveur 6 p 6 lettres fixees 76 erreurs 0 (24 connues justes : 12/12)
+TG1_4	NON TESTABLE (v attendu 0)	absent des hits (normal)
+BILAN G1 : testables 3, retrouves 3, non testables 1

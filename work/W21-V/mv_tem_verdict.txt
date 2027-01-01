@@ -1,0 +1,11 @@
+mv_tem_verdict.js prefixe=work/W21-V/mv_tem -- 19/12/2026 03:04:44
+MV01 GR delta=0 type a p=7 tableau 0 signe 0 flux 5:70413:R2 : RETROUVE a 5 verifications (442 cellules coherentes en tout, 0 au-dessus)
+MV02 GR delta=0 type b p=6 tableau 1 signe 1 flux 3:358:R1 : RETROUVE a 2 verifications (465 cellules coherentes en tout, 0 au-dessus)
+MV03 GR delta=0 type c p=7 tableau 1 signe 0 flux 2:29:R1 : RETROUVE a 2 verifications (905 cellules coherentes en tout, 0 au-dessus)
+MV04 GR delta=0 type d p=5 tableau 0 signe 1 flux 4:6021:R1 : RETROUVE a 4 verifications (543 cellules coherentes en tout, 0 au-dessus)
+MV05 GR delta=1 type b p=7 tableau 0 signe 0 flux 5:81726:R1 : RETROUVE a 5 verifications (147 cellules coherentes en tout, 0 au-dessus)
+MV06 GR delta=-1 type c p=4 tableau 1 signe 1 flux 2:94:R1 : RETROUVE a 4 verifications (72 cellules coherentes en tout, 0 au-dessus)
+MV07 RK delta=1 type a p=7 tableau 1 signe 0 flux pt:K3@20 : RETROUVE a 5 verifications (7 cellules coherentes en tout, 0 au-dessus)
+MV08 RK delta=-1 type d p=6 tableau 0 signe 1 flux ct:K2@100 : RETROUVE a 4 verifications (1 cellules coherentes en tout, 0 au-dessus)
+MV09 RK delta=0 type b p=7 tableau 0 signe 0 flux tab:rows_full@200 : RETROUVE a 2 verifications (34 cellules coherentes en tout, 0 au-dessus)
+retrouves : 9 sur 9

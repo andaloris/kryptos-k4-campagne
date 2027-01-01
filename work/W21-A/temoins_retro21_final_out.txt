@@ -1,0 +1,12 @@
+TR1_1 | R1 | flux v0 | x C | L 52 | a 3 | b 5 | e 7 | transitions 10 | TESTABLE | coherent | coherents a ce niveau (comptes) 1 | RETROUVE
+TR1_2 | R1 | flux v3 | x P | L 5 | a 9 | b 17 | e 3 | transitions 14 | TESTABLE | coherent | coherents a ce niveau (comptes) 1 | RETROUVE
+TR1_3 | R1 | flux v1 | x C | L 96 | a 7 | b 11 | e 2 | transitions 0 | non testable | coherent | coherents a ce niveau (comptes) 5746000 | coherent (non testable)
+TR1_4 | R1 | flux v2 | x C | L 1 | a 25 | b 4 | e 19 | transitions 22 | TESTABLE | coherent | coherents a ce niveau (comptes) 2 | RETROUVE
+TR2_1 | R2 | flux v0 | x - | L 0 | a 3 | b 5 | e 7 | transitions 20 | TESTABLE | coherent | coherents a ce niveau (comptes) 4 | RETROUVE
+TR2_2 | R2 | flux v2 | x - | L 0 | a 25 | b 2 | e 11 | transitions 20 | TESTABLE | coherent | coherents a ce niveau (comptes) 2 | RETROUVE
+TR2_3 | R2 | flux v3 | x - | L 0 | a 11 | b 24 | e 0 | transitions 20 | TESTABLE | coherent | coherents a ce niveau (comptes) 4 | RETROUVE
+TR3_1 | R3 | flux v0 | x - | L 52 | a 3 | b 0 | e 5 | transitions 1 | non testable | coherent | coherents a ce niveau (comptes) 312 | coherent (non testable)
+TR3_2 | R3 | flux v1 | x - | L 42 | a 7 | b 0 | e 9 | transitions 11 | TESTABLE | coherent | coherents a ce niveau (comptes) 1 | RETROUVE
+TR3_3 | R3 | flux v3 | x - | L 2 | a 5 | b 0 | e 21 | transitions 20 | TESTABLE | coherent | coherents a ce niveau (comptes) 1 | RETROUVE
+TR3_4 | R3 | flux v2 | x - | L 40 | a 19 | b 0 | e 1 | transitions 11 | TESTABLE | coherent | coherents a ce niveau (comptes) 1 | RETROUVE
+BILAN : testables retrouves 9 sur 9

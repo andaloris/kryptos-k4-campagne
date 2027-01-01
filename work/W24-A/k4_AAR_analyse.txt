@@ -1,0 +1,11 @@
+LOT AAR : coherents par v (K4 | melanges min/moy/max | rang K4) ; attendu hasard v>=6 par texte (tableau) = 0.124
+v=4	33	14/24.50/65	3 sur 21
+v=5	1	0/0.35/3	3-5 (ex aequo 2) sur 21
+v=6	0	0/0.05/1	2-21 (ex aequo 19) sur 21
+v>=6 : K4 0 ; melanges 0/0.05/1 ; rang 2-21 (ex aequo 19) sur 21
+v>=4 : K4 34 ; melanges 14/24.90/65 ; rang 3 sur 21
+v>=8 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ; v>=10 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ; v>=12 K4 0 / melanges 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Lecture directe (v>=6, >= 30 fenetres) : systemes lus K4 0, melanges 0 ; meilleur K4 aucun ; meilleur melange aucun
+Coherents de K4 a v>=6 : 0
+Aucune alerte.
+VERDICT AAR : MORT (K4 : aucun coherent testable)

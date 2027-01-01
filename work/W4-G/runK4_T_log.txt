@@ -1,0 +1,18 @@
+GPU : gfx1031
+chiffre=K4 chaines=32768 pas=24000 deja faites=0
+  20 configurations, 217 s, derniere w18_i0_d0_c1_m0_p13 note=-626.2 incoherents=5
+  40 configurations, 429 s, derniere w18_i0_d0_c2_m0_p9 note=-682.8 incoherents=8
+  60 configurations, 644 s, derniere w18_i0_d0_c3_m0_p5 note=-733.7 incoherents=10
+  80 configurations, 857 s, derniere w18_i0_d1_c0_m0_p1 note=-833.4 incoherents=13
+  100 configurations, 1074 s, derniere w18_i0_d1_c2_m0_p13 note=-628.7 incoherents=6
+  120 configurations, 1321 s, derniere w18_i0_d1_c3_m0_p9 note=-671.4 incoherents=7
+  140 configurations, 1555 s, derniere w18_i0_d0_c0_m1_p5 note=-617.1 incoherents=11
+  160 configurations, 1891 s, derniere w18_i0_d0_c1_m1_p1 note=-841.9 incoherents=12
+  180 configurations, 2205 s, derniere w18_i0_d0_c3_m1_p13 note=-516.8 incoherents=5
+  200 configurations, 2517 s, derniere w18_i0_d1_c0_m1_p9 note=-567.3 incoherents=7
+  220 configurations, 2835 s, derniere w18_i0_d1_c1_m1_p5 note=-606.4 incoherents=12
+  240 configurations, 3170 s, derniere w18_i0_d1_c2_m1_p1 note=-812.2 incoherents=11
+  260 configurations, 3504 s, derniere w19_i0_d0_c0_m0_p13 note=-622.1 incoherents=7
+  280 configurations, 3884 s, derniere w19_i0_d0_c1_m0_p9 note=-652.1 incoherents=6
+  300 configurations, 4271 s, derniere w19_i0_d0_c2_m0_p5 note=-724.5 incoherents=12
+  320 configurations, 4661 s, derniere w19_i0_d0_c3_m0_p1 note=-820.8 incoherents=13

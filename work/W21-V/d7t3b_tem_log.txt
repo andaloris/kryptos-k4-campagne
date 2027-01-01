@@ -1,0 +1,6 @@
+verif_d7_t3b.js textes 0-3 de work/W21-V/d7t3b_temoins.txt ; fenetres 2070 ; verifications par periode : 1:23 2:22 3:21 4:20 5:19 6:18 7:17 8:16 9:15 10:14 11:13 12:12 13:11 14:11 15:9 16:8 17:7 18:7 19:9 20:11 ; systemes par texte 18510768000 -- 19/12/2026 03:50:10
+D7B1 : 6 systemes coherents (450 s)
+D7B2 : 3 systemes coherents (814 s)
+D7B3 : 12 systemes coherents (1123 s)
+D7B4 : 1 systemes coherents (1444 s)
+duree 1444 s

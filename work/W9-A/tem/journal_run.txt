@@ -1,0 +1,26 @@
+M11 fragment 1 code 0 debut 22:01:08 fin 22:03:43
+M11 fragment 2 code 0 debut 22:01:08 fin 22:04:26
+M11 fragment 0 code 0 debut 22:01:08 fin 22:04:28
+M11 fragment 3 code 0 debut 22:03:43 fin 22:06:26
+M14 fragment 1 code 0 debut 22:04:28 fin 22:07:08
+M14 fragment 0 code 0 debut 22:04:26 fin 22:07:30
+M10 fragment 0 code 0 debut 22:07:30 fin 22:08:11
+M10 fragment 1 code 0 debut 22:08:11 fin 22:09:10
+M10 fragment 2 code 0 debut 22:09:10 fin 22:09:49
+M14 fragment 2 code 0 debut 22:06:26 fin 22:10:04
+M13 fragment 0 code 0 debut 22:09:49 fin 22:10:24
+M14 fragment 3 code 0 debut 22:07:08 fin 22:10:28
+M13 fragment 1 code 0 debut 22:10:04 fin 22:10:39
+M3 fragment 0 code 0 debut 22:10:28 fin 22:10:52
+M1 fragment 0 code 0 debut 22:10:52 fin 22:10:53
+M3 fragment 1 code 0 debut 22:10:39 fin 22:10:56
+M4 fragment 0 code 0 debut 22:10:56 fin 22:10:56
+M5 fragment 0 code 0 debut 22:10:56 fin 22:10:57
+M13 fragment 2 code 0 debut 22:10:24 fin 22:10:58
+M7 fragment 0 code 0 debut 22:10:58 fin 22:10:59
+M8 fragment 0 code 0 debut 22:10:59 fin 22:11:23
+M2 fragment 0 code 0 debut 22:10:53 fin 22:11:24
+M12 fragment 0 code 0 debut 22:11:24 fin 22:11:26
+M9 fragment 0 code 0 debut 22:11:23 fin 22:11:31
+M6 fragment 0 code 0 debut 22:10:57 fin 22:11:40
+FIN 16/12/2026 22:11:40

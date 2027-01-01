@@ -1,0 +1,29 @@
+03:09:58 debut rej_T2a : ./w21c.exe prog texts=temoins_T2a.txt out=rej_T2a
+03:09:59 fin rej_T2a
+03:09:59 debut rej_T2b : ./w21c.exe ac texts=temoins_T2b.txt out=rej_T2b
+03:09:59 fin rej_T2b
+03:09:59 debut rej_T3a : ./w21c.exe t3a texts=temoins_T3a.txt out=rej_T3a
+03:10:08 fin rej_T3a
+03:10:08 debut rej_T3ac : ./w21c.exe t3ac texts=temoins_T3ac.txt out=rej_T3ac
+03:10:19 fin rej_T3ac
+03:10:19 debut rej_T1 : ./w21c.exe t1 set=diff texts=temoins_T1.txt out=rej_T1 ids=TC01,TC02,TC03,TC04
+03:12:10 fin rej_T1
+03:12:10 debut rej_T1b : ./w21c.exe t1 set=diff texts=temoins_T1.txt out=rej_T1b ids=TC05 eff=0 pair=4,26 vname=SSK flux@2 W ea- eb- recmin=0 wlo=777 whi=778
+03:12:11 fin rej_T1b
+03:12:11 debut rej_T2c_1 : ./w21c.exe gr texts=temoins_T2c.txt out=rej_T2c_1 ids=TG01
+03:17:04 fin rej_T2c_1
+03:17:04 debut rej_T2c_2 : ./w21c.exe gr texts=temoins_T2c.txt out=rej_T2c_2 ids=TG02 wlo=0 whi=3000
+03:17:09 fin rej_T2c_2
+03:17:09 debut rej_T2c_3 : ./w21c.exe gr texts=temoins_T2c.txt out=rej_T2c_3 ids=TG03 wlo=0 whi=3000
+03:17:14 fin rej_T2c_3
+03:17:14 debut k4_T2c_K4 : ./w21c.exe gr out=k4_T2c_K4 ids=K4
+03:22:24 fin k4_T2c_K4
+03:22:24 debut rej_T3k : ./w21c.exe t3k texts=temoins_T3k.txt out=rej_T3k
+03:29:53 fin rej_T3k
+03:29:53 debut k4_T3k_b1 : ./w21c.exe t3k out=k4_T3k_b1 ids=K4,M01,M02,M03,M04
+03:41:51 fin k4_T3k_b1
+03:41:51 saute k4_T3k_b2
+03:41:51 saute k4_T3k_b3
+03:41:51 saute k4_T3k_b4
+03:41:51 saute k4_T3k_b5
+03:41:51 TOUT FINI

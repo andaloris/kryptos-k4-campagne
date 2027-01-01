@@ -1,0 +1,19 @@
+E79 (W24-C, 19/12) ONE letter LOST or ADDED between the cribs (class D1, definition of E74) applied to the masked
+    systems of E62: free mask (26!) + TWO enumerated streams among ciphertext autokey AC (lag 1-96), sculpture
+    window RK (17,430), Gromark GR (221,082), progressive key PG; mask first (P), last (C) or between the
+    streams (M); delta +1 (letter omitted, true index g 34-63) and -1 (extra letter, engraved index g 34-62); AC
+    configurations deduplicated on g (444 and 404). 28 lots without autokey, 8 with it; 9.16e11 cells per text
+    and per delta; K4 against 20 shuffles.
+    Without autokey (56 passes): K4 consistent in NO cell (shuffles 0-3): DEAD (second run of E70 on these lots).
+    With autokey (16 passes): K4 consistent at 5 checks at most (one cell), never at 6 or more, like the shuffles
+    (maximum 5): DEAD at 6 or more, NOT DISCRIMINATING below. K4 has 26 cells at 4 checks or more (24 of them in
+    "Gromark, mask, autokey"); 9 shuffles of 20 have as many or more (7 to 49). The agent's sheet says "one
+    shuffle does as much or more": my count over the 8 autokey lots says 9.
+    Regression (agent): delta 0 gives E62 back (34 lots) and E59 C2 for {AC,AC}; lots without autokey identical
+    to E70 at delta +/-1.
+    Main-session recount (work/W24-V/verif_w24c.js, separate program): the 8 autokey lots and the 6 single-stream
+    lots, both deltas, 21 texts: identical (1,195 values by text and level; the 26 K4 cells at 4 checks or more
+    are the same). 9 planted witnesses of mine found (7 to 11 checks, one at 3). Not recounted: the 22 two-stream
+    lots without autokey (zero for K4; E70), delta 0.
+    Not done: letter-removed sets, exact composition of two autokeys (E59 C2b), other orders of E59 C3, three
+    streams, Gromark primers over 5 digits, a lost letter outside 34-63.

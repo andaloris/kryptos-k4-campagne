@@ -1,0 +1,16 @@
+chiffre=UOTKGBIABIWBKNTSQPPBKJQWRZRECFTULLAFTUSRUCJOUKNNXOAPKZMSKBSDAWTSHEORQVKTJIZVILYXLGGFOSZGHDFDKQWWU cribs=24 fils=1
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 60 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 120 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 180 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 240 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 300 s
+  w21_d0_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 361 s
+FINI w=21 sens=0 mode=1 taches=1 noeuds=3759970010 compatibles=0 secondes=406.0
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 60 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 120 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 180 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 240 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 300 s
+  w21_d1_m1 : 0/1 taches, 0,00E+000 noeuds, 0 compatibles, 360 s
+FINI w=21 sens=1 mode=1 taches=1 noeuds=3834437003 compatibles=0 secondes=384.1
+TOUT FINI

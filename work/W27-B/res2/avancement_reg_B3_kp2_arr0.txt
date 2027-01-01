@@ -1,0 +1,5 @@
+12:23:00 debut B3 21 textes 16 variantes
+12:23:00 taches 20/96 t=0 s
+12:23:00 taches 40/96 t=0 s
+12:23:00 taches 60/96 t=0 s
+12:23:01 taches 80/96 t=0 s

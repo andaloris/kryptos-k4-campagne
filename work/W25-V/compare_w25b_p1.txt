@@ -1,0 +1,12 @@
+## jeu 25 (delta -1, lettre en trop)
+P1b par texte et par niveau : valeurs identiques 294, ecarts 0 ; K4 coherentes : ici 744, sous-agent 744
+P1b, K4 par (place, p) : valeurs identiques 48, ecarts 0
+    niveau maximal (ici) : K4 1, melanges 2
+P2a par texte et par niveau : valeurs identiques 49, ecarts 0 ; niveau maximal (ici) : K4 2, melanges 4
+P2b : systemes coherents, tous textes : ici 0 (sur 16250000 systemes par texte), sous-agent 0 (0 lignes)
+## jeu 26 (delta +1, lettre omise)
+P1b par texte et par niveau : valeurs identiques 294, ecarts 0 ; K4 coherentes : ici 790, sous-agent 790
+P1b, K4 par (place, p) : valeurs identiques 48, ecarts 0
+    niveau maximal (ici) : K4 1, melanges 3
+P2a par texte et par niveau : valeurs identiques 51, ecarts 0 ; niveau maximal (ici) : K4 2, melanges 4
+P2b : systemes coherents, tous textes : ici 0 (sur 16250000 systemes par texte), sous-agent 0 (0 lignes)

@@ -1,0 +1,9 @@
+jeu 1 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 18368912, lignes de candidates non ecrites (plafond) 0, t=56 s
+jeu 2 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 18639972, lignes de candidates non ecrites (plafond) 0, t=113 s
+jeu 3 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19416078, lignes de candidates non ecrites (plafond) 0, t=170 s
+jeu 4 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19542894, lignes de candidates non ecrites (plafond) 0, t=229 s
+jeu 5 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19998662, lignes de candidates non ecrites (plafond) 0, t=286 s
+jeu 6 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19942510, lignes de candidates non ecrites (plafond) 0, t=344 s
+jeu 7 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19848078, lignes de candidates non ecrites (plafond) 0, t=400 s
+jeu 8 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19689780, lignes de candidates non ecrites (plafond) 0, t=458 s
+jeu 9 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 19587390, lignes de candidates non ecrites (plafond) 0, t=516 s

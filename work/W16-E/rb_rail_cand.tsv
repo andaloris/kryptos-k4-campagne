@@ -1,0 +1,98 @@
+texte	jeu	flux	p1	p2	verifs	fenetres	note_hors_connus	fenetres_strictes	note_stricte	fixees	groupe	nmembres	membre	clair	membres_clairs(tout)
+M01	0	std-D	7	15	4	26	-99.000	0	-99.000	79	94	1	rail_r=8_off=3_sens=1_direct#94	
+M14	0	kry-S	10	24	4	0	-99.000	0	-99.000	32	95	1	rail_r=8_off=3_sens=1_inverse#95	
+M14	0	kry-S	20	24	4	0	-99.000	0	-99.000	27	95	1	rail_r=8_off=3_sens=1_inverse#95	
+M14	0	kry-S	40	24	4	0	-99.000	0	-99.000	24	95	1	rail_r=8_off=3_sens=1_inverse#95	
+M03	0	kry-D	23	7	4	4	-99.000	0	-99.000	47	155	1	rail_r=10_off=3_sens=1_inverse#155	
+M03	0	kry-D	46	7	4	3	-99.000	0	-99.000	30	155	1	rail_r=10_off=3_sens=1_inverse#155	
+M18	0	kry-S	2	28	4	14	-99.000	0	-99.000	67	268	1	rail_r=13_off=2_sens=0_direct#268	
+M01	0	kry-D	6	18	5	23	-99.000	0	-99.000	76	380	1	rail_r=15_off=5_sens=0_direct#380	
+M13	0	kry-S	15	6	4	76	-7.917	64	-8.007	97	412	1	rail_r=15_off=13_sens=0_direct#412	HYPEGUJKDBDZHPVQXWUXAEASTNORTHEASTIQRMUXMJJDFRTYEAHGODMGDNOEVSDBERLINCLOCKDPSQHUDCPMGPDREFJLUXUXL
+M04	0	kry-S	6	22	4	17	-99.000	0	-99.000	68	432	1	rail_r=16_off=4_sens=0_direct#432	
+M04	0	kry-S	3	44	4	4	-99.000	0	-99.000	42	432	1	rail_r=16_off=4_sens=0_direct#432	
+M06	0	std-D	18	17	4	4	-99.000	0	-99.000	28	541	1	rail_r=18_off=0_sens=0_inverse#541	
+M06	0	std-D	36	17	4	4	-99.000	0	-99.000	28	541	1	rail_r=18_off=0_sens=0_inverse#541	
+M06	0	std-D	18	34	4	0	-99.000	0	-99.000	26	541	1	rail_r=18_off=0_sens=0_inverse#541	
+M06	0	std-D	36	34	4	0	-99.000	0	-99.000	26	541	1	rail_r=18_off=0_sens=0_inverse#541	
+M19	0	std-S	14	9	4	30	-8.501	30	-8.501	81	547	1	rail_r=18_off=1_sens=1_inverse#547	YQS.TS.CDVYCMVNXWPUE.EASTNORTHEAST.WL.UDSWTRUL...SCZUQRVU.PX.W.BERLINCLOCK.I.YBGJUIMFHUVT..IIPW.B
+M19	0	std-S	21	9	4	12	-99.000	0	-99.000	58	547	1	rail_r=18_off=1_sens=1_inverse#547	
+M19	0	std-S	42	9	4	0	-99.000	0	-99.000	25	547	1	rail_r=18_off=1_sens=1_inverse#547	
+M19	0	std-S	14	18	4	0	-99.000	0	-99.000	41	547	1	rail_r=18_off=1_sens=1_inverse#547	
+M19	0	std-S	21	18	4	0	-99.000	0	-99.000	31	547	1	rail_r=18_off=1_sens=1_inverse#547	
+M19	0	std-S	42	18	4	0	-99.000	0	-99.000	25	547	1	rail_r=18_off=1_sens=1_inverse#547	
+M03	0	std-S	24	2	4	44	-8.191	38	-8.427	77	679	1	rail_r=19_off=17_sens=1_inverse#679	CHJEZFWASD.....XKVLKBEASTNORTHEAST.....EJLGNGUJXXZQXYTNTZT.....BERLINCLOCKDVIMBEQN.....JVSNVIMXCD
+M03	0	std-S	48	2	4	14	-99.000	0	-99.000	38	679	1	rail_r=19_off=17_sens=1_inverse#679	
+M01	0	kry-D	19	8	4	4	-99.000	0	-99.000	49	727	1	rail_r=20_off=12_sens=0_direct#727	
+M01	0	kry-D	38	8	4	0	-99.000	0	-99.000	26	727	1	rail_r=20_off=12_sens=0_direct#727	
+M17	0	kry-D	22	7	4	4	-99.000	0	-99.000	48	781	1	rail_r=21_off=6_sens=1_inverse#781	
+M17	0	kry-D	44	7	4	2	-99.000	0	-99.000	29	781	1	rail_r=21_off=6_sens=1_inverse#781	
+M01	0	kry-D	34	2	4	22	-99.000	0	-99.000	52	788	1	rail_r=21_off=8_sens=1_direct#788	
+M02	0	std-S	9	18	4	20	-99.000	0	-99.000	66	813	1	rail_r=21_off=14_sens=1_inverse#813	
+M14	0	std-S	24	3	4	14	-99.000	0	-99.000	55	870	1	rail_r=22_off=9_sens=0_direct#870	
+M14	0	std-S	48	3	4	5	-99.000	0	-99.000	33	870	1	rail_r=22_off=9_sens=0_direct#870	
+K4	0	std-S	41	20	4	0	-99.000	0	-99.000	24	1062	1	rail_r=24_off=14_sens=0_direct#1062	
+M10	0	std-D	16	5	4	76	-8.047	64	-8.045	97	1121	1	rail_r=25_off=5_sens=1_inverse#1121	PRRVABTECVTHSOWFFMCPJEASTNORTHEASTGYZKQWWJRIFTFNJAVUMGUUAEJVYNPBERLINCLOCKCDRHFNERAMEAPWZQBYKZNUY
+M03	0	std-S	3	39	4	2	-99.000	0	-99.000	46	1137	1	rail_r=25_off=9_sens=1_inverse#1137	
+M01	0	kry-S	20	14	4	4	-99.000	0	-99.000	36	1142	1	rail_r=25_off=11_sens=0_direct#1142	
+M01	0	kry-S	40	14	4	2	-99.000	0	-99.000	26	1142	1	rail_r=25_off=11_sens=0_direct#1142	
+M02	0	kry-S	18	5	4	6	-99.000	0	-99.000	59	1286	1	rail_r=26_off=23_sens=0_direct#1286	
+M02	0	kry-S	36	5	4	4	-99.000	0	-99.000	30	1286	1	rail_r=26_off=23_sens=0_direct#1286	
+M01	0	kry-S	39	13	4	2	-99.000	0	-99.000	26	1325	1	rail_r=27_off=7_sens=1_inverse#1325	
+M01	0	kry-S	13	26	4	2	-99.000	0	-99.000	30	1325	1	rail_r=27_off=7_sens=1_inverse#1325	
+M01	0	kry-S	39	26	4	2	-99.000	0	-99.000	26	1325	1	rail_r=27_off=7_sens=1_inverse#1325	
+M05	0	kry-D	19	9	4	3	-99.000	0	-99.000	40	1353	1	rail_r=27_off=14_sens=1_inverse#1353	
+M05	0	kry-D	38	9	4	2	-99.000	0	-99.000	26	1353	1	rail_r=27_off=14_sens=1_inverse#1353	
+M11	0	std-S	6	30	4	6	-99.000	0	-99.000	44	4099	1	rail_r=47_off=27_sens=0_inverse#4243	
+M01	0	std-S	47	3	4	12	-99.000	0	-99.000	36	1494	1	rail_r=28_off=24_sens=0_direct#1494	
+M07	0	std-S	16	7	4	22	-99.000	0	-99.000	61	2923	1	rail_r=39_off=29_sens=0_inverse#2923	
+M15	0	kry-S	20	8	4	32	-8.188	30	-8.394	65	1567	1	rail_r=29_off=15_sens=0_inverse#1567	.VYENGFRNMCSBY.......EASTNORTHEAST.......QQCECMJEOUYUA.......WNBERLINCLOCK.......GBCJLXXXWGKIJ...
+M15	0	kry-S	40	8	4	2	-99.000	0	-99.000	26	1567	1	rail_r=29_off=15_sens=0_inverse#1567	
+M20	0	std-S	37	5	4	8	-99.000	0	-99.000	34	1592	1	rail_r=29_off=21_sens=1_direct#1592	
+M10	0	kry-S	16	39	4	1	-99.000	0	-99.000	26	3007	1	rail_r=40_off=12_sens=0_inverse#3007	
+M11	0	kry-S	14	8	4	48	-8.700	46	-8.773	90	1641	1	rail_r=30_off=5_sens=1_inverse#1641	HFYTFB.RAMCXDBMXEAEB.EASTNORTHEAST.FQMQIEMVIGFBT.UHDRFWJVQMLMG.BERLINCLOCKBW.KSGTEFCKDYLMP.CWFIJY
+M11	0	kry-S	21	8	4	32	-8.519	30	-8.618	65	1641	1	rail_r=30_off=5_sens=1_inverse#1641	HAHVXCYRFSLFC........EASTNORTHEAST........VDZTQOTUNXCKV........BERLINCLOCKBW........KOHCTTCCYKWTR
+M11	0	kry-S	42	8	4	2	-99.000	0	-99.000	26	1641	1	rail_r=30_off=5_sens=1_inverse#1641	
+M13	0	std-D	8	22	4	1	-99.000	0	-99.000	35	1659	1	rail_r=30_off=10_sens=0_inverse#1659	
+M20	0	std-S	2	21	4	49	-7.932	37	-8.195	89	3024	1	rail_r=40_off=16_sens=1_direct#3024	UP.MZXMGY.BMDVWT.OHFXEASTNORTHEASTTWRPMHOOXWESCMPTFJY..UHJIHESSBERLINCLOCKXOGSMK.WRRZXY.RGGVAL.MA
+M04	0	std-D	4	47	4	2	-99.000	0	-99.000	34	3097	1	rail_r=40_off=35_sens=1_inverse#3101	
+M16	0	std-S	14	9	4	35	-7.824	33	-7.886	79	3129	1	rail_r=41_off=4_sens=1_inverse#3133	.BELYK.AQPPPOPECP..P.EASTNORTHEAST...QQABTQHDICU.QSAGMNAJEL....BERLINCLOCKTK.ALBURTJMM...A.TXDSDW
+M16	0	std-S	21	9	4	26	-99.000	0	-99.000	61	3129	1	rail_r=41_off=4_sens=1_inverse#3133	
+M16	0	std-S	42	9	4	2	-99.000	0	-99.000	26	3129	1	rail_r=41_off=4_sens=1_inverse#3133	
+M04	0	kry-S	5	24	4	12	-99.000	0	-99.000	65	1752	1	rail_r=31_off=4_sens=1_direct#1752	
+M01	0	std-D	17	4	4	76	-7.826	64	-8.006	97	3178	1	rail_r=41_off=17_sens=0_direct#3182	VDOMNKANBUXEVDGZDNFHQEASTNORTHEASTGBGKMSFVHNEKIEGUXDXGOFBMEGCIMBERLINCLOCKCHEEYTAMLEAERWXFIHYTWSD
+M10	0	kry-D	22	9	4	2	-99.000	0	-99.000	37	1839	1	rail_r=31_off=26_sens=0_inverse#1839	
+M10	0	kry-D	44	9	4	2	-99.000	0	-99.000	28	1839	1	rail_r=31_off=26_sens=0_inverse#1839	
+M11	0	std-S	12	31	4	2	-99.000	0	-99.000	35	1841	1	rail_r=31_off=26_sens=1_inverse#1841	
+M02	0	kry-S	4	38	4	5	-99.000	0	-99.000	44	3313	1	rail_r=42_off=12_sens=1_inverse#3325	
+M20	0	kry-D	4	23	4	40	-8.328	34	-8.375	73	1973	1	rail_r=32_off=29_sens=1_inverse#1973	KQFXKKLEMDNH......NCAEASTNORTHEAST......EVAFAOEYEIAPFIZSB......BERLINCLOCKKWCHJWQ......TEDWBDYKPO
+M20	0	kry-D	4	46	4	10	-99.000	0	-99.000	34	1973	1	rail_r=32_off=29_sens=1_inverse#1973	
+M08	0	std-D	8	28	4	12	-99.000	0	-99.000	45	3333	1	rail_r=42_off=17_sens=1_inverse#3345	
+M13	0	std-D	20	8	4	32	-8.332	30	-8.444	65	3383	1	rail_r=42_off=30_sens=0_inverse#3395	.WEEFXWZWQWTCR.......EASTNORTHEAST.......HHIZAKSMQDXAO.......POBERLINCLOCK.......KCHFXIORTCDNB...
+M13	0	std-D	40	8	4	2	-99.000	0	-99.000	26	3383	1	rail_r=42_off=30_sens=0_inverse#3395	
+M14	0	std-S	24	2	4	44	-8.333	38	-8.588	77	3410	1	rail_r=42_off=40_sens=0_direct#3434	ZLYMZVRBCZ.....UGVJYIEASTNORTHEAST.....AIYVUOBQBXSOEEBMHKS.....BERLINCLOCKILUIUGQX.....HXPSGRFNFY
+M14	0	std-S	48	2	4	14	-99.000	0	-99.000	38	3410	1	rail_r=42_off=40_sens=0_direct#3434	
+M15	0	std-D	18	4	4	53	-7.687	47	-7.850	91	2065	1	rail_r=33_off=21_sens=1_inverse#2065	BM.DPOADANWAIQGGWPVA.EASTNORTHEASTSGCO.BSUQWVOKDNGTBWVJT.PPKPEEBERLINCLOCK.JDERTSNYRMSANMSGN.GGAU
+M15	0	std-D	36	4	4	11	-99.000	0	-99.000	40	2065	1	rail_r=33_off=21_sens=1_inverse#2065	
+M02	0	std-S	34	2	4	22	-99.000	0	-99.000	52	3504	1	rail_r=43_off=22_sens=1_direct#3528	
+M09	0	std-S	7	20	4	38	-7.978	0	-99.000	67	3561	1	rail_r=43_off=40_sens=1_inverse#3601	..O...V..G..I..Y.BXOCEASTNORTHEASTOXNBYPJECQXOONIIU............BERLINCLOCKWBHMNUFKLLOGLLPWS......
+M10	0	kry-S	16	13	4	2	-99.000	0	-99.000	37	2283	1	rail_r=35_off=11_sens=0_inverse#2283	
+M18	0	kry-S	14	15	4	0	-99.000	0	-99.000	43	3621	1	rail_r=44_off=14_sens=0_inverse#3663	
+M18	0	kry-S	21	15	4	0	-99.000	0	-99.000	37	3621	1	rail_r=44_off=14_sens=0_inverse#3663	
+M18	0	kry-S	42	15	4	0	-99.000	0	-99.000	25	3621	1	rail_r=44_off=14_sens=0_inverse#3663	
+M20	0	std-D	6	41	4	1	-99.000	0	-99.000	34	2335	1	rail_r=35_off=24_sens=0_inverse#2335	
+M08	0	std-D	5	34	4	13	-99.000	0	-99.000	46	2349	1	rail_r=35_off=27_sens=1_inverse#2349	
+M09	0	kry-D	11	10	4	76	-8.222	64	-8.433	97	3690	1	rail_r=44_off=31_sens=1_direct#3732	ZHUSFLJRINHNMAMZHSSEUEASTNORTHEASTMIDZYOBBMQVGVRNUIRSZWKADJQRRHBERLINCLOCKRWCSVWSVVWNKYBLCNUMPXCY
+M06	0	std-S	22	8	4	6	-99.000	0	-99.000	39	2423	1	rail_r=36_off=12_sens=0_inverse#2423	
+M06	0	std-S	44	8	4	2	-99.000	0	-99.000	27	2423	1	rail_r=36_off=12_sens=0_inverse#2423	
+M18	0	std-D	12	9	4	76	-8.011	64	-8.162	97	3786	1	rail_r=45_off=18_sens=1_direct#3852	HENDQYTEAOXSQGYVDFMETEASTNORTHEASTWLTNKNLRAPLONPQXKDAKHSVGMCCJQBERLINCLOCKVROFBJJCUKDACJFRXCOAACN
+M07	0	kry-S	7	35	4	2	-99.000	0	-99.000	28	2513	1	rail_r=36_off=34_sens=1_inverse#2513	
+M18	0	kry-S	9	24	4	1	-99.000	0	-99.000	47	2519	1	rail_r=37_off=1_sens=0_inverse#2519	
+M18	0	kry-S	9	36	4	0	-99.000	0	-99.000	32	2519	1	rail_r=37_off=1_sens=0_inverse#2519	
+M13	0	kry-D	15	7	4	9	-99.000	0	-99.000	65	2568	1	rail_r=37_off=13_sens=1_direct#2568	
+M15	0	std-S	16	5	4	76	-8.087	64	-8.235	97	2602	1	rail_r=37_off=22_sens=0_direct#2602	PGXLQMLDPRFSAZEIJCJDDEASTNORTHEASTDHHMHFSVLADLRKOKCJUKRWQDAVSIKBERLINCLOCKBBYUNCRTEXUZQZBZHQZYELV
+M01	0	kry-S	22	6	4	36	-7.911	31	-7.827	69	2615	1	rail_r=37_off=25_sens=0_inverse#2615	KNWXKNBRUIXS.......VJEASTNORTHEAST.......PSLKOJPTIBEVKSL.......BERLINCLOCKQXZT.......ONSATCGPHDRV
+M01	0	kry-S	44	6	4	6	-99.000	0	-99.000	30	2615	1	rail_r=37_off=25_sens=0_inverse#2615	
+M18	0	std-S	4	23	4	14	-99.000	0	-99.000	72	2736	1	rail_r=38_off=19_sens=1_direct#2736	
+M04	0	kry-D	43	18	4	2	-99.000	0	-99.000	26	4079	1	rail_r=47_off=22_sens=0_inverse#4223	
+M06	0	std-S	39	7	4	4	-99.000	0	-99.000	28	4215	1	rail_r=48_off=25_sens=0_inverse#4419	
+M03	0	kry-S	16	5	4	76	-7.936	64	-8.326	97	4140	2	rail_r=47_off=38_sens=0_inverse#4287	CDEBEJQRUYGGHOZQIBOLSEASTNORTHEASTTOCEFKLQNOCNJQQNGOAIVMRSAYZDOBERLINCLOCKLJKTXECZJKRWQSOOBZDGCTZ

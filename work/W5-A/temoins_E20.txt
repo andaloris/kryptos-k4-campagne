@@ -1,0 +1,6 @@
+E20-1 M1 KRYPTOS | masque + cle periodique p=45 (periode "morte" la plus haute), alphabet KRYPTOS, forme Beaufort (C = K - masque), masque aleatoire | masque=NKHACRZBUSJYDXTGIOWVEPLQFM
+   ct=ZTEZVUDBHESEVETNAFEBVUINRWLVPZKHXHZOFHAFFGZARXQHVBUEEKEHHMPYMVLSUPYGMCNLGCHTXGRAOCOXETZZJFEOMVFTD
+E20-2 M4 std | masque + cle progressive p=9 (plus grande periode testable), pas d=7 par tour de cle, alphabet std, forme Variante (C = masque - cle) | masque=SKHXGRFUTEJCLPAQIBMNVOYWDZ
+   ct=NGYXHOQCKFSVZFUCSKUZTXNXCJQBLAQGQVZDTSFVWUIHCYWYTNKAXOCJMIHPOFOICFKFRNNHYYJOGQGNPKIFMKBMDWVCKGFNI
+E20-3 M5 KRYPTOS | masque + autoclef sur le CHIFFRE, decalage L=66 (plus grand testable), signe -1 (C_i = masque_i - C_{i-L}), amorce aleatoire, KRYPTOS | masque=JFXAKTONSVCQRBGWYPZHEILUDM
+   ct=PVYRJBDYMKEKWUSPMGLRPRTROANUFGSMIHAFWIYDRGSKZCVLEIFILXUBGBSSNMORRULDSWTOHAXPINPUWTXEFFVXDMUMCJTJQ

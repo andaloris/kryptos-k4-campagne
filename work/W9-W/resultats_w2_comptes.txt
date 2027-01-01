@@ -1,0 +1,5 @@
+K4 coherents base 0 retrait 0 delta 0 max concordantes (base) 1 
+mel1 coherents base 0 retrait 0 delta 0 max concordantes (base) 2 
+mel2 coherents base 0 retrait 0 delta 0 max concordantes (base) 1 
+melanges 200 moyenne coherents base 0.0000 retrait 0.0000 delta 0.0000 max concordantes: moyenne 1.40 max 4
+K4 max concordantes base 1 rang 194 / 201

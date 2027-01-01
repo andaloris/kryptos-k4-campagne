@@ -1,0 +1,25 @@
+texte	variante	effB	nb_coherents
+YB03	SSK cle@2 A=V B=B ek+	6	1
+YB03	SSK cle@2 A=W B=V ek-	6	3
+YB03	SSK cle@2 A=W B=W ek-	6	3
+YB03	SSK cle@2 A=W B=B ek+	6	1
+YB03	SSK cle@2 A=B B=V ek+	6	3
+YB03	SSK cle@2 A=B B=W ek+	6	3
+YB03	SSK cle@2 A=B B=B ek-	6	1
+YB03	SKS cle@2 A=V B=W ek+	6	1
+YB03	SKS cle@2 A=W B=V ek-	6	1
+YB03	SKS cle@2 A=W B=B ek+	6	3
+YB03	SKS cle@2 A=B B=W ek+	6	1
+YB03	SKK cle@2 A=V B=W ek-	6	1
+YB03	SKK cle@2 A=B B=V ek+	6	4
+YB03	SKK cle@2 A=B B=V ek-	7	7
+YB03	SKK cle@2 A=B B=B ek+	7	7
+YB03	SKK cle@2 A=B B=B ek-	6	4
+YB03	KSS cle@2 A=V B=W ek-	6	1
+YB03	KSK cle@2 A=V B=V ek+	6	2
+YB03	KSK cle@2 A=V B=V ek-	6	1
+YB03	KSK cle@2 A=V B=W ek+	6	1
+YB03	KSK cle@2 A=V B=W ek-	6	1
+YB03	KSK cle@2 A=W B=B ek-	6	1
+YB03	KSK cle@2 A=B B=V ek-	6	1
+YB03	KSK cle@2 A=B B=B ek+	7	1

@@ -1,0 +1,1500 @@
+r=1 nodes=4 ms=5 AEG/FDB/...
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 FBD/AEC/.G.
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 FBD/E../A..
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 C../B.F/GED
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 CDE/B../A.F
+r=0 nodes=9 ms=0
+r=1 nodes=10 ms=0 CE./DA./FB.
+r=-1 nodes=10 ms=0
+r=1 nodes=5 ms=0 ABF/..D/CGE
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 CGE/FBD/A..
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 GAC/.F./.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 GBA/.FD/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 F.G/DAB/E..
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 DEF/GC./A.B
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 ACE/B../FDG
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 FCE/.A./.BG
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 CDF/GBA/E..
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 ED./FG./CA.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 BAD/G.F/CE.
+r=1 nodes=5 ms=0 CFE/ABD/...
+r=1 nodes=5 ms=0 AB./DC./E..
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 EAD/.BC/..G
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 AG./CE./B..
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 EAG/BD./F.C
+r=-1 nodes=9 ms=0
+r=1 nodes=6 ms=0 DE./AB./GC.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 CFB/..G/.ED
+r=-1 nodes=4 ms=0
+r=1 nodes=15 ms=0 CFA/.GD/.EB
+r=-1 nodes=15 ms=0
+r=1 nodes=7 ms=0 FCB/GE./.AD
+r=-1 nodes=7 ms=0
+r=1 nodes=4 ms=0 CBF/.DA/.G.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 FBE/.CG/.A.
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 G../FDA/EC.
+r=0 nodes=11 ms=0
+r=1 nodes=8 ms=0 CA./ED./F..
+r=-1 nodes=8 ms=0
+r=1 nodes=8 ms=0 AC./DE./B..
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 ABC/EF./G..
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 FB./AE./C..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 GB./DFA/C..
+r=-1 nodes=6 ms=0
+r=1 nodes=8 ms=0 GC./D../FA.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 FED/C.A/B.G
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 FG./CD./EB.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 EG./AB./DF.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 BDE/F.C/G.A
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 E.F/BGC/D..
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 FEG/DC./BA.
+r=-1 nodes=8 ms=0
+r=1 nodes=3 ms=0 GBE/CFA/...
+r=-1 nodes=3 ms=0
+r=1 nodes=12 ms=0 BAF/C.E/G.D
+r=-1 nodes=12 ms=0
+r=1 nodes=5 ms=0 AB./GF./D..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 GEC/DFB/...
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 C.G/DBE/FA.
+r=-1 nodes=6 ms=0
+r=1 nodes=10 ms=0 D../CFB/A.E
+r=-1 nodes=10 ms=0
+r=1 nodes=10 ms=0 G../EBF/A.C
+r=-1 nodes=10 ms=0
+r=1 nodes=8 ms=0 FEA/G.D/..C
+r=-1 nodes=8 ms=0
+r=1 nodes=7 ms=0 CEB/AGD/F..
+r=-1 nodes=7 ms=0
+r=1 nodes=5 ms=0 CGD/A.F/..B
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 BE./DC./AGF
+r=-1 nodes=10 ms=0
+r=1 nodes=11 ms=0 DCG/.F./.A.
+r=0 nodes=9 ms=0
+r=1 nodes=10 ms=0 FGD/B../A.E
+r=-1 nodes=10 ms=0
+r=1 nodes=5 ms=0 BEC/.FG/.AD
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 EFB/.D./.C.
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 DCA/F.G/...
+r=-1 nodes=4 ms=0
+r=1 nodes=7 ms=0 GFC/EAB/...
+r=-1 nodes=7 ms=0
+r=1 nodes=11 ms=0 EGB/.AC/FD.
+r=-1 nodes=11 ms=0
+r=1 nodes=3 ms=0 DEB/.A./.G.
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 BE./A../FC.
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 GC./FE./A..
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FCD/GA./.E.
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 ECG/.BA/...
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 EDC/FAB/...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 DF./EGB/A..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 FDA/CE./GB.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 CAE/DFG/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 FAD/EBG/...
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 ABC/D../G..
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 ABE/.FC/.D.
+r=-1 nodes=3 ms=0
+r=1 nodes=9 ms=0 F.D/G../CBE
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 CED/F../G..
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 ACB/..D/G.F
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 BF./DE./AC.
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 DEG/FB./.AC
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 EC./D../FB.
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 DFC/B../A.E
+r=-1 nodes=10 ms=0
+r=1 nodes=4 ms=0 BCD/EA./...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 FAB/.CE/.DG
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ADE/.CG/.F.
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 CAD/.../...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 CBD/.F./EA.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 ED./CG./AB.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 BDA/EF./G..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 A../BCE/FGD
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 CDF/AE./.BG
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 BFC/.GE/.AD
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 FA./DE./GC.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 GCF/D.E/AB.
+r=-1 nodes=9 ms=0
+r=1 nodes=6 ms=0 GC./EB./AFD
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 CBG/FAE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 CAF/G../DEB
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 F.A/CD./BEG
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 CEA/.../...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 FCG/AE./...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 GAE/D.F/BC.
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 AC./E../DF.
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 GFB/CDA/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 DF./EB./A..
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 GEF/A.B/.CD
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 AGB/FDE/...
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 DC./.G./EAB
+r=-1 nodes=10 ms=0
+r=1 nodes=5 ms=0 E.C/F../AGB
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 DC./AG./F..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 CGE/A../DF.
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 GB./FC./ED.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 DC./FE./AG.
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 FAB/.CE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 AEG/.B./FD.
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 ADC/GF./...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 DBE/.CA/G.F
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 ECA/BG./DF.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 C.A/E.B/FGD
+r=-1 nodes=9 ms=0
+r=1 nodes=7 ms=0 B../ACD/GFE
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 DAE/.F./.B.
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 AGE/.F./.C.
+r=0 nodes=10 ms=0
+r=1 nodes=7 ms=0 G.B/FAC/D.E
+r=-1 nodes=7 ms=0
+r=1 nodes=10 ms=0 FCD/GB./E.A
+r=-1 nodes=10 ms=0
+r=1 nodes=9 ms=0 FCG/D.A/B.E
+r=-1 nodes=9 ms=0
+r=1 nodes=6 ms=0 ABD/GF./C.E
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 EA./FDG/C.B
+r=-1 nodes=6 ms=0
+r=1 nodes=18 ms=0 ACG/..B/..D
+r=-1 nodes=18 ms=0
+r=1 nodes=9 ms=0 FE./BAG/C.D
+r=-1 nodes=9 ms=0
+r=1 nodes=9 ms=0 BD./FE./GA.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 CGE/BDF/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 ADG/CE./B.F
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 GE./CF./BD.
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 D.A/F.G/BCE
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 DBG/C.F/EA.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 DBA/G../E..
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 BFD/.EG/A.C
+r=-1 nodes=4 ms=0
+r=1 nodes=25 ms=0 EAC/.B./.G.
+r=0 nodes=9 ms=0
+r=1 nodes=6 ms=0 BGC/DAF/...
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 FEB/A.D/GC.
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 GBD/.F./AE.
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 GCE/FB./...
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 FAB/E../CDG
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 E.A/BG./FCD
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 CBF/G.A/...
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 FED/CBG/A..
+r=-1 nodes=10 ms=0
+r=1 nodes=2 ms=0 ACE/.../...
+r=-1 nodes=2 ms=0
+r=1 nodes=6 ms=0 C.B/EF./GAD
+r=0 nodes=11 ms=0
+r=1 nodes=3 ms=0 CBE/..G/..A
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 CB./A.F/EGD
+r=-1 nodes=6 ms=0
+r=1 nodes=10 ms=0 DBC/A../EFG
+r=-1 nodes=10 ms=0
+r=1 nodes=7 ms=0 G../DEA/C.B
+r=-1 nodes=7 ms=0
+r=1 nodes=6 ms=0 GAE/C../B.D
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 ABF/GEC/...
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 FE./CA./D..
+r=-1 nodes=8 ms=0
+r=1 nodes=7 ms=0 EBC/FA./DG.
+r=-1 nodes=7 ms=0
+r=1 nodes=9 ms=0 FDA/BG./CE.
+r=-1 nodes=9 ms=0
+r=1 nodes=9 ms=0 A.D/CFE/G..
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 BDA/EC./G..
+r=-1 nodes=8 ms=0
+r=1 nodes=3 ms=0 GCA/.../...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 FGD/EBC/.A.
+r=-1 nodes=5 ms=0
+r=1 nodes=7 ms=0 B../G.F/EAD
+r=-1 nodes=7 ms=0
+r=1 nodes=6 ms=0 F../BAG/DCE
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 BFD/GA./CE.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 EG./CB./DF.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 EG./DF./A..
+r=0 nodes=9 ms=0
+r=1 nodes=9 ms=0 B../AD./FGC
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 GD./AB./FE.
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 BG./AC./FE.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 BGC/.DE/.FA
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 BA./CD./EG.
+r=0 nodes=9 ms=0
+r=1 nodes=9 ms=0 DA./F../CB.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 AEC/F.G/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 CFD/BAE/...
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 GCD/B.E/..A
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 BDF/.AC/GE.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 G../FE./CA.
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 BG./A../FE.
+r=-1 nodes=8 ms=0
+r=1 nodes=3 ms=0 CEG/FA./...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 AEG/DFC/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 BGC/DA./.EF
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 FBD/G.A/..E
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 AD./EC./BF.
+r=-1 nodes=6 ms=0
+r=1 nodes=10 ms=0 GDB/A.C/E..
+r=-1 nodes=10 ms=0
+r=1 nodes=3 ms=0 FDE/.A./CB.
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 EB./AF./CD.
+r=-1 nodes=6 ms=0
+r=1 nodes=7 ms=0 CGE/D.A/B..
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 FBC/.D./.A.
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 BAG/D.F/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 CAE/FD./B.G
+r=-1 nodes=6 ms=0
+r=1 nodes=10 ms=0 ADG/E../F.B
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 D../CG./AEF
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 DGA/CB./...
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 GAF/E../C..
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 FB./DG./A..
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 GAF/DC./B..
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 DCA/FE./G.B
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FCB/AGD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 EAB/DGC/...
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 DGA/BC./E.F
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 FBA/.E./DG.
+r=-1 nodes=10 ms=0
+r=1 nodes=8 ms=0 DG./CB./FA.
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 GBD/EF./.CA
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 G../DCF/EAB
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 GDA/..C/..E
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 AFG/.DC/.EB
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 CEG/A../BFD
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FDG/.EA/.B.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 DAF/CEG/...
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 DFC/AGE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 FGC/.EA/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 DFE/GC./.BA
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 BGF/E../C..
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 EAF/C.D/...
+r=0 nodes=10 ms=0
+r=1 nodes=7 ms=0 CGB/DEA/.F.
+r=-1 nodes=7 ms=0
+r=1 nodes=4 ms=0 DGC/BFA/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 EBD/AFC/G..
+r=0 nodes=9 ms=0
+r=1 nodes=10 ms=0 DFG/..C/E.B
+r=-1 nodes=10 ms=0
+r=1 nodes=9 ms=0 DGC/E../AB.
+r=-1 nodes=9 ms=0
+r=1 nodes=3 ms=0 FCB/AGD/...
+r=-1 nodes=3 ms=0
+r=1 nodes=9 ms=0 FEB/D.C/AG.
+r=-1 nodes=9 ms=0
+r=1 nodes=6 ms=0 FBE/AG./C.D
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 EDG/.AC/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 FDB/.CE/G.A
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FGC/..E/..D
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 BCF/D.A/G.E
+r=-1 nodes=4 ms=0
+r=1 nodes=7 ms=0 EB./CA./DGF
+r=-1 nodes=7 ms=0
+r=1 nodes=6 ms=0 EA./DF./GB.
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 BAD/CE./.G.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 E../AD./GB.
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 BGF/.D./CA.
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 FAE/G.C/B..
+r=-1 nodes=9 ms=0
+r=1 nodes=9 ms=0 E.C/FB./GAD
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 EGF/D.C/...
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 B.A/D../FGC
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 EB./DAC/F.G
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 D../G.A/BFC
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 F../ADC/BE.
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 EA./BCF/DG.
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 GAF/BC./.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 DGE/CF./AB.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 GEF/.CA/.D.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CAF/E.G/...
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 FDB/CA./GE.
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 EAG/BF./C..
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 EFA/GC./...
+r=-1 nodes=3 ms=0
+r=1 nodes=9 ms=0 GED/CBF/..A
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 DE./BG./C..
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 CD./G.E/FAB
+r=-1 nodes=9 ms=0
+r=1 nodes=11 ms=0 ECB/D../F.G
+r=-1 nodes=11 ms=0
+r=1 nodes=24 ms=0 BFC/.D./.G.
+r=-1 nodes=24 ms=0
+r=1 nodes=4 ms=0 ECG/D../B..
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 GDC/F.A/E..
+r=-1 nodes=10 ms=0
+r=1 nodes=12 ms=0 CDG/EF./AB.
+r=-1 nodes=12 ms=0
+r=1 nodes=2 ms=0 AGE/.../...
+r=-1 nodes=2 ms=0
+r=1 nodes=6 ms=0 G.F/DA./CEB
+r=-1 nodes=6 ms=0
+r=1 nodes=7 ms=0 GE./BCD/A.F
+r=-1 nodes=7 ms=0
+r=1 nodes=9 ms=0 DBA/F.C/GE.
+r=-1 nodes=9 ms=0
+r=1 nodes=7 ms=0 FGD/C../EBA
+r=-1 nodes=7 ms=0
+r=1 nodes=5 ms=0 GBA/FE./C..
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 AE./CB./FGD
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 FE./A../CGB
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 A.C/BFG/ED.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 GEC/DBF/...
+r=-1 nodes=5 ms=0
+r=1 nodes=7 ms=0 F../EBC/G.D
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 CEG/.FD/...
+r=-1 nodes=3 ms=0
+r=1 nodes=9 ms=0 FC./D../GAB
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 BDF/C.G/A.E
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 FC./GA./.B.
+r=0 nodes=9 ms=0
+r=1 nodes=6 ms=0 BAC/ED./G..
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 BGF/C.A/DE.
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 CGB/.D./EFA
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 GDC/BF./A..
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 FAD/ECG/...
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 DBF/.A./.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 BEC/DFA/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 DFB/C.G/A.E
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 CBG/EA./...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 FGC/.E./.D.
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 CEA/.GB/F.D
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 A../CE./DB.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 C../BEF/AGD
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 GAF/E.D/BC.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 FDE/G../ABC
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 BDG/F.C/.AE
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 BC./EFG/...
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 BFD/.AG/.CE
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 B../FD./CA.
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 EF./AC./...
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 C.F/B../ADE
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 BAF/.C./ED.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 AB./EF./G..
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 EBF/ACD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 AEG/.CD/..B
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 CGB/EDF/A..
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 FGA/EBD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ADB/G../E.F
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 GFC/B.A/DE.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 DAB/..F/C.G
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 ED./BF./CG.
+r=0 nodes=9 ms=0
+r=1 nodes=6 ms=0 FA./DCB/G.E
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 GDE/B.F/C.A
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 GAD/.E./FBC
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 D.G/A../BEC
+r=-1 nodes=8 ms=0
+r=1 nodes=3 ms=0 EAG/FC./D..
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 BDG/..A/E.C
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 GBD/CE./F..
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 CFA/.G./.D.
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 GDB/A../ECF
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 CG./F../DB.
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 D.E/ACF/G.B
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 CDF/G../ABE
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 BCD/.AF/.G.
+r=-1 nodes=4 ms=0
+r=1 nodes=11 ms=0 BAF/EG./DC.
+r=-1 nodes=11 ms=0
+r=1 nodes=11 ms=0 EGD/.C./.B.
+r=-1 nodes=11 ms=0
+r=1 nodes=6 ms=0 BAG/DEC/..F
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 EAB/.DC/GF.
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 BCG/D../A..
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 BF./CAD/E.G
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 DCF/E.A/.BG
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 GBE/C../FD.
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 DEA/G../FC.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 FEC/BA./.D.
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 CFG/.ED/...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 E../DC./AG.
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 CGA/FB./.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 CGF/EDA/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 B../GF./DA.
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 DB./EC./AF.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 BFD/ACG/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 ACD/BGE/...
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 BFD/AG./E.C
+r=-1 nodes=5 ms=0
+r=1 nodes=7 ms=0 BAE/CFD/G..
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 GF./AE./D..
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 DFC/GAE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 EFB/..A/C.G
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 FGD/E.A/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 C.F/DEG/AB.
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 EC./FA./D..
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 D../BE./FG.
+r=-1 nodes=5 ms=0
+r=1 nodes=7 ms=0 FCD/G.E/A..
+r=-1 nodes=7 ms=0
+r=1 nodes=6 ms=0 C.E/DGF/A.B
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 DEC/FG./.BA
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 DEG/.A./CB.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ECA/.DG/B.F
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ABC/G.D/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 DBF/.EA/...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 FG./AD./BC.
+r=-1 nodes=9 ms=0
+r=1 nodes=18 ms=0 ABD/CG./.FE
+r=-1 nodes=18 ms=0
+r=1 nodes=18 ms=0 GEB/AF./.CD
+r=-1 nodes=18 ms=0
+r=1 nodes=6 ms=0 DCF/GAE/...
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 GAE/FB./D..
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 GED/A.B/.FC
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 BDE/FGC/...
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 GAB/FCE/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ABE/G.D/...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 GFB/AD./EC.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 DCA/E../GBF
+r=-1 nodes=9 ms=0
+r=1 nodes=10 ms=0 G.E/C../BAF
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 ABD/ECG/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 AFG/..C/.BE
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 ECF/..G/..A
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 CAG/DE./B..
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 DGE/BCA/...
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 EB./DC./AG.
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 CG./FBA/E.D
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 CFB/A.E/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 CFD/ABE/...
+r=-1 nodes=6 ms=0
+r=1 nodes=31 ms=0 CAF/EBG/..D
+r=-1 nodes=31 ms=0
+r=1 nodes=8 ms=0 FBD/AC./E..
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 ADB/CGE/F..
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 DEF/ABG/...
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 GBF/AE./...
+r=-1 nodes=3 ms=0
+r=1 nodes=7 ms=0 B.F/EAG/D..
+r=-1 nodes=7 ms=0
+r=1 nodes=4 ms=0 FCA/..D/..B
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 BCG/FDA/E..
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 DEA/G.B/C..
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 BEG/AFD/...
+r=-1 nodes=5 ms=0
+r=1 nodes=2 ms=0 FGC/.../...
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 EA./GB./DC.
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 EDC/A.G/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 CFG/ED./BA.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 ACE/DG./BF.
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 DG./BC./.A.
+r=-1 nodes=6 ms=0
+r=1 nodes=2 ms=0 CAB/.../...
+r=-1 nodes=2 ms=0
+r=1 nodes=6 ms=0 AEC/F../B..
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 GAC/E../DF.
+r=-1 nodes=6 ms=0
+r=1 nodes=8 ms=0 FB./E../DA.
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 D.C/FAB/G..
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 DC./AE./F..
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 AFE/DBC/...
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 G.E/BDF/CA.
+r=-1 nodes=6 ms=0
+r=1 nodes=7 ms=0 BCA/GFE/...
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 BDE/C../F..
+r=-1 nodes=3 ms=0
+r=1 nodes=8 ms=0 ECB/D.F/GA.
+r=0 nodes=9 ms=0
+r=1 nodes=6 ms=0 BCF/AD./G.E
+r=-1 nodes=6 ms=0
+r=1 nodes=8 ms=0 FB./ED./AGC
+r=-1 nodes=8 ms=0
+r=1 nodes=6 ms=0 EAF/C.D/B..
+r=-1 nodes=6 ms=0
+r=1 nodes=8 ms=0 FD./A../CB.
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 DEF/AG./BC.
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 EDC/AB./.FG
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 DCB/EG./.AF
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 CBG/EFD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 GDE/..F/.AB
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 G../ACD/F.E
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 GAC/.EB/.DF
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FGA/CE./.D.
+r=-1 nodes=4 ms=0
+r=1 nodes=7 ms=0 A.D/GCB/E..
+r=-1 nodes=7 ms=0
+r=1 nodes=8 ms=0 CAF/G../DB.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 E../BD./CF.
+r=0 nodes=11 ms=0
+r=1 nodes=6 ms=0 C.B/EAF/D.G
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 AFB/.GD/.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=10 ms=0 D.C/GAE/BF.
+r=-1 nodes=10 ms=0
+r=1 nodes=10 ms=0 CD./FBE/GA.
+r=-1 nodes=10 ms=0
+r=1 nodes=3 ms=0 CDG/F.A/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 AB./D.F/CEG
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 DFG/EC./AB.
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 DC./AFG/B.E
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 BED/.A./.C.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 BEF/.GD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CAE/FGB/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 EAG/DB./CF.
+r=0 nodes=9 ms=0
+r=1 nodes=7 ms=0 GBC/D.E/...
+r=-1 nodes=7 ms=0
+r=1 nodes=14 ms=0 FCA/BDG/..E
+r=-1 nodes=14 ms=0
+r=1 nodes=4 ms=0 AFB/D.E/...
+r=-1 nodes=4 ms=0
+r=1 nodes=31 ms=0 DCE/..A/..B
+r=-1 nodes=31 ms=0
+r=1 nodes=9 ms=0 GF./CA./EDB
+r=0 nodes=11 ms=0
+r=1 nodes=4 ms=0 FAB/D../C..
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 DAB/GC./F.E
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FCD/AB./EG.
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 FBA/D../GCE
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 CAF/E../DG.
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 CAB/..D/G.E
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 BAC/.EG/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 AC./EDB/F.G
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 GDC/E../AF.
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 EF./AC./BGD
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 DCF/.G./AEB
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 D../FBE/AGC
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 B../CF./GAD
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 EFB/D.G/C..
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 CD./FA./BG.
+r=-1 nodes=10 ms=0
+r=1 nodes=4 ms=0 AFG/DBE/...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 FD./GBC/AE.
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 BC./DE./GA.
+r=0 nodes=9 ms=0
+r=1 nodes=6 ms=0 DAG/CFE/...
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 DGB/C.E/A..
+r=-1 nodes=6 ms=0
+r=1 nodes=7 ms=0 E.D/BCG/A..
+r=-1 nodes=7 ms=0
+r=1 nodes=4 ms=0 BGD/FC./.A.
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 G../DFA/EC.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 GEB/CD./.A.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 EAD/.G./.F.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CFG/D../B..
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 CAD/..F/GEB
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 FCB/AE./D..
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 DBG/CAF/...
+r=0 nodes=9 ms=0
+r=1 nodes=7 ms=0 E../AGB/DCF
+r=-1 nodes=7 ms=0
+r=1 nodes=5 ms=0 CG./EF./B..
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 BF./EGC/A..
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 DCA/FG./.BE
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 GED/BFC/...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 D.C/E.G/BFA
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 GEB/.DF/C.A
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 BF./.A./CE.
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 FC./BE./D..
+r=-1 nodes=8 ms=0
+r=1 nodes=35 ms=0 AFB/.CG/.DE
+r=-1 nodes=35 ms=0
+r=1 nodes=5 ms=0 DCE/AG./F.B
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 CFG/.../...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 DBF/C.A/...
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 GFD/B.E/C..
+r=-1 nodes=10 ms=0
+r=1 nodes=5 ms=0 AGF/B.D/E..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 BE./DFA/GC.
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 DC./AEB/.FG
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 FD./C.A/BEG
+r=0 nodes=9 ms=0
+r=1 nodes=6 ms=0 EF./BC./AD.
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 DE./GF./AB.
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 E.B/GA./CFD
+r=-1 nodes=9 ms=0
+r=1 nodes=3 ms=0 BAC/.ED/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 DBE/..F/..C
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 BGA/DCF/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 EDF/A../C.G
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 FEB/A.G/..C
+r=-1 nodes=5 ms=0
+r=1 nodes=16 ms=0 EC./FDG/BA.
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 CG./DE./B..
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 ABD/FEG/...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 D.F/AC./BGE
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 B../EA./DFC
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 EGF/.C./.DA
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 EF./DC./AB.
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 DEF/A.G/B..
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 E.C/FDG/A..
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 D.C/EF./BAG
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 AEC/BG./F.D
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 EBG/.D./.AF
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 FAC/D.G/...
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 DE./FB./...
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 BFA/G.E/DC.
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 BCG/DFE/...
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 AGC/B.F/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 FGB/A.D/EC.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 FAE/..B/GDC
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 CF./BG./ADE
+r=-1 nodes=10 ms=0
+r=1 nodes=4 ms=0 GAB/.C./.ED
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 EFB/.GC/.D.
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 GDE/AFB/...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 ADG/F../C.E
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 FEC/DG./BA.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 BF./GC./...
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 EGA/C.F/D..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 EFC/BDG/...
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 CDB/.A./.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 AE./BG./FC.
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 CFE/GD./B.A
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 G../FBC/AD.
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 EGB/DFA/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 ABF/GD./E..
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 C../GED/AF.
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 GCB/.F./DEA
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 BDF/GA./EC.
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 AG./DCB/F.E
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 DBE/.FC/..G
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CBD/..E/.GA
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 BG./CE./A..
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FGB/ECD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 DC./EF./AB.
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 B.E/CGF/D.A
+r=-1 nodes=9 ms=0
+r=1 nodes=30 ms=0 DBA/..F/..G
+r=-1 nodes=30 ms=0
+r=1 nodes=8 ms=0 GA./BE./D..
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 DAC/.GE/B.F
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 FD./CG./AB.
+r=-1 nodes=8 ms=0
+r=1 nodes=7 ms=0 EBG/F../A.C
+r=-1 nodes=7 ms=0
+r=1 nodes=7 ms=0 G../EAF/CBD
+r=-1 nodes=7 ms=0
+r=1 nodes=4 ms=0 BFD/AG./...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 GAB/E.D/F..
+r=-1 nodes=5 ms=0
+r=1 nodes=7 ms=0 GDC/F.B/A..
+r=-1 nodes=7 ms=0
+r=1 nodes=18 ms=0 BAC/DF./.GE
+r=-1 nodes=18 ms=0
+r=1 nodes=3 ms=0 AFC/.DG/...
+r=-1 nodes=3 ms=0
+r=1 nodes=24 ms=0 EAB/.C./.D.
+r=-1 nodes=24 ms=0
+r=1 nodes=8 ms=0 CF./DB./G..
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 EBG/.C./AF.
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 FBC/DAG/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 FEG/BC./...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 C.A/DG./EBF
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 BEC/AD./F.G
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 CF./ED./G..
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 EGC/B../FA.
+r=-1 nodes=9 ms=0
+r=1 nodes=6 ms=0 ABC/GEF/D..
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 GDF/AE./...
+r=-1 nodes=3 ms=0
+r=1 nodes=9 ms=0 BAG/C.D/FE.
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 CFE/ABD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=7 ms=0 GFE/BDA/..C
+r=-1 nodes=7 ms=0
+r=1 nodes=9 ms=0 C.A/FBD/GE.
+r=-1 nodes=9 ms=0
+r=1 nodes=2 ms=0 ADF/.../...
+r=-1 nodes=2 ms=0
+r=1 nodes=5 ms=0 EFG/A.B/D.C
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 BEF/..C/..D
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CFB/G.D/...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 G.C/EDA/FB.
+r=-1 nodes=9 ms=0
+r=1 nodes=9 ms=0 D.B/GEC/A.F
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 FB./C../ED.
+r=-1 nodes=8 ms=0
+r=1 nodes=3 ms=0 GBA/D.E/...
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 AEB/DG./.F.
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 FBD/EC./.GA
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 CGD/BF./EA.
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 FA./GE./DB.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 GED/B.A/C.F
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 DEG/F.A/BC.
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 EDG/A.B/FC.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 D../CFG/B.A
+r=0 nodes=11 ms=0
+r=1 nodes=5 ms=0 FG./BDA/CE.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 FGC/DA./E..
+r=-1 nodes=9 ms=0
+r=1 nodes=9 ms=0 C../AGE/DB.
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 EG./CF./D..
+r=0 nodes=11 ms=0
+r=1 nodes=4 ms=0 EGA/BD./...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 BC./GF./AE.
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 CGF/DAB/...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 BEG/CD./.FA
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ADE/CB./...
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 E../FGC/AB.
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 FC./A../DG.
+r=-1 nodes=8 ms=0
+r=1 nodes=8 ms=0 DB./AG./FC.
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 EB./A.C/GFD
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 DAC/FGE/B..
+r=-1 nodes=8 ms=0
+r=1 nodes=10 ms=0 CFG/B../E.D
+r=-1 nodes=10 ms=0
+r=1 nodes=7 ms=0 C.E/BAG/...
+r=-1 nodes=7 ms=0
+r=1 nodes=9 ms=0 F.A/B../CEG
+r=-1 nodes=9 ms=0
+r=1 nodes=3 ms=0 DBF/.G./.A.
+r=0 nodes=9 ms=0
+r=1 nodes=10 ms=0 GA./BC./DEF
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 C.B/DGA/EF.
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 EDG/C../B..
+r=-1 nodes=4 ms=0
+r=1 nodes=11 ms=0 CEA/..D/F.B
+r=-1 nodes=11 ms=0
+r=1 nodes=6 ms=0 BD./CG./E..
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 FEC/.GB/...
+r=0 nodes=10 ms=0
+r=1 nodes=11 ms=0 EDG/.F./.A.
+r=-1 nodes=11 ms=0
+r=1 nodes=11 ms=0 FAE/G../B.C
+r=-1 nodes=11 ms=0
+r=1 nodes=7 ms=0 C.A/GFD/..B
+r=-1 nodes=7 ms=0
+r=1 nodes=6 ms=0 E../DAG/CBF
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 GAE/B../CFD
+r=-1 nodes=9 ms=0
+r=1 nodes=7 ms=0 C.D/BEG/F..
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 EBG/DCA/...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 BAE/.D./CFG
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 ECF/DA./G.B
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 C../DF./BG.
+r=-1 nodes=8 ms=0
+r=1 nodes=16 ms=0 FG./ACE/DB.
+r=-1 nodes=16 ms=0
+r=1 nodes=5 ms=0 ADE/CG./.BF
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 FCB/EA./...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CFE/DAB/...
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 AB./GE./CD.
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 BDG/E../A.F
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 CGE/D.B/AF.
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 GDC/..F/E.B
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 CE./DF./AB.
+r=-1 nodes=6 ms=0
+r=1 nodes=20 ms=0 BCG/AED/F..
+r=-1 nodes=20 ms=0
+r=1 nodes=9 ms=0 AF./EB./DG.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 GBE/.CA/DF.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 GEF/..A/..D
+r=-1 nodes=4 ms=0
+r=1 nodes=2 ms=0 DCF/.../...
+r=-1 nodes=2 ms=0
+r=1 nodes=5 ms=0 FE./BA./GC.
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 CDF/E../G..
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 BD./FG./A..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 CAG/EDB/...
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 ADC/.E./BG.
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 EA./DC./FG.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 ADG/E.B/F..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 AF./GE./DC.
+r=-1 nodes=6 ms=0
+r=1 nodes=10 ms=0 CBF/D../GAE
+r=-1 nodes=10 ms=0
+r=1 nodes=5 ms=0 GFE/A.C/.DB
+r=0 nodes=9 ms=0
+r=1 nodes=8 ms=0 DC./EBA/F..
+r=-1 nodes=8 ms=0
+r=1 nodes=2 ms=0 GBE/.../...
+r=-1 nodes=2 ms=0
+r=1 nodes=4 ms=0 DEG/CF./...
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 GFC/DAE/...
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 AEF/CBG/D..
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 F../A.B/CEG
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 BCA/..E/D.G
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 AGC/.EB/...
+r=0 nodes=9 ms=0
+r=1 nodes=7 ms=0 A../D.E/CGF
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 DGA/CFE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 CBA/..E/..G
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 CG./AB./F..
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 GFA/C.D/...
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 GE./B../CD.
+r=-1 nodes=8 ms=0
+r=1 nodes=3 ms=0 FGD/C../A..
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 B../ACE/DGF
+r=-1 nodes=6 ms=0
+r=1 nodes=8 ms=0 EBA/DF./C..
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 DEF/.A./.BG
+r=-1 nodes=4 ms=0
+r=1 nodes=9 ms=0 CE./AF./GD.
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 EAG/F../D..
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 BEC/F.G/DA.
+r=0 nodes=35 ms=0
+r=1 nodes=3 ms=0 GFE/AB./...
+r=0 nodes=9 ms=0
+r=1 nodes=7 ms=0 A.B/GFE/C..
+r=-1 nodes=7 ms=0
+r=1 nodes=5 ms=0 FCD/AB./.GE
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 G.A/BEC/FD.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 ADG/FC./E..
+r=0 nodes=9 ms=0
+r=1 nodes=9 ms=0 FD./ACG/BE.
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 BCE/.G./DAF
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 D.A/B../ECF
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 DCA/.BE/..F
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 EAF/G.D/.BC
+r=-1 nodes=4 ms=0
+r=1 nodes=5 ms=0 CDB/GFA/...
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 BAF/C.E/G..
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 BFD/ECG/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 CFA/B../GE.
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 B.D/C../AEF
+r=-1 nodes=9 ms=0
+r=1 nodes=4 ms=0 GAF/D.C/...
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 CED/.B./.F.
+r=-1 nodes=3 ms=0
+r=1 nodes=7 ms=0 FDC/AG./BE.
+r=-1 nodes=7 ms=0
+r=1 nodes=9 ms=0 CB./EA./GD.
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 B../CG./FD.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 FC./EG./AD.
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 CBA/FGE/D..
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 BCF/E.D/G.A
+r=-1 nodes=4 ms=0
+r=1 nodes=6 ms=0 DF./CG./EA.
+r=-1 nodes=6 ms=0
+r=1 nodes=3 ms=0 CBF/AED/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 CBF/.G./EA.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 ECG/F.A/...
+r=1 nodes=3 ms=0 CDA/GF./E..
+r=1 nodes=3 ms=0 CBA/.D./FE.
+r=-1 nodes=3 ms=0
+r=1 nodes=10 ms=0 DBC/E.A/GF.
+r=-1 nodes=10 ms=0
+r=1 nodes=4 ms=0 DAG/..B/CFE
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 GCA/DBE/.F.
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 ADF/.C./.E.
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 DBC/E../AF.
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 GEC/F../D..
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 A../GC./BD.
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 GF./AC./...
+r=-1 nodes=5 ms=0
+r=1 nodes=10 ms=0 FAD/C.G/BE.
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 BF./AD./CE.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 CGF/BD./...
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 AGC/DFE/...
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 ED./CF./B..
+r=-1 nodes=5 ms=0
+r=1 nodes=6 ms=0 EGF/DC./BA.
+r=-1 nodes=6 ms=0
+r=1 nodes=8 ms=0 GAB/ECF/...
+r=-1 nodes=8 ms=0
+r=1 nodes=8 ms=0 GD./C../ABE
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 CE./GAD/F.B
+r=-1 nodes=9 ms=0
+r=1 nodes=8 ms=0 DE./CG./FBA
+r=-1 nodes=8 ms=0
+r=1 nodes=24 ms=0 CDB/.G./.F.
+r=-1 nodes=24 ms=0
+r=1 nodes=4 ms=0 AGD/.CF/.EB
+r=-1 nodes=4 ms=0
+r=1 nodes=7 ms=0 C../DFG/B.E
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 ACB/.G./.F.
+r=-1 nodes=3 ms=0
+r=1 nodes=8 ms=0 C.B/EFD/A..
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 BEF/D.C/G..
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 BGF/E.C/..A
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 FBG/.../...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 BEC/A.G/...
+r=-1 nodes=4 ms=0
+r=1 nodes=7 ms=0 ADB/CF./GE.
+r=0 nodes=9 ms=0
+r=1 nodes=3 ms=0 FDB/.AE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 DCB/F../G.A
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 EG./DC./AF.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 E../BG./DC.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 C../GFE/DBA
+r=-1 nodes=9 ms=0
+r=1 nodes=3 ms=0 DCE/.B./.G.
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 CBA/.E./.F.
+r=-1 nodes=3 ms=0
+r=1 nodes=8 ms=0 BA./FD./EC.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 BCG/FDE/...
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 CG./.A./EDF
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 D../BF./CG.
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 GF./A../DC.
+r=-1 nodes=8 ms=0
+r=1 nodes=4 ms=0 FAB/.CE/G.D
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 EDG/CAB/...
+r=-1 nodes=4 ms=0
+r=1 nodes=8 ms=0 AFD/G../ECB
+r=-1 nodes=8 ms=0
+r=1 nodes=9 ms=0 F.C/.GD/AEB
+r=-1 nodes=9 ms=0
+r=1 nodes=18 ms=0 DBE/FC./.AG
+r=-1 nodes=18 ms=0
+r=1 nodes=3 ms=0 CAE/.GB/..F
+r=-1 nodes=3 ms=0
+r=1 nodes=7 ms=0 F.B/CGE/D.A
+r=-1 nodes=7 ms=0
+r=1 nodes=10 ms=0 E.B/D../FCG
+r=0 nodes=9 ms=0
+r=1 nodes=4 ms=0 ACG/BD./FE.
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 DCB/EAG/...
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 EBF/CDG/...
+r=0 nodes=9 ms=0
+r=1 nodes=5 ms=0 FEG/A.D/CB.
+r=-1 nodes=5 ms=0
+r=1 nodes=9 ms=0 GC./D../EF.
+r=-1 nodes=9 ms=0
+r=1 nodes=19 ms=0 GDA/C../F..
+r=-1 nodes=19 ms=0
+r=1 nodes=6 ms=0 AC./DEB/GF.
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 BEF/ACG/D..
+r=-1 nodes=9 ms=0
+r=1 nodes=5 ms=0 DGE/.B./.CA
+r=-1 nodes=5 ms=0
+r=1 nodes=7 ms=0 ADC/BE./G.F
+r=-1 nodes=7 ms=0
+r=1 nodes=4 ms=0 EGD/CFA/...
+r=0 nodes=9 ms=0
+r=1 nodes=7 ms=0 DAG/FEB/...
+r=-1 nodes=7 ms=0
+r=1 nodes=6 ms=0 FD./BG./AC.
+r=-1 nodes=6 ms=0
+r=1 nodes=5 ms=0 E../AC./BD.
+r=-1 nodes=5 ms=0
+r=1 nodes=4 ms=0 BFE/.CA/GD.
+r=-1 nodes=4 ms=0
+r=1 nodes=3 ms=0 FEG/CAD/...
+r=-1 nodes=3 ms=0
+r=1 nodes=6 ms=0 D../GAE/B.F
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 FEC/G.D/BA.
+r=-1 nodes=6 ms=0
+r=1 nodes=6 ms=0 AB./FE./DG.
+r=-1 nodes=6 ms=0
+r=1 nodes=4 ms=0 ABE/.F./.CG
+r=-1 nodes=4 ms=0
+r=1 nodes=4 ms=0 CEA/FBD/...
+r=-1 nodes=4 ms=0
+r=1 nodes=10 ms=0 ADG/F../EBC
+r=-1 nodes=10 ms=0
+r=1 nodes=6 ms=0 GDC/AFE/...
+r=-1 nodes=6 ms=0
+r=1 nodes=9 ms=0 FBE/G.D/A..
+r=-1 nodes=9 ms=0
+r=1 nodes=7 ms=0 G.F/ABD/CE.
+r=-1 nodes=7 ms=0
+r=1 nodes=3 ms=0 CAB/DGE/...
+r=-1 nodes=3 ms=0
+r=1 nodes=3 ms=0 GEA/BDC/...
+r=-1 nodes=3 ms=0
+r=1 nodes=5 ms=0 BFC/DG./...
+r=-1 nodes=5 ms=0
+r=1 nodes=5 ms=0 ECD/G../A.B
+r=-1 nodes=5 ms=0
+r=1 nodes=8 ms=0 FA./C../GB.
+r=-1 nodes=8 ms=0
+r=1 nodes=5 ms=0 F../AEG/D.B
+r=-1 nodes=5 ms=0
+r=1 nodes=3 ms=0 DEG/BC./...
+r=-1 nodes=3 ms=0
+r=1 nodes=4 ms=0 FCB/ED./.G.
+r=-1 nodes=4 ms=0

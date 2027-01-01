@@ -1,0 +1,1 @@
+T17bm : ct:K123@75 = ct:K2@12 (fenetre identique, identifiant dedoublonne de verif_mv) ; T35dm : ct:K123@507 = ct:K3@75 ; 12/12 temoins RK listes par verif_mv

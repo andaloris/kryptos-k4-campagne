@@ -1,0 +1,21 @@
+## delta 0 (regression contre mes comptes de la vague 24)
+AAA : 21 textes (K4 a M20) ; valeurs identiques 5, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+AAR : 21 textes (K4 a M20) ; valeurs identiques 27, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+AAG : 21 textes (K4 a M20) ; valeurs identiques 55, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+ARR : 2 textes (K4 a M01) ; valeurs identiques 6, ecarts 0 ; K4 a 6 verifications ou plus : ici 3, reference 3
+ARG : 2 textes (K4 a M01) ; valeurs identiques 8, ecarts 0 ; K4 a 6 verifications ou plus : ici 188, reference 188
+AGG : non recompte
+## delta 1 (contre le sous-agent W25-B)
+AAA : 21 textes (K4 a M20) ; valeurs identiques 14, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+AAR : 21 textes (K4 a M20) ; valeurs identiques 44, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+AAG : 21 textes (K4 a M20) ; valeurs identiques 68, ecarts 0 ; K4 a 6 verifications ou plus : ici 4, reference 4
+ARR : 21 textes (K4 a M20) ; valeurs identiques 58, ecarts 0 ; K4 a 6 verifications ou plus : ici 3, reference 3
+ARG : 21 textes (K4 a M20) ; valeurs identiques 87, ecarts 0 ; K4 a 6 verifications ou plus : ici 188, reference 188
+AGG : 7 textes (K4 a M06) ; valeurs identiques 37, ecarts 0 ; K4 a 6 verifications ou plus : ici 3890, reference 3890
+## delta -1 (contre le sous-agent W25-B)
+AAA : 21 textes (K4 a M20) ; valeurs identiques 9, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+AAR : 21 textes (K4 a M20) ; valeurs identiques 40, ecarts 0 ; K4 a 6 verifications ou plus : ici 0, reference 0
+AAG : 21 textes (K4 a M20) ; valeurs identiques 67, ecarts 0 ; K4 a 6 verifications ou plus : ici 2, reference 2
+ARR : 21 textes (K4 a M20) ; valeurs identiques 58, ecarts 0 ; K4 a 6 verifications ou plus : ici 3, reference 3
+ARG : 21 textes (K4 a M20) ; valeurs identiques 84, ecarts 0 ; K4 a 6 verifications ou plus : ici 189, reference 189
+AGG : 7 textes (K4 a M06) ; valeurs identiques 34, ecarts 0 ; K4 a 6 verifications ou plus : ici 3887, reference 3887

@@ -1,0 +1,40 @@
+A1	h1	RETROUVE	v=18	testable=oui	det=96	candidats=8	pa=std ac=std ph=0 P=1
+A2	h1	RETROUVE	v=14	testable=oui	det=96	candidats=3	pa=kry ac=std ph=1 P=3
+A3	h1	RETROUVE	v=10	testable=oui	det=96	candidats=1	pa=std ac=kry ph=0 P=5
+A4	h1	RETROUVE	v=7	testable=oui	det=89	candidats=1	pa=kry ac=kry ph=1 P=7
+A5	h1	RETROUVE	v=4	testable=non	det=96	candidats=1	pa=std ac=std ph=0 P=8
+A6	h1	RETROUVE	v=7	testable=oui	det=89	candidats=1	pa=kry ac=std ph=1 P=7
+A7	h1	RETROUVE	v=12	testable=oui	det=96	candidats=2	pa=std ac=kry ph=1 P=4
+B1	h1b	RETROUVE	v=10	testable=oui	det=96	candidats=1	pa=std ac=kry ph=1 p=9
+B2	h1b	RETROUVE	v=14	testable=oui	det=96	candidats=3	pa=kry ac=kry ph=0 p=5
+B3	h1b	RETROUVE	v=6	testable=oui	det=96	candidats=1	pa=std ac=std ph=0 p=13
+B4	h1b	RETROUVE	v=8	testable=oui	det=96	candidats=1	pa=kry ac=std ph=1 p=11
+F1	h4a	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=std ac=std ph=0 T[975]=decimation a=11 b=5 (x1)
+F2	h4a	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=kry ac=std ph=1 T[9751]=colonnes w=5 ordre=31420 sens=1 inverse (x2)
+F3	h4a	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=std ac=kry ph=0 T[138316]=colonnes w=8 ordre=52013746 sens=0 direct (x1)
+F4	h4a	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=kry ac=kry ph=1 T[0]=decimation a=1 b=0 (x1)
+G1	h4b	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=std ac=kry ph=0 T[169170]=colonnes w=8 ordre=60317254 sens=1 direct (x1)
+G2	h4b	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=kry ac=kry ph=1 T[3659]=decimation a=38 b=70 (x1)
+G3	h4b	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=std ac=std ph=0 T[9333]=colonnes w=3 ordre=120 sens=0 inverse (x1)
+G4	h4b	RETROUVE	v=18	testable=oui	det=96	candidats=1	pa=kry ac=std ph=1 T[9215]=decimation a=96 b=0 (x1)
+J1	h5ta	RETROUVE	v=12	testable=oui	det=93	candidats=1	pa=std ac=std ph=2 T[975]=decimation a=11 b=5 (x1)
+J2	h5ta	non	v=NA	testable=-	det=0	candidats=1	
+J3	h5ta	RETROUVE	v=12	testable=oui	det=96	candidats=1	pa=std ac=kry ph=0 T[5696]=decimation a=59 b=70 (x1)
+K1	h5tb	RETROUVE	v=12	testable=oui	det=96	candidats=1	pa=std ac=std ph=1 T[3763]=decimation a=39 b=77 (x2)
+K2	h5tb	RETROUVE	v=12	testable=oui	det=93	candidats=1	pa=kry ac=kry ph=2 T[3600]=decimation a=38 b=11 (x1)
+K3	h5tb	non	v=NA	testable=-	det=0	candidats=1	
+E1	h3	RETROUVE	v=18	testable=oui	det=88	candidats=445	pa=std ac=std ph=0 sg=- L=7
+E2	h3	RETROUVE	v=18	testable=oui	det=76	candidats=433	pa=std ac=kry ph=1 sg=+ L=20
+E3	h3	CELLULE	v=5.213	testable=non	det=0	candidats=447	pa=kry ac=std ph=0 sg=- L=45
+E4	h3	CELLULE	v=0.213	testable=non	det=0	candidats=437	pa=std ac=std ph=1 sg=+ L=70
+E5	h3	RETROUVE	v=18	testable=oui	det=94	candidats=434	pa=kry ac=kry ph=0 sg=- L=1
+H1	h5a	RETROUVE	v=12	testable=oui	det=87	candidats=890	pa=std ac=std ph=1 sg=- L=9
+H2	h5a	RETROUVE	v=7	testable=oui	det=69	candidats=858	pa=kry ac=std ph=2 sg=+ L=25
+H3	h5a	RETROUVE	v=12	testable=oui	det=81	candidats=848	pa=std ac=kry ph=0 sg=- L=14
+H4	h5a	CELLULE	v=0.638	testable=non	det=0	candidats=859	pa=std ac=std ph=0 sg=+ L=55
+C1	h2p	RETROUVE	v=8.209	testable=oui	det=85	candidats=12	h2p ac=kry ph=1 A=2,3,11,8 b=0,12
+C2	h2p	RETROUVE	v=8.209	testable=oui	det=80	candidats=12	h2p ac=std ph=0 A=1,11,15,20 b=0,21
+C3	h2p	RETROUVE	v=8.209	testable=oui	det=82	candidats=12	h2p ac=std ph=1 A=2,15,13,25 b=0,10
+D1	h2c	RETROUVE	v=4.659	testable=non	det=60	candidats=12	h2c pa=kry ph=0 A=2,17,7,16 b=0,0
+D2	h2c	RETROUVE	v=3.216	testable=non	det=64	candidats=12	h2c pa=std ph=1 A=13,1,2,21 b=0,4
+D3	h2c	RETROUVE	v=3.216	testable=non	det=60	candidats=12	h2c pa=std ph=0 A=1,2,21,5 b=0,19

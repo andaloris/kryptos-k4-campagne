@@ -1,0 +1,7 @@
+A1 delta 1 g 47 L 20 p 3 KRYPTOS - clair : RETROUVE (classes de g coherentes : 1 : 47[1]) ; au decalage 0 : incoherent
+A2 delta 1 g 63 L 1 p 2 std + chiffre : RETROUVE (classes de g coherentes : 2 : 34[29] 63[1]) ; au decalage 0 : incoherent
+A3 delta 1 g 34 L 7 p 1 KRYPTOS + clair : RETROUVE (classes de g coherentes : 2 : 34[23] 57[1]) ; au decalage 0 : coherent (temoin sans pouvoir sur le decalage)
+A4 delta -1 g 34 L 30 p 1 std - chiffre : RETROUVE (classes de g coherentes : 2 : 34[1] 35[1]) ; au decalage 0 : incoherent
+A5 delta -1 g 62 L 5 p 3 KRYPTOS + clair : RETROUVE (classes de g coherentes : 1 : 62[1]) ; au decalage 0 : incoherent
+A6 delta -1 g 48 L 12 p 2 std - chiffre : RETROUVE (classes de g coherentes : 1 : 34[17]) ; au decalage 0 : incoherent
+temoins retrouves au bon decalage : 6/6 ; incoherents au decalage 0 : 5/6

@@ -1,0 +1,4 @@
+mel19	A4 AC>AP	AC:std Var L2=55 AP:KA Var L1=7	retrait	retrait:20	verifs=3	4.2
+mel19	A4 AP>AC	AP:std Beau L1=33 AC:std Beau L2=23	retrait	retrait:10,14	verifs=3	4.2
+mel19	A4 AP>AC	AP:std Var L1=33 AC:std Vig L2=23	retrait	retrait:10,14	verifs=3	4.2
+mel19	A4 AP>AC	AP:KA Var L1=49 AC:KA Var L2=69	retrait	retrait:3,23	verifs=3	4.2

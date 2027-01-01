@@ -1,0 +1,4 @@
+verif_w23b.js lot t3a (m = 3, mode a) famille w5c -- 19/12/2026 05:21:47
+permutations lues 194240, ecartees (signature deja dans W5-C) 0, groupes distincts 112620 ; cellules par texte 1351440
+K4 : cellules 1351440, coherentes 0, equations par cellule au minimum 24 (2 s)
+VW5C : cellules 1351440, coherentes 1, equations par cellule au minimum 24 ; colonnes w=7 ordre=2603145 sens=1 inverse pa=kry ac=std ph=1 (3 s)

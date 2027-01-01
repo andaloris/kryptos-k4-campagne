@@ -1,0 +1,193 @@
+{
+ "M1": {
+  "trials": 96,
+  "testable": 26,
+  "control": true,
+  "control_params": {
+   "alpha": "KRY",
+   "p": 6
+  },
+  "consistent_all": 39,
+  "consistent_testable": 0,
+  "expected_fp_testable": 0.011839039518655057,
+  "hits_testable": [],
+  "untestable_from": [
+   {
+    "alpha": "STD",
+    "p": 13
+   },
+   {
+    "alpha": "STD",
+    "p": 14
+   },
+   {
+    "alpha": "STD",
+    "p": 15
+   }
+  ]
+ },
+ "M2": {
+  "trials": 3688,
+  "testable": 556,
+  "control": true,
+  "control_params": {
+   "alpha": "STD",
+   "p": 12,
+   "p2": 30,
+   "s": -1
+  },
+  "consistent_all": 2946,
+  "consistent_testable": 0,
+  "expected_fp_testable": 0.0734070995276455,
+  "hits_testable": [],
+  "untestable_from": [
+   {
+    "alpha": "STD",
+    "p": 2,
+    "p2": 27,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "p": 2,
+    "p2": 29,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "p": 2,
+    "p2": 31,
+    "s": 1
+   }
+  ]
+ },
+ "M3": {
+  "trials": 128,
+  "testable": 104,
+  "control": true,
+  "control_params": {
+   "alpha": "KRY",
+   "p": 22,
+   "s": 1
+  },
+  "consistent_all": 16,
+  "consistent_testable": 0,
+  "expected_fp_testable": 0.009125931871909219,
+  "hits_testable": [],
+  "untestable_from": [
+   {
+    "alpha": "STD",
+    "p": 26,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "p": 27,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "p": 28,
+    "s": 1
+   }
+  ]
+ },
+ "M4": {
+  "trials": 96,
+  "testable": 18,
+  "control": true,
+  "control_params": {
+   "alpha": "KRY",
+   "p": 5
+  },
+  "consistent_all": 57,
+  "consistent_testable": 0,
+  "expected_fp_testable": 0.00012271979272377774,
+  "hits_testable": [],
+  "untestable_from": [
+   {
+    "alpha": "STD",
+    "p": 10
+   },
+   {
+    "alpha": "STD",
+    "p": 11
+   },
+   {
+    "alpha": "STD",
+    "p": 12
+   }
+  ]
+ },
+ "M5": {
+  "trials": 384,
+  "testable": 264,
+  "control": true,
+  "control_params": {
+   "alpha": "KRY",
+   "L": 19,
+   "s": 1
+  },
+  "consistent_all": 108,
+  "consistent_testable": 1,
+  "expected_fp_testable": 0.21348202093766436,
+  "hits_testable": [
+   [
+    {
+     "alpha": "KRY",
+     "L": 52,
+     "s": 1
+    },
+    2.83
+   ]
+  ],
+  "untestable_from": [
+   {
+    "alpha": "STD",
+    "L": 67,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "L": 68,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "L": 69,
+    "s": 1
+   }
+  ]
+ },
+ "M6": {
+  "trials": 384,
+  "testable": 44,
+  "control": true,
+  "control_params": {
+   "alpha": "STD",
+   "L": 11,
+   "s": -1
+  },
+  "consistent_all": 267,
+  "consistent_testable": 0,
+  "expected_fp_testable": 0.012268033601495013,
+  "hits_testable": [],
+  "untestable_from": [
+   {
+    "alpha": "STD",
+    "L": 10,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "L": 11,
+    "s": 1
+   },
+   {
+    "alpha": "STD",
+    "L": 12,
+    "s": 1
+   }
+  ]
+ }
+}

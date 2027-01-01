@@ -1,0 +1,3 @@
+id	lot	jeu	cellule vraie (flux,type,p,A,si)	flux dans catalogue	verifs vraie cellule	melanges coherents dans la cellule	testable	cellules coherentes du temoin (balayage)	retrouve	lecture: lues/fausses
+D1b_-_hi_b_p7_5	D1b	25	2387,b,7,0,0	oui	4	0	true	2	true	49/0
+TOTAL temoins 1 retrouves 1 ; testables 1 dont retrouves 1 (balayage complet)

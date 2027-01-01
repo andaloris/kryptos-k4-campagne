@@ -1,0 +1,13 @@
+T1 pt:K2eng@10 flux std C-P s=1 couple (7,12) verifications 6 TESTABLE : systemes coherents 1 (attendu au hasard 4.51e-4) ; RETROUVE ; positions fixees 97, fausses 0
+T2 ct:K3|rev@100 flux std C+P s=-1 couple (5,13) verifications 7 TESTABLE : systemes coherents 1 (attendu au hasard 1.74e-5) ; RETROUVE ; positions fixees 97, fausses 0
+T3 pt:K123cor@333 flux KRY C-P s=1 couple (8,20) verifications 11 TESTABLE : systemes coherents 3 (attendu au hasard 3.80e-11) ; RETROUVE ; positions fixees 26, fausses 0
+T4 tab:rows_full@400 flux KRY C+P s=-1 couple (3,16) verifications 6 TESTABLE : systemes coherents 5 (attendu au hasard 4.51e-4) ; RETROUVE ; positions fixees 97, fausses 0
+T5 ct:K2@250 flux std C-P s=-1 couple (4,15) verifications 6 TESTABLE : systemes coherents 1 (attendu au hasard 4.51e-4) ; RETROUVE ; positions fixees 97, fausses 0
+T6 tab:cols_body|rev@321 flux std C+P s=1 couple (9,15) verifications 8 TESTABLE : systemes coherents 1 (attendu au hasard 6.68e-7) ; RETROUVE ; positions fixees 36, fausses 0
+T7 pt:K3@77 flux KRY C-P s=-1 couple (2,23) verifications 7 TESTABLE : systemes coherents 1 (attendu au hasard 1.74e-5) ; RETROUVE ; positions fixees 34, fausses 0
+T8 morse:E_0123456@4 flux KRY C+P s=1 couple (14,21) verifications 11 TESTABLE : systemes coherents 1 (attendu au hasard 3.80e-11) ; RETROUVE ; positions fixees 26, fausses 0
+T9 ct:K123|rev@500 flux std C-P s=1 couple (6,11) verifications 8 TESTABLE : systemes coherents 1 (attendu au hasard 6.68e-7) ; RETROUVE ; positions fixees 97, fausses 0
+T10 tab:diag_body@600 flux KRY C-P s=1 couple (12,18) verifications 7 TESTABLE : systemes coherents 122 (attendu au hasard 1.74e-5) ; RETROUVE ; positions fixees 40, fausses 0
+T11 pt:K2cor@120 flux std C+P s=1 couple (3,26) verifications 0 NON TESTABLE : systemes coherents 0 (attendu au hasard sans objet) ; COHERENT D OFFICE (0 verification), rien a retrouver
+T12 tab:anti_full|rev@700 flux KRY C+P s=-1 couple (5,21) verifications 7 TESTABLE : systemes coherents 1 (attendu au hasard 1.74e-5) ; RETROUVE ; positions fixees 65, fausses 0
+Non testables : 1 (dit comme tel) ; Temoins retrouves (fenetre, variante, couple, lecture juste) : 11 sur 12 ; testables retrouves 11 sur 11

@@ -1,0 +1,22 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+K4	0	-6.064	kry-D p1=22 p2=10 h=0 decimation a=96 b=31	-6.144	kry-D p1=22 p2=10 h=0 decimation a=96 b=31
+M01	0	-6.005	kry-D p1=11 p2=15 h=0 colonnes w=8 ordre=61504273 sens=0 direct	-6.025	kry-D p1=20 p2=12 h=0 colonnes w=7 ordre=6314052 sens=1 inverse
+M02	0	-5.869	kry-S p1=9 p2=20 h=0 colonnes w=8 ordre=40651723 sens=1 direct	-6.371	kry-D p1=19 p2=10 h=0 colonnes w=8 ordre=53610742 sens=1 direct
+M03	0	-6.053	std-D p1=22 p2=10 h=0 colonnes w=8 ordre=70562413 sens=0 inverse	-5.955	std-D p1=22 p2=10 h=0 colonnes w=8 ordre=70562413 sens=0 inverse
+M04	0	-5.962	kry-D p1=17 p2=12 h=0 colonnes w=8 ordre=46735012 sens=0 direct	-6.066	kry-S p1=20 p2=12 h=0 colonnes w=7 ordre=5462301 sens=1 inverse
+M05	0	-5.989	std-S p1=17 p2=12 h=0 colonnes w=8 ordre=57634012 sens=0 direct	-6.297	std-D p1=22 p2=10 h=0 colonnes w=8 ordre=15620734 sens=1 inverse
+M06	0	-6.134	std-D p1=5 p2=26 h=1 colonnes w=8 ordre=51732604 sens=0 inverse	-6.229	std-D p1=22 p2=10 h=0 colonnes w=7 ordre=1563240 sens=1 direct
+M07	0	-5.926	kry-S p1=8 p2=19 h=1 colonnes w=8 ordre=14726053 sens=1 direct	-6.422	kry-D p1=20 p2=11 h=1 colonnes w=8 ordre=16024735 sens=1 inverse
+M08	0	-5.969	std-D p1=6 p2=22 h=0 colonnes w=8 ordre=15726430 sens=1 direct	-6.313	std-S p1=19 p2=10 h=0 colonnes w=7 ordre=2036145 sens=1 inverse
+M09	0	-6.039	std-S p1=17 p2=12 h=0 colonnes w=8 ordre=10746325 sens=1 direct	-6.238	kry-S p1=22 p2=10 h=0 colonnes w=8 ordre=40137625 sens=1 inverse
+M10	0	-6.123	kry-D p1=5 p2=26 h=0 colonnes w=8 ordre=14207536 sens=0 inverse	-6.391	std-D p1=5 p2=21 h=0 colonnes w=5 ordre=40123 sens=1 inverse
+M11	0	-5.862	std-S p1=17 p2=12 h=0 colonnes w=8 ordre=21046375 sens=1 direct	-6.126	std-D p1=23 p2=8 h=0 colonnes w=8 ordre=35024716 sens=0 direct
+M12	0	-6.001	kry-D p1=12 p2=19 h=0 colonnes w=7 ordre=0324561 sens=1 inverse	-6.350	std-S p1=24 p2=6 h=0 decimation a=40 b=70
+M13	0	-6.049	kry-S p1=13 p2=21 h=0 colonnes w=7 ordre=0126354 sens=1 direct	-6.323	std-S p1=22 p2=10 h=0 decimation a=59 b=16
+M14	0	-6.122	kry-D p1=11 p2=15 h=0 colonnes w=8 ordre=01735264 sens=0 inverse	-6.199	std-S p1=16 p2=12 h=0 colonnes w=8 ordre=26475301 sens=1 inverse
+M15	0	-6.140	std-D p1=8 p2=22 h=0 colonnes w=8 ordre=46210753 sens=0 direct	-6.063	std-D p1=8 p2=22 h=0 colonnes w=8 ordre=46210753 sens=0 direct
+M16	0	-5.918	std-S p1=25 p2=4 h=1 colonnes w=8 ordre=43507216 sens=1 inverse	-6.238	kry-D p1=22 p2=10 h=0 colonnes w=8 ordre=51472306 sens=1 inverse
+M17	0	-6.142	std-D p1=11 p2=16 h=0 colonnes w=8 ordre=56071324 sens=0 direct	-6.315	kry-D p1=22 p2=10 h=0 colonnes w=8 ordre=14725306 sens=1 inverse
+M18	0	-5.603	std-S p1=26 p2=3 h=0 colonnes w=8 ordre=73061425 sens=1 inverse	-5.635	std-S p1=26 p2=3 h=0 colonnes w=8 ordre=73061425 sens=1 inverse
+M19	0	-6.090	std-S p1=11 p2=20 h=0 colonnes w=8 ordre=62154037 sens=0 inverse	-6.015	std-S p1=22 p2=10 h=0 colonnes w=8 ordre=37402561 sens=0 inverse
+M20	0	-5.890	kry-S p1=26 p2=3 h=0 colonnes w=8 ordre=63274510 sens=0 direct	-6.059	kry-S p1=22 p2=10 h=0 colonnes w=8 ordre=07264315 sens=1 inverse

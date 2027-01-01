@@ -1,0 +1,3 @@
+03:10:12 texte TX01 fini t=3 s
+03:10:15 texte TX02 fini t=7 s
+03:10:19 texte TX03 fini t=11 s

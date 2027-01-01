@@ -1,0 +1,3 @@
+textes 1..6 remplaces par des temoins P2b (jeu 0)
+jeu 26 : 9291 systemes coherents (21 textes, tous niveaux), ecarts 0 (scan2b : 0.9 s)
+R0 partie 2b (verification croisee scan2b vs prep(p,1)) : jeux 26 ; 9291 systemes coherents compares ; ecarts 0 -> IDENTIQUE

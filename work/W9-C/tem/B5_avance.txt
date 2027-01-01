@@ -1,0 +1,12 @@
+chiffre B5a alphabets std/std fait
+chiffre B5a alphabets std/KA fait
+chiffre B5a alphabets KA/std fait
+chiffre B5a alphabets KA/KA fait
+chiffre B5b alphabets std/std fait
+chiffre B5b alphabets std/KA fait
+chiffre B5b alphabets KA/std fait
+chiffre B5b alphabets KA/KA fait
+chiffre B5c alphabets std/std fait
+chiffre B5c alphabets std/KA fait
+chiffre B5c alphabets KA/std fait
+chiffre B5c alphabets KA/KA fait

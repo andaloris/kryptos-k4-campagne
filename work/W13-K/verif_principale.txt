@@ -1,0 +1,30 @@
+Recomptage W13-K par la session principale -- 18/12/2026 19:11:32
+Famille : 194240 transpositions engendrees (attendu 194240), 112624 groupes (attendu 112624)
+
+== Section 1 : jeu de base, K4, 70390000 structures (attendu 70390000), 47 s ==
+h=0 : ici 16684722 / 16684722 / 16684722 / 16684722 (total 66738888) ; sous-agent 16684722 / 16684722 / 16684722 / 16684722 (total 66738888) IDENTIQUE
+h=1 : ici 341658 / 342163 / 321858 / 327420 (total 1333099) ; sous-agent 341658 / 342163 / 321858 / 327420 (total 1333099) IDENTIQUE
+h=2 : ici 8627 / 8616 / 8258 / 12761 (total 38262) ; sous-agent 8627 / 8616 / 8258 / 12761 (total 38262) IDENTIQUE
+h=3 : ici 331 / 255 / 239 / 411 (total 1236) ; sous-agent 331 / 255 / 239 / 411 (total 1236) IDENTIQUE
+h=4 : ici 6 / 7 / 7 / 11 (total 31) ; sous-agent 6 / 7 / 7 / 11 (total 31) IDENTIQUE
+Comptes par h et par flux (std-D / std-S / kry-D / kry-S) : ACCORD COMPLET
+Systemes coherents a h >= 4 : ici 31, sous-agent 31 ; seulement ici 0, seulement chez lui 0
+Lignes du sous-agent relues par le chemin lent (coherence, h, lettres fixees, fenetres, note ; clair quand il est ecrit) : 31 identiques sur 31 (clair compare sur 5)
+h maximal atteint par K4 : 4
+Meilleure lecture hors mots connus : ici -6.064 [kry-D p1=22 p2=10 h=0 decimation a=96 b=31] ; sous-agent -6.064 [kry-D p1=22 p2=10 h=0 decimation a=96 b=31]
+  relue par le chemin lent : note -6.064, 36 fenetres, 69 lettres fixees, clair IFRAYYONMLFQ.......EWEASTNORTHEAST.......ZEPARASTOTIMIKI.......BERLINCLOCKREQL.......PSHRGHISPWHP
+Systemes lus (>= 30 fenetres) par flux : ici par membre 732359 / 733774 / 739573 / 739056 ; ici par groupe 360585 / 360801 / 360331 / 361634
+  sous-agent (k0_lect.tsv, toutes les lignes K4) : std-D 360585 ; std-S 360801 ; kry-D 360331 ; kry-S 361634
+
+== Section 2 : T = identite, periodes 2 a 52, K4, jeu de base (regression E39) ==
+coherents par h : h=0:7356 h=1:12 (sous-agent : h=0:7356 h=1:12, rien a h>=2)
+
+== Section 3 : lot B, systeme coherent isole (kry>std e1+ e2+, p1=11, p2=7, colonnes w=8 ordre=23561047 sens=0 direct) ==
+valeurs de depart coherentes avec les 24 lettres connues : 1 sur 26
+cle 1 (rangs KRYPTOS) 16,1,19,22,19,11,16,21,20,3,0 ; cle 2 17,6,1,20,4,12,13 ; rangs libres 0
+clair relu   : KIOARWTFDGVVOZDWQPUTMEASTNORTHEASTNUBHGZDQSLHGLWITDPPCBQYRYDHTWBERLINCLOCKNYQWNVNPVVZHNWCTUXBXPLE
+clair agent  : KIOARWTFDGVVOZDWQPUTMEASTNORTHEASTNUBHGZDQSLHGLWITDPPCBQYRYDHTWBERLINCLOCKNYQWNVNPVVZHNWCTUXBXPLE  IDENTIQUE
+mots connus en place : oui, 24 sur 24 ; rechiffrement complet = K4 : oui
+note hors mots connus : -8.178 sur 76 fenetres (anglais vers -4,2 ; hasard vers -8,3)
+
+Duree totale : 47 s

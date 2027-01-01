@@ -1,0 +1,29 @@
+texte	jeu	meilleure_note_hors_connus	description	meilleure_note_stricte	description_stricte
+TW01	25	-7.057	std-S p1=11 p2=11 h=3 colonnes w=7 ordre=0351264 sens=0 inverse	-7.193	std-S p1=11 p2=11 h=3 colonnes w=7 ordre=0351264 sens=0 inverse
+TW02	25	-7.023	std-S p1=2 p2=22 h=3 colonnes w=8 ordre=16247053 sens=0 inverse	-7.375	kry-D p1=14 p2=8 h=3 colonnes w=8 ordre=74102653 sens=1 direct
+TW03	25	-6.883	kry-D p1=24 p2=2 h=3 colonnes w=5 ordre=03421 sens=0 inverse	-7.387	kry-D p1=17 p2=6 h=3 colonnes w=8 ordre=57130264 sens=0 direct
+TW04	25	-7.402	kry-D p1=11 p2=11 h=3 colonnes w=8 ordre=46157203 sens=0 direct	-7.509	std-D p1=15 p2=7 h=3 colonnes w=8 ordre=56142730 sens=0 direct
+TW05	25	-7.032	std-S p1=12 p2=11 h=3 colonnes w=8 ordre=73452016 sens=0 direct	-7.454	kry-S p1=8 p2=14 h=3 colonnes w=8 ordre=25410673 sens=1 direct
+TW06	25	-7.259	std-S p1=16 p2=6 h=3 colonnes w=7 ordre=3526401 sens=1 direct	-7.473	kry-D p1=14 p2=7 h=4 decimation a=2 b=37
+TW07	25	-6.698	std-D p1=12 p2=18 h=3 colonnes w=8 ordre=31742056 sens=1 inverse	-7.169	kry-S p1=10 p2=12 h=3 decimation a=15 b=54
+TW08	25	-7.280	kry-D p1=11 p2=11 h=3 colonnes w=8 ordre=34051276 sens=0 direct	-7.280	kry-S p1=15 p2=7 h=3 colonnes w=8 ordre=63025147 sens=0 direct
+TW09	25	-7.091	std-S p1=6 p2=17 h=3 colonnes w=8 ordre=05137642 sens=1 inverse	-7.376	kry-S p1=8 p2=14 h=3 decimation a=3 b=4
+TW10	25	-6.679	std-S p1=24 p2=2 h=3 colonnes w=8 ordre=56470231 sens=1 direct	-7.069	kry-S p1=13 p2=9 h=3 decimation a=65 b=36
+TW11	25	-7.079	std-D p1=13 p2=9 h=3 colonnes w=8 ordre=04537612 sens=1 inverse	-7.029	std-D p1=13 p2=9 h=3 colonnes w=8 ordre=04537612 sens=1 inverse
+TW13	25	-6.910	kry-S p1=16 p2=7 h=4 colonnes w=7 ordre=2063154 sens=0 direct	-7.636	std-S p1=13 p2=7 h=5 colonnes w=8 ordre=45617203 sens=0 direct
+TW14	25	-4.099	std-D p1=7 p2=4 h=14 decimation a=60 b=5	-4.041	std-D p1=7 p2=4 h=14 decimation a=60 b=5
+TW12	25	-7.256	kry-S p1=11 p2=11 h=3 colonnes w=7 ordre=6410523 sens=1 inverse	-7.295	std-S p1=13 p2=9 h=3 colonnes w=8 ordre=62750431 sens=0 inverse
+TW01	26	-7.251	std-S p1=18 p2=4 h=3 colonnes w=8 ordre=40763521 sens=0 direct	-7.466	std-S p1=18 p2=4 h=3 colonnes w=8 ordre=40763521 sens=0 direct
+TW02	26	-7.392	kry-D p1=17 p2=5 h=3 colonnes w=8 ordre=57240163 sens=1 direct	-7.406	std-S p1=13 p2=8 h=4 colonnes w=8 ordre=41267053 sens=0 direct
+TW03	26	-7.041	std-D p1=8 p2=15 h=3 colonnes w=8 ordre=03215467 sens=1 inverse	-7.321	std-D p1=3 p2=20 h=3 colonnes w=8 ordre=36520174 sens=0 direct
+TW04	26	-6.564	std-S p1=4 p2=20 h=3 colonnes w=7 ordre=2453016 sens=1 direct	-7.195	std-D p1=17 p2=5 h=3 colonnes w=8 ordre=16074532 sens=1 direct
+TW05	26	-7.057	std-D p1=7 p2=17 h=3 colonnes w=8 ordre=37265014 sens=1 direct	-7.207	std-D p1=17 p2=5 h=3 colonnes w=8 ordre=07634521 sens=0 direct
+TW06	26	-7.385	std-D p1=4 p2=18 h=3 colonnes w=7 ordre=3051462 sens=0 direct	-7.566	kry-S p1=15 p2=7 h=3 colonnes w=8 ordre=27145630 sens=0 direct
+TW07	26	-7.040	std-S p1=12 p2=10 h=3 colonnes w=7 ordre=0561243 sens=1 direct	-7.152	std-S p1=12 p2=10 h=3 colonnes w=7 ordre=0561243 sens=1 direct
+TW08	26	-7.211	kry-S p1=6 p2=17 h=3 colonnes w=8 ordre=37642150 sens=0 inverse	-7.470	kry-D p1=15 p2=7 h=3 colonnes w=8 ordre=50647231 sens=1 direct
+TW09	26	-6.997	kry-S p1=9 p2=13 h=3 colonnes w=8 ordre=12473560 sens=0 direct	-7.289	kry-S p1=9 p2=13 h=3 colonnes w=8 ordre=12473560 sens=0 direct
+TW10	26	-7.259	std-D p1=17 p2=5 h=3 colonnes w=8 ordre=01457326 sens=1 direct	-7.237	kry-D p1=15 p2=7 h=3 colonnes w=8 ordre=04627153 sens=0 direct
+TW11	26	-7.305	kry-D p1=5 p2=17 h=3 colonnes w=8 ordre=74213506 sens=0 direct	-7.287	std-D p1=17 p2=5 h=3 colonnes w=8 ordre=57124603 sens=1 direct
+TW13	26	-4.271	kry-S p1=6 p2=5 h=14 colonnes w=5 ordre=20413 sens=0 direct	-4.184	kry-S p1=6 p2=15 h=5 colonnes w=5 ordre=20413 sens=0 direct
+TW14	26	-7.241	std-S p1=5 p2=19 h=3 colonnes w=8 ordre=32746510 sens=1 direct	-7.392	std-S p1=10 p2=12 h=3 colonnes w=7 ordre=1465230 sens=0 inverse
+TW12	26	-7.183	kry-S p1=9 p2=13 h=3 colonnes w=7 ordre=3425160 sens=1 inverse	-7.412	kry-S p1=9 p2=13 h=3 colonnes w=7 ordre=3425160 sens=1 inverse

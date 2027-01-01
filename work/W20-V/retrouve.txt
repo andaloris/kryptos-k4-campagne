@@ -1,0 +1,18 @@
+Mes temoins relus par mon programme -- 18/12/2026 23:52:33 (aucun calcul sur K4)
+  VT_P1_1 (MC, o=0|m=11) : RETROUVE ; 602 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_P1_2 (RAIL, o=1|m=11) : RETROUVE ; 1200 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_P1_3 (ROT2, o=0|m=11) : RETROUVE ; 1200 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_P1_4 (W5C, o=1|m=11) : RETROUVE ; 1200 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_P2_1 (MC, o=1|m=8) : RETROUVE ; 159 tests dans la tranche, 11 coherents, 0 non resolus
+  VT_P2_2 (RAIL, o=0|m=9) : RETROUVE ; 745 tests dans la tranche, 14 coherents, 0 non resolus
+  VT_P2_3 (ROT2, o=1|m=9) : RETROUVE ; 140 tests dans la tranche, 4 coherents, 0 non resolus
+  VT_P2_4 (W5C, o=0|m=8) : RETROUVE ; 112 tests dans la tranche, 48 coherents, 0 non resolus
+  VT_Q1_1 (MC, bif6|per=7|off=3|sens=0) : RETROUVE ; 549360 tests dans la tranche, 2 coherents, 0 non resolus
+  VT_Q1_2 (RAIL, bif7|per=5|off=0|sens=1) : RETROUVE ; 756000 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_Q1_3 (ROT2, trif|per=20|off=11|sens=0) : RETROUVE ; 756000 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_Q1_4 (W5C, trif|per=97|off=0|sens=1) : RETROUVE ; 756000 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_Q2_1 (MC, bif7|per=4|off=1|sens=0) : RETROUVE ; 589680 tests dans la tranche, 2 coherents, 0 non resolus
+  VT_Q2_2 (RAIL, trif|per=9|off=4|sens=1) : RETROUVE ; 756000 tests dans la tranche, 1 coherents, 0 non resolus
+  VT_Q2_3 (ROT2, bif6|per=12|off=5|sens=1) : RETROUVE ; 756000 tests dans la tranche, 2 coherents, 0 non resolus
+  VT_Q2_4 (W5C, bif6|per=6|off=0|sens=0) : RETROUVE ; 756000 tests dans la tranche, 6 coherents, 0 non resolus
+Bilan : 16 temoins retrouves sur 16 ; 44 s

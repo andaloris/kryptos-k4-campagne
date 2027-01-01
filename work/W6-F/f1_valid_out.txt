@@ -1,0 +1,7 @@
+M1 : 96 systemes, differences systeme par systeme : 0 ; coherents testables original 0 / copie 0 ; IDENTIQUE
+M2 : 3688 systemes, differences systeme par systeme : 0 ; coherents testables original 0 / copie 0 ; IDENTIQUE
+M3 : 128 systemes, differences systeme par systeme : 0 ; coherents testables original 0 / copie 0 ; IDENTIQUE
+M4 : 96 systemes, differences systeme par systeme : 0 ; coherents testables original 0 / copie 0 ; IDENTIQUE
+M5 : 384 systemes, differences systeme par systeme : 0 ; coherents testables original 1 / copie 1 ; IDENTIQUE
+M6 : 384 systemes, differences systeme par systeme : 0 ; coherents testables original 0 / copie 0 ; IDENTIQUE
+VALIDATION : IDENTIQUE a mask.py sur M1-M6 (jeu 0, K4)

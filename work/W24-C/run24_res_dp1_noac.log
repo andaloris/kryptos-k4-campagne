@@ -1,0 +1,57 @@
+05:44:48 debut L0_P_RKRK2070 delta=1
+05:44:48 fin L0_P_RKRK2070
+05:44:48 debut L0_P_RK delta=1
+05:44:49 fin L0_P_RK
+05:44:49 debut L0_P_GR delta=1
+05:44:50 fin L0_P_GR
+05:44:50 debut L0_P_PG delta=1
+05:44:50 fin L0_P_PG
+05:44:50 debut L0_C_RK delta=1
+05:44:51 fin L0_C_RK
+05:44:51 debut L0_C_GR delta=1
+05:44:51 fin L0_C_GR
+05:44:52 debut L0_C_PG delta=1
+05:44:52 fin L0_C_PG
+05:44:52 debut L1_P_RKRK delta=1
+05:44:53 fin L1_P_RKRK
+05:44:53 debut L2_P_GRRK delta=1
+05:44:55 fin L2_P_GRRK
+05:44:55 debut L2_P_GRGR delta=1
+05:44:58 fin L2_P_GRGR
+05:44:58 debut L3_C_RKRK delta=1
+05:44:59 fin L3_C_RKRK
+05:44:59 debut L3_C_GRRK delta=1
+05:45:01 fin L3_C_GRRK
+05:45:01 debut L3_C_GRGR delta=1
+05:45:04 fin L3_C_GRGR
+05:45:04 debut L4_P_PGRK delta=1
+05:45:05 fin L4_P_PGRK
+05:45:05 debut L4_P_PGGR delta=1
+05:45:06 fin L4_P_PGGR
+05:45:06 debut L4_P_PGPG delta=1
+05:45:06 fin L4_P_PGPG
+05:45:06 debut L4_C_PGRK delta=1
+05:45:07 fin L4_C_PGRK
+05:45:07 debut L4_C_PGGR delta=1
+05:45:08 fin L4_C_PGGR
+05:45:08 debut L4_C_PGPG delta=1
+05:45:09 fin L4_C_PGPG
+05:45:09 debut L5_M_RKRK delta=1
+05:45:09 fin L5_M_RKRK
+05:45:09 debut L5_M_RKGR delta=1
+05:45:12 fin L5_M_RKGR
+05:45:12 debut L5_M_GRRK delta=1
+05:45:13 fin L5_M_GRRK
+05:45:13 debut L5_M_GRGR delta=1
+05:45:16 fin L5_M_GRGR
+05:45:17 debut L5_M_RKPG delta=1
+05:45:17 fin L5_M_RKPG
+05:45:17 debut L5_M_GRPG delta=1
+05:45:18 fin L5_M_GRPG
+05:45:18 debut L5_M_PGRK delta=1
+05:45:19 fin L5_M_PGRK
+05:45:19 debut L5_M_PGGR delta=1
+05:45:20 fin L5_M_PGGR
+05:45:20 debut L5_M_PGPG delta=1
+05:45:21 fin L5_M_PGPG
+FINI

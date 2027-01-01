@@ -1,0 +1,4 @@
+Jeu de test du sous-agent (lettres A/B, textes X1-X4), ses trois tranches de 40 T1 x 600 T2 -- 19/12/2026 11:11:26
+vf_L1a (L1 job 0, 24000 couples) : systemes coherents moi 78, sous-agent 78 ; lignes (texte, flux, periode, v) identiques 20, ecarts 0
+vf_L1b (L1 job 1, 24000 couples) : systemes coherents moi 22, sous-agent 22 ; lignes (texte, flux, periode, v) identiques 16, ecarts 0
+vf_L2n (L2 job 0, 24000 couples) : systemes coherents moi 26, sous-agent 26 ; lignes (texte, flux, periode, v) identiques 22, ecarts 0

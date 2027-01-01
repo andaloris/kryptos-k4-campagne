@@ -1,0 +1,4 @@
+ARG_1	ARG a0c-p c=9 AC3+|GR1_4107-|RK10+	v_attendu=23 (n=24)	RETROUVE : c 9/9 v 23/23 ; 26682 coherents de ce flux pour ce texte
+ARG_2	ARG a1c+p c=0 AC66-|GR1_73+|RK3298-	v_attendu=7 (n=8)	RETROUVE : c 0/0 v 7/7 ; 13474 coherents de ce flux pour ce texte
+ARG_3	ARG a0c+p c=25 AC21+|GR1_90851-|RK2600-	v_attendu=23 (n=24)	RETROUVE : c 25/25 v 23/23 ; 14143 coherents de ce flux pour ce texte
+ARG_4	ARG a1c-p c=2 AC67-|GR2_260+|RK1804+	v_attendu=6 (n=7)	RETROUVE : c 2/2 v 6/6 ; 405 coherents de ce flux pour ce texte

@@ -1,0 +1,14 @@
+texte	nom	structure	famille	statut
+Q3A-1	ABSCISSA|KA|f1|apresF	20|3|enc	bif5	coherent
+Q3A-1	ABSCISSA|KA|f1|apresF	20|3|enc	bif6	coherent
+Q3A-1	ABSCISSA|KA|f1|apresF	20|3|enc	bif7	coherent
+Q3A-2	KEY|STD|f0|apresF	97|0|dec	trif	coherent
+Q3A-3	PALIMPSEST|KA|f0|apresF	12|5|enc	bif5	coherent
+Q3A-3	PALIMPSEST|KA|f0|apresF	12|5|enc	bif6	coherent
+Q3A-3	PALIMPSEST|KA|f0|apresF	12|5|enc	bif7	coherent
+Q3A-4	CLOCK|STD|f1|apresF	7|6|dec	bif5	coherent
+Q3A-4	CLOCK|STD|f1|apresF	7|6|dec	bif6	coherent
+Q3A-4	CLOCK|STD|f1|apresF	7|6|dec	bif7	coherent
+Q3A-5	SHADOW|KA|f1|apresF	15|0|enc	bif5	coherent
+Q3A-5	SHADOW|KA|f1|apresF	15|0|enc	bif6	coherent
+Q3A-5	SHADOW|KA|f1|apresF	15|0|enc	bif7	coherent

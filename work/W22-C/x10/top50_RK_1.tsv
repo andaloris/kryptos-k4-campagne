@@ -1,0 +1,12 @@
+texte	flux	type	p	tableau	signe
+M03	tab:anti_full@128	b	6	1	1
+M05	pt:K3|rev@200	b	6	1	0
+M07	tab:diag_body|rev@677	b	7	0	0
+M05	tab:boustro_full@39	b	7	0	1
+M03	tab:diag_full|rev@478	b	7	1	1
+M04	tab:boustro_full@39	b	7	0	1
+M14	tab:boustro_full|rev@373	b	7	1	0
+M09	tab:cols_body|rev@40	b	7	0	0
+M11	pt:K2eng@192	b	7	1	1
+M05	tab:diag_body|rev@567	b	7	0	1
+M10	tab:diag_full|rev@160	b	7	0	1

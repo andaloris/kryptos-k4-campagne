@@ -1,0 +1,1 @@
+B12b B12b_err.txt fini en 268 s systemes 100445184

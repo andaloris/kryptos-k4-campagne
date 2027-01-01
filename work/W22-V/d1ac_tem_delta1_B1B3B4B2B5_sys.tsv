@@ -1,0 +1,27 @@
+lot	texte	detail	p	v
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=34	5	19
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=34	10	14
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=34	15	9
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=34	20	10
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=53	5	18
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=53	10	13
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=53	15	9
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=53	20	9
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=54	15	9
+B1	DA01	L1=3 L2=11 s1=1 s2=-1 flux=0 g=55	15	8
+B3	DA05	L1=14 L2=5 s1=1 s2=-1 flux=3 g=34	3	11
+B3	DA05	L1=14 L2=5 s1=1 s2=-1 flux=3 g=34	6	8
+B3	DA05	L1=14 L2=5 s1=1 s2=-1 flux=3 g=34	14	6
+B3	DA05	L1=14 L2=5 s1=1 s2=-1 flux=3 g=55	3	10
+B3	DA05	L1=14 L2=5 s1=1 s2=-1 flux=3 g=55	6	7
+B4	DA07	L1=2 L2=5 s1=1 s2=1 flux=2 g=0	4	10
+B4	DA07	L1=2 L2=5 s1=1 s2=1 flux=2 g=0	8	6
+B2	DA11	L=20 s1=-1 s2=-1 flux=0 g=47 fenetre=1839	7	16
+B2	DA11	L=20 s1=-1 s2=-1 flux=0 g=47 fenetre=1839	14	10
+B2	DA03	L=25 s1=1 s2=1 flux=2 g=50 fenetre=604	6	14
+B2	DA03	L=25 s1=1 s2=1 flux=2 g=50 fenetre=604	12	8
+B2	DA03	L=25 s1=1 s2=1 flux=2 g=50 fenetre=604	14	8
+B2	DA03	L=25 s1=1 s2=1 flux=2 g=49 fenetre=604	6	13
+B2	DA03	L=25 s1=1 s2=1 flux=2 g=49 fenetre=604	12	7
+B2	DA03	L=25 s1=1 s2=1 flux=2 g=49 fenetre=604	14	7
+B5	DA09	L=42 s1=-1 s2=-1 flux=0 g=0 fenetre=31	3	8

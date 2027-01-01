@@ -1,0 +1,21 @@
+pt:K1 63 (trop court : non teste)
+pt:K2eng 369
+pt:K2cor 370
+pt:K3 336
+pt:K123eng 768
+pt:K123cor 769
+ct:K1 63 (trop court : non teste)
+ct:K2 369
+ct:K3 336
+ct:K123 768
+tab:rows_full 867
+tab:cols_full 867
+tab:diag_full 867
+tab:anti_full 867
+tab:boustro_full 867
+tab:rows_body 781
+tab:cols_body 781
+tab:diag_body 781
+tab:anti_body 781
+tab:boustro_body 781
+morse:E_0123456 107

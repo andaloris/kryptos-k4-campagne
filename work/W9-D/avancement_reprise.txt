@@ -1,0 +1,6 @@
+@reprise/res/r1c_prog.txt 1309 R1 D2c liste 1
+@reprise/res/r2a_prog.txt 1222 R2 D2a construction 2
+@reprise/res/r2c_prog.txt 1222 R2 D2c construction 2
+@reprise/res/r3d1_prog.txt 1309 R3 D2a cle chiffre liste 1
+@reprise/res/r3d2_prog.txt 1222 R3 D2a cle chiffre constr 2
+@reprise/res/r2b_prog.txt 1222 R2 D2b construction 2

@@ -1,0 +1,12 @@
+N1 AC tableau 0 L1 1 s1 1 flux L2=3 s2 -1 : RETROUVE v=10 (coherent) ; cellules coherentes a v >= 4 pour ce texte : 1
+N2 AC tableau 1 L1 2 s1 -1 flux L2=7 s2 1 : RETROUVE v=9 (coherent) ; cellules coherentes a v >= 4 pour ce texte : 1
+N3 AC tableau 1 L1 3 s1 1 flux L2=1 s2 1 : RETROUVE v=6 (coherent) ; cellules coherentes a v >= 4 pour ce texte : 1
+N4 RK tableau 0 L1 1 s1 -1 flux W4321 s2 1 : RETROUVE v=8 (coherent) ; cellules coherentes a v >= 4 pour ce texte : 1
+N5 RK tableau 1 L1 2 s1 1 flux W17000 s2 -1 : RETROUVE v=10 (coherent) ; cellules coherentes a v >= 4 pour ce texte : 21
+N6 RK tableau 0 L1 5 s1 -1 flux W99 s2 -1 : MANQUE ; cellules coherentes a v >= 4 pour ce texte : 0
+temoins retrouves : 5/6
+NOTE (session principale, 26/12) : N6 n'est pas un echec du programme. Sa vraie cellule n'a que 2 verifications
+(24 equations, 22 noeuds en une seule composante a cycle impair : rang 22), donc sous le seuil 4 du passage. Une
+resolution par force brute ecrite a part (work/W28-V/acm_une.js) la dit COHERENTE, et le vrai programme la retrouve
+avec le seuil abaisse : W28_VMIN=2 W28_VLISTE=2 -> « N6 W99 5 -1 -1 0 2 coherent » (acm/tem_RK_N6_liste.tsv ; 145
+cellules coherentes a v = 2 pour ce texte, aucune a 3 ou plus). Bilan : 6 temoins retrouves sur 6 (5 a v 6-10, 1 a v 2).

@@ -1,0 +1,3 @@
+lot 1 : 5225472 tests (9216 cellules x 27 jeux x 21 textes) ; regression : 27216 tests (48 x 27 x 21)
+regression : cellules ou K4 est coherent : jeu de base 0/48, 27 jeux 1/48
+duree 1.7 s

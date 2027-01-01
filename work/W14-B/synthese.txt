@@ -1,0 +1,22 @@
+SYNTHESE W14-B (jeux 0-24 : tous lots ; jeux 25-26 : B6 seul). K4 = texte 0 ; melanges = textes 1-30.
+B4 classe 0 (E33) | 25 jeux | K4 total par v [3:42] max v K4 3 | 30 melanges cumules par v [3:1044] max v 3 | K4 v>=6: 0, v>=8: 0
+B4 classe 1 (retourne, B8) | 25 jeux | K4 total par v [3:12] max v K4 3 | 30 melanges cumules par v [3:519 4:14] max v 4 | K4 v>=6: 0, v>=8: 0
+B5 classe 0 (E33) | 25 jeux | K4 total par v [3:148] max v K4 3 | 30 melanges cumules par v [3:322 4:40] max v 4 | K4 v>=6: 0, v>=8: 0
+B5 classe 1 (retourne, B8) | 25 jeux | K4 total par v [3:12] max v K4 3 | 30 melanges cumules par v [3:680 4:2] max v 4 | K4 v>=6: 0, v>=8: 0
+B6 classe 0 (E33) | 27 jeux | K4 total par v [3:1047 4:8 5:4] max v K4 5 | 30 melanges cumules par v [3:42959 4:787 5:6] max v 5 | K4 v>=6: 0, v>=8: 0
+B6 classe 1 (retourne, B8) | 27 jeux | K4 total par v [3:1053 4:2 5:4] max v K4 5 | 30 melanges cumules par v [3:46203 4:982 5:44] max v 5 | K4 v>=6: 0, v>=8: 0
+B7 classe 0 (E33) | 25 jeux | K4 total par v [4:110 6:2] max v K4 6 | 30 melanges cumules par v [4:6831 5:272 6:4 7:4] max v 7 | K4 v>=6: 2, v>=8: 0
+B7 classe 1 (retourne, B8) | 25 jeux | K4 total par v [4:187] max v K4 4 | 30 melanges cumules par v [4:6775 5:120 6:82 7:4] max v 7 | K4 v>=6: 0, v>=8: 0
+base B4 cl0 v>=4: K4 0 ; melanges 0-0 ; rang 1/31
+base B4 cl1 v>=4: K4 0 ; melanges 0-0 ; rang 1/31
+base B5 cl0 v>=4: K4 0 ; melanges 0-2 ; rang 2/31
+base B5 cl1 v>=4: K4 0 ; melanges 0-0 ; rang 1/31
+base B6 cl0 v>=4: K4 0 ; melanges 0-8 ; rang 6/31
+base B6 cl1 v>=4: K4 0 ; melanges 0-8 ; rang 9/31
+base B7 cl0 v>=4: K4 4 ; melanges 0-26 ; rang 21/31
+base B7 cl1 v>=4: K4 8 ; melanges 0-24 ; rang 15/31
+Lectures directes B6 (v>=4, >=30 fenetres, >=12 hors connus) : K4 3 lecture(s), meilleure hors connus -8.26 ; melanges 234 lectures, meilleure -7.13
+Regression E33 jeu 0 : classe0 K4 6/23 n(h>=10)=0 ; classe1 (B8 seul) K4 6/23 n(h>=10)=0
+  melanges classe 0 meilleur par texte 5-9 ; n(h>=10) max melanges 0
+  melanges classe 1 meilleur par texte 5-8 ; n(h>=10) max melanges 0
+  meilleur h sur tous jeux et textes (K4 ou melange) : 9

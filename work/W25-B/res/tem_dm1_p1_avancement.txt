@@ -1,0 +1,6 @@
+10:27:47 forme F1 finie, 0.2 s, cellules resolues (tous textes) 37500
+10:27:49 forme F2 finie, 3.0 s, cellules resolues (tous textes) 72100
+10:27:51 forme F3 finie, 4.6 s, cellules resolues (tous textes) 776300
+10:28:05 forme F4 finie, 18.9 s, cellules resolues (tous textes) 985200
+10:28:09 forme F5 finie, 22.1 s, cellules resolues (tous textes) 1022700
+10:28:09 forme R0 finie, 22.1 s, cellules resolues (tous textes) 1060200

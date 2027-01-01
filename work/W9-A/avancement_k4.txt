@@ -1,0 +1,14 @@
+@res/M1_avance.txt 60 M1 {V,G} K4 + 20 melanges
+@res/M2_avance.txt 60 M2 {V,W} K4 + 20 melanges
+@res/M3_avance.txt 120 M3 {V,GRID} K4 + 20 melanges
+@res/M4_avance.txt 1 M4 {V,N} K4 + 20 melanges
+@res/M5_avance.txt 60 M5 {G,G} K4 + 20 melanges
+@res/M6_avance.txt 60 M6 {G,W} K4 + 20 melanges
+@res/M7_avance.txt 1 M7 {G,N} K4 + 20 melanges
+@res/M8_avance.txt 60 M8 {G,AP} K4 + 20 melanges
+@res/M9_avance.txt 60 M9 {AP,AP} K4 + 20 melanges
+@res/M10_avance.txt 180 M10 {AP,W} K4 + 20 melanges
+@res/M11_avance.txt 240 M11 {AP,GRID} K4 + 20 melanges
+@res/M12_avance.txt 1 M12 {AP,N} K4 + 20 melanges
+@res/M13_avance.txt 180 M13 {AC,W} K4 + 20 melanges
+@res/M14_avance.txt 240 M14 {AC,GRID} K4 + 20 melanges

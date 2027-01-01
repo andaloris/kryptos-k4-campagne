@@ -1,0 +1,32 @@
+Recomptage W15-H par la session principale -- 18/12/2026 19:55:13
+Matrices 2x2 inversibles modulo 26 : 157248 (attendu 157248)
+
+== Section 1 : H1, K4, jeu de base (64 cellules) ==
+cellules identiques a celles du sous-agent (n, rangs, v, coherence, inversible) : 64 sur 64 ; ecarts 0
+testables (v >= 6) : 56 ; coherentes : 0 ; coherentes a D inversible : 0 (sous-agent : 56 / 0 / 0)
+regression, Hill affine seul (P = 1) : 8 cellules incoherentes sur 8
+verifications par periode P : P1=18 P2=16 P3=14 P4=12 P5=10 P6=8 P7=7 P8=4
+
+== Section 2 : H3, K4, jeu de base (1 536 cellules) ==
+convention "sg=-" : flux C[i] - C[i-L] : identiques 1536, ecarts 0, absentes du fichier 0 ; testables 520, coherentes 460, coherentes a D inversible 444 (sous-agent : 520 / 460 / 444)
+convention "sg=-" : flux C[i] + C[i-L] : identiques 1528, ecarts 8, absentes du fichier 0 ; testables 520, coherentes 460, coherentes a D inversible 444 (sous-agent : 520 / 460 / 444)
+    pa=std ac=std ph=1 sg=- L=65 ici {"n":9,"r2":4,"r13":6,"v":3.4254921071067264,"coh":false,"inv":false} / sous-agent {"n":9,"r2":4,"r13":5,"v":4.213,"coh":0,"inv":0}
+    pa=std ac=std ph=1 sg=+ L=65 ici {"n":9,"r2":4,"r13":5,"v":4.212746053553363,"coh":false,"inv":false} / sous-agent {"n":9,"r2":4,"r13":6,"v":3.425,"coh":0,"inv":0}
+    pa=std ac=kry ph=0 sg=- L=40 ici {"n":11,"r2":6,"r13":5,"v":5.787253946446636,"coh":false,"inv":false} / sous-agent {"n":11,"r2":6,"r13":6,"v":5,"coh":0,"inv":0}
+    pa=std ac=kry ph=0 sg=+ L=40 ici {"n":11,"r2":6,"r13":6,"v":5,"coh":false,"inv":false} / sous-agent {"n":11,"r2":6,"r13":5,"v":5.787,"coh":0,"inv":0}
+
+== Section 3 : H4a et H4b, famille W5-C regeneree (194240 transpositions engendrees) ==
+H4a, K4, jeu de base : 112592 groupes distincts sur les positions utiles, 900736 cellules ; cellules coherentes : 0 ; rangees coherentes 0 sur 1801472 ; equations par cellule au minimum 24
+  temoin plante ici (colonnes w=7 ordre=3605142 sens=1 inverse, pa=kry ac=std ph=1) : cellules coherentes 1, dont la vraie : OUI
+H4b, K4, jeu de base : 112592 groupes distincts sur les positions utiles, 900736 cellules ; cellules coherentes : 0 ; rangees coherentes 13188 sur 1801472 ; equations par cellule au minimum 23
+  temoin plante ici (colonnes w=8 ordre=41720653 sens=0 direct, pa=std ac=kry ph=0) : cellules coherentes 1, dont la vraie : OUI
+
+== Section 4 : H2p, masque libre cote clair (nombre brut de solutions : D inversible, e, masque injectif) ==
+K4 ac=std ph=0 : lignes candidates 0 et 0 ; solutions 0
+K4 ac=std ph=1 : lignes candidates 0 et 0 ; solutions 0
+K4 ac=kry ph=0 : lignes candidates 0 et 0 ; solutions 0
+K4 ac=kry ph=1 : lignes candidates 0 et 0 ; solutions 0
+temoin plante ici, ac=kry ph=0 : solutions 312 (multiple de 312 : OUI)
+temoin plante ici, ac=std ph=1 : solutions 312 (multiple de 312 : OUI)
+
+Duree : 57 s

@@ -1,0 +1,2 @@
+jeu 25 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 14438885, lignes de candidates non ecrites (plafond) 0, t=38 s
+jeu 26 fini, systemes (structures) 70390000, structures avec >= 30 fenetres lisibles 14302703, lignes de candidates non ecrites (plafond) 0, t=74 s

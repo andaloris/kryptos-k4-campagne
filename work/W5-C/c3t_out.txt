@@ -1,0 +1,14 @@
+W5-C : C3 apres transposition, 14/12/2026 02:37:32
+Famille : 194240 transpositions engendrees, 112592 distinctes sur les 24 positions connues ; 4 flux ; 450368 couples par chiffre.
+Controle : sans transposition, C+P standard = JLJODEGKUKKKL | OCGGBGOKTRU  (conforme au brief)
+Temoins fort : 5/10 detectes
+Temoins moyen : 1/10 detectes
+Temoins faible : 0/10 detectes
+Temoins cinq : 7/10 detectes
+Temoins forts insuffisants : regle d'arret levee par la declaration amendee ; test valide mais peu puissant.
+
+K4 :        S1 = 41 (standard C-P, colonnes w=8 ordre=37046512 sens=1 direct)   S2 = 9   S3 = 3092
+Melanges (1000) :  S1 moyenne 39.2, max 59 ; S2 moyenne 8.49, max 11 ; S3 moyenne 2108, max 3638
+p (une statistique) : S1 0.327 ; S2 0.450 ; S3 0.025   (x3 pour corriger)
+p corrige minimal : 0.075  -> rien de signale
+Duree : 102 s

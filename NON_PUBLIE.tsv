@@ -1,0 +1,462 @@
+JOURNAL.md	325376	journal de bord : cite nos echanges
+data/sources.txt	4780269	sortie brute de plus de 1 Mio
+gouverneur.log	109965	journal technique du regulateur de charge
+gouverneur.pid	7	journal technique du regulateur de charge
+work/PUB/masque_regles.json	378	regles et rapports de masquage de l identite
+work/W10-P/lecture.exe	18944	binaire compile ou fichier temporaire
+work/W10-V/alph_e44.txt	1208016	sortie brute de plus de 1 Mio
+work/W10-V/dico2.exe	16384	binaire compile ou fichier temporaire
+work/W10-V/e31/res_B_w10v_B2L16_hits.txt	17107200	sortie brute de plus de 1 Mio
+work/W10-V/e31/res_B_w10v_hits.txt	39200000	sortie brute de plus de 1 Mio
+work/W10-V/e31/testB.exe	11776	binaire compile ou fichier temporaire
+work/W10-V/e42/w1.exe	12800	binaire compile ou fichier temporaire
+work/W10-V/e43/d2.exe	15360	binaire compile ou fichier temporaire
+work/W11-V/e29/cle_courante.exe	16384	binaire compile ou fichier temporaire
+work/W11-V/e40/B2_E40-T1_hits.tsv	38034047	sortie brute de plus de 1 Mio
+work/W11-V/e5/__pycache__/layers.cpython-310.pyc	5866	cache Python
+work/W12-T/kA_cnt.tsv	18827934	sortie brute de plus de 1 Mio
+work/W12-T/tA2_cand.tsv	11319827	sortie brute de plus de 1 Mio
+work/W12-T/tA2_cnt.tsv	9575972	sortie brute de plus de 1 Mio
+work/W12-T/tA_cand.tsv	11319827	sortie brute de plus de 1 Mio
+work/W12-T/tA_cnt.tsv	9575972	sortie brute de plus de 1 Mio
+work/W12-T/w12t.exe	28672	binaire compile ou fichier temporaire
+work/W13-K/k1_cand.tsv	1171401	sortie brute de plus de 1 Mio
+work/W13-K/k2_cand.tsv	2134885	sortie brute de plus de 1 Mio
+work/W13-K/qui_tient.exe	5120	binaire compile ou fichier temporaire
+work/W13-K/tf0_cand.tsv	7943060	sortie brute de plus de 1 Mio
+work/W13-K/tf4_cand.tsv	7934868	sortie brute de plus de 1 Mio
+work/W13-K/tf5_cand.tsv	13015693	sortie brute de plus de 1 Mio
+work/W13-K/twb2_cand.tsv	7706810	sortie brute de plus de 1 Mio
+work/W13-K/w13k.exe	23040	binaire compile ou fichier temporaire
+work/W13-K/w13kb.exe	20480	binaire compile ou fichier temporaire
+work/W15-H/h15.exe	30208	binaire compile ou fichier temporaire
+work/W15-H/r_h3_cand.tsv	21946284	sortie brute de plus de 1 Mio
+work/W15-H/r_h5a_cand.tsv	45078049	sortie brute de plus de 1 Mio
+work/W15-R/gen15.exe	30720	binaire compile ou fichier temporaire
+work/W15-R/rail.txt	1441229	sortie brute de plus de 1 Mio
+work/W15-R/rot.txt	11178488	sortie brute de plus de 1 Mio
+work/W15-R/route.txt	4788565	sortie brute de plus de 1 Mio
+work/W15-R/w15r.exe	23040	binaire compile ou fichier temporaire
+work/W15-R/w5c.txt	64437977	sortie brute de plus de 1 Mio
+work/W16-E/scan16.txt	1725931	sortie brute de plus de 1 Mio
+work/W16-E/tw_rot_cand.tsv	2071969	sortie brute de plus de 1 Mio
+work/W16-E/w15r.exe	23040	binaire compile ou fichier temporaire
+work/W17-B/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W17-B/solveur.exe	20992	binaire compile ou fichier temporaire
+work/W18-A/mesure/mes_PACGR_k4.tsv	2958494	sortie brute de plus de 1 Mio
+work/W18-A/res/L2_P_ACGR_k4.tsv	2997727	sortie brute de plus de 1 Mio
+work/W18-A/res/L5_M_GRAC_k4.tsv	8542523	sortie brute de plus de 1 Mio
+work/W18-A/res_rem/L5_M_RKAC_r16_k4.tsv	1426084	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_mgrac16.txt	14391392	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_mgrac24.txt	6773976	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_mpgac16.txt	5035550	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_mpgac24.txt	2272655	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_mrkac16.txt	10890532	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_mrkac24.txt	4962835	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_pacg16.txt	15054339	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_pacg24.txt	6516152	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_pack16.txt	11094691	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_pack24.txt	4809517	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_pacp16.txt	5084481	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_pacp24.txt	2188540	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_mgrac16.txt	14391392	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_mgrac24.txt	6773976	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_mpgac16.txt	5035550	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_mpgac24.txt	2272655	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_mrkac16.txt	10890532	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_mrkac24.txt	4962835	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_pacg16.txt	15054339	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_pacg24.txt	6516152	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_pack16.txt	11094691	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_pack24.txt	4809517	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_pacp16.txt	5084481	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_pacp24.txt	2188540	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_w_W_M_RKAC_1_16.txt	10943501	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_w_W_M_RKAC_1_24.txt	4981322	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_w_W_P_ACGR_0_16.txt	15079504	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_raw_w_W_P_ACGR_0_24.txt	6529903	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_w_W_M_RKAC_1_16.txt	10943501	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_w_W_M_RKAC_1_24.txt	4981322	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_w_W_P_ACGR_0_16.txt	15079504	sortie brute de plus de 1 Mio
+work/W18-A/valid/c_w_W_P_ACGR_0_24.txt	6529903	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_mgrac16.txt	14391392	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_mgrac24.txt	6773976	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_mpgac16.txt	5035550	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_mpgac24.txt	2272655	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_mrkac16.txt	10890532	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_mrkac24.txt	4962835	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_pacg16.txt	15054339	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_pacg24.txt	6516152	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_pack16.txt	11094691	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_pack24.txt	4809517	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_pacp16.txt	5084481	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_pacp24.txt	2188540	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_w_W_M_RKAC_1_16.txt	10943501	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_w_W_M_RKAC_1_24.txt	4981322	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_w_W_P_ACGR_0_16.txt	15079504	sortie brute de plus de 1 Mio
+work/W18-A/valid/n_w_W_P_ACGR_0_24.txt	6529903	sortie brute de plus de 1 Mio
+work/W18-A/w18.exe	31744	binaire compile ou fichier temporaire
+work/W18-B/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W18-B/gr_flux.txt	23852576	sortie brute de plus de 1 Mio
+work/W18-B/solveur18.exe	21504	binaire compile ou fichier temporaire
+work/W18-C/c1.exe	18432	binaire compile ou fichier temporaire
+work/W18-C/c2.exe	19456	binaire compile ou fichier temporaire
+work/W18-C/c2_main2_k4cells.tsv	1604792	sortie brute de plus de 1 Mio
+work/W18-C/c2_main_k4cells.tsv	1604792	sortie brute de plus de 1 Mio
+work/W18-C/c2_set10_k4cells.tsv	2800763	sortie brute de plus de 1 Mio
+work/W18-C/c2_set11_k4cells.tsv	3019527	sortie brute de plus de 1 Mio
+work/W18-C/c2_set12_k4cells.tsv	2861994	sortie brute de plus de 1 Mio
+work/W18-C/c2_set13_k4cells.tsv	3187228	sortie brute de plus de 1 Mio
+work/W18-C/c2_set14_k4cells.tsv	3014561	sortie brute de plus de 1 Mio
+work/W18-C/c2_set15_k4cells.tsv	2812251	sortie brute de plus de 1 Mio
+work/W18-C/c2_set16_k4cells.tsv	2813236	sortie brute de plus de 1 Mio
+work/W18-C/c2_set17_k4cells.tsv	2673815	sortie brute de plus de 1 Mio
+work/W18-C/c2_set18_k4cells.tsv	2632122	sortie brute de plus de 1 Mio
+work/W18-C/c2_set19_k4cells.tsv	2638066	sortie brute de plus de 1 Mio
+work/W18-C/c2_set1_k4cells.tsv	3067479	sortie brute de plus de 1 Mio
+work/W18-C/c2_set20_k4cells.tsv	2595214	sortie brute de plus de 1 Mio
+work/W18-C/c2_set21_k4cells.tsv	2700272	sortie brute de plus de 1 Mio
+work/W18-C/c2_set22_k4cells.tsv	3039109	sortie brute de plus de 1 Mio
+work/W18-C/c2_set23_k4cells.tsv	2954977	sortie brute de plus de 1 Mio
+work/W18-C/c2_set24_k4cells.tsv	3012398	sortie brute de plus de 1 Mio
+work/W18-C/c2_set2_k4cells.tsv	2900148	sortie brute de plus de 1 Mio
+work/W18-C/c2_set3_k4cells.tsv	3132662	sortie brute de plus de 1 Mio
+work/W18-C/c2_set4_k4cells.tsv	2772242	sortie brute de plus de 1 Mio
+work/W18-C/c2_set5_k4cells.tsv	2736066	sortie brute de plus de 1 Mio
+work/W18-C/c2_set6_k4cells.tsv	2699380	sortie brute de plus de 1 Mio
+work/W18-C/c2_set7_k4cells.tsv	2680405	sortie brute de plus de 1 Mio
+work/W18-C/c2_set8_k4cells.tsv	2737018	sortie brute de plus de 1 Mio
+work/W18-C/c2_set9_k4cells.tsv	2627830	sortie brute de plus de 1 Mio
+work/W19-A/K4_BRIEF_avant_E66.md	72333	copie de sauvegarde du brief
+work/W19-A/res_A1.tsv	24270676	sortie brute de plus de 1 Mio
+work/W19-A/w19a.exe	24576	binaire compile ou fichier temporaire
+work/W19-B/K4_BRIEF_avant_E64.md	69262	copie de sauvegarde du brief
+work/W19-B/pf.exe	18944	binaire compile ou fichier temporaire
+work/W19-C/K4_BRIEF_avant_E65.md	70959	copie de sauvegarde du brief
+work/W19-C/w19c.exe	24064	binaire compile ou fichier temporaire
+work/W2-P1/p1.exe	23040	binaire compile ou fichier temporaire
+work/W2-P1/p1b.exe	21504	binaire compile ou fichier temporaire
+work/W2-P1/run17.pid	7	binaire compile ou fichier temporaire
+work/W2-P1/run17_log7.txt	1191537	sortie brute de plus de 1 Mio
+work/W2-P4/dl/pg1342.txt	772386	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg1400.txt	1058204	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg1661.txt	607606	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg2600.txt	3359610	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg2701.txt	1276315	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg345.txt	890348	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg84.txt	448885	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P4/dl/pg98.txt	807197	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P5/dl/carter_A.txt	436201	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-P5/dl/carter_B.txt	423875	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W2-env/bench.exe	4608	binaire compile ou fichier temporaire
+work/W2-env/clprobe.exe	8704	binaire compile ou fichier temporaire
+work/W20-A/K4_BRIEF_avant_E67.md	74839	copie de sauvegarde du brief
+work/W20-A/calib_p2_W5C_liste.txt	1883187	sortie brute de plus de 1 Mio
+work/W20-A/w20a.exe	24576	binaire compile ou fichier temporaire
+work/W20-A/w20a_b.exe	24576	binaire compile ou fichier temporaire
+work/W20-B/K4_BRIEF_avant_E68.md	77791	copie de sauvegarde du brief
+work/W20-B/w20b.exe	35840	binaire compile ou fichier temporaire
+work/W20-C/K4_BRIEF_avant_notes_W20C.md	74213	copie de sauvegarde du brief
+work/W20-V/k4_P2_RALL_liste.tsv	1372245	sortie brute de plus de 1 Mio
+work/W20-V/k4_P2_W5C_liste.tsv	3338225	sortie brute de plus de 1 Mio
+work/W21-A/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W21-A/gr_flux.txt	23852576	sortie brute de plus de 1 Mio
+work/W21-A/res/k4_G4_hits.tsv	2889727	sortie brute de plus de 1 Mio
+work/W21-A/res/temF_G4_hits.tsv	1313273	sortie brute de plus de 1 Mio
+work/W21-A/res/tem_G4_hits.tsv	1313273	sortie brute de plus de 1 Mio
+work/W21-A/solveur21.exe	22016	binaire compile ou fichier temporaire
+work/W21-B/w21.exe	31744	binaire compile ou fichier temporaire
+work/W21-C/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W21-C/rej_T3k_hits.tsv	1929215	sortie brute de plus de 1 Mio
+work/W21-C/w21c.exe	50688	binaire compile ou fichier temporaire
+work/W21-V/K4_BRIEF_avant_E69.md	80772	copie de sauvegarde du brief
+work/W21-V/K4_BRIEF_avant_E70.md	83877	copie de sauvegarde du brief
+work/W21-V/K4_BRIEF_avant_E71.md	87254	copie de sauvegarde du brief
+work/W21-V/K4_BRIEF_avant_correction_E69.md	87138	copie de sauvegarde du brief
+work/W21-V/ag/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W21-V/d2_k4_liste.tsv	7650755	sortie brute de plus de 1 Mio
+work/W21-V/d2_tem_liste.tsv	3886694	sortie brute de plus de 1 Mio
+work/W22-A/res/D6_k4.tsv	6084629	sortie brute de plus de 1 Mio
+work/W22-A/valid/out/c_all.txt	1069918	sortie brute de plus de 1 Mio
+work/W22-A/valid/out/c_raw.txt	1069918	sortie brute de plus de 1 Mio
+work/W22-A/valid/out/n_raw.txt	1148428	sortie brute de plus de 1 Mio
+work/W22-A/w22.exe	51712	binaire compile ou fichier temporaire
+work/W22-B/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W22-B/gr_flux.txt	23852576	sortie brute de plus de 1 Mio
+work/W22-B/temoins/t2_B1_dm_hits.tsv	7521084	sortie brute de plus de 1 Mio
+work/W22-B/temoins/t2_B1_dp_hits.tsv	10104498	sortie brute de plus de 1 Mio
+work/W22-B/temoins/t2_B3_dm_hits.tsv	5705262	sortie brute de plus de 1 Mio
+work/W22-B/temoins/t2_B3_dp_hits.tsv	7033701	sortie brute de plus de 1 Mio
+work/W22-B/w22.exe	26112	binaire compile ou fichier temporaire
+work/W22-V/K4_BRIEF_avant_E72.md	90762	copie de sauvegarde du brief
+work/W22-V/K4_BRIEF_avant_E73.md	92727	copie de sauvegarde du brief
+work/W22-V/K4_BRIEF_avant_E74.md	94586	copie de sauvegarde du brief
+work/W22-V/K4_BRIEF_avant_precision_E20.md	90214	copie de sauvegarde du brief
+work/W22-V/w22a_tem_cellules.tsv	15100311	sortie brute de plus de 1 Mio
+work/W23-A/naif23.exe	12800	binaire compile ou fichier temporaire
+work/W23-A/res/A_toutes_k4.tsv	1341510	sortie brute de plus de 1 Mio
+work/W23-A/w23.exe	30720	binaire compile ou fichier temporaire
+work/W23-B/gen23.exe	30720	binaire compile ou fichier temporaire
+work/W23-B/h23.exe	32256	binaire compile ou fichier temporaire
+work/W23-B/h6.exe	34304	binaire compile ou fichier temporaire
+work/W23-B/k4/h6a_cand.tsv	55747717	sortie brute de plus de 1 Mio
+work/W23-B/k4/h6b_cand.tsv	54348132	sortie brute de plus de 1 Mio
+work/W23-B/rail.txt	1441229	sortie brute de plus de 1 Mio
+work/W23-B/reg/a.tmp	628	binaire compile ou fichier temporaire
+work/W23-B/reg/b.tmp	628	binaire compile ou fichier temporaire
+work/W23-B/rot.txt	11178488	sortie brute de plus de 1 Mio
+work/W23-B/route.txt	4788565	sortie brute de plus de 1 Mio
+work/W23-B/w5c.txt	64437977	sortie brute de plus de 1 Mio
+work/W23-C/k4_systemes_ge4.tsv	17036559	sortie brute de plus de 1 Mio
+work/W23-C/res/k4_C5_lectures.tsv	17501571	sortie brute de plus de 1 Mio
+work/W23-V/K4_BRIEF_avant_E75.md	96374	copie de sauvegarde du brief
+work/W23-V/K4_BRIEF_avant_E76.md	99302	copie de sauvegarde du brief
+work/W23-V/K4_BRIEF_avant_E77.md	101384	copie de sauvegarde du brief
+work/W23-V/K4_BRIEF_avant_precision_E55.md	98852	copie de sauvegarde du brief
+work/W24-A/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W24-A/gr_flux.txt	23852576	sortie brute de plus de 1 Mio
+work/W24-A/k4_AGG_hits.tsv	18345631	sortie brute de plus de 1 Mio
+work/W24-A/k4_AGG_k4_v4.tsv	18082856	sortie brute de plus de 1 Mio
+work/W24-A/k4_ARG_hits.tsv	1724755	sortie brute de plus de 1 Mio
+work/W24-A/k4_ARG_k4_v4.tsv	8182682	sortie brute de plus de 1 Mio
+work/W24-A/tem_p2_AGG_hits.tsv	3083926	sortie brute de plus de 1 Mio
+work/W24-A/tem_p2_AGG_k4_v4.tsv	26145784	sortie brute de plus de 1 Mio
+work/W24-A/tem_p2_ARG_hits.tsv	2204651	sortie brute de plus de 1 Mio
+work/W24-A/tem_p2_ARG_k4_v4.tsv	10745000	sortie brute de plus de 1 Mio
+work/W24-A/w24a.exe	34816	binaire compile ou fichier temporaire
+work/W24-C/reg0/L2_P_ACGR_k4.tsv	3322657	sortie brute de plus de 1 Mio
+work/W24-C/reg0/L5_M_GRAC_k4.tsv	9456309	sortie brute de plus de 1 Mio
+work/W24-C/res_dm1/L2_P_ACGR_k4.tsv	3879831	sortie brute de plus de 1 Mio
+work/W24-C/res_dm1/L5_M_GRAC_k4.tsv	14336681	sortie brute de plus de 1 Mio
+work/W24-C/res_dp1/L2_P_ACGR_k4.tsv	10221136	sortie brute de plus de 1 Mio
+work/W24-C/res_dp1/L5_M_GRAC_k4.tsv	18417557	sortie brute de plus de 1 Mio
+work/W24-C/res_dp1/L5_M_RKAC_k4.tsv	1315200	sortie brute de plus de 1 Mio
+work/W24-C/w24.exe	40960	binaire compile ou fichier temporaire
+work/W24-V/K4_BRIEF_avant_E78.md	104051	copie de sauvegarde du brief
+work/W24-V/K4_BRIEF_avant_E79.md	106166	copie de sauvegarde du brief
+work/W24-V/K4_BRIEF_avant_E80.md	108004	copie de sauvegarde du brief
+work/W24-V/w24a2_tem_V5_ARG_liste.tsv	5701007	sortie brute de plus de 1 Mio
+work/W24-V/w24a2_tem_V6_AGG_liste.tsv	37013002	sortie brute de plus de 1 Mio
+work/W24-V/w24c_tem_C3_M_GRAC_d1_k4v4.tsv	13352402	sortie brute de plus de 1 Mio
+work/W24-V/w24c_tem_C5_P_ACGR_d-1_k4v4.tsv	9316624	sortie brute de plus de 1 Mio
+work/W24-V/w24c_tem_C6_classes_ACAC_d1.tsv	2299980	sortie brute de plus de 1 Mio
+work/W24-V/w24c_tem_C9_M_GRAC_d-1_k4v4.tsv	13578515	sortie brute de plus de 1 Mio
+work/W25-A/w25a.exe	24576	binaire compile ou fichier temporaire
+work/W25-B/res/dm1_AGG_hits.tsv	18794684	sortie brute de plus de 1 Mio
+work/W25-B/res/dm1_AGG_k4_v4.tsv	19548695	sortie brute de plus de 1 Mio
+work/W25-B/res/dm1_ARG_hits.tsv	1767950	sortie brute de plus de 1 Mio
+work/W25-B/res/dm1_ARG_k4_v4.tsv	8885558	sortie brute de plus de 1 Mio
+work/W25-B/res/dp1_AGG_hits.tsv	18805731	sortie brute de plus de 1 Mio
+work/W25-B/res/dp1_AGG_k4_v4.tsv	19549010	sortie brute de plus de 1 Mio
+work/W25-B/res/dp1_ARG_hits.tsv	1767280	sortie brute de plus de 1 Mio
+work/W25-B/res/dp1_ARG_k4_v4.tsv	8884881	sortie brute de plus de 1 Mio
+work/W25-B/res/reg0_AGG_hits.tsv	18345631	sortie brute de plus de 1 Mio
+work/W25-B/res/reg0_AGG_k4_v4.tsv	18082856	sortie brute de plus de 1 Mio
+work/W25-B/res/reg0_ARG_hits.tsv	1724755	sortie brute de plus de 1 Mio
+work/W25-B/res/reg0_ARG_k4_v4.tsv	8182682	sortie brute de plus de 1 Mio
+work/W25-B/res/tem_dm1_AGG_k4_v4.tsv	20797402	sortie brute de plus de 1 Mio
+work/W25-B/res/tem_dm1_ARG_k4_v4.tsv	11899675	sortie brute de plus de 1 Mio
+work/W25-B/res/tem_dp1_AGG_hits.tsv	2120209	sortie brute de plus de 1 Mio
+work/W25-B/res/tem_dp1_AGG_k4_v4.tsv	20131470	sortie brute de plus de 1 Mio
+work/W25-B/res/tem_dp1_ARG_k4_v4.tsv	13426508	sortie brute de plus de 1 Mio
+work/W25-B/res/tem_dp1_ARR_k4_v4.tsv	2087225	sortie brute de plus de 1 Mio
+work/W25-B/w25b.exe	40448	binaire compile ou fichier temporaire
+work/W25-T/w25t.exe	26112	binaire compile ou fichier temporaire
+work/W25-V/K4_BRIEF_avant_E81.md	110429	copie de sauvegarde du brief
+work/W25-V/K4_BRIEF_avant_E82.md	115443	copie de sauvegarde du brief
+work/W25-V/K4_BRIEF_avant_E83.md	117326	copie de sauvegarde du brief
+work/W25-Va/w25a.exe	24576	binaire compile ou fichier temporaire
+work/W26-V/K4_BRIEF_avant_E84.md	121320	copie de sauvegarde du brief
+work/W26-V/K4_BRIEF_avant_L6.md	123998	copie de sauvegarde du brief
+work/W26-V/K4_BRIEF_avant_notes.md	126602	copie de sauvegarde du brief
+work/W27-B/fenetres.txt	1708140	sortie brute de plus de 1 Mio
+work/W27-B/res2/k4_G1_hits.tsv	2443700	sortie brute de plus de 1 Mio
+work/W27-B/res2/k4_G2_hits.tsv	1488930	sortie brute de plus de 1 Mio
+work/W27-B/res2b/k4_G1_hits.tsv	2443700	sortie brute de plus de 1 Mio
+work/W27-B/res2b/k4_G2_hits.tsv	1488930	sortie brute de plus de 1 Mio
+work/W27-B/temoins27d_res/WG203_hits.tsv	1586708	sortie brute de plus de 1 Mio
+work/W27-B/w27c.exe	51200	binaire compile ou fichier temporaire
+work/W27-B/w27d.exe	27136	binaire compile ou fichier temporaire
+work/W27-V/K4_BRIEF_avant_E85.md	126732	copie de sauvegarde du brief
+work/W27-V/K4_BRIEF_avant_E86.md	131994	copie de sauvegarde du brief
+work/W27-V/w27a_k4_d-1_coh.tsv	1662705	sortie brute de plus de 1 Mio
+work/W27-V/w27a_k4_d1_coh.tsv	1629960	sortie brute de plus de 1 Mio
+work/W28-V/K4_BRIEF_avant_E87.md	135709	copie de sauvegarde du brief
+work/W3-C/__pycache__/common.cpython-310.pyc	1238	cache Python
+work/W3-C/__pycache__/csp.cpython-310.pyc	6907	cache Python
+work/W3-C/__pycache__/hill.cpython-310.pyc	9657	cache Python
+work/W3-C/__pycache__/sq.cpython-310.pyc	8442	cache Python
+work/W3-G/cpubench.exe	8192	binaire compile ou fichier temporaire
+work/W3-G/gpuanneal.exe	36352	binaire compile ou fichier temporaire
+work/W3-G/runK4.pid	6	binaire compile ou fichier temporaire
+work/W3-I/k4.pid	6	binaire compile ou fichier temporaire
+work/W3-I/k4bc.pid	13	binaire compile ou fichier temporaire
+work/W3-K/k4.pid	7	binaire compile ou fichier temporaire
+work/W3-K/stack.exe	15872	binaire compile ou fichier temporaire
+work/W3-M/__pycache__/mask.cpython-310.pyc	9131	cache Python
+work/W3-P7/grom.exe	11776	binaire compile ou fichier temporaire
+work/W3-R/k4_abc.pid	10	binaire compile ou fichier temporaire
+work/W3-R/r.exe	24064	binaire compile ou fichier temporaire
+work/W3-R/witness.pid	10	binaire compile ou fichier temporaire
+work/W4-E/e.exe	24576	binaire compile ou fichier temporaire
+work/W4-E/k4.pid	10	binaire compile ou fichier temporaire
+work/W4-G/calib.pid	6	binaire compile ou fichier temporaire
+work/W4-G/chaine.pid	7	binaire compile ou fichier temporaire
+work/W4-G/etalon.pid	7	binaire compile ou fichier temporaire
+work/W4-G/gpuanneal2.exe	41472	binaire compile ou fichier temporaire
+work/W4-I/lanes.pid	19	binaire compile ou fichier temporaire
+work/W4-I/p1d.exe	23040	binaire compile ou fichier temporaire
+work/W4-I/searchlanes.pid	19	binaire compile ou fichier temporaire
+work/W4-I/w4i.exe	19968	binaire compile ou fichier temporaire
+work/W4-I/wit/w25t1/hits_w25_d0_m1.txt	3139150	sortie brute de plus de 1 Mio
+work/W4-K/k4.pid	7	binaire compile ou fichier temporaire
+work/W4-K/stack2.exe	16384	binaire compile ou fichier temporaire
+work/W4-L/dl/bean2021.pdf	177619	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W4-L/dl/bean2021.txt	47241	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W5-A/p1b_E16-1/hits_A2-8_B2-8.txt	5689440	sortie brute de plus de 1 Mio
+work/W5-A/r_E22-1.exe	24064	binaire compile ou fichier temporaire
+work/W5-A/r_E22-2.exe	24064	binaire compile ou fichier temporaire
+work/W5-A/r_E22-3.exe	24064	binaire compile ou fichier temporaire
+work/W5-D/calib.pid	7	binaire compile ou fichier temporaire
+work/W5-D/chaine.pid	7	binaire compile ou fichier temporaire
+work/W5-D/gpudouble.exe	52736	binaire compile ou fichier temporaire
+work/W5-X/g.exe	16384	binaire compile ou fichier temporaire
+work/W5-X/g.pid	10	binaire compile ou fichier temporaire
+work/W5-X/g2.exe	16384	binaire compile ou fichier temporaire
+work/W5-X/g3.exe	16896	binaire compile ou fichier temporaire
+work/W5-X/g98.pid	10	binaire compile ou fichier temporaire
+work/W5-X/scan.pid	10	binaire compile ou fichier temporaire
+work/W5-X/score.pid	10	binaire compile ou fichier temporaire
+work/W5-X/t1.exe	22528	binaire compile ou fichier temporaire
+work/W6-G/testB.exe	11776	binaire compile ou fichier temporaire
+work/W6-G/testC.exe	10240	binaire compile ou fichier temporaire
+work/W6-R/cle_courante.exe	16384	binaire compile ou fichier temporaire
+work/W7-C/tem/T2a_hits.tsv	4308280	sortie brute de plus de 1 Mio
+work/W7-C/tem/T2b_hits.tsv	4299091	sortie brute de plus de 1 Mio
+work/W7-M/dl/elonka_cipher.html	14564	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W7-M/dl/elonka_k4.html	48919	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W7-M/dl/elonka_transcript.html	4050	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W7-M/dl/wiki_raw.txt	50800	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W7-Q/h2.exe	7168	binaire compile ou fichier temporaire
+work/W7-Q/h3.exe	8192	binaire compile ou fichier temporaire
+work/W7-Q/h3_hits_tem.txt	5030286	sortie brute de plus de 1 Mio
+work/W8-B/B.exe	19456	binaire compile ou fichier temporaire
+work/W8-B/T.exe	6144	binaire compile ou fichier temporaire
+work/W9-B/res/B11_ct10_hits.tsv	1571885	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct11_hits.tsv	1534794	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct14_hits.tsv	1467519	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct16_hits.tsv	1187940	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct17_hits.tsv	1464798	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct19_hits.tsv	1179060	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct1_hits.tsv	2371800	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct20_hits.tsv	1428865	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct2_hits.tsv	1678930	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct3_hits.tsv	1233203	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct4_hits.tsv	1436458	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct6_hits.tsv	1089141	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct7_hits.tsv	1125007	sortie brute de plus de 1 Mio
+work/W9-B/res/B11_ct8_hits.tsv	1154862	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct0_hits.tsv	6744080	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct10_hits.tsv	6213790	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct11_hits.tsv	6836589	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct12_hits.tsv	7494777	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct13_hits.tsv	5728236	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct14_hits.tsv	9110303	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct15_hits.tsv	6871568	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct16_hits.tsv	5501732	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct17_hits.tsv	4751856	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct18_hits.tsv	8624778	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct19_hits.tsv	7726464	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct1_hits.tsv	4391854	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct20_hits.tsv	5982808	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct2_hits.tsv	8142556	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct3_hits.tsv	7368866	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct4_hits.tsv	7000889	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct5_hits.tsv	6738246	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct6_hits.tsv	4429295	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct7_hits.tsv	4819748	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct8_hits.tsv	5427103	sortie brute de plus de 1 Mio
+work/W9-B/res/B13_ct9_hits.tsv	5813997	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct0_hits.tsv	6744080	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct10_hits.tsv	6213790	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct11_hits.tsv	6836589	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct12_hits.tsv	7494777	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct13_hits.tsv	5728236	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct14_hits.tsv	9110303	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct15_hits.tsv	6871568	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct16_hits.tsv	5501732	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct17_hits.tsv	4751856	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct18_hits.tsv	8624778	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct19_hits.tsv	7726464	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct1_hits.tsv	4391854	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct20_hits.tsv	5982808	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct2_hits.tsv	8142556	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct3_hits.tsv	7368866	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct4_hits.tsv	7000889	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct5_hits.tsv	6738246	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct6_hits.tsv	4429295	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct7_hits.tsv	4819748	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct8_hits.tsv	5427103	sortie brute de plus de 1 Mio
+work/W9-B/res/B15_ct9_hits.tsv	5813997	sortie brute de plus de 1 Mio
+work/W9-B/tmp/w13_11_hits.tsv	6037906	sortie brute de plus de 1 Mio
+work/W9-B/tmp/w13_9_hits.tsv	1991470	sortie brute de plus de 1 Mio
+work/W9-B/tmp/w15_hits.tsv	13264315	sortie brute de plus de 1 Mio
+work/W9-B/tmp/w15b_hits.tsv	36216967	sortie brute de plus de 1 Mio
+work/W9-C/tem/B1_s0_hits.tsv	1084099	sortie brute de plus de 1 Mio
+work/W9-C/tem/B3_s1_hits.tsv	1174108	sortie brute de plus de 1 Mio
+work/W9-C/tem/B7_s0_hits.tsv	3232064	sortie brute de plus de 1 Mio
+work/W9-C/tem/B7_s1_hits.tsv	2618663	sortie brute de plus de 1 Mio
+work/W9-C/tem/B7_s2_hits.tsv	3246907	sortie brute de plus de 1 Mio
+work/W9-D/d1.exe	14848	binaire compile ou fichier temporaire
+work/W9-D/d2.exe	15360	binaire compile ou fichier temporaire
+work/W9-D/reprise/d2r.exe	15360	binaire compile ou fichier temporaire
+work/W9-D/reprise/res/r1c_0.txt	8837947	sortie brute de plus de 1 Mio
+work/W9-D/reprise/res/r1c_1.txt	8663415	sortie brute de plus de 1 Mio
+work/W9-D/reprise/res/r2a_0.txt	1101165	sortie brute de plus de 1 Mio
+work/W9-D/reprise/res/r2a_1.txt	1085524	sortie brute de plus de 1 Mio
+work/W9-D/reprise/res/r2c_0.txt	8139605	sortie brute de plus de 1 Mio
+work/W9-D/reprise/res/r2c_1.txt	7259243	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_0.txt	1468877	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_1.txt	1460016	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_2.txt	1479845	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_3.txt	1422905	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_4.txt	1410714	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_5.txt	1475440	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_6.txt	1427581	sortie brute de plus de 1 Mio
+work/W9-D/res/d1_base_7.txt	1591000	sortie brute de plus de 1 Mio
+work/W9-D/res/d2a_base_0.txt	1377681	sortie brute de plus de 1 Mio
+work/W9-D/res/d2c_base_0.txt	4505907	sortie brute de plus de 1 Mio
+work/W9-D/res/d2c_base_1.txt	4431175	sortie brute de plus de 1 Mio
+work/W9-D/tem/d1dbg.exe	15360	binaire compile ou fichier temporaire
+work/W9-D/tem/d1dbg.pdb	32256	binaire compile ou fichier temporaire
+work/W9-E/f1.exe	7680	binaire compile ou fichier temporaire
+work/W9-E/temF1_systemes.tsv	4361055	sortie brute de plus de 1 Mio
+work/W9-E/temF1b_systemes.tsv	12434376	sortie brute de plus de 1 Mio
+work/W9-L/alphabets.txt	24667937	sortie brute de plus de 1 Mio
+work/W9-L/dl/allemand/wortliste.txt	3039490	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-L/dl/dwyl/words_alpha.txt	4234910	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-L/dl/noms/propernames	8546	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-L/dl/norvig/count_1w.txt	4956241	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-L/dl/telechargement.txt	471	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-L/dl/web2/web2	2494065	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-L/mots.txt	16171794	sortie brute de plus de 1 Mio
+work/W9-Q/alph.txt	2140253	sortie brute de plus de 1 Mio
+work/W9-Q/alph_grand.txt	50219580	sortie brute de plus de 1 Mio
+work/W9-Q/compte.exe	9728	binaire compile ou fichier temporaire
+work/W9-Q/dico.exe	15872	binaire compile ou fichier temporaire
+work/W9-Q/dico2.exe	16384	binaire compile ou fichier temporaire
+work/W9-Q/dico_cand_0_21.tsv	7191481	sortie brute de plus de 1 Mio
+work/W9-Q/dico_cand_0_30_temoins_p2.tsv	15753059	sortie brute de plus de 1 Mio
+work/W9-Q/dico_cand_0_3_temoins_grand_grand.tsv	1154084	sortie brute de plus de 1 Mio
+work/W9-Q/dico_cnt_0_21.tsv	4363234	sortie brute de plus de 1 Mio
+work/W9-Q/dico_cnt_0_30_temoins_p2.tsv	6297590	sortie brute de plus de 1 Mio
+work/W9-Q/faisab.exe	12800	binaire compile ou fichier temporaire
+work/W9-Q/faisab_k4.tsv	1954971	sortie brute de plus de 1 Mio
+work/W9-Q/mots_nouveaux.txt	21804702	sortie brute de plus de 1 Mio
+work/W9-Q/recuit.exe	11776	binaire compile ou fichier temporaire
+work/W9-Q/recuit2.exe	16896	binaire compile ou fichier temporaire
+work/W9-Q/recuit3.exe	17408	binaire compile ou fichier temporaire
+work/W9-W/dl/aca/Portax.pdf	32619	texte telecharge chez un tiers : cite dans SOURCES.md
+work/W9-W/k4_w2.tsv	1687144	sortie brute de plus de 1 Mio
+work/W9-W/k4_w3.tsv	2723377	sortie brute de plus de 1 Mio
+work/W9-W/w1.exe	12800	binaire compile ou fichier temporaire

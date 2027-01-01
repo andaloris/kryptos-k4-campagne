@@ -1,0 +1,26 @@
+tw1a : W1 normal, sans passage, O=BERLIN, I=TKPLFGAJYXQMBSUNEODVZWHCRI s0=3
+tw1ae : idem avec la lettre chiffree en position 28 (X -> E), clair connu inchange
+tw1b : W1 normal, passage par le blanc a 25 et 69, O=EGYPT, I=BZRFEMWLKPSVOGIUTCYXNQJADH
+tw1be : idem avec la lettre chiffree en position 66 (R -> Y), clair connu inchange
+tw1c : W1 roles inverses, O=WORLD (26), couronne de 27=ORUMN_VFCXWZBKDJSIYHLAQTGEP clair 2 s0=5 blanc en case 5
+tw1ce : idem avec la lettre chiffree en position 24 (K -> R), clair connu inchange
+tw1d : W1 normal, O=KRYPTOS, I=alphabet KRYPTOS (fixe)
+tw1de : idem avec la lettre chiffree en position 31 (D -> K), clair connu inchange
+tw2a : W2 std Vig parite 0 cle periode 7 rangs 2,17,15,20,23,8,13
+tw2ae : idem avec la lettre chiffree en position 29 (V -> C), clair connu inchange
+tw2b : W2 KRYPTOS Beau parite 1 cle periode 5 2,20,11,17,22
+tw2be : idem avec la lettre chiffree en position 66 (D -> K), clair connu inchange
+tw2c : W2 std Var parite 1 periode 11 4,2,24,2,19,23,15,17,20,12,12
+tw2ce : idem avec la lettre chiffree en position 30 (F -> M), clair connu inchange
+tw3a : W3 Portax p=6 cle KRYPTO
+tw3ae : idem avec la lettre chiffree en position 28 (P -> W), clair connu inchange
+tw3b : W3 Portax p=4 cle BERL
+tw3be : idem avec la lettre chiffree en position 65 (O -> V), clair connu inchange
+tw3c : W3 Portax p=3 cle PAL
+tw3ce : idem avec la lettre chiffree en position 26 (Q -> X), clair connu inchange
+tw4a : W4 cote chiffre X=E apres, L=7 std/std Vig mot 22,17,21,1,4,24,22
+tw4ae : idem avec la lettre chiffree en position 30 (A -> H), clair connu inchange
+tw4b : W4 cote clair X=T apres, L=5 clair KRYPTOS / chiffre std, Beau, mot 21,21,16,22,0
+tw4be : idem avec la lettre chiffree en position 66 (E -> L), clair connu inchange
+tw4c : W4 cote chiffre X=S apres, L=6 clair std / chiffre KRYPTOS, Var, mot 7,7,18,17,25,7
+tw4ce : idem avec la lettre chiffree en position 27 (D -> K), clair connu inchange

@@ -1,0 +1,9 @@
+N0free: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+N1passfree: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+INVfree: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.03 max 0/2 rang K4(retrait) 201/201
+N0std: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+N1passstd: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+INVstd: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+N0KA: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+N1passKA: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201
+INVKA: K4 base=0 retrait=0 | 20 mel: moy 0.00/0.00 max 0/0 | 200 mel: moy 0.00/0.00 max 0/0 rang K4(retrait) 201/201

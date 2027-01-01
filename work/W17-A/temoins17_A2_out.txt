@@ -1,0 +1,5 @@
+A2-t1 | couple (4,7) | verifs 12 | TESTABLE | std | c-p | {"type":"AP","L":1,"sig":1} | coherent au bon systeme : oui | lecture exacte : oui (76 lettres fixees) | autres systemes coherents (>= 6 verifs) : 3 | 0.1 s | RETROUVE
+A2-t2 | couple (2,21) | verifs 6 | TESTABLE | KRY | c+p | {"type":"AP","L":5,"sig":-1} | coherent au bon systeme : oui | lecture exacte : oui (26 lettres fixees) | autres systemes coherents (>= 6 verifs) : 5 | 0.0 s | RETROUVE
+A2-t3 | couple (2,21) | verifs 8 | TESTABLE | std | c+p | {"type":"AP","L":3,"sig":1} | coherent au bon systeme : oui | lecture exacte : oui (26 lettres fixees) | autres systemes coherents (>= 6 verifs) : 7 | 0.0 s | RETROUVE
+A2-t4 | couple (2,21) | verifs 4 | non testable | KRY | c-p | {"type":"AP","L":7,"sig":-1} | coherent au bon systeme : oui | lecture exacte : oui (26 lettres fixees) | autres systemes coherents (>= 1 verifs) : 0 | 0.0 s | RETROUVE
+TESTABLES retrouves : 3 sur 3

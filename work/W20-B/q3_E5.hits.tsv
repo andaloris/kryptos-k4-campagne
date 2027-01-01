@@ -1,0 +1,5 @@
+texte	nom	structure	famille	statut	carre
+K4	BUTIC|KA|f1|avantF	11|5|enc	bif7	coherent	R=7 A=21 B=02 C=25 D=23 E=41 F=32 G=40 H=13 I=05 J=33 K=45 L=06 M=50 N=10 O=03 P=04 Q=53 R=20 S=14 T=11 U=24 V=30 W=00 X=01 Y=34 Z=56
+K4	CRINK|KA|f0|avantF	15|1|dec	bif7	coherent	R=7 A=60 B=31 C=13 D=12 E=00 F=50 G=43 H=15 I=23 J=52 K=40 L=41 M=20 N=03 O=14 P=21 Q=10 R=25 S=44 T=01 U=51 V=30 W=02 X=11 Y=33 Z=06
+K4	SOLEA|KA|f1|avantF	18|14|enc	bif6	coherent	R=6 A=20 B=30 C=41 D=33 E=11 F=21 G=03 H=54 I=43 J=53 K=51 L=00 M=45 N=13 O=02 P=32 Q=10 R=23 S=12 T=40 U=05 V=22 W=55 X=01 Y=50 Z=31
+K4	SOLEA|KA|f1|avantF	18|14|enc	bif7	coherent	R=7 A=20 B=30 C=60 D=33 E=11 F=21 G=03 H=54 I=43 J=53 K=51 L=00 M=45 N=13 O=02 P=32 Q=10 R=23 S=12 T=40 U=05 V=22 W=55 X=01 Y=50 Z=31

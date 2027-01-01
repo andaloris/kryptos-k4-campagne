@@ -1,0 +1,5 @@
+partie 1 (P1b, jeu de base), par texte et par niveau : valeurs identiques 294, ecarts 0
+partie 1, K4 par (place, p) : valeurs identiques 48, ecarts 0
+    K4, cellules coherentes par p (ici) : 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:6 9:0 10:40 11:346 12:832
+partie 2 (P2a, jeu de base), par texte et par niveau : valeurs identiques 56, ecarts 0
+P1a (q = p), cellules coherentes par texte : identiques 21, ecarts 0

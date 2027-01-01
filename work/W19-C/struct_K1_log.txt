@@ -1,0 +1,9 @@
+ensemble ../W15-R/route.txt : lues 14760, distinctes 14760
+ensemble ../W15-R/rail.txt : lues 4506, distinctes 4506
+ensemble ../W15-R/rot.txt : lues 34002, distinctes 34002
+ensemble ../W15-R/rot.txt [rot1_] : lues 280, distinctes 280
+ensemble ../W15-R/rot.txt [rot2_] : lues 33722, distinctes 33722
+rall (route, rail, rot dedoublonnes sur la permutation entiere, ordre de lecture des fichiers) : 52988
+mots distincts 132 (>= 9 lettres : 22) ; permutations MC distinctes 468 (grandes 88, petites 380)
+job 0 K1:mc x mc (au moins un mot >= 9) : T1 468, T2 468, couples 74624, systemes (couples x 4 flux x 16 p) 4775936, attendu par hasard par texte (somme 26^-v) 3.893E-7
+LOT K1 : couples 74624, systemes 4775936, attendu par hasard par texte 3.893E-7

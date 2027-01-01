@@ -1,0 +1,17 @@
+Recomptage W18-B par la session principale -- 18/12/2026 21:23:46
+Flux Gromark : 222200 engendres, 221082 distincts (attendu 222200 et 221082) ; fenetres distinctes : 17430 (attendu 17430)
+
+G1 : systemes par texte a 1 verification ou plus 3547923936, a 6 ou plus 2628222816 ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:6950252 2:262256 3:9892 4:480 5:10 ; a 6 ou plus : K4 0, melanges 0 a 2 (moyenne 0.50) ; a 8 ou plus : K4 0, melanges 0 a 0
+    (9 s)
+G2 : systemes par texte a 1 verification ou plus 1025820480, a 6 ou plus 435089376 ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 1:5662284 2:190218 3:5374 4:255 5:3 ; a 6 ou plus : K4 0, melanges 0 a 2 (moyenne 0.15) ; a 8 ou plus : K4 0, melanges 0 a 0
+    (14 s)
+G3 : systemes par texte a 1 verification ou plus 1233106963200, a 6 ou plus 1233106963200 ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 7:6 ; a 6 ou plus : K4 6, melanges 3 a 46 (moyenne 9.45) ; a 8 ou plus : K4 0, melanges 0 a 1
+    (73 s)
+G4 : systemes par texte a 1 verification ou plus 7820324742720, a 6 ou plus 7820324742720 ; histogrammes identiques 21 textes sur 21, ecarts 0
+    K4 par nombre de verifications : 7:12 ; a 6 ou plus : K4 12, melanges 6 a 197 (moyenne 62.15) ; a 8 ou plus : K4 0, melanges 0 a 10
+    (73 s)
+
+Duree : 73 s

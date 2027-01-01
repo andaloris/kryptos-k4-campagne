@@ -1,0 +1,28 @@
+verif_d1_c.js delta=0 textes=work/W13-K/textes_nul.txt -- 19/12/2026 03:10:39
+Catalogues : fenetres 17430 (attendu 17430), dont textes K1-K3 2070 (attendu 2070) ; Gromark 222200 engendres, 221082 distincts (attendu 222200 et 221082) ; progressives 575
+
+L0 (un flux) : fait ; 5 s
+(P) : 11 egalites par cellule ; candidats passes au test complet : 0 ; 14 s
+(C) : egalites par texte : 10 8 6 8 7 6 8 6 8 8 9 8 12 8 8 10 7 8 9 5 9 ; candidats passes au test complet : 6153 ; 26 s
+(M) : jointures faites ; 40 s
+
+Cellules coherentes par texte (K4 puis M01-M20), comparees aux resumes de work/W18-A/res/
+  L0_P_RK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L0_P_GR : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L0_P_PG : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L0_C_RK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L0_C_GR : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L0_C_PG : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L0_P_RKRK2070 : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L1_P_RKRK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L2_P_GRRK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L2_P_GRGR : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L3_C_RKRK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L3_C_GRRK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L3_C_GRGR : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L5_M_RKRK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L5_M_RKGR : K4 0, melanges 0 a 1 (somme 1) ; textes identiques au sous-agent : 21 sur 21
+  L5_M_GRRK : K4 0, melanges 0 a 0 (somme 0) ; textes identiques au sous-agent : 21 sur 21
+  L5_M_GRGR : K4 0, melanges 0 a 2 (somme 9) ; textes identiques au sous-agent : 21 sur 21
+
+Bilan : 17 lots identiques, 0 avec ecart, 0 sans resume. Duree : 40 s

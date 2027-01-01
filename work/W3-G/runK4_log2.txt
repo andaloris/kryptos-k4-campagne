@@ -1,0 +1,4 @@
+GPU : gfx1031
+chiffre=K4 chaines=32768 pas=6000 deja faites=95
+  20 configurations, 46 s, derniere w17_d1_c3_m0_p14 note=-582.4 incoherents=3
+  40 configurations, 84 s, derniere w17_d0_c0_m1_p10 note=-553.5 incoherents=7

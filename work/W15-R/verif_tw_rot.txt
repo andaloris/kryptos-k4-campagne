@@ -1,0 +1,5 @@
+WT1	rot1 w=11 horaire	fichier: rot1_w=11_s=0_mk=0_direct#16	p1=7 p2=5	kry VV	flux kry-D	h_independant=13 h_solveur=13	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+WT2	rot2 w1=20 horaire w2=11 horaire (type K3)	fichier: rot2_w1=20_s1=0_w2=11_s2=0_mk=0_direct#6517	p1=6 p2=6	std BV	flux std-S	h_independant=13 h_solveur=13	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+WT3	rot2 w1=13 anti w2=9 horaire masque debut inverse	fichier: rot2_w1=13_s1=1_w2=9_s2=0_mk=1_inverse#21015	p1=3 p2=8	std VW	flux std-D	h_independant=14 h_solveur=14	TESTABLE	trouve, fixees=97, erreurs de lecture=0
+WT4	rot2 w1=30 horaire w2=20 anti	fichier: rot2_w1=30_s1=0_w2=20_s2=1_mk=0_direct#10235	p1=26 p2=25	kry WW	flux kry-D	h_independant=0	non testable (h<6)	ABSENT des candidates >= 3 verifs
+BILAN rot : 4 temoins ; testables (h>=6) 3 dont retrouves 3 ; retrouves tous niveaux 3

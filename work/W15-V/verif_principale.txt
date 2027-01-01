@@ -1,0 +1,29 @@
+Recomptage W15-V par la session principale -- 18/12/2026 19:26:50
+Section 1 : 42 textes, 21216 fenetres de 97 lettres dont 17430 distinctes (attendu 17430)
+
+Section 2 : jeu de base, K4. Couples de ppcm > 24 : 250 (attendu 250) ; a 6 verifications ou plus : 55 (attendu 55) ; sans verification : 118 (attendu 118)
+systemes essayes : 18406080 (fenetres x 8 variantes x couples a au moins une verification)
+verifs	couples	systemes coherents K4
+1	25	120110
+2	6	1678
+3	19	88
+4	7	0
+5	20	0
+6	7	0
+7	13	0
+8	7	0
+9	7	0
+10	5	0
+11	9	0
+12	4	0
+13	1	0
+14	2	0
+Comparaison a k4_comptes.tsv (jeu 0, 132 lignes) : 132 couples identiques (verifications et nombre de systemes), 0 ecart(s)
+Systemes coherents de K4 a 6 verifications ou plus : 0
+
+Section 3 : sans cle courante, couples 2 <= p1 <= p2 <= 26, K4, jeu de base (regression E39)
+  coherent : (9,19) KRYPTOS c+p, 1 verification(s)
+  coherent : (12,15) KRYPTOS c+p, 1 verification(s)
+  total : 2 (sous-agent : K4 coherent seulement en (9,19) et (12,15), a 1 verification)
+
+Duree : 1 s

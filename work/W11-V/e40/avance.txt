@@ -1,0 +1,2 @@
+B2 E40-T1.txt fini en 8 s systemes 2790144
+B10 E40-T2.txt fini en 14 s systemes 126951552

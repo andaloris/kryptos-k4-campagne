@@ -1,0 +1,2 @@
+lot Q3 mots=mots_temoins.txt nombre=160 textes=Q3B-1,Q3B-2,Q3B-3,Q3B-4,Q3B-5 stages=3
+secondes=1 ; unions-find=2688000 mortes avant recherche=2687977 recherches=28 passes au 2e niveau (limite 20 000 puis 3 000 000 noeuds)=0 NON RESOLUS finaux=0

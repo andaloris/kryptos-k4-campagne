@@ -1,0 +1,10 @@
+lot L5_M_GRGR_r2 (M) GR,GR jeu sans couple 2
+flux : 221082 x 221082 ; cellules 391016237136 ; testables 391016237136 ; mortes 391016237134 ; duree 2.7 s
+K4 coherent 2 (dont testables 2, v>=6 testables 0) ; melanges coherents min-moy-max 1-5.8-12 ; rang K4 18/21
+rang equitable leave-one-out : K4 2, melanges 1-5.8-12 ; rang 18/21
+histogramme v (K4 coherent TESTABLE) : 3:1 4:1
+histogramme v (K4 coherent, toutes) : 3:1 4:1
+histogramme v (melanges coherents testables LOO, somme) : 1:3 2:16 3:35 4:40 5:16 6:6
+ALERTES (K4 coherent, v>=8, aucun melange) : 0
+lecture directe : cellules K4 testables lues (>=30 fenetres) : 0 sur 2 ; meilleur score K4 aucun
+coherentes par texte : 2 3 3 4 10 2 6 7 4 2 4 4 12 4 7 8 9 8 1 6 12

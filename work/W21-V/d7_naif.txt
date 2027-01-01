@@ -1,0 +1,1 @@
+controle NAIF verif_d7.js : 3000 instances (1500 plantees), periodes pa + pb <= 4, coherentes selon l essai de toutes les cles 1500, desaccords 0 ; 19/12/2026 03:38:58

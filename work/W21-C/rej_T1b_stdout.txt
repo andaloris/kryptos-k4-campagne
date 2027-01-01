@@ -1,0 +1,2 @@
+t1 diff : textes 1, variantes 1, structures 1, flux 17430
+fini t=0 s

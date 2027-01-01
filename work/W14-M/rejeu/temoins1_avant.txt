@@ -1,0 +1,35 @@
+temoins lot 1 (W14-M) Fri Dec 18 2026 17:45:12 GMT+0100 (heure normale d’Europe centrale)
+bord p12 KRYPTOS clair - : nombre de melanges coherents par L : 1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0 10:0 11:0 12:0 13:0 14:0 15:0 16:0 17:0 18:0 19:0 20:0 21:0 22:0 23:1 24:1 25:8 26:11 27:14 28:13 29:18 30:17 31:18 32:17 33:20 34:20 35:20 36:20 37:20 38:20 39:20 40:20 41:20 42:20 43:20 44:20 45:20 46:20 47:20 48:20 49:20 50:20 51:20 52:20 53:20 54:20 55:20 56:20 57:20 58:20 59:20 60:20 61:20 62:20 63:20 64:20 65:20 66:20 67:20 68:20 69:20 70:20 71:20 72:20 73:20 74:20 75:20 76:20 77:20 78:20 79:20 80:20 81:20 82:20 83:20 84:20 85:20 86:20 87:20 88:20 89:20 90:20 91:20 92:20 93:20 94:20 95:20 96:20
+T1 M,V,AC std p5 L7 cote clair
+  chiffre HFIOABDUHILSIFJBLLASQSQXVIKSUFBKLMQRXJVUAZUIPJSPDODNIJPBVFOHXNKBFLVWJBKXLOCGKIPRLNVTBCUOPKXETYUMT
+  cellule {"p":5,"L":7,"A":0,"sg":0,"side":0} aretes 24 checks(base) 7 ; 27 jeux : meilleur checks 7 (jeu 0) ; melanges coherents dans la cellule 0/20 -> TESTABLE
+  cellules coherentes (base) : temoin 4947, melange 1 : 4959 ; verdict : TROUVE
+T2 V,M,AC KRYPTOS p11 L33 cote chiffre
+  chiffre XOLRYEPASLBXOSOKYAXEXLFIYYCGZHWVLRHVWZEUYSEDCSIPKZCVVAGHKNQDQMMLCGAKIHVCEKMYTJMSOMXYOYMLOUTBAWFFR
+  cellule {"p":11,"L":33,"A":1,"sg":1,"side":1} aretes 12 checks(base) 0 ; 27 jeux : meilleur checks 0 (jeu 0) ; melanges coherents dans la cellule 19/20 -> NON TESTABLE
+  cellules coherentes (base) : temoin 5009, melange 1 : 4959 ; verdict : TROUVE
+T3 M,AC,V (autocle au milieu) std p8 L20
+  chiffre FRZCJDRISCEKQLZWDBMBTXKHAUBMFOINZSJYQNQNPKCYPXILMCAYFPTUUABNPXXFPRDIJCHMZRCAQRFMSWTMMVZAAKSMZOYLR
+  cellule {"p":8,"L":20,"A":0,"sg":0,"side":0} aretes 24 checks(base) 4 ; 27 jeux : meilleur checks 4 (jeu 0) ; melanges coherents dans la cellule 0/20 -> TESTABLE
+  cellules coherentes (base) : temoin 5076, melange 1 : 4959 ; verdict : TROUVE
+T4 bord : M,V,AC KRYPTOS p12 L=24 (autocle forme Beaufort)
+  chiffre YJBVSVSXMXNIUCRLSMEVLULFAMRCBGIBBJVOMLITZYDSDRONJATFOMAWMFQGTIWNMXWLAGUVISHQDWJOMUFBEZOQGQNJMGZBS
+  cellule {"p":12,"L":24,"A":1,"sg":0,"side":0} aretes 21 checks(base) 1 ; 27 jeux : meilleur checks 1 (jeu 0) ; melanges coherents dans la cellule 1/20 -> TESTABLE
+  cellules coherentes (base) : temoin 5010, melange 1 : 4959 ; verdict : TROUVE
+T5 lettre connue fausse (pos 28) M,V,AC std p3 L2
+  chiffre CABTFNLKKQOBJSSHOOXDWYEVFHMSTDOLLMTZZQIBVABEMZAGQKPLZUAZZFDMEWDEBTDQQCVJHWOYXJCXOACWJUYPIOBTAIEGN
+  cellule {"p":3,"L":2,"A":0,"sg":0,"side":0} aretes 24 checks(base) -1 ; 27 jeux : meilleur checks 8 (jeu 8) ; melanges coherents dans la cellule 0/20 -> TESTABLE
+  cellules coherentes (base) : temoin 5022, melange 1 : 4959 ; verdict : TROUVE
+T6 V,M,AC std p2 L60 cote chiffre
+  chiffre PVFXSJUHUXXQJTXHRKOSAQSXTCLAHIHYNVMKZDSOYBGBPLMKMUHLRNOQVUWSPKQIDBYLCWBAQBKZCZZLKLFWDMFGHXSEOEZCK
+  cellule {"p":2,"L":60,"A":0,"sg":0,"side":1} aretes 11 checks(base) 3 ; 27 jeux : meilleur checks 3 (jeu 0) ; melanges coherents dans la cellule 0/20 -> TESTABLE
+  cellules coherentes (base) : temoin 5008, melange 1 : 4959 ; verdict : TROUVE
+T7 M,AC,V KRYPTOS p12 L1
+  chiffre MTAWHQSFEXBUFXSZMWKOHRVTGBZREZDJBHLGVBEJQRGSEJOAPNCUUKVVBUCJZAYPQDBGVPOKDCMRQMFFXJWSJZGIEJPBMEUBD
+  cellule {"p":12,"L":1,"A":1,"sg":0,"side":0} aretes 24 checks(base) 2 ; 27 jeux : meilleur checks 2 (jeu 0) ; melanges coherents dans la cellule 0/20 -> TESTABLE
+  cellules coherentes (base) : temoin 5024, melange 1 : 4959 ; verdict : TROUVE
+T8 M,V,AC KRYPTOS p9 L96 (hors portee : aucune arete)
+  chiffre SDDPDEYAXBDVXNDMGLTJUSQOCIWDRWNVARQDLAUVDYZTHDZULIZTCLKUJUXLNQAOWYJGYDAFMREFPFGKBNYCUFNOLAKXHWHRM
+  cellule {"p":9,"L":96,"A":1,"sg":0,"side":0} aretes 0 checks(base) 0 ; 27 jeux : meilleur checks 0 (jeu 0) ; melanges coherents dans la cellule 20/20 -> NON TESTABLE
+  cellules coherentes (base) : temoin 4982, melange 1 : 4959 ; verdict : TROUVE
+RESUME : trouves 8/8 ; testables 6 dont trouves 6

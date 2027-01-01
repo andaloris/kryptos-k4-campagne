@@ -1,0 +1,10 @@
+B4_ok.txt	B4 p=4	a=KA diff L=7 p=4	base	base	2.8
+B4_ok.txt	B4 p=40	a=KA diff L=7 p=40	base	base	0.0
+B4_ok.txt	B4 p=41	a=KA diff L=7 p=41	base	base	0.0
+B4_ok.txt	B4 p=42	a=KA diff L=7 p=42	base	base	0.0
+B4_ok.txt	B4 p=43	a=KA diff L=7 p=43	delta	delta:-1	0.0
+B4_ok.txt	B4 p=44	a=KA diff L=7 p=44	base	base	0.0
+B4_ok.txt	B4 p=45	a=KA diff L=7 p=45	retrait	retrait:5	0.0
+B4_ok.txt	B4 p=46	a=KA diff L=7 p=46	base	base	0.0
+B4_ok.txt	B4 p=47	a=KA diff L=7 p=47	base	base	0.0
+B4_ok.txt	B4 p=48	a=KA diff L=7 p=48	base	base	0.0

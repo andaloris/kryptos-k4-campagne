@@ -1,0 +1,1 @@
+B5 {GR,GR} | flux 221082 (avant fusion 222200) | chiffres 21 | alphabets 4 | S 2 | types 3 | paires ordonnees par type et S : 221082^2 = 4.89e+10 | duree_s 32

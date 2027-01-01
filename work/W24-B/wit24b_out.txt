@@ -1,0 +1,17 @@
+id	lot	jeu	verifs attendues	systeme vrai coherent	verifs solveur	systemes coherents a ce niveau pour le temoin	lecture lues/fausses
+P2a_2_13_q48_d25_f3	P2a	0	10	true	10	12	97/0
+P2a_4_7_q1_d1_f0	P2a	0	14	true	14	4	97/0
+P2a_25_26_q2_d25_f1_nontestable	P2a	0	0	false	-	4349	-
+P2a_7_11_q14_d13_f2	P2a	0	7	true	7	2	97/0
+P2a_12_13_q24_d7_f1	P2a	0	1	true	1	4603	51/0
+P2a_9_12_q3_d5_f3	P2a	0	7	true	7	105	82/0
+P2a_5_24_q47_d24_f0	P2a	0	1	true	1	4509	77/0
+P2a_6_5_q9_d11_f2_jeu5	P2a	5	13	true	13	1	97/0
+P2b_p1_q1_26_d25_25_f3	P2b	0	23	true	23	1	97/0
+P2b_p20_q2_25_d1_24_f1	P2b	0	11	true	11	17	65/0
+P2b_p7_q7_14_d13_13_f2	P2b	0	17	true	17	2	97/0
+P2b_p12_q3_26_d25_1_f0	P2b	0	12	true	12	48	97/0
+P2b_p18_q1_2_d12_25_f3	P2b	0	7	true	7	3010	91/0
+P2b_p5_q9_26_d2_3_f1	P2b	0	19	true	19	1	97/0
+P2b_p9_q4_10_d6_17_f2_jeu12	P2b	12	14	true	14	1	97/0
+TOTAL temoins 15 retrouves 14

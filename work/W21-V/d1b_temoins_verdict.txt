@@ -1,0 +1,1 @@
+temoins D1 lots B6, G3, G4 (verif_d1_b.js) : 5 sur 6 retrouves a leur nombre plein de verifications au bon decalage (D1BP1 13, D1BP2 17, D1BM1 11, D1BM2 11, D1BM3 11) et absents au decalage 0 (rien au-dessus de 8) ; le 6e (D1BP3, periode 18, 6 verifications seulement) est noye dans le bruit a ce niveau (57 116 systemes coherents a 6) : temoin non concluant. 19/12/2026 02:44

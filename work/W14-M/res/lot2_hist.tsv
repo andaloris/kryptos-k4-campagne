@@ -1,0 +1,253 @@
+type	p	checks(8=8+)	K4	melanges_total_sur_20
+a clair (M,V,RK)	1	0	0	0
+a clair (M,V,RK)	1	1	0	0
+a clair (M,V,RK)	1	2	0	0
+a clair (M,V,RK)	1	3	0	0
+a clair (M,V,RK)	1	4	0	0
+a clair (M,V,RK)	1	5	0	0
+a clair (M,V,RK)	1	6	0	0
+a clair (M,V,RK)	1	7	0	0
+a clair (M,V,RK)	1	8	0	0
+a clair (M,V,RK)	2	0	0	0
+a clair (M,V,RK)	2	1	0	0
+a clair (M,V,RK)	2	2	0	0
+a clair (M,V,RK)	2	3	0	0
+a clair (M,V,RK)	2	4	0	0
+a clair (M,V,RK)	2	5	0	0
+a clair (M,V,RK)	2	6	0	0
+a clair (M,V,RK)	2	7	0	0
+a clair (M,V,RK)	2	8	0	0
+a clair (M,V,RK)	3	0	0	0
+a clair (M,V,RK)	3	1	0	0
+a clair (M,V,RK)	3	2	0	0
+a clair (M,V,RK)	3	3	0	0
+a clair (M,V,RK)	3	4	0	0
+a clair (M,V,RK)	3	5	0	0
+a clair (M,V,RK)	3	6	0	0
+a clair (M,V,RK)	3	7	0	0
+a clair (M,V,RK)	3	8	0	0
+a clair (M,V,RK)	4	0	0	0
+a clair (M,V,RK)	4	1	0	0
+a clair (M,V,RK)	4	2	0	0
+a clair (M,V,RK)	4	3	0	0
+a clair (M,V,RK)	4	4	0	0
+a clair (M,V,RK)	4	5	0	0
+a clair (M,V,RK)	4	6	0	0
+a clair (M,V,RK)	4	7	0	0
+a clair (M,V,RK)	4	8	0	0
+a clair (M,V,RK)	5	0	0	0
+a clair (M,V,RK)	5	1	0	0
+a clair (M,V,RK)	5	2	0	0
+a clair (M,V,RK)	5	3	0	0
+a clair (M,V,RK)	5	4	0	0
+a clair (M,V,RK)	5	5	0	0
+a clair (M,V,RK)	5	6	0	0
+a clair (M,V,RK)	5	7	0	0
+a clair (M,V,RK)	5	8	0	0
+a clair (M,V,RK)	6	0	0	0
+a clair (M,V,RK)	6	1	0	0
+a clair (M,V,RK)	6	2	0	0
+a clair (M,V,RK)	6	3	0	0
+a clair (M,V,RK)	6	4	0	0
+a clair (M,V,RK)	6	5	0	0
+a clair (M,V,RK)	6	6	0	0
+a clair (M,V,RK)	6	7	0	0
+a clair (M,V,RK)	6	8	0	0
+a clair (M,V,RK)	7	0	0	0
+a clair (M,V,RK)	7	1	0	0
+a clair (M,V,RK)	7	2	0	0
+a clair (M,V,RK)	7	3	0	0
+a clair (M,V,RK)	7	4	0	0
+a clair (M,V,RK)	7	5	0	0
+a clair (M,V,RK)	7	6	0	0
+a clair (M,V,RK)	7	7	0	0
+a clair (M,V,RK)	7	8	0	0
+b milieu (V,M,RK)	1	0	0	0
+b milieu (V,M,RK)	1	1	0	0
+b milieu (V,M,RK)	1	2	0	0
+b milieu (V,M,RK)	1	3	0	0
+b milieu (V,M,RK)	1	4	0	0
+b milieu (V,M,RK)	1	5	0	0
+b milieu (V,M,RK)	1	6	0	0
+b milieu (V,M,RK)	1	7	0	0
+b milieu (V,M,RK)	1	8	0	0
+b milieu (V,M,RK)	2	0	0	0
+b milieu (V,M,RK)	2	1	0	0
+b milieu (V,M,RK)	2	2	0	0
+b milieu (V,M,RK)	2	3	0	0
+b milieu (V,M,RK)	2	4	0	0
+b milieu (V,M,RK)	2	5	0	0
+b milieu (V,M,RK)	2	6	0	0
+b milieu (V,M,RK)	2	7	0	0
+b milieu (V,M,RK)	2	8	0	0
+b milieu (V,M,RK)	3	0	0	0
+b milieu (V,M,RK)	3	1	0	0
+b milieu (V,M,RK)	3	2	0	0
+b milieu (V,M,RK)	3	3	0	0
+b milieu (V,M,RK)	3	4	0	0
+b milieu (V,M,RK)	3	5	0	0
+b milieu (V,M,RK)	3	6	0	0
+b milieu (V,M,RK)	3	7	0	0
+b milieu (V,M,RK)	3	8	0	0
+b milieu (V,M,RK)	4	0	0	0
+b milieu (V,M,RK)	4	1	0	0
+b milieu (V,M,RK)	4	2	0	0
+b milieu (V,M,RK)	4	3	0	0
+b milieu (V,M,RK)	4	4	0	0
+b milieu (V,M,RK)	4	5	0	0
+b milieu (V,M,RK)	4	6	0	0
+b milieu (V,M,RK)	4	7	0	0
+b milieu (V,M,RK)	4	8	0	0
+b milieu (V,M,RK)	5	0	0	0
+b milieu (V,M,RK)	5	1	0	0
+b milieu (V,M,RK)	5	2	0	0
+b milieu (V,M,RK)	5	3	0	0
+b milieu (V,M,RK)	5	4	0	0
+b milieu (V,M,RK)	5	5	0	0
+b milieu (V,M,RK)	5	6	0	0
+b milieu (V,M,RK)	5	7	0	0
+b milieu (V,M,RK)	5	8	0	0
+b milieu (V,M,RK)	6	0	1	23
+b milieu (V,M,RK)	6	1	0	12
+b milieu (V,M,RK)	6	2	0	2
+b milieu (V,M,RK)	6	3	0	0
+b milieu (V,M,RK)	6	4	0	0
+b milieu (V,M,RK)	6	5	0	0
+b milieu (V,M,RK)	6	6	0	0
+b milieu (V,M,RK)	6	7	0	0
+b milieu (V,M,RK)	6	8	0	0
+b milieu (V,M,RK)	7	0	9	375
+b milieu (V,M,RK)	7	1	6	52
+b milieu (V,M,RK)	7	2	0	8
+b milieu (V,M,RK)	7	3	0	2
+b milieu (V,M,RK)	7	4	0	0
+b milieu (V,M,RK)	7	5	0	0
+b milieu (V,M,RK)	7	6	0	0
+b milieu (V,M,RK)	7	7	0	0
+b milieu (V,M,RK)	7	8	0	0
+c dernier (V,RK,M)	1	0	0	0
+c dernier (V,RK,M)	1	1	0	0
+c dernier (V,RK,M)	1	2	0	0
+c dernier (V,RK,M)	1	3	0	0
+c dernier (V,RK,M)	1	4	0	0
+c dernier (V,RK,M)	1	5	0	0
+c dernier (V,RK,M)	1	6	0	0
+c dernier (V,RK,M)	1	7	0	0
+c dernier (V,RK,M)	1	8	0	0
+c dernier (V,RK,M)	2	0	0	0
+c dernier (V,RK,M)	2	1	0	0
+c dernier (V,RK,M)	2	2	0	0
+c dernier (V,RK,M)	2	3	0	0
+c dernier (V,RK,M)	2	4	0	0
+c dernier (V,RK,M)	2	5	0	0
+c dernier (V,RK,M)	2	6	0	0
+c dernier (V,RK,M)	2	7	0	0
+c dernier (V,RK,M)	2	8	0	0
+c dernier (V,RK,M)	3	0	0	0
+c dernier (V,RK,M)	3	1	0	0
+c dernier (V,RK,M)	3	2	0	0
+c dernier (V,RK,M)	3	3	0	0
+c dernier (V,RK,M)	3	4	0	0
+c dernier (V,RK,M)	3	5	0	0
+c dernier (V,RK,M)	3	6	0	0
+c dernier (V,RK,M)	3	7	0	0
+c dernier (V,RK,M)	3	8	0	0
+c dernier (V,RK,M)	4	0	0	0
+c dernier (V,RK,M)	4	1	0	0
+c dernier (V,RK,M)	4	2	0	0
+c dernier (V,RK,M)	4	3	0	0
+c dernier (V,RK,M)	4	4	0	0
+c dernier (V,RK,M)	4	5	0	0
+c dernier (V,RK,M)	4	6	0	0
+c dernier (V,RK,M)	4	7	0	0
+c dernier (V,RK,M)	4	8	0	0
+c dernier (V,RK,M)	5	0	0	0
+c dernier (V,RK,M)	5	1	0	0
+c dernier (V,RK,M)	5	2	0	0
+c dernier (V,RK,M)	5	3	0	0
+c dernier (V,RK,M)	5	4	0	0
+c dernier (V,RK,M)	5	5	0	0
+c dernier (V,RK,M)	5	6	0	0
+c dernier (V,RK,M)	5	7	0	0
+c dernier (V,RK,M)	5	8	0	0
+c dernier (V,RK,M)	6	0	0	0
+c dernier (V,RK,M)	6	1	0	1
+c dernier (V,RK,M)	6	2	0	10
+c dernier (V,RK,M)	6	3	0	1
+c dernier (V,RK,M)	6	4	0	0
+c dernier (V,RK,M)	6	5	0	0
+c dernier (V,RK,M)	6	6	0	0
+c dernier (V,RK,M)	6	7	0	0
+c dernier (V,RK,M)	6	8	0	0
+c dernier (V,RK,M)	7	0	0	93
+c dernier (V,RK,M)	7	1	0	13
+c dernier (V,RK,M)	7	2	0	1
+c dernier (V,RK,M)	7	3	0	1
+c dernier (V,RK,M)	7	4	0	0
+c dernier (V,RK,M)	7	5	0	0
+c dernier (V,RK,M)	7	6	0	0
+c dernier (V,RK,M)	7	7	0	0
+c dernier (V,RK,M)	7	8	0	0
+d RK,M,V	1	0	0	0
+d RK,M,V	1	1	0	0
+d RK,M,V	1	2	0	0
+d RK,M,V	1	3	0	0
+d RK,M,V	1	4	0	0
+d RK,M,V	1	5	0	0
+d RK,M,V	1	6	0	0
+d RK,M,V	1	7	0	0
+d RK,M,V	1	8	0	0
+d RK,M,V	2	0	0	0
+d RK,M,V	2	1	0	0
+d RK,M,V	2	2	0	0
+d RK,M,V	2	3	0	0
+d RK,M,V	2	4	0	0
+d RK,M,V	2	5	0	0
+d RK,M,V	2	6	0	0
+d RK,M,V	2	7	0	0
+d RK,M,V	2	8	0	0
+d RK,M,V	3	0	0	0
+d RK,M,V	3	1	0	0
+d RK,M,V	3	2	0	0
+d RK,M,V	3	3	0	0
+d RK,M,V	3	4	0	0
+d RK,M,V	3	5	0	0
+d RK,M,V	3	6	0	0
+d RK,M,V	3	7	0	0
+d RK,M,V	3	8	0	0
+d RK,M,V	4	0	0	0
+d RK,M,V	4	1	0	0
+d RK,M,V	4	2	0	0
+d RK,M,V	4	3	0	0
+d RK,M,V	4	4	0	0
+d RK,M,V	4	5	0	0
+d RK,M,V	4	6	0	0
+d RK,M,V	4	7	0	0
+d RK,M,V	4	8	0	0
+d RK,M,V	5	0	0	0
+d RK,M,V	5	1	0	0
+d RK,M,V	5	2	0	0
+d RK,M,V	5	3	0	0
+d RK,M,V	5	4	0	0
+d RK,M,V	5	5	0	0
+d RK,M,V	5	6	0	0
+d RK,M,V	5	7	0	0
+d RK,M,V	5	8	0	0
+d RK,M,V	6	0	0	0
+d RK,M,V	6	1	0	3
+d RK,M,V	6	2	0	1
+d RK,M,V	6	3	0	0
+d RK,M,V	6	4	0	0
+d RK,M,V	6	5	0	0
+d RK,M,V	6	6	0	0
+d RK,M,V	6	7	0	0
+d RK,M,V	6	8	0	0
+d RK,M,V	7	0	0	40
+d RK,M,V	7	1	0	27
+d RK,M,V	7	2	0	3
+d RK,M,V	7	3	0	0
+d RK,M,V	7	4	0	0
+d RK,M,V	7	5	0	0
+d RK,M,V	7	6	0	0
+d RK,M,V	7	7	0	0
+d RK,M,V	7	8	0	0

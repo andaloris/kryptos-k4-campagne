@@ -1,0 +1,69 @@
+fichier res_A1.tsv ; cellules=515564 ; cellules avec au moins un texte coherent=306153 ; cellules a >=2 melanges coherents=287632 ; TESTABLES=227932
+K4 coherent : 155995 cellules ; dont testables 3019 ; dont testables avec v>=8 : 3019
+K4 coherent, par nombre de melanges coherents dans la cellule : {"0":976,"1":2043,"2":3534,"3":4935,"4":5861,"5":5782,"6":4845,"7":3781,"8":3089,"9":2523,"10":2490,"11":3031,"12":4114,"13":5419,"14":7144,"15":8597,"16":9711,"17":9417,"18":9403,"19":11363,"20":47937} ; v>=8 seulement : {"0":976,"1":2043,"2":3534,"3":4935,"4":5861,"5":5782,"6":4845,"7":3781,"8":3089,"9":2523,"10":2490,"11":3031,"12":4114,"13":5413,"14":7129,"15":8561,"16":9587,"17":9271,"18":8862,"19":8951,"20":14914}
+ALERTES K4 (v>=8, aucun melange) : 976
+   A1|bif5|3|0|enc|L32|s+|STD v=26 cle=-
+   A1|bif5|3|0|dec|L32|s+|STD v=26 cle=-
+   A1|bif5|3|0|dec|L39|s-|STD v=22 cle=-
+   A1|bif5|3|0|dec|L46|s+|KA v=22 cle=-
+   A1|bif5|3|0|dec|L59|s-|KA v=22 cle=-
+   A1|bif5|3|1|dec|L56|s+|STD v=22 cle=-
+   A1|bif5|3|1|dec|L39|s-|STD v=22 cle=-
+   A1|bif5|3|2|enc|L34|s-|STD v=23 cle=-
+   A1|bif5|3|2|enc|L46|s+|KA v=22 cle=-
+   A1|bif5|4|0|dec|L34|s+|KA v=24 cle=-
+   A1|bif5|4|0|dec|L35|s+|KA v=23 cle=-
+   A1|bif5|4|1|enc|L30|s+|STD v=30 cle=-
+   A1|bif5|4|2|dec|L30|s+|STD v=30 cle=-
+   A1|bif5|4|2|dec|L61|s+|STD v=22 cle=-
+   A1|bif5|4|2|dec|L39|s-|STD v=22 cle=-
+   A1|bif5|4|3|enc|L32|s-|STD v=26 cle=-
+   A1|bif5|5|0|enc|L29|s-|STD v=32 cle=-
+   A1|bif5|5|0|enc|L32|s-|STD v=26 cle=-
+   A1|bif5|5|0|dec|L49|s+|STD v=22 cle=-
+   A1|bif5|5|0|dec|L32|s-|STD v=26 cle=-
+   A1|bif5|5|1|dec|L33|s+|KA v=25 cle=-
+   A1|bif5|5|1|dec|L34|s-|KA v=24 cle=-
+   A1|bif5|5|2|dec|L33|s+|KA v=25 cle=-
+   A1|bif5|5|2|dec|L34|s-|KA v=24 cle=-
+   A1|bif5|5|3|enc|L30|s+|STD v=30 cle=-
+   A1|bif5|5|3|dec|L30|s+|STD v=30 cle=-
+   A1|bif5|5|3|dec|L32|s-|STD v=26 cle=-
+   A1|bif5|5|4|enc|L37|s+|KA v=22 cle=-
+   A1|bif5|6|1|dec|L30|s+|STD v=30 cle=-
+   A1|bif5|6|1|dec|L49|s-|STD v=22 cle=-
+   A1|bif5|6|1|dec|L39|s+|KA v=22 cle=-
+   A1|bif5|6|2|enc|L39|s-|STD v=22 cle=-
+   A1|bif5|6|2|enc|L32|s+|KA v=26 cle=-
+   A1|bif5|6|2|dec|L39|s-|STD v=22 cle=-
+   A1|bif5|6|3|enc|L34|s-|KA v=23 cle=-
+   A1|bif5|6|3|dec|L32|s-|STD v=26 cle=-
+   A1|bif5|6|5|enc|L32|s-|STD v=27 cle=-
+   A1|bif5|6|5|dec|L39|s-|STD v=22 cle=-
+   A1|bif5|7|0|enc|L34|s-|KA v=23 cle=-
+   A1|bif5|7|0|dec|L39|s-|STD v=22 cle=-
+   A1|bif5|7|1|enc|L31|s-|STD v=28 cle=-
+   A1|bif5|7|2|enc|L40|s+|STD v=22 cle=-
+   A1|bif5|7|2|enc|L34|s-|STD v=25 cle=-
+   A1|bif5|7|2|enc|L31|s+|KA v=28 cle=-
+   A1|bif5|7|2|enc|L33|s-|KA v=26 cle=-
+   A1|bif5|7|2|dec|L34|s-|KA v=25 cle=-
+   A1|bif5|7|3|enc|L32|s+|KA v=26 cle=-
+   A1|bif5|7|3|dec|L43|s+|STD v=22 cle=-
+   A1|bif5|7|3|dec|L34|s+|KA v=25 cle=-
+   A1|bif5|7|3|dec|L47|s+|KA v=22 cle=-
+   A1|bif5|7|3|dec|L40|s-|KA v=22 cle=-
+   A1|bif5|7|3|dec|L59|s-|KA v=22 cle=-
+   A1|bif5|7|4|enc|L54|s+|KA v=22 cle=-
+   A1|bif5|7|4|dec|L44|s+|KA v=22 cle=-
+   A1|bif5|7|5|enc|L49|s-|STD v=22 cle=-
+   A1|bif5|7|5|dec|L64|s+|STD v=19 cle=-
+   A1|bif5|7|6|enc|L32|s-|STD v=26 cle=-
+   A1|bif5|7|6|dec|L38|s+|STD v=22 cle=-
+   A1|bif5|7|6|dec|L67|s+|STD v=14 cle=-
+   A1|bif5|8|0|dec|L34|s-|KA v=24 cle=-
+melanges : cellules coherentes min-max = 150003-160885 ; avec v>=8 min-max = 113723-124391
+puissance : alertes par melange (contre les 19 autres) : 836 903 882 879 959 976 783 879 892 949 822 948 764 917 806 904 785 1024 789 833 ; moyenne 876.5 ; max 1024 ; K4 : 976
+alertes par tranche de v (K4 | melanges moyenne, max) : 8-15: 12 | 7.2, 12 ; 16-23: 332 | 373.6, 441 ; 24-31: 482 | 368.1, 485 ; 32-47: 56 | 53.8, 80 ; 48-200: 94 | 73.8, 104
+alertes par famille (K4 | melanges moyenne, max) : bif5: 379 | 333.6, 367 ; bif6: 247 | 227.8, 284 ; bif7: 239 | 221.8, 286 ; trif: 111 | 93.3, 127
+K4 coherent total 155995 vs melanges 160885 157345 156676 159420 160496 153431 152869 155501 155609 151439 156908 152250 152000 154735 155027 159215 159965 153941 150003 155207
